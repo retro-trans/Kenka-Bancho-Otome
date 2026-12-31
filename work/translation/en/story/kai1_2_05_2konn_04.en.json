@@ -1,0 +1,108 @@
+{
+  "name": "kai1_2_05_2konn_04.ks",
+  "offset": 24003,
+  "head": 215,
+  "size": 3648,
+  "count": 106,
+  "tag": "0x3fb76e2b23fa8ae0",
+  "source_sha256": "ee5c80b43f79e9509e6079c3c6a7c5acf1d21c063b655b30bfdbd9d7a96ed4d8",
+  "labels": {
+    "103": "Konparu"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 60,
+      "slot": 94,
+      "en": "Do you have trouble studying, Konparu-kun? You said something about it not being your strong suit...",
+      "flat": 95
+    },
+    {
+      "id": "start.002",
+      "speaker": 103,
+      "slot": 73,
+      "en": "...I'd rather avoid it altogether."
+    },
+    {
+      "id": "start.003",
+      "speaker": 60,
+      "slot": 96,
+      "en": "Oh! I-it's that bad?"
+    },
+    {
+      "id": "start.004",
+      "speaker": 103,
+      "slot": 87,
+      "en": "I like being active. Formulas, dates... Even English just sounds like a bunch of magic spells.",
+      "flat": 88
+    },
+    {
+      "id": "start.005",
+      "speaker": 60,
+      "slot": 93,
+      "en": "Magic spells..."
+    },
+    {
+      "id": "select01.001",
+      "speaker": 60,
+      "slot": 81,
+      "en": "But you can't keep avoiding it. You might need that stuff someday.",
+      "flat": 82
+    },
+    {
+      "id": "select01.002",
+      "speaker": 103,
+      "slot": 79,
+      "en": "Doubt it. I can't see myself ever using trig.",
+      "flat": 80
+    },
+    {
+      "id": "select01.003",
+      "speaker": 60,
+      "slot": 74,
+      "en": "I hear it's good exercise for your brain. I have subjects I'm bad at, too. We could help each other out.",
+      "flat": 75
+    },
+    {
+      "id": "select02.001",
+      "speaker": 60,
+      "slot": 83,
+      "en": "But I think it's important to keep working at the things you find hard until you get past them.",
+      "flat": 84
+    },
+    {
+      "id": "select02.002",
+      "speaker": 60,
+      "slot": 89,
+      "en": "I have subjects I'm bad at, too. I want to go for broke and see if I can get a little better.",
+      "flat": 90
+    },
+    {
+      "id": "dummy1.001",
+      "speaker": 103,
+      "slot": 91,
+      "en": "That's a positive attitude. You might want to stop short of going broke, though.",
+      "flat": 92
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 60,
+      "slot": 76,
+      "en": "Ugh... True. Anyway, since we're both here, I think it'd be nice to study together.",
+      "flat": 77
+    },
+    {
+      "id": "select_end.001",
+      "speaker": 103,
+      "slot": 85,
+      "en": "Well, if you insist, maybe I'll give it a shot...",
+      "flat": 86
+    },
+    {
+      "id": "select_end.002",
+      "speaker": 60,
+      "slot": 78,
+      "en": "Yeah, that's the spirit!"
+    }
+  ]
+}

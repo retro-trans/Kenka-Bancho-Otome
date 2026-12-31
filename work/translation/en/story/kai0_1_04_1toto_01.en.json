@@ -1,0 +1,71 @@
+{
+  "name": "kai0_1_04_1toto_01.ks",
+  "offset": 72098,
+  "head": 702,
+  "size": 12860,
+  "count": 349,
+  "tag": "0xcc2af0b50f6608b9",
+  "source_sha256": "3b14ffd82bfb38f8a306d732e6f5d91661f3b206347ddd42d4a40c75fad9e25f",
+  "labels": {
+    "343": "Minowa"
+  },
+  "rows": [
+    {
+      "id": "repstart.001",
+      "speaker": 263,
+      "slot": 319,
+      "en": "Totomaru, got a minute?"
+    },
+    {
+      "id": "repstart.002",
+      "speaker": 343,
+      "slot": 318,
+      "en": "Hm? What's up, Hikaru?"
+    },
+    {
+      "id": "repstart.003",
+      "speaker": 263,
+      "slot": 310,
+      "en": "Well, I just wanted to talk to you."
+    },
+    {
+      "id": "repstart.004",
+      "speaker": 343,
+      "slot": 317,
+      "en": "Huh?"
+    },
+    {
+      "id": "repstart.005",
+      "speaker": 263,
+      "slot": 315,
+      "en": "I've never had a real friend before, so I thought it'd be nice to have a chat.",
+      "flat": 316
+    },
+    {
+      "id": "repstart.006",
+      "speaker": 343,
+      "slot": 308,
+      "en": "...Pfft! What are you talking about? We can talk all you want, you know.",
+      "flat": 309
+    },
+    {
+      "id": "repstart.007",
+      "speaker": 263,
+      "slot": 313,
+      "en": "R-Really?"
+    },
+    {
+      "id": "repstart.008",
+      "speaker": 343,
+      "slot": 311,
+      "en": "Yeah, of course. We're buddies. Why don't you try asking me something?",
+      "flat": 312
+    },
+    {
+      "id": "repstart.009",
+      "speaker": 263,
+      "slot": 314,
+      "en": "Okay, then..."
+    }
+  ]
+}

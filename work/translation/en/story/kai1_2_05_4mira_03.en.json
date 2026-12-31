@@ -1,0 +1,107 @@
+{
+  "name": "kai1_2_05_4mira_03.ks",
+  "offset": 23213,
+  "head": 215,
+  "size": 3231,
+  "count": 106,
+  "tag": "0x91242dc1fd291ca4",
+  "source_sha256": "c3ada4d177685cab46f7cca10a62c6f05bd09f9bee64f351049de9a987041ad5",
+  "labels": {
+    "101": "Mirako",
+    "97": "Flirt"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 61,
+      "slot": 86,
+      "en": "You kind of... look like a player."
+    },
+    {
+      "id": "start.002",
+      "speaker": 101,
+      "slot": 90,
+      "en": "Hm? Oh, my outfit? Can't you just say I look cool?",
+      "display": 97,
+      "flat": 91
+    },
+    {
+      "id": "start.003",
+      "speaker": 101,
+      "slot": 87,
+      "en": "Well, I am hitting on you as we speak. Can't blame you for thinking I'm a player.",
+      "display": 97,
+      "flat": 88
+    },
+    {
+      "id": "select01.001",
+      "speaker": 61,
+      "slot": 82,
+      "en": "I think how cool someone is comes down to who they are. I'd rather not judge by appearances.",
+      "flat": 83
+    },
+    {
+      "id": "dummy1.001",
+      "speaker": 101,
+      "slot": 76,
+      "en": "Wow. You sounded way cooler than me just now. Did I just lose?",
+      "display": 97,
+      "flat": 77
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 61,
+      "slot": 79,
+      "en": "Huh? I wasn't trying to..."
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 101,
+      "slot": 74,
+      "en": "Nope, you beat me hands down. That was an awfully manly line for such a pretty face.",
+      "display": 97,
+      "flat": 75
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 61,
+      "slot": 94,
+      "en": "Oh! R-really...?"
+    },
+    {
+      "id": "select02.001",
+      "speaker": 61,
+      "slot": 89,
+      "en": "Well, I think it suits you."
+    },
+    {
+      "id": "select02.002",
+      "speaker": 101,
+      "slot": 92,
+      "en": "Hm? Was that a compliment? Hehe, first you give me the cold shoulder, now you're buttering me up. Smooth.",
+      "display": 97,
+      "flat": 93
+    },
+    {
+      "id": "select02.003",
+      "speaker": 61,
+      "slot": 78,
+      "en": "What?! That's not what I meant!"
+    },
+    {
+      "id": "select_end.001",
+      "speaker": 61,
+      "slot": 84,
+      "en": "Anyway, we're done talking! Excuse me!",
+      "flat": 85
+    },
+    {
+      "id": "select_end.002",
+      "speaker": 101,
+      "slot": 80,
+      "en": "Oops, there she goes. She's as entertaining as ever.",
+      "display": 97,
+      "flat": 81
+    }
+  ]
+}

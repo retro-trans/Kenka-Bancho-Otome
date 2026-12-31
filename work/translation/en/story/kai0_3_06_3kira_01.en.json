@@ -1,0 +1,53 @@
+{
+  "name": "kai0_3_06_3kira_01.ks",
+  "offset": 67430,
+  "head": 678,
+  "size": 12355,
+  "count": 337,
+  "tag": "0x8662e7c20ebe143e",
+  "source_sha256": "91b060c956632680d4ce80b81fbedc783864ce13fcdbfd489fb13cc6440620b4",
+  "labels": {
+    "321": "Kira"
+  },
+  "rows": [
+    {
+      "id": "repstart.001",
+      "speaker": 258,
+      "slot": 306,
+      "en": "Kira-senpai, are you sure you won't take part in the sports festival?",
+      "flat": 307
+    },
+    {
+      "id": "repstart.002",
+      "speaker": 321,
+      "slot": 303,
+      "en": "Yes. I have no intention of fighting the first-years."
+    },
+    {
+      "id": "repstart.003",
+      "speaker": 258,
+      "slot": 305,
+      "en": "But..."
+    },
+    {
+      "id": "repstart.004",
+      "speaker": 321,
+      "slot": 304,
+      "en": "There's no point discussing it any further."
+    },
+    {
+      "id": "repstart.005",
+      "speaker": 258,
+      "slot": 301,
+      "en": "Oh, please wait! Um...",
+      "flat": 302
+    },
+    {
+      "id": "repstart.006",
+      "speaker": 258,
+      "slot": 335,
+      "en": "(I need to keep him talking long enough to find a way to ask him again!)",
+      "flat": 336
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "name": "miss_2_05_0zako_01.ks",
+  "offset": 61489,
+  "head": 628,
+  "size": 11243,
+  "count": 312,
+  "tag": "0x62f79b3c9f0c77b",
+  "source_sha256": "d47f65e0290588f5a7cb6da7d2a65aa95a9ebc07f12923543c299e594827b4e2",
+  "labels": {
+    "304": "Ushimata A"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 304,
+      "slot": 288,
+      "en": "Found you! You're from Shishiku, right?"
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 238,
+      "slot": 287,
+      "en": "Ushimata!"
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 238,
+      "slot": 289,
+      "en": "Where's Tatsuo-kun?"
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 304,
+      "slot": 280,
+      "en": "Huh? Why the hell would I tell you?",
+      "flat": 281
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 238,
+      "slot": 286,
+      "en": "Is Tatsuo-kun the one who ordered the pin hunt?"
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 304,
+      "slot": 282,
+      "en": "Shut up! Just stand still and let me bag you!",
+      "flat": 283
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 238,
+      "slot": 311,
+      "en": "(No choice but to fight...!)"
+    },
+    {
+      "id": "dummy15.001",
+      "speaker": 304,
+      "slot": 284,
+      "en": "Ugh... Y-you'll pay for this!"
+    },
+    {
+      "id": "dummy15.002",
+      "speaker": 238,
+      "slot": 285,
+      "en": "Whew, I'm glad I won."
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "name": "kai1_4_07_1toto_01.ks",
+  "offset": 14615,
+  "head": 175,
+  "size": 2234,
+  "count": 86,
+  "tag": "0x831295eb05656637",
+  "source_sha256": "594095240c636d71b0d7203d83a8c457195ee09ccaff5d6236fb0ac6d27c6e49",
+  "labels": {
+    "82": "Minowa"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 50,
+      "slot": 76,
+      "en": "It's been four months since we started at Shishiku. Do I seem a little more like a Shishiku student now?",
+      "flat": 77
+    },
+    {
+      "id": "start.002",
+      "speaker": 50,
+      "slot": 68,
+      "en": "I mean, more manly..."
+    },
+    {
+      "id": "start.003",
+      "speaker": 82,
+      "slot": 69,
+      "en": "Come on, you're the top first-year! Of course you're manly!",
+      "flat": 70
+    },
+    {
+      "id": "start.004",
+      "speaker": 82,
+      "slot": 73,
+      "en": "Well, you do look kinda girly, though."
+    },
+    {
+      "id": "start.005",
+      "speaker": 50,
+      "slot": 66,
+      "en": "Ugh, I try to watch that..."
+    },
+    {
+      "id": "start.006",
+      "speaker": 82,
+      "slot": 74,
+      "en": "See, there it is! Every little thing you do is girly. That's why they made you wear that outfit at the sports festival...",
+      "flat": 75
+    },
+    {
+      "id": "start.007",
+      "speaker": 82,
+      "slot": 65,
+      "en": "Oh, uh, never mind..."
+    },
+    {
+      "id": "start.008",
+      "speaker": 50,
+      "slot": 78,
+      "en": "Hm? What's wrong, Totomaru?"
+    },
+    {
+      "id": "start.009",
+      "speaker": 82,
+      "slot": 71,
+      "en": "N-nothing! Sure, you don't look very manly, but I don't care about that stuff.",
+      "flat": 72
+    },
+    {
+      "id": "start.010",
+      "speaker": 50,
+      "slot": 67,
+      "en": "Thanks, Totomaru."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "kai0_1_04_3kira_02.ks",
+  "offset": 68290,
+  "head": 688,
+  "size": 12517,
+  "count": 342,
+  "tag": "0x266d789aa6f9ea95",
+  "source_sha256": "22b2831f0850c191805c214a2944cb4a7c857216ceaf81ace42b4121604fcb03",
+  "labels": {
+    "322": "Kira"
+  },
+  "rows": [
+    {
+      "id": "repstart.001",
+      "speaker": 262,
+      "slot": 340,
+      "en": "(Why did Kira-senpai come up to me the other day?)",
+      "flat": 341
+    },
+    {
+      "id": "repstart.002",
+      "speaker": 322,
+      "slot": 305,
+      "en": "..."
+    },
+    {
+      "id": "repstart.003",
+      "speaker": 262,
+      "slot": 337,
+      "en": "(Oh no, we just made eye contact.)"
+    },
+    {
+      "id": "talk.001",
+      "speaker": 322,
+      "slot": 306,
+      "en": "...What?"
+    },
+    {
+      "id": "talk.002",
+      "speaker": 262,
+      "slot": 338,
+      "en": "(Maybe Totomaru was right. Is he keeping tabs on me because he's in charge of the second-years?)",
+      "flat": 339
+    },
+    {
+      "id": "talk.003",
+      "speaker": 262,
+      "slot": 336,
+      "en": "(I'll try talking to him and see what I can find out.)"
+    }
+  ]
+}

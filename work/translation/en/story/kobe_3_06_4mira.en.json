@@ -1,0 +1,372 @@
+{
+  "name": "kobe_3_06_4mira.ks",
+  "offset": 75911,
+  "head": 467,
+  "size": 9133,
+  "count": 232,
+  "tag": "0xe5d42d47acb210e6",
+  "source_sha256": "fe7c10f6d376511556ec4fe3209185977105b3e7d9d9b507354dd0f696fca43b",
+  "labels": {
+    "214": "Man",
+    "231": "???",
+    "213": "Mirako",
+    "207": "Flirt"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 119,
+      "slot": 184,
+      "en": "Wow, even on a weekday the station's packed..."
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 214,
+      "slot": 149,
+      "en": "Oops.",
+      "display": 231
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 119,
+      "slot": 185,
+      "en": "Whoa!"
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 214,
+      "slot": 164,
+      "en": "Whaaat? Was that you who bumped into me?",
+      "flat": 165
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 119,
+      "slot": 227,
+      "en": "(He reeks of alcohol! Has he been drinking in the middle of the day?)",
+      "flat": 228
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 214,
+      "slot": 147,
+      "en": "Hey, say something, will ya? I'm in a real lousy mood here.",
+      "flat": 148
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 119,
+      "slot": 151,
+      "en": "I-I'm sorry. But we only bumped into each other because you were staggering...",
+      "flat": 152
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 214,
+      "slot": 201,
+      "en": "What'd you say?! Don't get cocky with me just 'cause you've got a cute face!",
+      "flat": 202
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 119,
+      "slot": 158,
+      "en": "Th-that's not what I..."
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 214,
+      "slot": 179,
+      "en": "Cut the crap! Show some respect for your elders!"
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 119,
+      "slot": 229,
+      "en": "(He's taking a swing at me?! I'll have to tap his arm and deflect it...)",
+      "flat": 230
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 214,
+      "slot": 150,
+      "en": "Take that!"
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 214,
+      "slot": 143,
+      "en": "Whoa?!"
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 119,
+      "slot": 146,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 213,
+      "slot": 155,
+      "en": "Hey, what kind of man tries to hit a cute girl out of the blue?",
+      "display": 207,
+      "flat": 156
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 213,
+      "slot": 186,
+      "en": "Quit making an ass of yourself, you drunk.",
+      "display": 207
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 119,
+      "slot": 198,
+      "en": "Oh! Y-you're..."
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 214,
+      "slot": 171,
+      "en": "Huh? Who the hell are you? Stay out of this!",
+      "flat": 172
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 213,
+      "slot": 175,
+      "en": "Huh? You're the one who should get lost. A weak punch like that won't even tickle.",
+      "display": 207,
+      "flat": 176
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 214,
+      "slot": 157,
+      "en": "Ow, ow, ow, ow!"
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 214,
+      "slot": 187,
+      "en": "Damn it! Screw you!"
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 119,
+      "slot": 221,
+      "en": "(Wow... He got rid of him in no time.)",
+      "flat": 222
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 213,
+      "slot": 170,
+      "en": "Jeez, what was that old guy's problem?",
+      "display": 207
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 213,
+      "slot": 169,
+      "en": "Hey, you okay...? Oh.",
+      "display": 207
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 119,
+      "slot": 161,
+      "en": "Th-thank you so much."
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 213,
+      "slot": 166,
+      "en": "Oh, it's you! The girl from the other day. Small world.",
+      "display": 207
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 119,
+      "slot": 226,
+      "en": "(He hadn't realized it was me.)"
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 213,
+      "slot": 162,
+      "en": "Looked like trouble, so I jumped in without thinking. Glad I did.",
+      "display": 207,
+      "flat": 163
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 213,
+      "slot": 195,
+      "en": "That must've been scary, huh? You okay? He didn't hurt you?",
+      "display": 207,
+      "flat": 196
+    },
+    {
+      "id": "select01.001",
+      "speaker": 119,
+      "slot": 173,
+      "en": "No, I'm fine. You stepped in right away.",
+      "flat": 174
+    },
+    {
+      "id": "select01.002",
+      "speaker": 213,
+      "slot": 154,
+      "en": "Good. Glad to hear it.",
+      "display": 207
+    },
+    {
+      "id": "select01.003",
+      "speaker": 213,
+      "slot": 159,
+      "en": "But next time, run as fast as you can, okay? No matter how hard you try, you can't beat a guy.",
+      "display": 207,
+      "flat": 160
+    },
+    {
+      "id": "select01.004",
+      "speaker": 119,
+      "slot": 225,
+      "en": "(He noticed I was about to fight back...)"
+    },
+    {
+      "id": "select01.005",
+      "speaker": 213,
+      "slot": 194,
+      "en": "Nothing wrong with being a tomboy. Just don't overdo it.",
+      "display": 207
+    },
+    {
+      "id": "select02.001",
+      "speaker": 119,
+      "slot": 188,
+      "en": "It did take me by surprise... Thank you so much for helping me.",
+      "flat": 189
+    },
+    {
+      "id": "dummy2.001",
+      "speaker": 213,
+      "slot": 180,
+      "en": "Hmm, you're more honest than I thought.",
+      "display": 207,
+      "flat": 181
+    },
+    {
+      "id": "dummy2.002",
+      "speaker": 119,
+      "slot": 146,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy2.003",
+      "speaker": 213,
+      "slot": 141,
+      "en": "Oh, I'd just rather hear you say you were scared or surprised than brush it off with \"I'm fine.\"",
+      "display": 207,
+      "flat": 142
+    },
+    {
+      "id": "dummy2.004",
+      "speaker": 213,
+      "slot": 182,
+      "en": "I knew I liked you. I liked how you were about to fight back, too.",
+      "display": 207,
+      "flat": 183
+    },
+    {
+      "id": "dummy2.005",
+      "speaker": 119,
+      "slot": 199,
+      "en": "Oh! Th-that was... I was just trying to push him away on instinct!",
+      "flat": 200
+    },
+    {
+      "id": "dummy2.006",
+      "speaker": 213,
+      "slot": 139,
+      "en": "Oh, is that all? ...Yeah, I guess that makes more sense.",
+      "display": 207,
+      "flat": 140
+    },
+    {
+      "id": "select_end.001",
+      "speaker": 119,
+      "slot": 219,
+      "en": "(He really pays attention. I guess that's how he spotted me in trouble so quickly.)",
+      "flat": 220
+    },
+    {
+      "id": "select_end.002",
+      "speaker": 119,
+      "slot": 223,
+      "en": "(I was a little wary of him because he's always so pushy about hitting on me. Maybe he's actually a nice guy.)",
+      "flat": 224
+    },
+    {
+      "id": "select_end.003",
+      "speaker": 213,
+      "slot": 167,
+      "en": "Hey, since we ran into each other, how about we hang out for a bit?",
+      "display": 207,
+      "flat": 168
+    },
+    {
+      "id": "select_end.004",
+      "speaker": 119,
+      "slot": 197,
+      "en": "...Are you hitting on me?"
+    },
+    {
+      "id": "select_end.005",
+      "speaker": 213,
+      "slot": 192,
+      "en": "Of course. You've been on my mind since the other day.",
+      "display": 207,
+      "flat": 193
+    },
+    {
+      "id": "select_end.006",
+      "speaker": 213,
+      "slot": 190,
+      "en": "You're coming with me this time. We can go anywhere you want.",
+      "display": 207,
+      "flat": 191
+    },
+    {
+      "id": "select_end.007",
+      "speaker": 119,
+      "slot": 144,
+      "en": "N-no, thank you! I'm no good with this kind of thing!",
+      "flat": 145
+    },
+    {
+      "id": "select_end.008",
+      "speaker": 213,
+      "slot": 177,
+      "en": "Ouch. All I'm asking for is a little of your time.",
+      "display": 207,
+      "flat": 178
+    },
+    {
+      "id": "select_end.009",
+      "speaker": 119,
+      "slot": 153,
+      "en": "Um, I... Excuse me!"
+    },
+    {
+      "id": "select_end.010",
+      "speaker": 213,
+      "slot": 137,
+      "en": "...And there she goes again. Wish she'd at least tell me her name.",
+      "display": 207,
+      "flat": 138
+    }
+  ]
+}

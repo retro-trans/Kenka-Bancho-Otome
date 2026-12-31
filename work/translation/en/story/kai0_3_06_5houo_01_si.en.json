@@ -1,0 +1,53 @@
+{
+  "name": "kai0_3_06_5houo_01_si.ks",
+  "offset": 69109,
+  "head": 692,
+  "size": 12853,
+  "count": 344,
+  "tag": "0x6da50e95ea2a6f40",
+  "source_sha256": "7ee57c6667e3dcc9bf2fb6063b01e6a09437badcc72d4b3620c20468840dc215",
+  "labels": {
+    "341": "Houoh"
+  },
+  "rows": [
+    {
+      "id": "repstart.001",
+      "speaker": 341,
+      "slot": 309,
+      "en": "Hey, Hikaru. Good timing.",
+      "flat": 310
+    },
+    {
+      "id": "repstart.002",
+      "speaker": 263,
+      "slot": 306,
+      "en": "Oh, Big Bro. What's up?"
+    },
+    {
+      "id": "repstart.003",
+      "speaker": 341,
+      "slot": 307,
+      "en": "Well, now that we're together again, I thought we could talk a little. Do some brotherly bonding.",
+      "flat": 308
+    },
+    {
+      "id": "repstart.004",
+      "speaker": 341,
+      "slot": 312,
+      "en": "Anything's fine. Got something you want to ask me?"
+    },
+    {
+      "id": "repstart.005",
+      "speaker": 263,
+      "slot": 342,
+      "en": "(I'm happy he went out of his way to talk to me. Hikaru-kun can't stand him, but I'd like to get along with him.)",
+      "flat": 343
+    },
+    {
+      "id": "repstart.006",
+      "speaker": 263,
+      "slot": 311,
+      "en": "Well, then..."
+    }
+  ]
+}

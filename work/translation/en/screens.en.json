@@ -1,0 +1,12 @@
+[
+  {"frame":"0002","title":"System data","items":["Couldn’t load system data for Kenka Bancho Otome. It will be created automatically when you save."]},
+  {"frame":"0009","title":"Title menu","items":["New Game","Continue","Extras","Options"]},
+  {"frame":"0011","title":"Name entry","items":["Application for Admission","Full Name • Family Name / Given Name","Nakayama / Hinako","Letters • Numbers • Symbols","D-pad  Select     ○  Confirm     △  Reset","×  Back     START  Accept Name"]},
+  {"frame":"0013","title":"Confirm name","items":["Use the name “{given}”?","Yes      /      No"],"given":"Hinako"},
+  {"frame":"0019","title":"Prologue","items":["April 4 • Morning"]},
+  {"frame":"0029","title":"Dialogue history","items":["Hinako Nakayama • I’ll go to the entrance ceremony in your place.","Passerby • Oh! That’s the spirit!","Schoolboy • Thanks! I’m counting on you, then.","D-pad  Select     ○  Replay Voice     ×  Back"]},
+  {"frame":"0036","title":"Story menu","items":["Save","Load","Settings","Title Screen"]},
+  {"frame":"0040","title":"Save","items":["Slot 01 / 100","Hinako Nakayama • Prologue","D-pad  Select     ○  Confirm     ×  Back"]},
+  {"frame":"0044","title":"Load","items":["Slot 01 / 100","Hinako Nakayama • Prologue","D-pad  Select     ○  Confirm     ×  Back"]},
+  {"frame":"0045","title":"Load confirmation","items":["Load this Kenka Bancho Otome save?","Yes      /      No"]}
+]

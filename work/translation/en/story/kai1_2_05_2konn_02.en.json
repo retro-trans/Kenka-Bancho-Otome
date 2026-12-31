@@ -1,0 +1,108 @@
+{
+  "name": "kai1_2_05_2konn_02.ks",
+  "offset": 23890,
+  "head": 215,
+  "size": 3500,
+  "count": 106,
+  "tag": "0xeb6d30d45872529e",
+  "source_sha256": "7fdae7138a51adb6261e3c25e9f65f6ed3458d775f728d28d52f8ba2f6bb48db",
+  "labels": {
+    "101": "Konparu"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 60,
+      "slot": 92,
+      "en": "You've got a lot of brothers and sisters, right, Konparu-kun? How many?",
+      "flat": 93
+    },
+    {
+      "id": "start.002",
+      "speaker": 101,
+      "slot": 90,
+      "en": "Five of us, counting me. My brothers are in fifth and third grade. My sisters are in first grade and kindergarten.",
+      "flat": 91
+    },
+    {
+      "id": "start.003",
+      "speaker": 60,
+      "slot": 87,
+      "en": "Wow! That's a lot. Being the oldest must be tough.",
+      "flat": 88
+    },
+    {
+      "id": "start.004",
+      "speaker": 101,
+      "slot": 79,
+      "en": "Not really. We all get along, so sometimes my brothers look after the girls.",
+      "flat": 80
+    },
+    {
+      "id": "select01.001",
+      "speaker": 60,
+      "slot": 81,
+      "en": "I can tell just by looking at your face how close you all are.",
+      "flat": 82
+    },
+    {
+      "id": "select01.002",
+      "speaker": 60,
+      "slot": 89,
+      "en": "I'd love to meet everyone sometime."
+    },
+    {
+      "id": "select01.003",
+      "speaker": 101,
+      "slot": 78,
+      "en": "You like kids?"
+    },
+    {
+      "id": "select01.004",
+      "speaker": 60,
+      "slot": 73,
+      "en": "Yeah, they're so cute. I'd probably spend the whole time fussing over them.",
+      "flat": 74
+    },
+    {
+      "id": "select02.001",
+      "speaker": 60,
+      "slot": 83,
+      "en": "I bet they're all adorable... Do your sisters like playing house? That takes me back.",
+      "flat": 84
+    },
+    {
+      "id": "dummy1.001",
+      "speaker": 101,
+      "slot": 72,
+      "en": "...You liked playing house?"
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 60,
+      "slot": 76,
+      "en": "Huh?! Oh, yeah! I got roped into it so often I actually got pretty into it!",
+      "flat": 77
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 60,
+      "slot": 104,
+      "en": "(I guess boys don't usually play house. I've got to be careful.)",
+      "flat": 105
+    },
+    {
+      "id": "select_end.001",
+      "speaker": 101,
+      "slot": 85,
+      "en": "Then come over sometime. Minoru's been asking to see you, too.",
+      "flat": 86
+    },
+    {
+      "id": "select_end.002",
+      "speaker": 60,
+      "slot": 75,
+      "en": "Sure. Thanks, Konparu-kun."
+    }
+  ]
+}

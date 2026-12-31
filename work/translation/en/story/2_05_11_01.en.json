@@ -1,0 +1,138 @@
+{
+  "name": "2_05_11_01.ks",
+  "offset": 33397,
+  "head": 267,
+  "size": 3645,
+  "count": 132,
+  "tag": "0xd09f02caf2eca95c",
+  "source_sha256": "8fa108f5d040d478426097f25539ca308f6d9a337a529ff55942af6cad47e8c4",
+  "labels": {
+    "127": "Konparu",
+    "125": "Minowa"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 75,
+      "slot": 114,
+      "en": "No luck finding Tatsuo-kun yesterday, either..."
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 127,
+      "slot": 110,
+      "en": "Not a single lead. I even went to Ushimata, but I couldn't find out where he was.",
+      "flat": 111
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 75,
+      "slot": 112,
+      "en": "Totomaru, do you know any places Tatsuo-kun likes to hang out?",
+      "flat": 113
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 125,
+      "slot": 103,
+      "en": "Well... I haven't seen him since graduation. On the way home yesterday I checked out our old haunts, but...",
+      "flat": 104
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 127,
+      "slot": 102,
+      "en": "He wasn't there."
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 125,
+      "slot": 98,
+      "en": "Yeah. I'm outta ideas..."
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 127,
+      "slot": 101,
+      "en": "I see..."
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 75,
+      "slot": 99,
+      "en": "Huh? Konparu-kun, that school pin you're holding..."
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 127,
+      "slot": 95,
+      "en": "...It's Snake's."
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 125,
+      "slot": 115,
+      "en": "Snake? Thought you two barely spoke after he kidnapped your little brother.",
+      "flat": 116
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 127,
+      "slot": 105,
+      "en": "We don't. But he shoved this at me a minute ago and told me to give it to Hikaru.",
+      "flat": 106
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 75,
+      "slot": 109,
+      "en": "To me?"
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 127,
+      "slot": 118,
+      "en": "He said if you're the top first-year, you'd better hurry up and put a stop to this.",
+      "flat": 119
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 75,
+      "slot": 117,
+      "en": "!"
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 125,
+      "slot": 94,
+      "en": "...Bet that's how all the first-years feel."
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 127,
+      "slot": 96,
+      "en": "Yeah. The longer this goes on, the less faith they'll have in you as their leader.",
+      "flat": 97
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 127,
+      "slot": 107,
+      "en": "Hikaru. Hang on to this pin. ...Let's make sure you can give it back soon.",
+      "flat": 108
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 75,
+      "slot": 100,
+      "en": "Okay..."
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 75,
+      "slot": 130,
+      "en": "(As long as I'm leading the first-years, I can't let this drag on any longer...!)",
+      "flat": 131
+    }
+  ]
+}

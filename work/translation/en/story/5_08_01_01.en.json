@@ -1,0 +1,595 @@
+{
+  "name": "5_08_01_01.ks",
+  "offset": 147236,
+  "head": 546,
+  "size": 14950,
+  "count": 271,
+  "tag": "0xe8bc30c22d15fe5c",
+  "source_sha256": "bbfa965ca64cb0aa99e0d62eb61f97d9c4679e76deb12fdcef0141873ecd5e27",
+  "labels": {
+    "247": "Minowa"
+  },
+  "rows": [
+    {
+      "id": "normal.001",
+      "speaker": 104,
+      "slot": 266,
+      "en": "(Totomaru's probably the easiest to ask.)"
+    },
+    {
+      "id": "normal.002",
+      "speaker": 104,
+      "slot": 128,
+      "en": "Hey, um..."
+    },
+    {
+      "id": "normal.003",
+      "speaker": 247,
+      "slot": 156,
+      "en": "Come to think of it, don't we need to go get supplies or anything?"
+    },
+    {
+      "id": "normal.004",
+      "speaker": 104,
+      "slot": 149,
+      "en": "Huh?"
+    },
+    {
+      "id": "normal.005",
+      "speaker": 247,
+      "slot": 134,
+      "en": "Like drinks. We went through a ton earlier. If we're running low, I can go get more.",
+      "flat": 135
+    },
+    {
+      "id": "normal.006",
+      "speaker": 104,
+      "slot": 223,
+      "en": "Totomaru..."
+    },
+    {
+      "id": "normal.007",
+      "speaker": 104,
+      "slot": 165,
+      "en": "Actually, I was just about to go buy some.",
+      "flat": 166
+    },
+    {
+      "id": "normal.008",
+      "speaker": 247,
+      "slot": 209,
+      "en": "Seriously? Then I'll come along. I'll carry the bags for you.",
+      "flat": 210
+    },
+    {
+      "id": "normal.009",
+      "speaker": 104,
+      "slot": 119,
+      "en": "...You're really considerate of the people around you, Totomaru.",
+      "flat": 120
+    },
+    {
+      "id": "normal.010",
+      "speaker": 247,
+      "slot": 194,
+      "en": "Huh?! Wh-where'd that come from?!"
+    },
+    {
+      "id": "normal.011",
+      "speaker": 104,
+      "slot": 229,
+      "en": "It's true. Thanks, Totomaru.",
+      "flat": 230
+    },
+    {
+      "id": "normal.012",
+      "speaker": 247,
+      "slot": 215,
+      "en": "I haven't done anything special! C'mon, let's get going!",
+      "flat": 216
+    },
+    {
+      "id": "normal.013",
+      "speaker": 104,
+      "slot": 144,
+      "en": "Okay!"
+    },
+    {
+      "id": "normal.014",
+      "speaker": 104,
+      "slot": 254,
+      "en": "(Ugh... This is really heavy. We definitely bought too much...)",
+      "flat": 255
+    },
+    {
+      "id": "normal.015",
+      "speaker": 247,
+      "slot": 150,
+      "en": "Hey, Hikaru, give me that bag, too. It's heavy, right?",
+      "flat": 151
+    },
+    {
+      "id": "normal.016",
+      "speaker": 104,
+      "slot": 147,
+      "en": "Huh? But you're already carrying more than half. Any more and...",
+      "flat": 148
+    },
+    {
+      "id": "normal.017",
+      "speaker": 247,
+      "slot": 131,
+      "en": "It's fine. You're struggling over there, and I can still carry more.",
+      "flat": 132
+    },
+    {
+      "id": "normal.018",
+      "speaker": 247,
+      "slot": 167,
+      "en": "Besides, I'm the one who wanted to get fireworks, too. I'll take responsibility for the extra load.",
+      "flat": 168
+    },
+    {
+      "id": "normal.019",
+      "speaker": 104,
+      "slot": 256,
+      "en": "(Hmm, if I say no, I'll probably just slow us down...)",
+      "flat": 257
+    },
+    {
+      "id": "normal.020",
+      "speaker": 104,
+      "slot": 155,
+      "en": "O-okay, then. Here you go..."
+    },
+    {
+      "id": "normal.021",
+      "speaker": 247,
+      "slot": 152,
+      "en": "Yeah! Leave it to me!"
+    },
+    {
+      "id": "normal.022",
+      "speaker": 104,
+      "slot": 269,
+      "en": "(He ended up carrying practically everything. All I've got left is the fireworks...)",
+      "flat": 270
+    },
+    {
+      "id": "normal.023",
+      "speaker": 104,
+      "slot": 207,
+      "en": "You're so strong, Totomaru. I'm no match for you.",
+      "flat": 208
+    },
+    {
+      "id": "normal.024",
+      "speaker": 247,
+      "slot": 195,
+      "en": "Well, I work out, too, you know."
+    },
+    {
+      "id": "normal.025",
+      "speaker": 104,
+      "slot": 225,
+      "en": "I'm nothing compared to you."
+    },
+    {
+      "id": "normal.026",
+      "speaker": 247,
+      "slot": 175,
+      "en": "But you can still send guys flying, so who cares? You must've nailed the basics.",
+      "flat": 176
+    },
+    {
+      "id": "normal.027",
+      "speaker": 104,
+      "slot": 160,
+      "en": "You think so?"
+    },
+    {
+      "id": "normal.028",
+      "speaker": 247,
+      "slot": 124,
+      "en": "Yeah. Besides, you're tired. You could probably carry a little more on a normal day.",
+      "flat": 125
+    },
+    {
+      "id": "normal.029",
+      "speaker": 104,
+      "slot": 149,
+      "en": "Huh?"
+    },
+    {
+      "id": "normal.030",
+      "speaker": 247,
+      "slot": 235,
+      "en": "You wore yourself out at the beach, right? I was kinda worried.",
+      "flat": 236
+    },
+    {
+      "id": "normal.031",
+      "speaker": 247,
+      "slot": 205,
+      "en": "You looked pretty beat during beach flags. And when we got back, you were the only one who stayed in the living room to rest.",
+      "flat": 206
+    },
+    {
+      "id": "normal.032",
+      "speaker": 247,
+      "slot": 196,
+      "en": "You okay now?"
+    },
+    {
+      "id": "normal.033",
+      "speaker": 104,
+      "slot": 261,
+      "en": "(Oh!)"
+    },
+    {
+      "id": "normal.034",
+      "speaker": 104,
+      "slot": 136,
+      "en": "Y-yeah! I'm fine! Thanks for worrying about me.",
+      "flat": 137
+    },
+    {
+      "id": "normal.035",
+      "speaker": 104,
+      "slot": 264,
+      "en": "(Totomaru's been looking out for me. That makes me happy.)",
+      "flat": 265
+    },
+    {
+      "id": "normal.036",
+      "speaker": 247,
+      "slot": 163,
+      "en": "Well, you look fine now. Hey, when we get back, let's all set off some fireworks after dinner!",
+      "flat": 164
+    },
+    {
+      "id": "normal.037",
+      "speaker": 104,
+      "slot": 140,
+      "en": "Yeah, I think everyone'll love that. My sister probably likes that kind of thing, too.",
+      "flat": 141
+    },
+    {
+      "id": "normal.038",
+      "speaker": 247,
+      "slot": 174,
+      "en": "Oh! Y-yeah... Right."
+    },
+    {
+      "id": "normal.039",
+      "speaker": 104,
+      "slot": 181,
+      "en": "What's wrong?"
+    },
+    {
+      "id": "normal.040",
+      "speaker": 247,
+      "slot": 133,
+      "en": "Well... Is it just me, or does your sister hate me?"
+    },
+    {
+      "id": "normal.041",
+      "speaker": 104,
+      "slot": 149,
+      "en": "Huh?"
+    },
+    {
+      "id": "normal.042",
+      "speaker": 247,
+      "slot": 186,
+      "en": "Whenever I try to talk to her she's so cold. Kinda scary, actually...",
+      "flat": 187
+    },
+    {
+      "id": "normal.043",
+      "speaker": 104,
+      "slot": 253,
+      "en": "(I guess it would hurt to be treated like that...)"
+    },
+    {
+      "id": "normal.044",
+      "speaker": 247,
+      "slot": 219,
+      "en": "Truth is, when I saw your sister in July, she kinda blew me away. Looks-wise, she's exactly my type.",
+      "flat": 220
+    },
+    {
+      "id": "normal.045",
+      "speaker": 104,
+      "slot": 145,
+      "en": "W-whaaat?!"
+    },
+    {
+      "id": "normal.046",
+      "speaker": 247,
+      "slot": 171,
+      "en": "Don't act so shocked."
+    },
+    {
+      "id": "normal.047",
+      "speaker": 104,
+      "slot": 121,
+      "en": "Oh, s-sorry."
+    },
+    {
+      "id": "normal.048",
+      "speaker": 104,
+      "slot": 258,
+      "en": "(But the sister he saw in July was me...)",
+      "flat": 259
+    },
+    {
+      "id": "normal.049",
+      "speaker": 104,
+      "slot": 260,
+      "en": "(Th-this is so embarrassing...)"
+    },
+    {
+      "id": "normal.050",
+      "speaker": 247,
+      "slot": 179,
+      "en": "But then I actually talked to her, and she's nothing like I imagined. I mean, she's so cute, but she's scary...",
+      "flat": 180
+    },
+    {
+      "id": "normal.051",
+      "speaker": 247,
+      "slot": 217,
+      "en": "Are all girls like that? 'Cause if they are, I dunno if I'll ever get along with a girl...",
+      "flat": 218
+    },
+    {
+      "id": "normal.052",
+      "speaker": 104,
+      "slot": 146,
+      "en": "Huh? It's that bad?!"
+    },
+    {
+      "id": "normal.053",
+      "speaker": 104,
+      "slot": 172,
+      "en": "D-don't worry, there are plenty of nice girls out there! My sister's just a little moody.",
+      "flat": 173
+    },
+    {
+      "id": "normal.054",
+      "speaker": 247,
+      "slot": 118,
+      "en": "...Really?"
+    },
+    {
+      "id": "normal.055",
+      "speaker": 104,
+      "slot": 142,
+      "en": "Yeah. You'll be fine, Totomaru. You're so kind. You were worried about me just now, remember?",
+      "flat": 143
+    },
+    {
+      "id": "normal.056",
+      "speaker": 104,
+      "slot": 126,
+      "en": "That's one of the great things about you. I bet there are lots of people who'll appreciate that.",
+      "flat": 127
+    },
+    {
+      "id": "normal.057",
+      "speaker": 247,
+      "slot": 193,
+      "en": "H-Hikaruuu..."
+    },
+    {
+      "id": "normal.058",
+      "speaker": 247,
+      "slot": 138,
+      "en": "Aw, thanks! I feel way better now.",
+      "flat": 139
+    },
+    {
+      "id": "normal.059",
+      "speaker": 104,
+      "slot": 161,
+      "en": "Really? I was just telling the truth. I'm glad you're back to your usual self.",
+      "flat": 162
+    },
+    {
+      "id": "normal.060",
+      "speaker": 247,
+      "slot": 184,
+      "en": "Sorry I made you worry about me. You're such a good guy...",
+      "flat": 185
+    },
+    {
+      "id": "normal.061",
+      "speaker": 104,
+      "slot": 226,
+      "en": "I think you're a pretty good guy yourself, Totomaru."
+    },
+    {
+      "id": "normal.062",
+      "speaker": 247,
+      "slot": 157,
+      "en": "Yeah? Guess we're two of a kind, then.",
+      "flat": 158
+    },
+    {
+      "id": "normal.063",
+      "speaker": 104,
+      "slot": 191,
+      "en": "Haha, I guess so. Maybe that's why I always have fun when I'm with you.",
+      "flat": 192
+    },
+    {
+      "id": "normal.064",
+      "speaker": 247,
+      "slot": 203,
+      "en": "Me too! When I think about it that way, I'm really glad I ended up at Shishiku.",
+      "flat": 204
+    },
+    {
+      "id": "normal.065",
+      "speaker": 247,
+      "slot": 231,
+      "en": "I was actually supposed to go to a different high school.",
+      "flat": 232
+    },
+    {
+      "id": "normal.066",
+      "speaker": 104,
+      "slot": 159,
+      "en": "Really?"
+    },
+    {
+      "id": "normal.067",
+      "speaker": 247,
+      "slot": 122,
+      "en": "Yeah. Some stuff happened, and I ended up going to Shishiku.",
+      "flat": 123
+    },
+    {
+      "id": "normal.068",
+      "speaker": 247,
+      "slot": 227,
+      "en": "At first I didn't know what to do, but then I figured if I was going there, I might as well go all out.",
+      "flat": 228
+    },
+    {
+      "id": "normal.069",
+      "speaker": 247,
+      "slot": 211,
+      "en": "I was top dog in middle school, so I was gonna take the top spot at Shishiku, too!",
+      "flat": 212
+    },
+    {
+      "id": "normal.070",
+      "speaker": 247,
+      "slot": 182,
+      "en": "Then you beat me on the very first day, remember? And you looked so damn weak, too.",
+      "flat": 183
+    },
+    {
+      "id": "normal.071",
+      "speaker": 104,
+      "slot": 154,
+      "en": "Sorry..."
+    },
+    {
+      "id": "normal.072",
+      "speaker": 247,
+      "slot": 237,
+      "en": "Don't apologize! That's how we got to be such good friends.",
+      "flat": 238
+    },
+    {
+      "id": "normal.073",
+      "speaker": 247,
+      "slot": 129,
+      "en": "Back then, after what happened with Tatsuo, I was kinda worried about how I was supposed to be friends with anyone anymore.",
+      "flat": 130
+    },
+    {
+      "id": "normal.074",
+      "speaker": 104,
+      "slot": 224,
+      "en": "You were?"
+    },
+    {
+      "id": "normal.075",
+      "speaker": 247,
+      "slot": 177,
+      "en": "But then there was you. Strong as hell, but always spacing out and getting into trouble. Couldn't leave you alone.",
+      "flat": 178
+    },
+    {
+      "id": "normal.076",
+      "speaker": 247,
+      "slot": 233,
+      "en": "Before I knew it, I'd forgotten all about my worries and we were buddies.",
+      "flat": 234
+    },
+    {
+      "id": "normal.077",
+      "speaker": 104,
+      "slot": 222,
+      "en": "Totomaru..."
+    },
+    {
+      "id": "normal.078",
+      "speaker": 104,
+      "slot": 188,
+      "en": "I feel like all I've done since I started school is make you worry about me.",
+      "flat": 189
+    },
+    {
+      "id": "normal.079",
+      "speaker": 247,
+      "slot": 169,
+      "en": "Nah! Besides, I'm comfortable around you.",
+      "flat": 170
+    },
+    {
+      "id": "normal.080",
+      "speaker": 104,
+      "slot": 221,
+      "en": "Comfortable?"
+    },
+    {
+      "id": "normal.081",
+      "speaker": 247,
+      "slot": 199,
+      "en": "You're kind, you know? You look out for me. It's fun and easy being with you. Makes me wanna stick around forever.",
+      "flat": 200
+    },
+    {
+      "id": "normal.082",
+      "speaker": 247,
+      "slot": 197,
+      "en": "Guess I'm still a kid, huh? I'd way rather hang out with you than spend time with a girl.",
+      "flat": 198
+    },
+    {
+      "id": "normal.083",
+      "speaker": 104,
+      "slot": 190,
+      "en": "Ha, hahaha..."
+    },
+    {
+      "id": "normal.084",
+      "speaker": 104,
+      "slot": 262,
+      "en": "(I have mixed feelings about him being so sure I'm a guy, but it makes me really happy to hear him say that.)",
+      "flat": 263
+    },
+    {
+      "id": "normal.085",
+      "speaker": 247,
+      "slot": 201,
+      "en": "I'm so glad we became friends. Here's to sticking together, huh?",
+      "flat": 202
+    },
+    {
+      "id": "normal.086",
+      "speaker": 104,
+      "slot": 267,
+      "en": "(He's so positive and straightforward. Just being with Totomaru always cheers me up.)",
+      "flat": 268
+    },
+    {
+      "id": "normal.087",
+      "speaker": 104,
+      "slot": 213,
+      "en": "I'm glad we became friends, too, Totomaru. Here's to sticking together!",
+      "flat": 214
+    },
+    {
+      "id": "normal.088",
+      "speaker": 247,
+      "slot": 153,
+      "en": "Yeah!"
+    }
+  ]
+}

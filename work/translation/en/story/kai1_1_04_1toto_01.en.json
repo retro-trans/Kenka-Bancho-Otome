@@ -1,0 +1,95 @@
+{
+  "name": "kai1_1_04_1toto_01.ks",
+  "offset": 23800,
+  "head": 213,
+  "size": 3265,
+  "count": 105,
+  "tag": "0x7e4922003f107ee2",
+  "source_sha256": "1a12a9109869c543a6bf078cf814291235d9de86394d7a7ca16ffa92acd55092",
+  "labels": {
+    "101": "Minowa"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 60,
+      "slot": 94,
+      "en": "What do you think of me? I'm not very manly, am I?",
+      "flat": 95
+    },
+    {
+      "id": "start.002",
+      "speaker": 101,
+      "slot": 92,
+      "en": "Hmm. You do look pretty weak. You're short and skinny... First time I saw you, I thought you looked like a girl.",
+      "flat": 93
+    },
+    {
+      "id": "start.003",
+      "speaker": 60,
+      "slot": 75,
+      "en": "Ouch... Yeah, I guess so."
+    },
+    {
+      "id": "select01.001",
+      "speaker": 60,
+      "slot": 88,
+      "en": "But I can't let that get me down. I just have to work that much harder.",
+      "flat": 89
+    },
+    {
+      "id": "dummy1.001",
+      "speaker": 101,
+      "slot": 82,
+      "en": "That's the spirit! I knew you'd say that!",
+      "flat": 83
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 101,
+      "slot": 84,
+      "en": "Those scrawny arms of yours knocked me flat. You've got nothing to feel bad about!",
+      "flat": 85
+    },
+    {
+      "id": "select02.001",
+      "speaker": 60,
+      "slot": 78,
+      "en": "What do you think I should do about it?"
+    },
+    {
+      "id": "select02.002",
+      "speaker": 101,
+      "slot": 76,
+      "en": "Hmm, I'd say hit the weights. You'll get stronger and put some meat on your bones.",
+      "flat": 77
+    },
+    {
+      "id": "select02.003",
+      "speaker": 101,
+      "slot": 86,
+      "en": "Then again, you're plenty strong already. You laid me out on the first day of school.",
+      "flat": 87
+    },
+    {
+      "id": "select_end.001",
+      "speaker": 101,
+      "slot": 90,
+      "en": "You know, it's that, uh... Oh! That thing where the contrast gets you all fired up!",
+      "flat": 91
+    },
+    {
+      "id": "select_end.002",
+      "speaker": 101,
+      "slot": 79,
+      "en": "I never knew there was that kind of manliness too.",
+      "flat": 80
+    },
+    {
+      "id": "select_end.003",
+      "speaker": 60,
+      "slot": 81,
+      "en": "O-Oh, I see. Thanks, Totomaru."
+    }
+  ]
+}

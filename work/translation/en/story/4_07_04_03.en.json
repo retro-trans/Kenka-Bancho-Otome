@@ -1,0 +1,239 @@
+{
+  "name": "4_07_04_03.ks",
+  "offset": 51179,
+  "head": 361,
+  "size": 6579,
+  "count": 179,
+  "tag": "0xc4638467b97e981a",
+  "source_sha256": "1cd7155cce144f6b5be8d4917fa3368c8d19e9a2cf2601b9cef93bb09fb406ea",
+  "labels": {
+    "170": "Hikaru",
+    "159": "Sakaguchi"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 92,
+      "slot": 113,
+      "en": "...So Mirako-senpai, one of the top second-years, is the same guy as your favorite idol, Hikaru.",
+      "flat": 114
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 92,
+      "slot": 147,
+      "en": "I guess he doesn't care about being on top. He just handed the spot over to me.",
+      "flat": 148
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 170,
+      "slot": 109,
+      "en": "......"
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 92,
+      "slot": 119,
+      "en": "Um, Hikaru? Are you listening?"
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 170,
+      "slot": 110,
+      "en": "...Wow."
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 92,
+      "slot": 122,
+      "en": "Wow?"
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 170,
+      "slot": 111,
+      "en": "...Amazing, amazing, AMAZING! I can't believe this!",
+      "flat": 112
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 92,
+      "slot": 123,
+      "en": "Huh?!"
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 170,
+      "slot": 120,
+      "en": "THE Yuta Mirako goes to Shishiku! And he's the top second-year?! That's so cool!!",
+      "flat": 121
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 92,
+      "slot": 178,
+      "en": "(He was excited?!)"
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 170,
+      "slot": 116,
+      "en": "Ahhh... He's strong enough to be on top and yet he's big enough to let it go! He's too perfect! I want to meet him right now!",
+      "flat": 117
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 92,
+      "slot": 115,
+      "en": "...H-Hikaru, are you okay?"
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 170,
+      "slot": 149,
+      "en": "No! If Mirako-kun doesn't sweep me into his arms this instant, I'll die!!",
+      "flat": 150
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 159,
+      "slot": 152,
+      "en": "Young Master! This is serious! If I may be so bold, allow me to stand in for--",
+      "flat": 153
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 170,
+      "slot": 151,
+      "en": "Absolutely not!"
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 159,
+      "slot": 146,
+      "en": "Y-Young Master..."
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 92,
+      "slot": 177,
+      "en": "(Poor Sakaguchi-san...)"
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 159,
+      "slot": 138,
+      "en": "Still, Young Miss, it sounds like you've more or less taken over the second year now. I'm glad.",
+      "flat": 139
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 92,
+      "slot": 144,
+      "en": "Yes. There's just one thing that worries me. Mirako-senpai suspects I'm a girl.",
+      "flat": 145
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 92,
+      "slot": 140,
+      "en": "I'm trying to figure out how to keep him from finding out...",
+      "flat": 141
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 159,
+      "slot": 126,
+      "en": "Come to think of it, don't swimming lessons start this month? I believe a notice came last week.",
+      "flat": 127
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 92,
+      "slot": 133,
+      "en": "That's right. They start tomorrow.",
+      "flat": 134
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 159,
+      "slot": 124,
+      "en": "You certainly can't let them see you in a swimsuit. Attending class will be difficult.",
+      "flat": 125
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 92,
+      "slot": 142,
+      "en": "Yeah. I figured I'd get out of it by pretending to be sick for a while. But I can't skip every class, can I?",
+      "flat": 143
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 159,
+      "slot": 136,
+      "en": "Tuesdays and Thursdays, wasn't it? If it's only twice a week, I imagine you could get away with it.",
+      "flat": 137
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 170,
+      "slot": 131,
+      "en": "Yeah. You don't even have to be sick. Just go, \"Oh, my skin's sooo sensitive, I can't go out in the sun!\" Whatever works.",
+      "flat": 132
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 92,
+      "slot": 135,
+      "en": "You want ME to say that...?"
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 170,
+      "slot": 154,
+      "en": "Phrase it however you want! The point is to keep your cover.",
+      "flat": 155
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 92,
+      "slot": 174,
+      "en": "(I feel a little guilty, but I don't have much choice.)"
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 92,
+      "slot": 128,
+      "en": "Speaking of which, Hikaru, what are you doing about swimming lessons?",
+      "flat": 129
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 170,
+      "slot": 118,
+      "en": "Oh, my school doesn't have a pool."
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 92,
+      "slot": 130,
+      "en": "That's right!"
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 92,
+      "slot": 172,
+      "en": "(Ugh, we both have to pretend to be the opposite sex, but he's playing on easy mode.)",
+      "flat": 173
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 92,
+      "slot": 175,
+      "en": "(Or maybe Shishiku's just set to super hard...)",
+      "flat": 176
+    }
+  ]
+}

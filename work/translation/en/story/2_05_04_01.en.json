@@ -1,0 +1,26 @@
+{
+  "name": "2_05_04_01.ks",
+  "offset": 6343,
+  "head": 159,
+  "size": 1189,
+  "count": 78,
+  "tag": "0x7b46c6b8c6611eda",
+  "source_sha256": "053f8c4b885e8aba898b9a5ddaa945cecd30d33f8985a88f6ed3ea99c682f9c3",
+  "labels": {},
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 55,
+      "slot": 68,
+      "en": "Wow, another beautiful day. Maybe I'll go out somewhere.",
+      "flat": 69
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 55,
+      "slot": 76,
+      "en": "(It's Golden Week, after all. I should make the most of it.)",
+      "flat": 77
+    }
+  ]
+}

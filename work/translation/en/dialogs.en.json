@@ -1,0 +1,498 @@
+{
+  "name": "config018",
+  "offset": 3492,
+  "head": 141,
+  "size": 6008,
+  "count": 69,
+  "tag": "0x62d802ed6f7273c2",
+  "source_sha256": "fcea3013cc7857eb41fe42277f6a52709dfd8ee693041e697ed218bab5eb95c9",
+  "notes": "Preserve engine control strings and real newline characters. Includes legacy platform messages that may be unused on Vita.",
+  "rows": [
+    {
+      "slot": 0,
+      "keys": [
+        "DIALOG_NO_HDD_SPACE"
+      ],
+      "en": "%%CNot enough free space on the system.\nYou need at least %d MB more.\nQuit the game and free up space."
+    },
+    {
+      "slot": 1,
+      "keys": [
+        "DIALOG_SAVE_FAILED"
+      ],
+      "en": "%CCould not save $S."
+    },
+    {
+      "slot": 2,
+      "keys": [
+        "YESNO_SAVE_OVER"
+      ],
+      "en": "%COverwrite $S?"
+    },
+    {
+      "slot": 3,
+      "keys": [
+        "DIALOG_SAVE_DONE"
+      ],
+      "en": "%CSaved $S."
+    },
+    {
+      "slot": 4,
+      "keys": [
+        "YESNO_SAVE"
+      ],
+      "en": "%CSave $S?"
+    },
+    {
+      "slot": 5,
+      "keys": [
+        "DIALOG_SAVING"
+      ],
+      "en": "%CSaving $S..."
+    },
+    {
+      "slot": 6,
+      "keys": [
+        "YESNO_SAVE_RETRY"
+      ],
+      "en": "%CCould not save $S.\n$RTry saving again?"
+    },
+    {
+      "slot": 7,
+      "keys": [
+        "YESNO_LOAD"
+      ],
+      "en": "%CLoad $S?"
+    },
+    {
+      "slot": 8,
+      "keys": [
+        "DIALOG_LOAD_FAILED",
+        "DIALOG_READ_FAILED"
+      ],
+      "en": "%CCould not load $S.\n$R"
+    },
+    {
+      "slot": 9,
+      "keys": [
+        "YESNO_OVERWRITE_DATA"
+      ],
+      "en": "%CCould not load $S.\n$ROverwrite it with new data?"
+    },
+    {
+      "slot": 10,
+      "keys": [
+        "YESNO_CREATE_DATA"
+      ],
+      "en": "%CCould not load $S.\n$RCreate new data?"
+    },
+    {
+      "slot": 11,
+      "keys": [
+        "YESNO_LOAD_RETRY",
+        "YESNO_READ_RETRY"
+      ],
+      "en": "%CCould not load $S.\n$RTry loading again?"
+    },
+    {
+      "slot": 12,
+      "keys": [
+        "DIALOG_LOAD_FAILED_STARTUP"
+      ],
+      "en": "%CCould not load $S.\nNew data will be created when you save."
+    },
+    {
+      "slot": 13,
+      "keys": [
+        "DIALOG_LOADING",
+        "DIALOG_READING"
+      ],
+      "en": "%CLoading $S..."
+    },
+    {
+      "slot": 14,
+      "keys": [
+        "DIALOG_TUS_LOGIN_FAIL_AGE"
+      ],
+      "en": "%CAge restrictions on your Sony Entertainment Network\naccount prevent you from using this content."
+    },
+    {
+      "slot": 15,
+      "keys": [
+        "YESNO_JUMP"
+      ],
+      "en": "%CResume from this point?\nYou will lose any unsaved progress."
+    },
+    {
+      "slot": 16,
+      "keys": [
+        "YESNO_INSTALL_OVERWRITE"
+      ],
+      "en": "%CGame data is already installed.\nDelete the old data and reinstall?"
+    },
+    {
+      "slot": 17,
+      "keys": [
+        "DIALOG_TUS_UPLOAD_SUCCESS"
+      ],
+      "en": "%CUpload complete."
+    },
+    {
+      "slot": 18,
+      "keys": [
+        "DIALOG_TUS_UPLOAD"
+      ],
+      "en": "%CUploading..."
+    },
+    {
+      "slot": 19,
+      "keys": [
+        "DIALOG_INSTALL_RETRY"
+      ],
+      "en": "%CInstallation was interrupted.\nRestarting installation from the beginning."
+    },
+    {
+      "slot": 20,
+      "keys": [
+        "DIALOG_INSTALL_DESCRIPTION"
+      ],
+      "en": "%CStarting installation. This may take a few minutes.\nKeep the power on until installation is complete."
+    },
+    {
+      "slot": 21,
+      "keys": [
+        "DIALOG_TUS_LOGIN_FAIL"
+      ],
+      "en": "%COperation canceled. You are offline."
+    },
+    {
+      "slot": 22,
+      "keys": [
+        "YESNO_DOWNLOAD_TUS"
+      ],
+      "en": "%CGo online and download data from Title User Storage?\nThis will overwrite your current save data."
+    },
+    {
+      "slot": 23,
+      "keys": [
+        "YESNO_UPLOAD_TUS"
+      ],
+      "en": "%CGo online and upload data to Title User Storage?\nThis will overwrite the data in Title User Storage."
+    },
+    {
+      "slot": 24,
+      "keys": [
+        "YESNO_ALOAD"
+      ],
+      "en": "%CLoad the autosave?\nYou will lose any unsaved progress."
+    },
+    {
+      "slot": 25,
+      "keys": [
+        "DIALOG_AUTOSAVE_WARNING2"
+      ],
+      "en": "%CThe Memory Stick™ access light flashes during autosave.\nWhile it flashes, do not remove the storage media\nor turn off the power."
+    },
+    {
+      "slot": 26,
+      "keys": [
+        "YESNO_QSAVE"
+      ],
+      "en": "%CQuick save?"
+    },
+    {
+      "slot": 27,
+      "keys": [
+        "YESNO_QLOAD"
+      ],
+      "en": "%CQuick load?\nYou will lose any unsaved progress."
+    },
+    {
+      "slot": 28,
+      "keys": [
+        "DIALOG_INSTALLED_ERROR_BROKEN"
+      ],
+      "en": "%CThe installed game data is corrupted.\nReading from the UMD® instead."
+    },
+    {
+      "slot": 29,
+      "keys": [
+        "DIALOG_INSTALLED_ERROR"
+      ],
+      "en": "%CCould not read the installed game data.\nReading from the UMD® instead."
+    },
+    {
+      "slot": 30,
+      "keys": [
+        "DIALOG_TUS_DOWNLOAD_FAILED_SIGNOUT"
+      ],
+      "en": "%CDownload from Title User Storage canceled.\nYou signed out."
+    },
+    {
+      "slot": 31,
+      "keys": [
+        "DIALOG_TUS_UPLOAD_FAILED_SIGNOUT"
+      ],
+      "en": "%CUpload to Title User Storage canceled.\nYou signed out."
+    },
+    {
+      "slot": 32,
+      "keys": [
+        "YESNO_SCENARIO_JUMP"
+      ],
+      "en": "%CPlay this chapter?"
+    },
+    {
+      "slot": 33,
+      "keys": [
+        "YESNO_REPLAY"
+      ],
+      "en": "%CReturn to Scene Replay?"
+    },
+    {
+      "slot": 34,
+      "keys": [
+        "YESNO_QUIT"
+      ],
+      "en": "%CExit Scene Replay?"
+    },
+    {
+      "slot": 35,
+      "keys": [
+        "DIALOG_EJECT_STORAGE"
+      ],
+      "en": "%CThe storage device was removed."
+    },
+    {
+      "slot": 36,
+      "keys": [
+        "DIALOG_TUS_DOWNLOAD_FAILED_NODATA"
+      ],
+      "en": "%CNo data in Title User Storage."
+    },
+    {
+      "slot": 37,
+      "keys": [
+        "DIALOG_TUS_UPLOAD_INVALID_SAVEDATA_OWNER"
+      ],
+      "en": "%CUpload canceled.\nAccess to Title User Storage is restricted."
+    },
+    {
+      "slot": 38,
+      "keys": [
+        "DIALOG_TUS_DOWNLOAD_INVALID_SAVEDATA_OWNER"
+      ],
+      "en": "%CDownload canceled.\nAccess to Title User Storage is restricted."
+    },
+    {
+      "slot": 39,
+      "keys": [
+        "YESNO_TITLE_NOSAVE"
+      ],
+      "en": "%CReturn to the title screen?"
+    },
+    {
+      "slot": 40,
+      "keys": [
+        "YESNO_TITLE"
+      ],
+      "en": "%CReturn to the title screen?\nYou will lose any unsaved progress."
+    },
+    {
+      "slot": 41,
+      "keys": [
+        "DIALOG_TUS_DOWNLOAD_SUCCESS"
+      ],
+      "en": "%CDownload complete."
+    },
+    {
+      "slot": 42,
+      "keys": [
+        "DIALOG_TUS_DOWNLOAD"
+      ],
+      "en": "%CDownloading..."
+    },
+    {
+      "slot": 43,
+      "keys": [
+        "ERROR_NODATA"
+      ],
+      "en": "%CNo data.\n"
+    },
+    {
+      "slot": 44,
+      "keys": [
+        "YESNO_SAVEBROKENRETRY"
+      ],
+      "en": "%CCould not save because the data is corrupted.\nDelete it and try saving again?"
+    },
+    {
+      "slot": 45,
+      "keys": [
+        "DIALOG_INSTALLED_ONCE_DISABLED"
+      ],
+      "en": "%CData installation has been temporarily disabled."
+    },
+    {
+      "slot": 46,
+      "keys": [
+        "DIALOG_INSTALLED_ENABLED"
+      ],
+      "en": "%CData installation enabled."
+    },
+    {
+      "slot": 47,
+      "keys": [
+        "DIALOG_INSTALL_TROPHY"
+      ],
+      "en": "%CInstalling trophies..."
+    },
+    {
+      "slot": 48,
+      "keys": [
+        "DIALOG_CHECK_TROPHY"
+      ],
+      "en": "%CChecking trophies..."
+    },
+    {
+      "slot": 49,
+      "keys": [
+        "DIALOG_PLAYER_SIGNOUT"
+      ],
+      "en": "%CThe player signed out."
+    },
+    {
+      "slot": 50,
+      "keys": [
+        "DIALOG_INSTALL_NOSPACE"
+      ],
+      "en": "%CDelete unneeded save data to free up\nenough space for installation."
+    },
+    {
+      "slot": 51,
+      "keys": [
+        "YESNO_PREV"
+      ],
+      "en": "%CReturn to the previous choice?\nYou will lose any unsaved progress."
+    },
+    {
+      "slot": 52,
+      "keys": [
+        "DIALOG_AUTOSAVE_WARNING1"
+      ],
+      "en": "%CThis game uses autosave."
+    },
+    {
+      "slot": 53,
+      "keys": [
+        "DIALOG_AUTOSAVE_NOSPACE"
+      ],
+      "en": "%CNot enough free space on the system.\nTo save $S, you need at least %d KB more."
+    },
+    {
+      "slot": 54,
+      "keys": [
+        "DIALOG_CHECK_HDD_SPACE"
+      ],
+      "en": "%CChecking free space on the system..."
+    },
+    {
+      "slot": 55,
+      "keys": [
+        "YESNO_LISTDELETE_NOSPACE"
+      ],
+      "en": "%CDelete data from system storage\nto make room for this save?"
+    },
+    {
+      "slot": 56,
+      "keys": [
+        "YESNO_NEXT"
+      ],
+      "en": "%CSkip to the next choice?"
+    },
+    {
+      "slot": 57,
+      "keys": [
+        "ERROR_BROKEN"
+      ],
+      "en": "%CThe data is corrupted.\nIt will be replaced the next time you save.\n"
+    },
+    {
+      "slot": 58,
+      "keys": [
+        "ERROR_PROTECTED "
+      ],
+      "en": "%CThe storage media is locked.\n"
+    },
+    {
+      "slot": 59,
+      "keys": [
+        "ERROR_NOMEDIA"
+      ],
+      "en": "%CNo storage media inserted.\n"
+    },
+    {
+      "slot": 60,
+      "keys": [
+        "ERROR_EJECT"
+      ],
+      "en": "%CThe storage media was removed.\n"
+    },
+    {
+      "slot": 61,
+      "keys": [
+        "ERROR_ACCESS"
+      ],
+      "en": "%CCannot access the storage media.\n"
+    },
+    {
+      "slot": 62,
+      "keys": [
+        "YESNO_INIT"
+      ],
+      "en": "%CRestore default settings?"
+    },
+    {
+      "slot": 63,
+      "keys": [
+        "YESNO_CONFIG_UPDATE"
+      ],
+      "en": "%CApply these settings?"
+    },
+    {
+      "slot": 64,
+      "keys": [
+        "YESNO_CONFIG_CANCEL"
+      ],
+      "en": "%CYour changes have not been saved.\nDiscard them?"
+    },
+    {
+      "slot": 65,
+      "keys": [
+        "DIALOG_TUS_DOWNLOAD_FAILED"
+      ],
+      "en": "%CA network error interrupted the download\nfrom Title User Storage."
+    },
+    {
+      "slot": 66,
+      "keys": [
+        "DIALOG_TUS_DOWNLOAD_FAILED_ERRORCODE"
+      ],
+      "en": "%CA network error interrupted the download\nfrom Title User Storage.\n(ERROR $E)"
+    },
+    {
+      "slot": 67,
+      "keys": [
+        "DIALOG_TUS_UPLOAD_FAILED"
+      ],
+      "en": "%CA network error interrupted the upload\nto Title User Storage."
+    },
+    {
+      "slot": 68,
+      "keys": [
+        "DIALOG_TUS_UPLOAD_FAILED_ERRORCODE"
+      ],
+      "en": "%CA network error interrupted the upload\nto Title User Storage.\n(ERROR $E)"
+    }
+  ]
+}

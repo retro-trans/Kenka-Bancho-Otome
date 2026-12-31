@@ -1,0 +1,500 @@
+{
+  "name": "5_08_01_03.ks",
+  "offset": 118449,
+  "head": 465,
+  "size": 11108,
+  "count": 231,
+  "tag": "0xcc999c0d867a3838",
+  "source_sha256": "35c4957c5e56923638a1d9937d9ad022d36f8e5dfc43ae4968c407edf0a59574",
+  "labels": {
+    "190": "Kira"
+  },
+  "rows": [
+    {
+      "id": "normal.001",
+      "speaker": 97,
+      "slot": 217,
+      "en": "(But everyone's tired. I'd feel bad asking.)"
+    },
+    {
+      "id": "normal.002",
+      "speaker": 97,
+      "slot": 218,
+      "en": "(What should I do? Maybe I'll go alone. I can handle a little weight, right?)",
+      "flat": 219
+    },
+    {
+      "id": "normal.003",
+      "speaker": 190,
+      "slot": 145,
+      "en": "Something wrong?"
+    },
+    {
+      "id": "normal.004",
+      "speaker": 97,
+      "slot": 131,
+      "en": "Huh?"
+    },
+    {
+      "id": "normal.005",
+      "speaker": 190,
+      "slot": 153,
+      "en": "If you need a hand, I can help."
+    },
+    {
+      "id": "normal.006",
+      "speaker": 97,
+      "slot": 156,
+      "en": "Senpai, how did you...?"
+    },
+    {
+      "id": "normal.007",
+      "speaker": 190,
+      "slot": 168,
+      "en": "You went quiet all of a sudden. I thought you might have something on your mind. I'll listen if you like.",
+      "flat": 169
+    },
+    {
+      "id": "normal.008",
+      "speaker": 97,
+      "slot": 216,
+      "en": "(He noticed even a little thing like that?)"
+    },
+    {
+      "id": "normal.009",
+      "speaker": 97,
+      "slot": 128,
+      "en": "Um, actually, I've been asked to go buy some things, but there's quite a lot...",
+      "flat": 129
+    },
+    {
+      "id": "normal.010",
+      "speaker": 190,
+      "slot": 182,
+      "en": "You need someone to carry the bags. If you're okay with me, I'll come along.",
+      "flat": 183
+    },
+    {
+      "id": "normal.011",
+      "speaker": 97,
+      "slot": 124,
+      "en": "Are you sure?"
+    },
+    {
+      "id": "normal.012",
+      "speaker": 190,
+      "slot": 132,
+      "en": "Knowing you, you'd try to go alone even if it was too much for you.",
+      "flat": 133
+    },
+    {
+      "id": "normal.013",
+      "speaker": 97,
+      "slot": 126,
+      "en": "Ugh..."
+    },
+    {
+      "id": "normal.014",
+      "speaker": 97,
+      "slot": 224,
+      "en": "(He sees right through me.)"
+    },
+    {
+      "id": "normal.015",
+      "speaker": 97,
+      "slot": 134,
+      "en": "Then could I take you up on that?"
+    },
+    {
+      "id": "normal.016",
+      "speaker": 190,
+      "slot": 120,
+      "en": "Sure."
+    },
+    {
+      "id": "normal.017",
+      "speaker": 190,
+      "slot": 175,
+      "en": "Are you sure this is all we need?"
+    },
+    {
+      "id": "normal.018",
+      "speaker": 97,
+      "slot": 146,
+      "en": "Yes, that's plenty! Um..."
+    },
+    {
+      "id": "normal.019",
+      "speaker": 190,
+      "slot": 163,
+      "en": "Don't worry. I can carry it all."
+    },
+    {
+      "id": "normal.020",
+      "speaker": 97,
+      "slot": 225,
+      "en": "(He just took all the bags like it was the most natural thing in the world... He keeps turning me down when I offer. Should I let him?)",
+      "flat": 226
+    },
+    {
+      "id": "normal.021",
+      "speaker": 190,
+      "slot": 109,
+      "en": "..."
+    },
+    {
+      "id": "normal.022",
+      "speaker": 97,
+      "slot": 109,
+      "en": "..."
+    },
+    {
+      "id": "normal.023",
+      "speaker": 97,
+      "slot": 204,
+      "en": "(...Oh no, we've run out of conversation. I need to say something.)",
+      "flat": 205
+    },
+    {
+      "id": "normal.024",
+      "speaker": 97,
+      "slot": 139,
+      "en": "Um, Senpai, what have you been doing over summer break?"
+    },
+    {
+      "id": "normal.025",
+      "speaker": 190,
+      "slot": 164,
+      "en": "Nothing in particular. Aside from school being out, it's the same as always. I read and go to work.",
+      "flat": 165
+    },
+    {
+      "id": "normal.026",
+      "speaker": 97,
+      "slot": 222,
+      "en": "(Work, huh? He did say he lives alone. Is he working to pay the bills?)",
+      "flat": 223
+    },
+    {
+      "id": "normal.027",
+      "speaker": 97,
+      "slot": 229,
+      "en": "(It's unusual for a high school student to live alone. I wonder why he doesn't live with his parents...)",
+      "flat": 230
+    },
+    {
+      "id": "normal.028",
+      "speaker": 97,
+      "slot": 135,
+      "en": "Um, I'm sorry I invited you on such short notice when you had work.",
+      "flat": 136
+    },
+    {
+      "id": "normal.029",
+      "speaker": 190,
+      "slot": 176,
+      "en": "Don't worry. My shifts are flexible. Besides, I had more fun than I expected.",
+      "flat": 177
+    },
+    {
+      "id": "normal.030",
+      "speaker": 97,
+      "slot": 130,
+      "en": "Oh, really?!"
+    },
+    {
+      "id": "normal.031",
+      "speaker": 97,
+      "slot": 206,
+      "en": "(He doesn't look much different from usual. Is he having fun?)",
+      "flat": 207
+    },
+    {
+      "id": "normal.032",
+      "speaker": 97,
+      "slot": 154,
+      "en": "I'm having fun, too. I've always wanted to see the ocean. I'm so glad we could all come here together!",
+      "flat": 155
+    },
+    {
+      "id": "normal.033",
+      "speaker": 190,
+      "slot": 113,
+      "en": "...!"
+    },
+    {
+      "id": "normal.034",
+      "speaker": 97,
+      "slot": 161,
+      "en": "I'm glad you're enjoying yourself, too, Senpai. Somehow that makes me happy.",
+      "flat": 162
+    },
+    {
+      "id": "normal.035",
+      "speaker": 97,
+      "slot": 143,
+      "en": "It's kind of strange, feeling happy just because you are...",
+      "flat": 144
+    },
+    {
+      "id": "normal.036",
+      "speaker": 190,
+      "slot": 178,
+      "en": "I know the feeling. Someone else is having fun and it makes you happy.",
+      "flat": 179
+    },
+    {
+      "id": "normal.037",
+      "speaker": 97,
+      "slot": 160,
+      "en": "You feel that way, too?"
+    },
+    {
+      "id": "normal.038",
+      "speaker": 190,
+      "slot": 118,
+      "en": "Yeah. Seeing how happy you were on your first trip to the beach made me happy, too.",
+      "flat": 119
+    },
+    {
+      "id": "normal.039",
+      "speaker": 97,
+      "slot": 127,
+      "en": "Oh..."
+    },
+    {
+      "id": "normal.040",
+      "speaker": 190,
+      "slot": 110,
+      "en": "...That girl used to say she wanted to see the ocean someday, too.",
+      "flat": 111
+    },
+    {
+      "id": "normal.041",
+      "speaker": 190,
+      "slot": 173,
+      "en": "She grew up at the children's home. She'd only seen the ocean in books and on TV.",
+      "flat": 174
+    },
+    {
+      "id": "normal.042",
+      "speaker": 97,
+      "slot": 109,
+      "en": "..."
+    },
+    {
+      "id": "normal.043",
+      "speaker": 190,
+      "slot": 171,
+      "en": "Sorry. I thought I'd accepted that you're two different people, but I still see her in you.",
+      "flat": 172
+    },
+    {
+      "id": "normal.044",
+      "speaker": 190,
+      "slot": 180,
+      "en": "Seeing how happy you were at the sight of the ocean made me happy. It almost felt like I'd made her wish come true.",
+      "flat": 181
+    },
+    {
+      "id": "normal.045",
+      "speaker": 190,
+      "slot": 125,
+      "en": "I'd always wanted to show it to her someday..."
+    },
+    {
+      "id": "normal.046",
+      "speaker": 97,
+      "slot": 166,
+      "en": "Kira-senpai..."
+    },
+    {
+      "id": "normal.047",
+      "speaker": 97,
+      "slot": 220,
+      "en": "(We were only together for about six months. Why does he care so much about me?)",
+      "flat": 221
+    },
+    {
+      "id": "normal.048",
+      "speaker": 97,
+      "slot": 157,
+      "en": "What does that girl mean to you, Senpai?"
+    },
+    {
+      "id": "normal.049",
+      "speaker": 97,
+      "slot": 137,
+      "en": "I mean, I know you spent time together, but I wondered if there was a reason you're looking for a friend from six years ago...",
+      "flat": 138
+    },
+    {
+      "id": "normal.050",
+      "speaker": 190,
+      "slot": 109,
+      "en": "..."
+    },
+    {
+      "id": "normal.051",
+      "speaker": 97,
+      "slot": 116,
+      "en": "Oh, you don't have to tell me if you don't want to. I'm sorry I asked such a strange question.",
+      "flat": 117
+    },
+    {
+      "id": "normal.052",
+      "speaker": 190,
+      "slot": 121,
+      "en": "That girl... I owe her so much."
+    },
+    {
+      "id": "normal.053",
+      "speaker": 97,
+      "slot": 170,
+      "en": "You owe her?"
+    },
+    {
+      "id": "normal.054",
+      "speaker": 190,
+      "slot": 120,
+      "en": "Yeah."
+    },
+    {
+      "id": "normal.055",
+      "speaker": 97,
+      "slot": 227,
+      "en": "(What does he mean, he owes me? Did I do something for Kira-senpai?)",
+      "flat": 228
+    },
+    {
+      "id": "normal.056",
+      "speaker": 97,
+      "slot": 214,
+      "en": "(As far as I remember, he was always the one helping me.)",
+      "flat": 215
+    },
+    {
+      "id": "normal.057",
+      "speaker": 190,
+      "slot": 114,
+      "en": "...Sorry. I've made you listen to a strange story. Forget I said anything.",
+      "flat": 115
+    },
+    {
+      "id": "normal.058",
+      "speaker": 97,
+      "slot": 184,
+      "en": "But... it's important to you, isn't it?",
+      "flat": 185
+    },
+    {
+      "id": "normal.059",
+      "speaker": 97,
+      "slot": 140,
+      "en": "Then I'm here to listen. Anytime you feel like talking, Senpai.",
+      "flat": 141
+    },
+    {
+      "id": "normal.060",
+      "speaker": 190,
+      "slot": 148,
+      "en": "Hikaru..."
+    },
+    {
+      "id": "normal.061",
+      "speaker": 97,
+      "slot": 158,
+      "en": "You've been worrying about her all by yourself all this time, haven't you? All the more reason to talk to someone about it from now on.",
+      "flat": 159
+    },
+    {
+      "id": "normal.062",
+      "speaker": 97,
+      "slot": 186,
+      "en": "It's hard carrying everything alone. If there's anything I can do to help, please tell me.",
+      "flat": 187
+    },
+    {
+      "id": "normal.063",
+      "speaker": 190,
+      "slot": 112,
+      "en": "...I see. Thanks."
+    },
+    {
+      "id": "normal.064",
+      "speaker": 97,
+      "slot": 123,
+      "en": "Oh, of course."
+    },
+    {
+      "id": "normal.065",
+      "speaker": 97,
+      "slot": 210,
+      "en": "(I'm sorry, Senpai. I'm sorry I can't tell you the truth.)",
+      "flat": 211
+    },
+    {
+      "id": "normal.066",
+      "speaker": 97,
+      "slot": 212,
+      "en": "(I know it might not make up for that, but I want to understand how you feel, even a little.)",
+      "flat": 213
+    },
+    {
+      "id": "normal.067",
+      "speaker": 190,
+      "slot": 150,
+      "en": "Next time I feel like talking, I'll come to you. Is that all right?",
+      "flat": 151
+    },
+    {
+      "id": "normal.068",
+      "speaker": 97,
+      "slot": 147,
+      "en": "Yes! Thanks, I'd like that!"
+    },
+    {
+      "id": "normal.069",
+      "speaker": 190,
+      "slot": 149,
+      "en": "Heh. I'm the one who should be thanking you."
+    },
+    {
+      "id": "normal.070",
+      "speaker": 97,
+      "slot": 152,
+      "en": "Whoa! Senpai, you're patting my head...?!"
+    },
+    {
+      "id": "normal.071",
+      "speaker": 190,
+      "slot": 188,
+      "en": "Hm? Shouldn't I?"
+    },
+    {
+      "id": "normal.072",
+      "speaker": 97,
+      "slot": 122,
+      "en": "N-no, it's fine... You just surprised me."
+    },
+    {
+      "id": "normal.073",
+      "speaker": 97,
+      "slot": 208,
+      "en": "(I never pictured him doing something like that, and it came out of nowhere... But I'm happy. I feel a little closer to him now.)",
+      "flat": 209
+    },
+    {
+      "id": "normal.074",
+      "speaker": 190,
+      "slot": 167,
+      "en": "Let's pick up the pace a little. Everyone's waiting."
+    },
+    {
+      "id": "normal.075",
+      "speaker": 97,
+      "slot": 142,
+      "en": "Oh, right!"
+    }
+  ]
+}

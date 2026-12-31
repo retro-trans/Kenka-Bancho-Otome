@@ -1,0 +1,256 @@
+{
+  "game": "PCSG00829",
+  "text": "../translation/en/instructions.en.json",
+  "notes": "Original 960 x 544 screens in instructions/{asset}.png. Boxes are x, y, width, height. The gauge over the top right corner is a separate layer.",
+  "templates": {
+    "map": {
+      "title": [
+        52,
+        34,
+        856,
+        48
+      ],
+      "example": [
+        222,
+        94,
+        517,
+        293
+      ],
+      "body": [
+        38,
+        393,
+        884,
+        130
+      ]
+    },
+    "battle": {
+      "title": [
+        265,
+        8,
+        426,
+        59
+      ],
+      "example": [
+        233,
+        79,
+        496,
+        281
+      ],
+      "body": [
+        46,
+        375,
+        868,
+        139
+      ]
+    },
+    "stats": {
+      "title": [
+        52,
+        34,
+        856,
+        48
+      ],
+      "example": [
+        257,
+        100,
+        445,
+        252
+      ],
+      "body": [
+        38,
+        360,
+        884,
+        155
+      ]
+    },
+    "mission": {
+      "title": [
+        294,
+        175,
+        372,
+        48
+      ],
+      "body": [
+        80,
+        236,
+        800,
+        91
+      ],
+      "hint": [
+        34,
+        344,
+        892,
+        34
+      ]
+    },
+    "chart": {
+      "title": [
+        52,
+        34,
+        856,
+        48
+      ],
+      "example": [
+        50,
+        130,
+        418,
+        237
+      ],
+      "body": [
+        45,
+        381,
+        429,
+        97
+      ],
+      "chart": [
+        504,
+        89,
+        404,
+        442
+      ]
+    },
+    "encounters": {
+      "title": [
+        52,
+        34,
+        856,
+        48
+      ],
+      "examples": [
+        [
+          50,
+          116,
+          418,
+          237
+        ],
+        [
+          497,
+          116,
+          418,
+          237
+        ]
+      ],
+      "sections": [
+        [
+          44,
+          375,
+          430,
+          141
+        ],
+        [
+          486,
+          375,
+          432,
+          141
+        ]
+      ]
+    },
+    "routes": {
+      "title": [
+        52,
+        34,
+        856,
+        48
+      ],
+      "example": [
+        272,
+        116,
+        418,
+        237
+      ],
+      "body": [
+        106,
+        372,
+        748,
+        140
+      ]
+    }
+  },
+  "assets": {
+    "ev_kbo_a-1": {
+      "template": "map",
+      "script": "1_04_04_03.ks",
+      "frame": "29720-2284"
+    },
+    "ev_kbo_b-1": {
+      "template": "battle",
+      "script": "1_04_04_08.ks",
+      "frame": "29720-2381"
+    },
+    "ev_kbo_b-2-1": {
+      "template": "battle",
+      "script": "1_04_04_08.ks",
+      "frame": "29720-2487"
+    },
+    "ev_kbo_b-2-2": {
+      "template": "battle",
+      "script": "1_04_04_08.ks",
+      "frame": "29720-2586"
+    },
+    "ev_kbo_b-2-3": {
+      "template": "battle",
+      "script": "1_04_04_08.ks",
+      "frame": "29720-2725"
+    },
+    "ev_kbo_b-2-4": {
+      "template": "battle",
+      "script": "1_04_04_08.ks",
+      "frame": "29720-2827"
+    },
+    "ev_kbo_b-3-1": {
+      "template": "battle",
+      "script": "1_04_04_08.ks",
+      "frame": "29720-2932"
+    },
+    "ev_kbo_b-3-2": {
+      "template": "battle",
+      "script": "1_04_04_08.ks",
+      "frame": "29720-3035"
+    },
+    "ev_kbo_b-3-3": {
+      "template": "battle",
+      "script": "1_04_04_08.ks",
+      "frame": "29720-3140"
+    },
+    "ev_kbo_d": {
+      "template": "stats",
+      "script": "1_04_05_01.ks",
+      "frame": "29720-3245"
+    },
+    "ev_mission_4": {
+      "template": "mission",
+      "script": "1_04_06_02.ks",
+      "frame": "39856-2301"
+    },
+    "ev_kbo_c-1": {
+      "template": "chart",
+      "script": "1_04_06_02.ks",
+      "frame": "39856-2402"
+    },
+    "ev_kbo_c-2": {
+      "template": "encounters",
+      "script": "1_04_06_02.ks",
+      "frame": "39856-2503"
+    },
+    "ev_kbo_c-3": {
+      "template": "routes",
+      "script": "1_04_06_02.ks",
+      "frame": "39856-2601"
+    },
+    "ev_mission_5": {
+      "template": "mission",
+      "script": "2_05_10_01.ks",
+      "frame": "11536-2392"
+    },
+    "ev_mission_6": {
+      "template": "mission",
+      "script": "3_06_01_02.ks",
+      "frame": "11536-2491"
+    },
+    "ev_mission_7": {
+      "template": "mission",
+      "script": "4_07_05_03.ks",
+      "frame": "11536-2591"
+    }
+  }
+}

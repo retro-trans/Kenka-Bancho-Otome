@@ -1,0 +1,198 @@
+{
+  "name": "2_05_12_01.ks",
+  "offset": 34853,
+  "head": 291,
+  "size": 4991,
+  "count": 144,
+  "tag": "0xe8a787724d292384",
+  "source_sha256": "e3be21613339794b55f69c22140a50a566deb972bb07fef9a29ca49f6e264648",
+  "labels": {
+    "134": "Hebikawa",
+    "143": "???"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 79,
+      "slot": 139,
+      "en": "(Two whole days of searching and not one lead. I might be in real trouble here...)",
+      "flat": 140
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 79,
+      "slot": 141,
+      "en": "(Midterms start tomorrow. It'll be a lot harder to get out and look.)",
+      "flat": 142
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 79,
+      "slot": 137,
+      "en": "(If I can't put a stop to this, the first-years will never...)",
+      "flat": 138
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 134,
+      "slot": 99,
+      "en": "Well, good morning to you.",
+      "display": 143
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 79,
+      "slot": 124,
+      "en": "Snake... kun."
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 134,
+      "slot": 112,
+      "en": "Been a while. Since that little business at the warehouse, right?"
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 134,
+      "slot": 108,
+      "en": "So, how's the pin hunt coming along? Got it all sorted out?",
+      "flat": 109
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 79,
+      "slot": 102,
+      "en": "Well..."
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 134,
+      "slot": 113,
+      "en": "Heh. Judging by that look on your face, I'm guessing that's a no?"
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 79,
+      "slot": 94,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 134,
+      "slot": 95,
+      "en": "Say, what do you think of yourself? Think you've got what it takes to lead?",
+      "flat": 96
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 79,
+      "slot": 97,
+      "en": "Huh...?"
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 134,
+      "slot": 116,
+      "en": "You know all the first-years are watching you, right? Waiting to see if you're really that tough. If you've got what it takes.",
+      "flat": 117
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 79,
+      "slot": 104,
+      "en": "That goes for you, too, right, Snake-kun? Then why did you trust me with your pin?",
+      "flat": 105
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 134,
+      "slot": 110,
+      "en": "Haha, you know me. I'm a nasty piece of work. I didn't give you that pin because I've got high hopes for you.",
+      "flat": 111
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 79,
+      "slot": 98,
+      "en": "What?"
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 134,
+      "slot": 106,
+      "en": "So, back to my question. Do you think you've got what it takes to be on top?",
+      "flat": 107
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 79,
+      "slot": 103,
+      "en": "Well... I'm trying my best to be that kind of person."
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 134,
+      "slot": 122,
+      "en": "Trying?"
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 134,
+      "slot": 123,
+      "en": "Give me a break."
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 79,
+      "slot": 97,
+      "en": "Huh...?"
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 134,
+      "slot": 120,
+      "en": "If trying was all it took, anyone could do it. Hell, I'd work my ass off till I was coughing up blood.",
+      "flat": 121
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 134,
+      "slot": 100,
+      "en": "But that's not enough... That's what makes the top spot so damn tempting!",
+      "flat": 101
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 79,
+      "slot": 94,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 134,
+      "slot": 118,
+      "en": "Like I keep telling you, I'm a nasty piece of work. I'll do anything to get to the top. Anything.",
+      "flat": 119
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 134,
+      "slot": 114,
+      "en": "And if you can't put a stop to this, I might just get ambitious again.",
+      "flat": 115
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 134,
+      "slot": 126,
+      "en": "When I come to collect my pin, I'll be coming for your head again, too. Better be ready.",
+      "flat": 127
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 79,
+      "slot": 125,
+      "en": "Snake-kun..."
+    }
+  ]
+}

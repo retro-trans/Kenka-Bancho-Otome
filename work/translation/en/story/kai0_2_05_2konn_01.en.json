@@ -1,0 +1,59 @@
+{
+  "name": "kai0_2_05_2konn_01.ks",
+  "offset": 69607,
+  "head": 696,
+  "size": 12722,
+  "count": 346,
+  "tag": "0x197a4ef41014e222",
+  "source_sha256": "0bbbadecce02242ca693f59789b26d39659989588ba38f1ed30847c2b4f223d8",
+  "labels": {
+    "343": "Konparu"
+  },
+  "rows": [
+    {
+      "id": "repstart.001",
+      "speaker": 264,
+      "slot": 309,
+      "en": "Oh, Konparu-kun."
+    },
+    {
+      "id": "repstart.002",
+      "speaker": 343,
+      "slot": 314,
+      "en": "Hikaru? Need something?"
+    },
+    {
+      "id": "repstart.003",
+      "speaker": 264,
+      "slot": 310,
+      "en": "Yeah. Can I ask you a few questions?",
+      "flat": 311
+    },
+    {
+      "id": "repstart.004",
+      "speaker": 343,
+      "slot": 313,
+      "en": "Huh? About what?"
+    },
+    {
+      "id": "repstart.005",
+      "speaker": 264,
+      "slot": 315,
+      "en": "Oh, all sorts of things. We're friends now. I thought if we got to know each other a little better, we could get closer.",
+      "flat": 316
+    },
+    {
+      "id": "repstart.006",
+      "speaker": 343,
+      "slot": 307,
+      "en": "...I'm not one for getting all chummy. But a few questions won't hurt.",
+      "flat": 308
+    },
+    {
+      "id": "repstart.007",
+      "speaker": 264,
+      "slot": 312,
+      "en": "Okay, then..."
+    }
+  ]
+}

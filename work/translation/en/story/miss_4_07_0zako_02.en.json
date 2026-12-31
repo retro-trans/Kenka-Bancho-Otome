@@ -1,0 +1,97 @@
+{
+  "name": "miss_4_07_0zako_02.ks",
+  "offset": 63933,
+  "head": 638,
+  "size": 12011,
+  "count": 317,
+  "tag": "0xc5eca79d42c351a0",
+  "source_sha256": "e4fc6b77fe116c197cc8da534b79a25350c122d7f2c3a8e00b3263fd3cc8f588",
+  "labels": {
+    "316": "3rd Year B"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 236,
+      "slot": 311,
+      "en": "(Show everyone my manly spirit, huh? I guess fighting's the only way.)",
+      "flat": 312
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 236,
+      "slot": 313,
+      "en": "(The stronger my opponent, the better. Maybe I should ask an upperclassman.)",
+      "flat": 314
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 316,
+      "slot": 289,
+      "en": "Hey, it's Onigashima-san's little brother. Why the serious face? Something on your mind? You can tell your big buddy here.",
+      "flat": 290
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 236,
+      "slot": 315,
+      "en": "(A third-year?!)"
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 236,
+      "slot": 288,
+      "en": "Yes, something's on my mind! Please hear me out!"
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 316,
+      "slot": 278,
+      "en": "Sure, you can tell me anything."
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 236,
+      "slot": 285,
+      "en": "Please fight me one-on-one!"
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 316,
+      "slot": 284,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 236,
+      "slot": 279,
+      "en": "Please! I want to fight someone strong!",
+      "flat": 280
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 316,
+      "slot": 286,
+      "en": "Man, that came outta nowhere. Gave me a scare, but sure, I'll take you on!",
+      "flat": 287
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 236,
+      "slot": 282,
+      "en": "Great! Let's do it!"
+    },
+    {
+      "id": "dummy15.001",
+      "speaker": 316,
+      "slot": 281,
+      "en": "Th-that's Onigashima-san's little brother for you..."
+    },
+    {
+      "id": "dummy15.002",
+      "speaker": 236,
+      "slot": 283,
+      "en": "Thank you so much!"
+    }
+  ]
+}

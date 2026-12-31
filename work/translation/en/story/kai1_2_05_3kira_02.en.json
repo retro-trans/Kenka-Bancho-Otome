@@ -1,0 +1,91 @@
+{
+  "name": "kai1_2_05_3kira_02.ks",
+  "offset": 19954,
+  "head": 203,
+  "size": 2331,
+  "count": 100,
+  "tag": "0x70286c73066623cf",
+  "source_sha256": "2cba6bad0ef864bd855d5b1f9912aba18c25421e42ec97c74be8d067847e9853",
+  "labels": {
+    "92": "Kira"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 59,
+      "slot": 85,
+      "en": "How many people are in your family, Kira-senpai?"
+    },
+    {
+      "id": "start.002",
+      "speaker": 92,
+      "slot": 86,
+      "en": "My family?"
+    },
+    {
+      "id": "start.003",
+      "speaker": 59,
+      "slot": 78,
+      "en": "Oh, yes. I was just curious."
+    },
+    {
+      "id": "start.004",
+      "speaker": 92,
+      "slot": 73,
+      "en": "..."
+    },
+    {
+      "id": "start.005",
+      "speaker": 59,
+      "slot": 97,
+      "en": "(Huh? He looks like he's in pain. Was that a bad thing to ask?)",
+      "flat": 98
+    },
+    {
+      "id": "select01.001",
+      "speaker": 59,
+      "slot": 79,
+      "en": "I'm sorry. If you'd rather not talk about it, you don't have to answer.",
+      "flat": 80
+    },
+    {
+      "id": "select01.002",
+      "speaker": 59,
+      "slot": 83,
+      "en": "Your family doesn't define who you are, anyway.",
+      "flat": 84
+    },
+    {
+      "id": "dummy1.001",
+      "speaker": 92,
+      "slot": 75,
+      "en": "...True."
+    },
+    {
+      "id": "select02.001",
+      "speaker": 59,
+      "slot": 81,
+      "en": "N-never mind! Please forget I asked!",
+      "flat": 82
+    },
+    {
+      "id": "select02.002",
+      "speaker": 92,
+      "slot": 74,
+      "en": "...Okay."
+    },
+    {
+      "id": "select02.003",
+      "speaker": 59,
+      "slot": 99,
+      "en": "(Ugh... I feel awful.)"
+    },
+    {
+      "id": "select_end.001",
+      "speaker": 59,
+      "slot": 76,
+      "en": "Oh... Kira-senpai left. I hope he's okay.",
+      "flat": 77
+    }
+  ]
+}

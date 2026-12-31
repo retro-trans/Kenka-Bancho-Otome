@@ -1,0 +1,357 @@
+{
+  "name": "3_06_01_01.ks",
+  "offset": 90306,
+  "head": 503,
+  "size": 8967,
+  "count": 250,
+  "tag": "0xf3762872e8085bf5",
+  "source_sha256": "7bbc4274ecc0c55125d32458212c984146870b70fdf92962d64a64de91cff5a6",
+  "labels": {
+    "229": "Minowa",
+    "235": "Hebikawa",
+    "236": "Konparu",
+    "245": "1st Year A",
+    "246": "1st Year B",
+    "247": "1st Year C",
+    "222": "Kudo",
+    "223": "Kudo",
+    "215": "Maekawa",
+    "216": "Maekawa",
+    "233": "Kikukawa",
+    "234": "Kikukawa"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": null,
+      "slot": 227,
+      "en": "It's already been two months since I started at Shishiku."
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": null,
+      "slot": 248,
+      "en": "Back in April, I met Hikaru-kun and somehow found myself on a mission to take over Shishiku...",
+      "flat": 249
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": null,
+      "slot": 231,
+      "en": "A lot's happened since then, but I've made two very dear friends in Totomaru and Konparu-kun.",
+      "flat": 232
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": null,
+      "slot": 209,
+      "en": "Together, we put an end to the pin hunt, and I finally won over the other first-years.",
+      "flat": 210
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 127,
+      "slot": 243,
+      "en": "(Every day's been such a whirlwind that half the time I haven't had a clue what was going on, but...)",
+      "flat": 244
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 229,
+      "slot": 200,
+      "en": "You little shit! You gotta be kidding me!"
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 235,
+      "slot": 155,
+      "en": "Ow, ow, ow! Let go, damn it!"
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 127,
+      "slot": 239,
+      "en": "(Huh?! Why does Totomaru have Snake-kun in a headlock?!)",
+      "flat": 240
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 127,
+      "slot": 183,
+      "en": "Wait, what's going on, you two?! There's no reason to fight anymore...",
+      "flat": 184
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 229,
+      "slot": 153,
+      "en": "Like hell there isn't! I asked this guy to record a karate match for me and he forgot!",
+      "flat": 154
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 127,
+      "slot": 161,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 235,
+      "slot": 201,
+      "en": "I didn't forget, dumbass! My favorite idol was on at the same time, so I recorded that instead!",
+      "flat": 202
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 127,
+      "slot": 196,
+      "en": "Hm?"
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 229,
+      "slot": 197,
+      "en": "You don't look like the idol type! Be a man and record the damn karate match!",
+      "flat": 198
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 235,
+      "slot": 156,
+      "en": "Ow, ow, ow!"
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 127,
+      "slot": 172,
+      "en": "A-all this over that...?"
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 236,
+      "slot": 205,
+      "en": "Full of energy this morning, aren't you? ...Hey, Totomaru, cut it out.",
+      "flat": 206
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 229,
+      "slot": 194,
+      "en": "What, you're taking Snake's side?"
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 236,
+      "slot": 175,
+      "en": "I'm not taking sides in an argument this stupid.",
+      "flat": 176
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 236,
+      "slot": 146,
+      "en": "...But I make a point of recording every martial arts program on TV. That includes yesterday's karate match, of course.",
+      "flat": 147
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 229,
+      "slot": 160,
+      "en": "What?!"
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 229,
+      "slot": 185,
+      "en": "Konparu!! You're my best buddy in the whole world!!",
+      "flat": 186
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 236,
+      "slot": 207,
+      "en": "Hey! Get off me!"
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 235,
+      "slot": 164,
+      "en": "Aw, come on! I'm feeling a little left out here.",
+      "flat": 165
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 229,
+      "slot": 157,
+      "en": "Shut up. You can tell who was number one at Hiyodori. Number two's no damn use.",
+      "flat": 158
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 235,
+      "slot": 191,
+      "en": "Huh? The hell did you just say?!"
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 229,
+      "slot": 195,
+      "en": "You heard me!"
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 127,
+      "slot": 159,
+      "en": "Um..."
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 245,
+      "slot": 162,
+      "en": "Oh, there goes Totomaru again!"
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 246,
+      "slot": 190,
+      "en": "Looks kinda fun."
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 247,
+      "slot": 181,
+      "en": "Yeah. And with first-years this strong behind him, Hikaru-kun's got nothing to worry about!",
+      "flat": 182
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 127,
+      "slot": 241,
+      "en": "(For all their bickering, everyone's gotten pretty close. I think we're a solid team now!)",
+      "flat": 242
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 222,
+      "slot": 163,
+      "en": "Whoa, whoa, you've gotta be kidding...",
+      "display": 223
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 215,
+      "slot": 203,
+      "en": "It's true, man. Look how buddy-buddy those first-years are.",
+      "display": 216,
+      "flat": 204
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 233,
+      "slot": 187,
+      "en": "So... that means Hikaru Onigashima's officially the top first-year in more than just name, right?",
+      "display": 234,
+      "flat": 188
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 215,
+      "slot": 173,
+      "en": "You got it. And according to the betting sheet... Kudo's the only loser!",
+      "display": 216,
+      "flat": 174
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 222,
+      "slot": 199,
+      "en": "NO FREAKING WAY!!",
+      "display": 223
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 215,
+      "slot": 177,
+      "en": "Told you it's true. Three months of lunches for all of us. That adds up.",
+      "display": 216,
+      "flat": 178
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 222,
+      "slot": 208,
+      "en": "Three months? There's no way I can afford that...",
+      "display": 223
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 215,
+      "slot": 170,
+      "en": "My condolences. Hey, maybe if you put your whole paycheck toward it?",
+      "display": 216,
+      "flat": 171
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 233,
+      "slot": 166,
+      "en": "But hey, now that that's settled, does that mean it's finally time for... you know?",
+      "display": 234,
+      "flat": 167
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 215,
+      "slot": 151,
+      "en": "That's right. The real fun starts now.",
+      "display": 216,
+      "flat": 152
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 233,
+      "slot": 148,
+      "en": "Th-that living hell? So we're doing it again. Guess we're the ones dishing it out this year, though.",
+      "display": 234,
+      "flat": 149
+    },
+    {
+      "id": "dummy1.044",
+      "speaker": 215,
+      "slot": 168,
+      "en": "I'm getting rusty. Be a good way to get some exercise and blow off steam.",
+      "display": 216,
+      "flat": 169
+    },
+    {
+      "id": "dummy1.045",
+      "speaker": 233,
+      "slot": 179,
+      "en": "Hear that, Kudo? Why not take out your frustration over losing on them?",
+      "display": 234,
+      "flat": 180
+    },
+    {
+      "id": "dummy1.046",
+      "speaker": 222,
+      "slot": 150,
+      "en": "Yeah... That bastard Hikaru... I'll crush him!",
+      "display": 223
+    },
+    {
+      "id": "dummy1.047",
+      "speaker": 215,
+      "slot": 189,
+      "en": "Anyway, June starts today. This is our time of year.",
+      "display": 216
+    },
+    {
+      "id": "dummy1.048",
+      "speaker": 215,
+      "slot": 192,
+      "en": "Sorry, little Hikaru-chan. We're gonna show you just how crazy it is to think you can beat the second-years!",
+      "display": 216,
+      "flat": 193
+    }
+  ]
+}

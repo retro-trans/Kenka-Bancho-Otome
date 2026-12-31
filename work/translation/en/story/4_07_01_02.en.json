@@ -1,0 +1,302 @@
+{
+  "name": "4_07_01_02.ks",
+  "offset": 64682,
+  "head": 361,
+  "size": 6194,
+  "count": 179,
+  "tag": "0xee93231fb382a1ad",
+  "source_sha256": "f86ca3b11f54a02e5f2d018214405c65a21d250fd0ef439950edb5f4192c5b4e",
+  "labels": {
+    "163": "Houoh"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 90,
+      "slot": 176,
+      "en": "(Are there any second-years around? I'd like to ask about Mirako-senpai.)",
+      "flat": 177
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 163,
+      "slot": 118,
+      "en": "Hey, Hikaru. Having lunch here, too?",
+      "flat": 119
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 90,
+      "slot": 114,
+      "en": "Oh!"
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 90,
+      "slot": 124,
+      "en": "H-hello."
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 163,
+      "slot": 108,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 90,
+      "slot": 154,
+      "en": "?"
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 163,
+      "slot": 146,
+      "en": "No \"Big Bro\" for me today?"
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 90,
+      "slot": 113,
+      "en": "Oh, um... Big Bro."
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 163,
+      "slot": 120,
+      "en": "Hey!"
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 90,
+      "slot": 166,
+      "en": "(He looks so happy. ...Was Hikaru really that cold to him?)",
+      "flat": 167
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 163,
+      "slot": 130,
+      "en": "By the way, I hear you took on Kira.",
+      "flat": 131
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 163,
+      "slot": 128,
+      "en": "And won, too. What on earth happened to you? Never would've imagined it from the way you used to be.",
+      "flat": 129
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 90,
+      "slot": 115,
+      "en": "N-no! I was just lucky. It was a fluke!",
+      "flat": 116
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 163,
+      "slot": 140,
+      "en": "Hikaru."
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 163,
+      "slot": 150,
+      "en": "When you beat a man fair and square, hold your head high. Anything less is an insult to the guy you fought.",
+      "flat": 151
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 90,
+      "slot": 110,
+      "en": "Oh..."
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 90,
+      "slot": 125,
+      "en": "Sorry. I'll keep that in mind..."
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 163,
+      "slot": 141,
+      "en": "Heh, don't look so down. I'm not trying to lecture you.",
+      "flat": 142
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 163,
+      "slot": 136,
+      "en": "But listen, Hikaru. A man needs more than strong fists. You gotta work on what's in here, too.",
+      "flat": 137
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 90,
+      "slot": 175,
+      "en": "(His chest? He means his heart, right?)"
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 90,
+      "slot": 170,
+      "en": "(Now that's a big brother you can count on. Nothing like Hikaru.)",
+      "flat": 171
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 90,
+      "slot": 165,
+      "en": "(...Though I'd get in trouble for saying that.)"
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 163,
+      "slot": 126,
+      "en": "Still, family tradition or not, going after the second-years in your very first term? Pretty impressive.",
+      "flat": 127
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 90,
+      "slot": 111,
+      "en": "Oh, speaking of the second-years, what's Mirako-senpai like? I heard he's one of the top two.",
+      "flat": 112
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 90,
+      "slot": 152,
+      "en": "I don't think he was at the sports festival in June. He doesn't seem to come to school at all...",
+      "flat": 153
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 163,
+      "slot": 143,
+      "en": "He's got a lot on his plate."
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 90,
+      "slot": 173,
+      "en": "(I wonder if there's a reason for that.)"
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 163,
+      "slot": 134,
+      "en": "But he's bound to show up soon. He'll probably drop by at least once before summer break.",
+      "flat": 135
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 90,
+      "slot": 149,
+      "en": "Really?!"
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 90,
+      "slot": 172,
+      "en": "(Thank goodness! I'll find a way to catch him.)"
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 163,
+      "slot": 144,
+      "en": "Taking on Mirako next, huh? Good luck, Hikaru.",
+      "flat": 145
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 90,
+      "slot": 117,
+      "en": "Whoa!"
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 90,
+      "slot": 174,
+      "en": "(He's ruffling my hair with all his might...!)"
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 163,
+      "slot": 138,
+      "en": "Haha, you're tiny! How'd a little guy like you beat all those Shishiku boys?",
+      "flat": 139
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 90,
+      "slot": 168,
+      "en": "(H-he's so strong I'm about to fall over.)"
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 90,
+      "slot": 169,
+      "en": "(Actually, I'm getting motion sick!)"
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 163,
+      "slot": 122,
+      "en": "Oops, sorry. Got a little carried away there.",
+      "flat": 123
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 90,
+      "slot": 133,
+      "en": "I-I'm fine."
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 90,
+      "slot": 178,
+      "en": "(My head's still wobbling...)"
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 90,
+      "slot": 147,
+      "en": "I'd better get back to class. Thanks for telling me about Mirako-senpai.",
+      "flat": 148
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 90,
+      "slot": 132,
+      "en": "See you."
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 163,
+      "slot": 108,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 90,
+      "slot": 108,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.044",
+      "speaker": 90,
+      "slot": 109,
+      "en": "...See you, Big Bro."
+    },
+    {
+      "id": "dummy1.045",
+      "speaker": 163,
+      "slot": 121,
+      "en": "See ya!"
+    }
+  ]
+}

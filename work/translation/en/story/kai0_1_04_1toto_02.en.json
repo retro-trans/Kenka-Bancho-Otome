@@ -1,0 +1,53 @@
+{
+  "name": "kai0_1_04_1toto_02.ks",
+  "offset": 69014,
+  "head": 694,
+  "size": 12782,
+  "count": 345,
+  "tag": "0x6fb03679b63828de",
+  "source_sha256": "2cb26ac556335fe108824cf67a37af001e1591c5bc07793b5bfec8cc3565990c",
+  "labels": {
+    "338": "Minowa"
+  },
+  "rows": [
+    {
+      "id": "repstart.001",
+      "speaker": 338,
+      "slot": 309,
+      "en": "Oh, Hikaru! Perfect timing!"
+    },
+    {
+      "id": "repstart.002",
+      "speaker": 262,
+      "slot": 312,
+      "en": "What's up?"
+    },
+    {
+      "id": "repstart.003",
+      "speaker": 338,
+      "slot": 307,
+      "en": "Well, now that we're buddies, I figured we should get to know each other. How about a little Q&A, just us two? Sounds fun, right?",
+      "flat": 308
+    },
+    {
+      "id": "repstart.004",
+      "speaker": 262,
+      "slot": 313,
+      "en": "Oh, I like that idea! I've got some questions I'd like to ask you too, Totomaru.",
+      "flat": 314
+    },
+    {
+      "id": "repstart.005",
+      "speaker": 338,
+      "slot": 310,
+      "en": "Right? So this time, Hikaru, I grant you the right to ask one question!",
+      "flat": 311
+    },
+    {
+      "id": "repstart.006",
+      "speaker": 262,
+      "slot": 344,
+      "en": "(What should I ask him about?)"
+    }
+  ]
+}

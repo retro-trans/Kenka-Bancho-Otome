@@ -1,0 +1,80 @@
+{
+  "id": "PCSG00829.preview.ui",
+  "source": "https://www.kenkabancho-otome.com/system/",
+  "image_base": "https://titleimg.spike-chunsoft.co.jp/www.kenkabancho-otome.com/system/images/",
+  "status": "English drafts from promotional screenshots. IDs and positions are for visual comparison only.",
+  "insertable": false,
+  "screens": [
+    {
+      "image":"01_img_02.png",
+      "surface":"School map",
+      "rows":[
+        {"id":"map.time","position":"upper left","en":"After School"},
+        {"id":"map.place","position":"upper right","en":"Behind the School","check":"Verify location text at full resolution."},
+        {"id":"map.select","position":"bottom, D-pad","en":"Choose Location"},
+        {"id":"map.confirm","position":"bottom, Circle","en":"Confirm"},
+        {"id":"map.menu","position":"bottom, Triangle","en":"Menu"}
+      ]
+    },
+    {
+      "image":"01_img_03.png",
+      "surface":"Meeting in town",
+      "rows":[
+        {"id":"town.time","position":"upper left","en":"Day Off"},
+        {"id":"town.name","position":"nameplate","en":"Hikaru Onigashima","check":"Verify whether the game substitutes the assumed name."},
+        {"id":"town.greeting","position":"text box","en":"...Oh, Hikaru-kun! What a coincidence.","check":"The printed speaker and the person addressed appear to share a name. Check the twins' identities and name variables."}
+      ]
+    },
+    {
+      "image":"01_img_04.png",
+      "surface":"Classroom choice",
+      "rows":[
+        {"id":"class.top","position":"top","en":null,"check":"Confirm the addressee and exact wording from the script."},
+        {"id":"class.middle","position":"middle","en":"Don't say weird things like that!"},
+        {"id":"class.bottom","position":"bottom","en":"I'd better watch out...","check":"Confirm whether this is internal or spoken."}
+      ]
+    },
+    {
+      "image":"02_img_02.png",
+      "surface":"Classroom encounter with Totomaru",
+      "rows":[
+        {"id":"encounter.name","position":"nameplate","en":"Totomaru Minowa"},
+        {"id":"encounter.reply","position":"text box","en":"Hey, Hikaru! What's up?","check":"Confirm name token before insertion."},
+        {"id":"encounter.talk","position":"top","en":"Talk"},
+        {"id":"encounter.glare","position":"middle","en":"Stare Him Down"},
+        {"id":"encounter.leave","position":"bottom","en":"Skip the Fight","check":"Conditional action, master choice 911."},
+        {"id":"encounter.select","position":"bottom, D-pad","en":"Choose"},
+        {"id":"encounter.confirm","position":"bottom, Circle","en":"Confirm"},
+        {"id":"encounter.menu","position":"bottom, Triangle","en":"Menu"}
+      ]
+    },
+    {
+      "image":"02_img_04.png",
+      "surface":"Timed taunt",
+      "rows":[
+        {"id":"taunt.first","position":"right column","en":"I'm tellin' you,"},
+        {"id":"taunt.second","position":"center column","en":"take better care"},
+        {"id":"taunt.third","position":"left column","en":"of yourself, damn it!"}
+      ],
+      "check":"Check the reference to life, phrase boundaries, dummy answers and button mapping in the script. The three English fragments must read as a single taunt."
+    },
+    {
+      "image":"03_img_02.png",
+      "surface":"Fight start",
+      "rows":[
+        {"id":"fight.left","position":"left name","en":"Hikaru Onigashima"},
+        {"id":"fight.right","position":"right name","en":"Totomaru Minowa"},
+        {"id":"fight.start","position":"center","en":"Fight!"}
+      ]
+    },
+    {
+      "image":"03_img_04.png",
+      "surface":"Fight result",
+      "rows":[
+        {"id":"result.left","position":"left name","en":"Hikaru Onigashima"},
+        {"id":"result.right","position":"right name","en":"Totomaru Minowa"},
+        {"id":"result.win","position":"center","en":"Victory"}
+      ]
+    }
+  ]
+}

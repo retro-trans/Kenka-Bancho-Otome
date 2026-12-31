@@ -1,0 +1,83 @@
+{
+  "name": "miss_3_06_0zako_03.ks",
+  "offset": 75227,
+  "head": 654,
+  "size": 11582,
+  "count": 325,
+  "tag": "0x50d6842c8389b9a7",
+  "source_sha256": "8ea9165d5464bb44a18f089a767e84d6fa3057835a856b76702869b687595e00",
+  "labels": {
+    "323": "1st Year C",
+    "324": "2nd Year C"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 323,
+      "slot": 295,
+      "en": "I-I should be safe now that I've made it this far..."
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 324,
+      "slot": 299,
+      "en": "Bad luck! Too bad, little first-year!"
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 323,
+      "slot": 290,
+      "en": "Aaaah!"
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 324,
+      "slot": 296,
+      "en": "I'm gonna beat you till you can't stand!"
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 247,
+      "slot": 297,
+      "en": "That's far enough!"
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 247,
+      "slot": 300,
+      "en": "I won't stand by and let you hurt a first-year!"
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 324,
+      "slot": 289,
+      "en": "Huh? Well, if it isn't Hikaru-chan."
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 323,
+      "slot": 298,
+      "en": "Hikaru-kun! Help!"
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 247,
+      "slot": 291,
+      "en": "Sure. Leave this to me. Here I come, Senpai!!",
+      "flat": 292
+    },
+    {
+      "id": "dummy15.001",
+      "speaker": 324,
+      "slot": 293,
+      "en": "Damn it... You pack a punch... for such a pretty face...",
+      "flat": 294
+    },
+    {
+      "id": "dummy15.002",
+      "speaker": 247,
+      "slot": 322,
+      "en": "(I managed to win.)"
+    }
+  ]
+}

@@ -1,0 +1,753 @@
+{
+  "name": "1_04_04_08.ks",
+  "offset": 251968,
+  "head": 1220,
+  "size": 27518,
+  "count": 608,
+  "tag": "0xb5d4e5391bb74dbb",
+  "source_sha256": "566badf4fabcd6ef431895df9367aabf077975505f3f71755f5173995468779b",
+  "labels": {
+    "605": "1st Year A",
+    "607": "2nd Year A",
+    "565": "Violet Class",
+    "563": "Minowa",
+    "606": "1st Year B"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 364,
+      "slot": 589,
+      "en": "(Whew. What an entrance ceremony... At least I made it through in one piece.)",
+      "flat": 590
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 364,
+      "slot": 578,
+      "en": "(But who'd have thought the boy I hurt was the son of a yakuza? What if they really do demand a fortune in damages?)",
+      "flat": 579
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 364,
+      "slot": 584,
+      "en": "(For now, I've just got to do what they asked and stand in for him all day...!)",
+      "flat": 585
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 364,
+      "slot": 599,
+      "en": "(The entrance ceremony's over, but I should probably stop by the classroom just in case.)",
+      "flat": 600
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 364,
+      "slot": 576,
+      "en": "(Wow, this really is a school for delinquents. There's graffiti everywhere I look.)",
+      "flat": 577
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 605,
+      "slot": 417,
+      "en": "Huh?! What the hell are you glaring at me for?!"
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 364,
+      "slot": 519,
+      "en": "Glaring? Oh, no, I didn't mean to...",
+      "flat": 520
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 607,
+      "slot": 445,
+      "en": "Tch! Fuckin' scrub!"
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 364,
+      "slot": 597,
+      "en": "(Scrub?)"
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 364,
+      "slot": 591,
+      "en": "(W-Well, I'm only going to be here for today. I shouldn't let it get to me...)",
+      "flat": 592
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 364,
+      "slot": 412,
+      "en": "Oh, there it is. First-year Violet Class."
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 364,
+      "slot": 595,
+      "en": "(Here's my classroom. Okay, the main thing is to make sure nobody finds out who I really am!)",
+      "flat": 596
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 364,
+      "slot": 424,
+      "en": "Ah!"
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 563,
+      "slot": 438,
+      "en": "Hey! So we're in the same class, huh? Wait, how'd I beat you here? Man, you're slow.",
+      "flat": 439
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 364,
+      "slot": 601,
+      "en": "(Totomaru Minowa! Of all the classes, why did it have to be his?!)",
+      "flat": 602
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 364,
+      "slot": 582,
+      "en": "(Whatever happens, I can't let him find out I'm \"Hikaru Onigashima\"...)",
+      "flat": 583
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 563,
+      "slot": 504,
+      "en": "I get it! Somebody shook you down on the way here, didn't they? You okay?",
+      "flat": 505
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 364,
+      "slot": 440,
+      "en": "Sh-Shook me down?! No, I'm fine!",
+      "flat": 441
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 364,
+      "slot": 459,
+      "en": "S-See you!"
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": null,
+      "slot": 567,
+      "en": "I barely got the words out. The second I turned on my heel to get away from Totomaru Minowa--",
+      "flat": 568
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 364,
+      "slot": 502,
+      "en": "Whoa!"
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 605,
+      "slot": 431,
+      "en": "Ow! Watch where you're going, asshole!"
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 364,
+      "slot": 454,
+      "en": "I'm sorry, I didn't mean to..."
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 605,
+      "slot": 426,
+      "en": "Owww, that hurts. You slammed into me so hard, I think you broke a bone.",
+      "flat": 427
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 364,
+      "slot": 432,
+      "en": "What...?"
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 606,
+      "slot": 428,
+      "en": "Aw, man, this looks bad. Yep, it's broken all right. You owe him damages for that.",
+      "flat": 429
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 364,
+      "slot": 434,
+      "en": "But... I thought I barely bumped into you. How could I have broken anything...?",
+      "flat": 435
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 605,
+      "slot": 422,
+      "en": "Huh?! I'm the one you hit, and I say it's broken! So it's fucking broken!",
+      "flat": 423
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 364,
+      "slot": 467,
+      "en": "But that's..."
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 606,
+      "slot": 480,
+      "en": "More to the point, what's with the way you look?"
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 605,
+      "slot": 496,
+      "en": "Pfft. You look weak as shit. How'd a runt like you get into Shishiku?",
+      "flat": 497
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 364,
+      "slot": 414,
+      "en": "Oh, um..."
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 606,
+      "slot": 446,
+      "en": "Still, wouldn't it be nice to have a guy like this around?",
+      "flat": 447
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 605,
+      "slot": 419,
+      "en": "Yeah. He'll come in handy for all kinds of things."
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 606,
+      "slot": 474,
+      "en": "Well, here's your first job. Go buy us some bread. Call it damages for the broken bone.",
+      "flat": 475
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 364,
+      "slot": 525,
+      "en": "Bread?"
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 605,
+      "slot": 521,
+      "en": "Bread, dumbass! You deaf? Get off your ass and go buy some!!",
+      "flat": 522
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 563,
+      "slot": 514,
+      "en": "Take that!!"
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 605,
+      "slot": 443,
+      "en": "Gaaah!!"
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 364,
+      "slot": 571,
+      "en": "(He just punched him out of nowhere?!)"
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 605,
+      "slot": 468,
+      "en": "Wh-Who the hell did that?!"
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 606,
+      "slot": 489,
+      "en": "T-Totomaru..."
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 563,
+      "slot": 506,
+      "en": "My bad. You had a broken bone, right? I forgot to pull my punch.",
+      "flat": 507
+    },
+    {
+      "id": "dummy1.044",
+      "speaker": 605,
+      "slot": 490,
+      "en": "Wh-Why...?"
+    },
+    {
+      "id": "dummy1.045",
+      "speaker": 563,
+      "slot": 491,
+      "en": "Why? Huh? You really don't get it? You pull stupid shit, I knock you flat. Simple as that.",
+      "flat": 492
+    },
+    {
+      "id": "dummy1.046",
+      "speaker": 606,
+      "slot": 442,
+      "en": "S-Stupid shit...?"
+    },
+    {
+      "id": "dummy1.047",
+      "speaker": 563,
+      "slot": 512,
+      "en": "You find somebody weaker than you and make him your errand boy. Don't you think that's pretty damn pathetic?",
+      "flat": 513
+    },
+    {
+      "id": "dummy1.048",
+      "speaker": 605,
+      "slot": 486,
+      "en": "B-But an errand boy comes in handy. If you want to make the most of high school, you need one...",
+      "flat": 487
+    },
+    {
+      "id": "dummy1.049",
+      "speaker": 563,
+      "slot": 494,
+      "en": "Huh. Okay, I get it. Then go buy me some bread.",
+      "flat": 495
+    },
+    {
+      "id": "dummy1.050",
+      "speaker": 605,
+      "slot": 436,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.051",
+      "speaker": 563,
+      "slot": 523,
+      "en": "Bread. You're all for errand boys, right? So you can go get mine.",
+      "flat": 524
+    },
+    {
+      "id": "dummy1.052",
+      "speaker": 563,
+      "slot": 455,
+      "en": "Nobody in this room stepped up when I called for challengers at the ceremony, right? That makes me top dog in this class.",
+      "flat": 456
+    },
+    {
+      "id": "dummy1.053",
+      "speaker": 563,
+      "slot": 517,
+      "en": "Think I'll follow your lead and make the most of high school too. Get myself an errand boy who's weaker than me.",
+      "flat": 518
+    },
+    {
+      "id": "dummy1.054",
+      "speaker": 563,
+      "slot": 483,
+      "en": "So go on. Get me that bread."
+    },
+    {
+      "id": "dummy1.055",
+      "speaker": 605,
+      "slot": 463,
+      "en": "B-But I..."
+    },
+    {
+      "id": "dummy1.056",
+      "speaker": 563,
+      "slot": 531,
+      "en": "You don't like it, do you?"
+    },
+    {
+      "id": "dummy1.057",
+      "speaker": 605,
+      "slot": 432,
+      "en": "What...?"
+    },
+    {
+      "id": "dummy1.058",
+      "speaker": 563,
+      "slot": 534,
+      "en": "Nobody likes being an errand boy. If you wouldn't want somebody doing it to you, don't do it to them.",
+      "flat": 535
+    },
+    {
+      "id": "dummy1.059",
+      "speaker": 563,
+      "slot": 472,
+      "en": "Listen up, all of you! As long as I run this class, nobody makes anybody else their errand boy! Got it?!",
+      "flat": 473
+    },
+    {
+      "id": "dummy1.060",
+      "speaker": 605,
+      "slot": 493,
+      "display": 565,
+      "en": "Y-Yes...!"
+    },
+    {
+      "id": "dummy1.061",
+      "speaker": 563,
+      "slot": 503,
+      "en": "Good. Now get lost."
+    },
+    {
+      "id": "dummy1.062",
+      "speaker": 605,
+      "slot": 460,
+      "display": 565,
+      "en": "W-We're sorry!"
+    },
+    {
+      "id": "dummy1.063",
+      "speaker": 364,
+      "slot": 574,
+      "en": "(Wow. He got all those delinquents to do exactly what he said.)",
+      "flat": 575
+    },
+    {
+      "id": "dummy1.064",
+      "speaker": 364,
+      "slot": 425,
+      "en": "Um, thank you so much."
+    },
+    {
+      "id": "dummy1.065",
+      "speaker": 563,
+      "slot": 420,
+      "en": "Sure. You okay? They didn't hurt you, did they?",
+      "flat": 421
+    },
+    {
+      "id": "dummy1.066",
+      "speaker": 364,
+      "slot": 415,
+      "en": "Oh, I'm fine..."
+    },
+    {
+      "id": "dummy1.067",
+      "speaker": 364,
+      "slot": 594,
+      "en": "(I knew it. He really is a nice guy.)"
+    },
+    {
+      "id": "dummy1.068",
+      "speaker": 364,
+      "slot": 580,
+      "en": "(So why does he care so much about being on top...?)",
+      "flat": 581
+    },
+    {
+      "id": "dummy1.069",
+      "speaker": 563,
+      "slot": 481,
+      "en": "Man, I thought you just looked like a space cadet. Turns out you really are one.",
+      "flat": 482
+    },
+    {
+      "id": "dummy1.070",
+      "speaker": 364,
+      "slot": 453,
+      "en": "Sorry..."
+    },
+    {
+      "id": "dummy1.071",
+      "speaker": 563,
+      "slot": 457,
+      "en": "Guess I'd better fill you in. Listen, Shishiku's the worst school for delinquents in the whole prefecture.",
+      "flat": 458
+    },
+    {
+      "id": "dummy1.072",
+      "speaker": 563,
+      "slot": 448,
+      "en": "Everybody here has a reputation for trouble. Some of 'em are real pieces of work, like those guys.",
+      "flat": 449
+    },
+    {
+      "id": "dummy1.073",
+      "speaker": 563,
+      "slot": 526,
+      "en": "A lot of us ran our middle schools, so everybody's gunning for the top spot here.",
+      "flat": 527
+    },
+    {
+      "id": "dummy1.074",
+      "speaker": 563,
+      "slot": 478,
+      "en": "See, taking over this school and calling the shots is what gets you respect around here.",
+      "flat": 479
+    },
+    {
+      "id": "dummy1.075",
+      "speaker": 364,
+      "slot": 464,
+      "en": "So that's why everyone keeps talking about being on top..."
+    },
+    {
+      "id": "dummy1.076",
+      "speaker": 364,
+      "slot": 572,
+      "en": "(Is that why he wants to be on top too? For the respect?)",
+      "flat": 573
+    },
+    {
+      "id": "dummy1.077",
+      "speaker": 563,
+      "slot": 484,
+      "en": "You look like you've never been in a fight in your life. Some other jerk's bound to pick on you again.",
+      "flat": 485
+    },
+    {
+      "id": "dummy1.078",
+      "speaker": 364,
+      "slot": 465,
+      "en": "Well..."
+    },
+    {
+      "id": "dummy1.079",
+      "speaker": 364,
+      "slot": 603,
+      "en": "(I'm only filling in for him today, so I should be fine...)",
+      "flat": 604
+    },
+    {
+      "id": "dummy1.080",
+      "speaker": 563,
+      "slot": 500,
+      "en": "Okay, I've got it! From now on, you hang out with me.",
+      "flat": 501
+    },
+    {
+      "id": "dummy1.081",
+      "speaker": 364,
+      "slot": 436,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.082",
+      "speaker": 563,
+      "slot": 515,
+      "en": "I can't stand watching guys like you get picked on. You get in trouble, I'll come running. Anytime!",
+      "flat": 516
+    },
+    {
+      "id": "dummy1.083",
+      "speaker": 364,
+      "slot": 413,
+      "en": "Oh, thanks..."
+    },
+    {
+      "id": "dummy1.084",
+      "speaker": 563,
+      "slot": 488,
+      "en": "So, what's your name?"
+    },
+    {
+      "id": "dummy1.085",
+      "speaker": 364,
+      "slot": 433,
+      "en": "Huh...?"
+    },
+    {
+      "id": "dummy1.086",
+      "speaker": 563,
+      "slot": 530,
+      "en": "Your name. Come on, tell me."
+    },
+    {
+      "id": "dummy1.087",
+      "speaker": 364,
+      "slot": 418,
+      "en": "Oh, it's, um..."
+    },
+    {
+      "id": "dummy1.088",
+      "speaker": 563,
+      "slot": 508,
+      "en": "Hm? Isn't this your student ID? Must've dropped it when you bumped into those guys.",
+      "flat": 509
+    },
+    {
+      "id": "dummy1.089",
+      "speaker": 364,
+      "slot": 539,
+      "en": "?!"
+    },
+    {
+      "id": "dummy1.090",
+      "speaker": 364,
+      "slot": 416,
+      "en": "Oh, that's...!"
+    },
+    {
+      "id": "dummy1.091",
+      "speaker": 563,
+      "slot": 476,
+      "en": "Hikaru... Onigashima...?",
+      "flat": 477
+    },
+    {
+      "id": "dummy1.092",
+      "speaker": 364,
+      "slot": 598,
+      "en": "(H-He found out?!)"
+    },
+    {
+      "id": "dummy1.093",
+      "speaker": 563,
+      "slot": 511,
+      "en": "You're Hikaru Onigashima...?"
+    },
+    {
+      "id": "dummy1.094",
+      "speaker": 364,
+      "slot": 469,
+      "en": "N-No! I-I can explain..."
+    },
+    {
+      "id": "dummy1.095",
+      "speaker": 563,
+      "slot": 528,
+      "en": "What do you mean, no? That's your face on the damn ID!",
+      "flat": 529
+    },
+    {
+      "id": "dummy1.096",
+      "speaker": 364,
+      "slot": 466,
+      "en": "That's...!"
+    },
+    {
+      "id": "dummy1.097",
+      "speaker": 364,
+      "slot": 586,
+      "en": "(What do I do? I'm not really him!)"
+    },
+    {
+      "id": "dummy1.098",
+      "speaker": 563,
+      "slot": 532,
+      "en": "Pretending you're weak to fool people... That's a pretty dirty trick.",
+      "flat": 533
+    },
+    {
+      "id": "dummy1.099",
+      "speaker": 364,
+      "slot": 433,
+      "en": "Huh...?"
+    },
+    {
+      "id": "dummy1.100",
+      "speaker": 563,
+      "slot": 498,
+      "en": "Okay, I jumped to conclusions. But you never told me the truth, did you? Ha! I fell for it and actually worried about you.",
+      "flat": 499
+    },
+    {
+      "id": "dummy1.101",
+      "speaker": 364,
+      "slot": 411,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.102",
+      "speaker": 563,
+      "slot": 461,
+      "en": "You kept your mouth shut the whole time, huh? You made a fool out of me. Now we've gotta fight...",
+      "flat": 462
+    },
+    {
+      "id": "dummy1.103",
+      "speaker": 364,
+      "slot": 470,
+      "en": "Wait! Really, I'm just a g-- I mean, I'm...!",
+      "flat": 471
+    },
+    {
+      "id": "dummy1.104",
+      "speaker": 563,
+      "slot": 451,
+      "en": "Shut the hell up! Let's see which one of us deserves to be top dog at Shishiku!",
+      "flat": 452
+    },
+    {
+      "id": "dummy1.105",
+      "speaker": 364,
+      "slot": 587,
+      "en": "(Oh no! Do I really have to fight him...?!)",
+      "flat": 588
+    },
+    {
+      "id": "dummy1.106",
+      "speaker": 563,
+      "slot": 430,
+      "en": "Here I come!!"
+    },
+    {
+      "id": "dummy22.001",
+      "speaker": 563,
+      "slot": 444,
+      "en": "Gwaaaah?!"
+    },
+    {
+      "id": "dummy22.002",
+      "speaker": 563,
+      "slot": 536,
+      "en": "Hikaru Onigashima... H-How are you that strong...?",
+      "flat": 537
+    },
+    {
+      "id": "dummy22.003",
+      "speaker": 364,
+      "slot": 593,
+      "en": "(Now I've done it...)"
+    },
+    {
+      "id": "dummy22.004",
+      "speaker": 563,
+      "slot": 510,
+      "en": "Do you... practice martial arts...?"
+    },
+    {
+      "id": "dummy22.005",
+      "speaker": 364,
+      "slot": 538,
+      "en": "!!"
+    },
+    {
+      "id": "dummy22.006",
+      "speaker": 364,
+      "slot": 450,
+      "en": "I-I'm sorry...!"
+    },
+    {
+      "id": "dummy22.007",
+      "speaker": 563,
+      "slot": 437,
+      "en": "H-Hey, wait...!"
+    }
+  ]
+}

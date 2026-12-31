@@ -1,0 +1,71 @@
+{
+  "name": "1_04_11_02.ks",
+  "offset": 17386,
+  "head": 225,
+  "size": 2021,
+  "count": 111,
+  "tag": "0x8aebf87e1bd4689d",
+  "source_sha256": "0ee620d70b6c12d50d6e20de788f94000a767c1a61dc2bdbbeaca6ae254e46a4",
+  "labels": {
+    "108": "1st Year A",
+    "109": "1st Year B",
+    "93": "Kira",
+    "110": "???"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 108,
+      "slot": 85,
+      "en": "H-Hey... What's a second-year doing in a first-year classroom?",
+      "flat": 86
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 109,
+      "slot": 87,
+      "en": "Maybe you did something to piss him off.",
+      "flat": 88
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 69,
+      "slot": 106,
+      "en": "(What's going on? Everyone's making such a fuss.)"
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 93,
+      "slot": 84,
+      "en": "...",
+      "display": 110
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 69,
+      "slot": 102,
+      "en": "(...Is it just me, or is he staring right at me?)",
+      "flat": 103
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 69,
+      "slot": 107,
+      "en": "(Does he want something from me...?)"
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 93,
+      "slot": 84,
+      "en": "...",
+      "display": 110
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 69,
+      "slot": 104,
+      "en": "(He's gone... What was that all about?)",
+      "flat": 105
+    }
+  ]
+}

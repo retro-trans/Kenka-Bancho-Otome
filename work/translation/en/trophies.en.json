@@ -1,0 +1,137 @@
+{
+  "title": "Kenka Bancho Otome",
+  "description": "Kenka Bancho Otome Trophy Set • Isn’t it time we let our fists speak for our hearts?",
+  "sha256": "f7bd0fdb10fa9838cc3bc839bc52378ff8abd6f0266af7cd74676800ea29d0e0",
+  "rows": [
+    {
+      "id": "000",
+      "title": "Legendary Bancho",
+      "detail": "Earn all the trophies."
+    },
+    {
+      "id": "001",
+      "title": "Art Gallery Complete",
+      "detail": "View every illustration."
+    },
+    {
+      "id": "002",
+      "title": "Movie Gallery Complete",
+      "detail": "Watch every movie."
+    },
+    {
+      "id": "003",
+      "title": "Music Gallery Complete",
+      "detail": "Listen to every background track."
+    },
+    {
+      "id": "004",
+      "title": "Scene Replay Complete",
+      "detail": "Read every event scene."
+    },
+    {
+      "id": "005",
+      "title": "All Endings",
+      "detail": "Reach every ending."
+    },
+    {
+      "id": "006",
+      "title": "Totomaru’s Album",
+      "detail": "Unlock all illustrations of Totomaru Minowa."
+    },
+    {
+      "id": "007",
+      "title": "Konparu’s Album",
+      "detail": "Unlock all illustrations of Takayuki Konparu."
+    },
+    {
+      "id": "008",
+      "title": "Kira’s Album",
+      "detail": "Unlock all illustrations of Rintaro Kira."
+    },
+    {
+      "id": "009",
+      "title": "Mirako’s Album",
+      "detail": "Unlock all illustrations of Yuta Mirako."
+    },
+    {
+      "id": "010",
+      "title": "Houoh’s Album",
+      "detail": "Unlock all illustrations of Houoh Onigashima."
+    },
+    {
+      "id": "011",
+      "title": "Shishiku’s Album",
+      "detail": "Unlock all other illustrations."
+    },
+    {
+      "id": "012",
+      "title": "Totomaru’s Story",
+      "detail": "Unlock Totomaru Minowa’s route."
+    },
+    {
+      "id": "013",
+      "title": "Konparu’s Story",
+      "detail": "Unlock Takayuki Konparu’s route."
+    },
+    {
+      "id": "014",
+      "title": "Kira’s Story",
+      "detail": "Unlock Rintaro Kira’s route."
+    },
+    {
+      "id": "015",
+      "title": "Mirako’s Story",
+      "detail": "Unlock Yuta Mirako’s route."
+    },
+    {
+      "id": "016",
+      "title": "Houoh’s Story",
+      "detail": "Unlock Houoh Onigashima’s route."
+    },
+    {
+      "id": "017",
+      "title": "Best Friends Forever",
+      "detail": "Reach Totomaru Minowa’s friendship ending."
+    },
+    {
+      "id": "018",
+      "title": "Two Hearts Together, Even Apart",
+      "detail": "Reach Totomaru Minowa’s romance ending."
+    },
+    {
+      "id": "019",
+      "title": "A Dream Sworn on Raised Fists",
+      "detail": "Reach Takayuki Konparu’s friendship ending."
+    },
+    {
+      "id": "020",
+      "title": "What I Fight For, What Makes Me Strong",
+      "detail": "Reach Takayuki Konparu’s romance ending."
+    },
+    {
+      "id": "021",
+      "title": "Different from Before",
+      "detail": "Reach Rintaro Kira’s friendship ending."
+    },
+    {
+      "id": "022",
+      "title": "Happiness in a Fresh Start",
+      "detail": "Reach Rintaro Kira’s romance ending."
+    },
+    {
+      "id": "023",
+      "title": "Back in Action with the Gang",
+      "detail": "Reach Yuta Mirako’s friendship ending."
+    },
+    {
+      "id": "024",
+      "title": "I Know Where I Belong",
+      "detail": "Reach Yuta Mirako’s romance ending."
+    },
+    {
+      "id": "025",
+      "title": "The Best Kind of Family",
+      "detail": "Reach Houoh Onigashima’s romance ending."
+    }
+  ]
+}

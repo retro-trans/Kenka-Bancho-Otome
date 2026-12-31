@@ -1,0 +1,110 @@
+{
+  "name": "kai1_3_06_3kira_02_si.ks",
+  "offset": 23518,
+  "head": 217,
+  "size": 2782,
+  "count": 107,
+  "tag": "0xd423344ea3db3b5f",
+  "source_sha256": "d6f43759be143dbfaacf853c8ddd90343086da425ec45771feac547644fb203c",
+  "labels": {
+    "96": "Kira"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 61,
+      "slot": 87,
+      "en": "What were you like as a kid, Senpai?"
+    },
+    {
+      "id": "start.002",
+      "speaker": 96,
+      "slot": 81,
+      "en": "That's..."
+    },
+    {
+      "id": "start.003",
+      "speaker": 61,
+      "slot": 88,
+      "en": "Senpai?"
+    },
+    {
+      "id": "start.004",
+      "speaker": 96,
+      "slot": 83,
+      "en": "Why ask me that? ...Don't you already know?",
+      "flat": 84
+    },
+    {
+      "id": "start.005",
+      "speaker": 61,
+      "slot": 105,
+      "en": "(What's he talking about? I can't tell what he's getting at.)",
+      "flat": 106
+    },
+    {
+      "id": "select01.001",
+      "speaker": 61,
+      "slot": 77,
+      "en": "Um, what do you mean? I won't understand unless you spell it out for me.",
+      "flat": 78
+    },
+    {
+      "id": "select01.002",
+      "speaker": 96,
+      "slot": 75,
+      "en": "..."
+    },
+    {
+      "id": "select01.003",
+      "speaker": 61,
+      "slot": 85,
+      "en": "I don't know you, Kira-senpai. If we're going to get to know each other, we have to actually talk.",
+      "flat": 86
+    },
+    {
+      "id": "dummy1.001",
+      "speaker": 96,
+      "slot": 80,
+      "en": "You're pretty blunt."
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 61,
+      "slot": 79,
+      "en": "Huh?"
+    },
+    {
+      "id": "select02.001",
+      "speaker": 61,
+      "slot": 89,
+      "en": "I don't understand. Is there something I'm supposed to know?",
+      "flat": 90
+    },
+    {
+      "id": "select02.002",
+      "speaker": 96,
+      "slot": 91,
+      "en": "You should know."
+    },
+    {
+      "id": "select02.003",
+      "speaker": 61,
+      "slot": 92,
+      "en": "Huh? I have no idea...",
+      "flat": 93
+    },
+    {
+      "id": "select_end.001",
+      "speaker": 96,
+      "slot": 76,
+      "en": "...Forget it. We're done here."
+    },
+    {
+      "id": "select_end.002",
+      "speaker": 61,
+      "slot": 82,
+      "en": "What was that all about...?"
+    }
+  ]
+}

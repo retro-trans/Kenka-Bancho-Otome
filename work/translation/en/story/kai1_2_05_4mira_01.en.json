@@ -1,0 +1,126 @@
+{
+  "name": "kai1_2_05_4mira_01.ks",
+  "offset": 26444,
+  "head": 223,
+  "size": 3191,
+  "count": 110,
+  "tag": "0x10e67b4c4ca50853",
+  "source_sha256": "121594e65df3c5cea020df8c819114017b4a0940b5f29ba73630b2734852c790",
+  "labels": {
+    "104": "Mirako",
+    "100": "Flirt"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 65,
+      "slot": 84,
+      "en": "Why did you even come up to me? If you want to pick someone up, I think you could find a much cuter girl.",
+      "flat": 85
+    },
+    {
+      "id": "start.002",
+      "speaker": 104,
+      "slot": 95,
+      "en": "What are you talking about? You're plenty cute.",
+      "display": 100
+    },
+    {
+      "id": "start.003",
+      "speaker": 104,
+      "slot": 92,
+      "en": "You've got this tomboy look going on. I like it. That's why I came over.",
+      "display": 100,
+      "flat": 93
+    },
+    {
+      "id": "select01.001",
+      "speaker": 65,
+      "slot": 94,
+      "en": "A tomboy...?"
+    },
+    {
+      "id": "dummy1.001",
+      "speaker": 104,
+      "slot": 78,
+      "en": "Oh, is that a sore spot? You know, sometimes it's girls like you who look the most feminine.",
+      "display": 100,
+      "flat": 79
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 65,
+      "slot": 83,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 104,
+      "slot": 89,
+      "en": "Heh, see? That look on your face. So cute. I bet you're fun to tease.",
+      "display": 100,
+      "flat": 90
+    },
+    {
+      "id": "select02.001",
+      "speaker": 65,
+      "slot": 86,
+      "en": "Well, whatever your reasons... you're bothering me."
+    },
+    {
+      "id": "select02.002",
+      "speaker": 104,
+      "slot": 96,
+      "en": "Wow, you don't mince words. Do you hate me that much?",
+      "display": 100,
+      "flat": 97
+    },
+    {
+      "id": "select02.003",
+      "speaker": 65,
+      "slot": 82,
+      "en": "Huh? I wouldn't say I hate you..."
+    },
+    {
+      "id": "select02.004",
+      "speaker": 104,
+      "slot": 87,
+      "en": "Then what's the harm in talking a little longer? Bet you'll be having fun in no time.",
+      "display": 100,
+      "flat": 88
+    },
+    {
+      "id": "select02.005",
+      "speaker": 104,
+      "slot": 91,
+      "en": "C'mon, scoot a little closer.",
+      "display": 100
+    },
+    {
+      "id": "select_end.001",
+      "speaker": 65,
+      "slot": 109,
+      "en": "(I knew it! This guy's dangerous!)"
+    },
+    {
+      "id": "select_end.002",
+      "speaker": 65,
+      "slot": 80,
+      "en": "Um, that's enough talking! Excuse me!"
+    },
+    {
+      "id": "select_end.003",
+      "speaker": 104,
+      "slot": 83,
+      "en": "Huh?",
+      "display": 100
+    },
+    {
+      "id": "select_end.004",
+      "speaker": 104,
+      "slot": 81,
+      "en": "Wow, she really is fast...",
+      "display": 100
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "name": "4_07_15_01.ks",
+  "offset": 27278,
+  "head": 235,
+  "size": 2432,
+  "count": 116,
+  "tag": "0x442c55803851ba03",
+  "source_sha256": "8c44957813fb71a263b726be340fb399eefa500255b0e90b5339ddd004127162",
+  "labels": {
+    "105": "Minowa",
+    "107": "Konparu",
+    "114": "1st Year A",
+    "115": "1st Year B"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 105,
+      "slot": 88,
+      "en": "Mornin', Hikaru! Hell of a day yesterday, huh?",
+      "flat": 89
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 107,
+      "slot": 90,
+      "en": "Morning. Was your sister all right?"
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 70,
+      "slot": 95,
+      "en": "Morning, you two! She's fine. Said it gave her a bit of a scare, though.",
+      "flat": 96
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 107,
+      "slot": 91,
+      "en": "Good. Glad to hear it."
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 114,
+      "slot": 86,
+      "en": "Oh, Hikaru-kun. Rough day yesterday, huh?",
+      "flat": 87
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 115,
+      "slot": 93,
+      "en": "Sorry we doubted you. Will you tell your sister we're sorry, too?",
+      "flat": 94
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 70,
+      "slot": 92,
+      "en": "I will. Thanks, everyone."
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 70,
+      "slot": 112,
+      "en": "(Thank goodness. Everyone's treating me like they used to.)",
+      "flat": 113
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 70,
+      "slot": 110,
+      "en": "(But I'm sure Mirako-senpai's a different story... Maybe I should try talking to him again first.)",
+      "flat": 111
+    }
+  ]
+}

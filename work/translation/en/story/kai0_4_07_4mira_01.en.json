@@ -1,0 +1,46 @@
+{
+  "name": "kai0_4_07_4mira_01.ks",
+  "offset": 67390,
+  "head": 686,
+  "size": 12441,
+  "count": 341,
+  "tag": "0x538e2539395650d",
+  "source_sha256": "e74953bc2bd7efa834d1a20bc48983207b42d717aed5c7a8bcb3142d3f863024",
+  "labels": {
+    "333": "Mirako"
+  },
+  "rows": [
+    {
+      "id": "repstart.001",
+      "speaker": 262,
+      "slot": 309,
+      "en": "Oh! Mirako-senpai..."
+    },
+    {
+      "id": "repstart.002",
+      "speaker": 333,
+      "slot": 306,
+      "en": "Hey, what are you doing here? Come to see me, by any chance?",
+      "flat": 307
+    },
+    {
+      "id": "repstart.003",
+      "speaker": 333,
+      "slot": 308,
+      "en": "So, wanna go hang out somewhere?"
+    },
+    {
+      "id": "repstart.004",
+      "speaker": 262,
+      "slot": 339,
+      "en": "(Ugh... I can't let him take control of the conversation! I'll change the subject and make my escape.)",
+      "flat": 340
+    },
+    {
+      "id": "repstart.005",
+      "speaker": 262,
+      "slot": 305,
+      "en": "Um, Senpai..."
+    }
+  ]
+}

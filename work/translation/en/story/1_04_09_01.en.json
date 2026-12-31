@@ -1,0 +1,606 @@
+{
+  "name": "1_04_09_01.ks",
+  "offset": 122419,
+  "head": 586,
+  "size": 16018,
+  "count": 291,
+  "tag": "0x10b78b64245f5232",
+  "source_sha256": "458955955b95e56a56d367d128d4eddf3500c54ddd4ffb1418ede27e528f46ce",
+  "labels": {
+    "285": "Yakuza A",
+    "284": "Hikaru",
+    "286": "Yakuza B",
+    "274": "Sakaguchi"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 285,
+      "slot": 260,
+      "en": "Young Master, where would you like this?"
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 284,
+      "slot": 178,
+      "en": "Over there."
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 286,
+      "slot": 259,
+      "en": "And this, Young Master?"
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 284,
+      "slot": 147,
+      "en": "Over that way."
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 125,
+      "slot": 151,
+      "en": "Wow. Hikaru-kun, you had so much stuff, and it's all put away already.",
+      "flat": 152
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 274,
+      "slot": 219,
+      "en": "Good work, boys! I'll handle the rest. You can head home now.",
+      "flat": 220
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 285,
+      "slot": 214,
+      "en": "Yes, sir!"
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 286,
+      "slot": 199,
+      "en": "If you'll excuse us, sir."
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 125,
+      "slot": 202,
+      "en": "I guess you really are the heir to a yakuza family, Hikaru-kun.",
+      "flat": 203
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 125,
+      "slot": 289,
+      "en": "(A yakuza family... If that's Hikaru-kun's family, then it's my...)",
+      "flat": 290
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 125,
+      "slot": 143,
+      "en": "Um, Hikaru-kun? What are your parents like? I mean, um... my parents.",
+      "flat": 144
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 125,
+      "slot": 221,
+      "en": "Do they know I'm living with you?",
+      "flat": 222
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 284,
+      "slot": 198,
+      "en": "Hmph!"
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 125,
+      "slot": 232,
+      "en": "What's that supposed to mean?!"
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 274,
+      "slot": 164,
+      "en": "I'm sorry, Young Miss. The young master hates talking about the family. He always gets like this.",
+      "flat": 165
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 125,
+      "slot": 160,
+      "en": "He does?"
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 284,
+      "slot": 210,
+      "en": "Hmph. I hate that family. I don't even want to talk about them. And I certainly have no intention of taking over.",
+      "flat": 211
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 274,
+      "slot": 261,
+      "en": "Young Master, there you go again..."
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 284,
+      "slot": 192,
+      "en": "Well, what do you expect? The last thing I want is a life in the yakuza. Being the heir is nothing but a nuisance.",
+      "flat": 193
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 284,
+      "slot": 244,
+      "en": "My family's ruined my life. I had my heart set on another school, but they stuck me in Shishiku. Talk about selfish parents.",
+      "flat": 245
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 125,
+      "slot": 262,
+      "en": "Selfish parents?"
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 274,
+      "slot": 240,
+      "en": "You see, the Onigashima family has some very strict traditions.",
+      "flat": 241
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 274,
+      "slot": 254,
+      "en": "Every heir must attend Shishiku to sow the seeds of a fine future in the yakuza...",
+      "flat": 255
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 284,
+      "slot": 150,
+      "en": "Me, at that school full of savages? What a joke."
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 125,
+      "slot": 148,
+      "en": "And who's making me go to that school full of savages in his place...?",
+      "flat": 149
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 284,
+      "slot": 179,
+      "en": "Well, as I told you before, you've got that little something called potential.",
+      "flat": 180
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 284,
+      "slot": 264,
+      "en": "The more I look into it, the more I realize just how skilled you are in martial arts. Asking you to stand in for me paid off.",
+      "flat": 265
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 284,
+      "slot": 166,
+      "en": "At this rate, you might actually take over the school, just as family tradition demands. I have high hopes for you.",
+      "flat": 167
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 125,
+      "slot": 236,
+      "en": "Take over the school...?"
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 274,
+      "slot": 145,
+      "en": "Oh, my apologies. I forgot to explain that part."
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 274,
+      "slot": 242,
+      "en": "When I said \"sow the seeds of a fine future in the yakuza,\" I meant taking over all of Shishiku and standing at the very top...",
+      "flat": 243
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 274,
+      "slot": 196,
+      "en": "In short, it's the duty of a son of the Onigashima family to rule over all of Shishiku Academy.",
+      "flat": 197
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 125,
+      "slot": 155,
+      "en": "Huh...? Rule over all of it? You mean just going there isn't enough?",
+      "flat": 156
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 284,
+      "slot": 246,
+      "en": "Of course it isn't."
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 125,
+      "slot": 239,
+      "en": "Someone has to take over the school?"
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 284,
+      "slot": 176,
+      "en": "Right."
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 125,
+      "slot": 263,
+      "en": "Who?"
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 284,
+      "slot": 223,
+      "en": "You."
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 125,
+      "slot": 141,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 284,
+      "slot": 141,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 125,
+      "slot": 157,
+      "en": "WH-WHAAAT?! That's the first I've heard of it!",
+      "flat": 158
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 284,
+      "slot": 235,
+      "en": "That's because it's the first time I've told you."
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 284,
+      "slot": 237,
+      "en": "Take over the school. In other words, your mission is to become the bancho, the school's top dog, before you graduate.",
+      "flat": 238
+    },
+    {
+      "id": "dummy1.044",
+      "speaker": 125,
+      "slot": 175,
+      "en": "Th-There's no way I can do that!"
+    },
+    {
+      "id": "dummy1.045",
+      "speaker": 284,
+      "slot": 215,
+      "en": "Now, now. I don't think it's such a bad deal for you, either.",
+      "flat": 216
+    },
+    {
+      "id": "dummy1.046",
+      "speaker": 125,
+      "slot": 200,
+      "en": "What do you mean?"
+    },
+    {
+      "id": "dummy1.047",
+      "speaker": 284,
+      "slot": 252,
+      "en": "If you manage to take over Shishiku, I'll let you go back to your girls' school.",
+      "flat": 253
+    },
+    {
+      "id": "dummy1.048",
+      "speaker": 125,
+      "slot": 163,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.049",
+      "speaker": 284,
+      "slot": 204,
+      "en": "Heh. Even I'm not cruel enough to make you go there forever.",
+      "flat": 205
+    },
+    {
+      "id": "dummy1.050",
+      "speaker": 284,
+      "slot": 249,
+      "en": "All that matters is that you took over the school. Once you've done that, you can quit Shishiku right away.",
+      "flat": 250
+    },
+    {
+      "id": "dummy1.051",
+      "speaker": 125,
+      "slot": 171,
+      "en": "So if I pull it off, I really can go back to my girls' school?",
+      "flat": 172
+    },
+    {
+      "id": "dummy1.052",
+      "speaker": 284,
+      "slot": 217,
+      "en": "Of course. If you pull it off. Oh, and...",
+      "flat": 218
+    },
+    {
+      "id": "dummy1.053",
+      "speaker": 284,
+      "slot": 226,
+      "en": "I'll tell you all about those parents of ours you're so eager to hear about.",
+      "flat": 227
+    },
+    {
+      "id": "dummy1.054",
+      "speaker": 125,
+      "slot": 251,
+      "en": "Really?!"
+    },
+    {
+      "id": "dummy1.055",
+      "speaker": 284,
+      "slot": 146,
+      "en": "Yep. So do try your best."
+    },
+    {
+      "id": "dummy1.056",
+      "speaker": 125,
+      "slot": 188,
+      "en": "You make it sound so easy. I've got my hands full just dealing with this fight for the top spot among the first-years...",
+      "flat": 189
+    },
+    {
+      "id": "dummy1.057",
+      "speaker": 125,
+      "slot": 142,
+      "en": "Oh..."
+    },
+    {
+      "id": "dummy1.058",
+      "speaker": 125,
+      "slot": 287,
+      "en": "(Oops!)"
+    },
+    {
+      "id": "dummy1.059",
+      "speaker": 284,
+      "slot": 206,
+      "en": "Hehe. You don't have to hide it. I already know.",
+      "flat": 207
+    },
+    {
+      "id": "dummy1.060",
+      "speaker": 125,
+      "slot": 256,
+      "en": "You know?"
+    },
+    {
+      "id": "dummy1.061",
+      "speaker": 284,
+      "slot": 233,
+      "en": "You took the top spot almost as soon as school started, and now you're in a battle royal with the class leaders, right?",
+      "flat": 234
+    },
+    {
+      "id": "dummy1.062",
+      "speaker": 125,
+      "slot": 201,
+      "en": "How did you find out?"
+    },
+    {
+      "id": "dummy1.063",
+      "speaker": 284,
+      "slot": 257,
+      "en": "Isn't that wonderful? That's my sister! All you have to do now is be the last one standing, and the first year's yours!",
+      "flat": 258
+    },
+    {
+      "id": "dummy1.064",
+      "speaker": 125,
+      "slot": 187,
+      "en": "It's not that simple..."
+    },
+    {
+      "id": "dummy1.065",
+      "speaker": 284,
+      "slot": 177,
+      "en": "It isn't?"
+    },
+    {
+      "id": "dummy1.066",
+      "speaker": 125,
+      "slot": 153,
+      "en": "No... The class leaders are one thing. The problem is Konparu-kun. Everyone says he's the strongest in our year.",
+      "flat": 154
+    },
+    {
+      "id": "dummy1.067",
+      "speaker": 125,
+      "slot": 266,
+      "en": "Konparu-kun has no interest in the top spot, but nobody's going to accept me as the leader unless I beat him.",
+      "flat": 267
+    },
+    {
+      "id": "dummy1.068",
+      "speaker": 284,
+      "slot": 213,
+      "en": "Hmm."
+    },
+    {
+      "id": "dummy1.069",
+      "speaker": 125,
+      "slot": 212,
+      "en": "\"Hmm\"? You sound like this has nothing to do with you."
+    },
+    {
+      "id": "dummy1.070",
+      "speaker": 284,
+      "slot": 185,
+      "en": "Not at all, little sister. I give you plenty of thought in my own way. Take this, for instance...",
+      "flat": 186
+    },
+    {
+      "id": "dummy1.071",
+      "speaker": 125,
+      "slot": 170,
+      "en": "What's this?"
+    },
+    {
+      "id": "dummy1.072",
+      "speaker": 284,
+      "slot": 228,
+      "en": "Your clothes. You're going to be living as a boy now. You'll need something to wear outside school, won't you?",
+      "flat": 229
+    },
+    {
+      "id": "dummy1.073",
+      "speaker": 125,
+      "slot": 161,
+      "en": "Huh? I have to dress like a boy outside school too?",
+      "flat": 162
+    },
+    {
+      "id": "dummy1.074",
+      "speaker": 284,
+      "slot": 247,
+      "en": "Of course. You never know who might see you, or where. Here, summer clothes and winter clothes. I just grabbed a few things.",
+      "flat": 248
+    },
+    {
+      "id": "dummy1.075",
+      "speaker": 125,
+      "slot": 288,
+      "en": "(He really did just grab whatever was handy...)"
+    },
+    {
+      "id": "dummy1.076",
+      "speaker": 125,
+      "slot": 194,
+      "en": "Wait a minute! What about all these sparkly, frilly clothes?",
+      "flat": 195
+    },
+    {
+      "id": "dummy1.077",
+      "speaker": 284,
+      "slot": 168,
+      "en": "Those are mine, obviously. I have to live as a girl now, don't I?",
+      "flat": 169
+    },
+    {
+      "id": "dummy1.078",
+      "speaker": 125,
+      "slot": 173,
+      "en": "N-No fair! These are all so cute, and they look expensive too! They're nothing like mine!",
+      "flat": 174
+    },
+    {
+      "id": "dummy1.079",
+      "speaker": 284,
+      "slot": 181,
+      "en": "Well, you see, in your case the money's better spent elsewhere.",
+      "flat": 182
+    },
+    {
+      "id": "dummy1.080",
+      "speaker": 125,
+      "slot": 163,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.081",
+      "speaker": 284,
+      "slot": 208,
+      "en": "Hehehe. I got you something much more important than clothes. And here... it is!",
+      "flat": 209
+    },
+    {
+      "id": "dummy1.082",
+      "speaker": 125,
+      "slot": 268,
+      "en": "Wh-What is all this?!"
+    },
+    {
+      "id": "dummy1.083",
+      "speaker": 284,
+      "slot": 230,
+      "en": "Exercise equipment to rival any fitness center! After all, how well you do from here on out reflects on my good name.",
+      "flat": 231
+    },
+    {
+      "id": "dummy1.084",
+      "speaker": 284,
+      "slot": 183,
+      "en": "So I thought I'd give you my support by providing all the equipment you need.",
+      "flat": 184
+    },
+    {
+      "id": "dummy1.085",
+      "speaker": 125,
+      "slot": 159,
+      "en": "Uh, well..."
+    },
+    {
+      "id": "dummy1.086",
+      "speaker": 284,
+      "slot": 224,
+      "en": "Train here every day. Even if the clank of all that metal in the dead of night costs me a little sleep, I'll bear it.",
+      "flat": 225
+    },
+    {
+      "id": "dummy1.087",
+      "speaker": 284,
+      "slot": 190,
+      "en": "So make sure you work hard enough to justify my sacrifice!",
+      "flat": 191
+    },
+    {
+      "id": "dummy1.088",
+      "speaker": 125,
+      "slot": 141,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.089",
+      "speaker": null,
+      "slot": 269,
+      "en": "And so, with Hikaru-kun's rather misguided support,",
+      "flat": 270
+    },
+    {
+      "id": "dummy1.090",
+      "speaker": null,
+      "slot": 271,
+      "en": "I had to promise I'd set off in earnest on the road to becoming bancho...",
+      "flat": 272
+    }
+  ]
+}

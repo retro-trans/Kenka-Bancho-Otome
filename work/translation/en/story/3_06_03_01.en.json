@@ -1,0 +1,238 @@
+{
+  "name": "3_06_03_01.ks",
+  "offset": 54582,
+  "head": 345,
+  "size": 5005,
+  "count": 171,
+  "tag": "0x518f30987fc4c263",
+  "source_sha256": "82f0917edf35e42a568eff456406d6f163d2469238834a0d8dea5d112b72afb5",
+  "labels": {
+    "162": "Konparu",
+    "160": "Minowa",
+    "170": "1st Year A",
+    "156": "Kira"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 95,
+      "slot": 151,
+      "en": "Morning, you two. Looks like you've been in a few fights already. ...Me too, actually.",
+      "flat": 152
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 162,
+      "slot": 143,
+      "en": "How many did you take on, Totomaru? I had three...",
+      "flat": 144
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 160,
+      "slot": 134,
+      "en": "Five yesterday... Fought a couple more this morning, too. Are there more of 'em now?",
+      "flat": 135
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 162,
+      "slot": 118,
+      "en": "Yeah. It's one fight after another..."
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 160,
+      "slot": 129,
+      "en": "But Hikaru's working his ass off, too. If we keep this up, we might just get everybody to the sports festival.",
+      "flat": 130
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 170,
+      "slot": 122,
+      "en": "Aaaah! Second-years! Somebody help!"
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 95,
+      "slot": 133,
+      "en": "Again?!"
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 162,
+      "slot": 147,
+      "en": "Let's go, Totomaru!"
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 160,
+      "slot": 120,
+      "en": "Yeah!"
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 95,
+      "slot": 167,
+      "en": "(I've got to go, too!)"
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 95,
+      "slot": 149,
+      "en": "!"
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 95,
+      "slot": 142,
+      "en": "Kira-senpai...?!"
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 156,
+      "slot": 113,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 95,
+      "slot": 116,
+      "en": "U-um... Senpai... Aren't you going to take part in the sports festival?",
+      "flat": 117
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 156,
+      "slot": 115,
+      "en": "...Not interested."
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 95,
+      "slot": 127,
+      "en": "B-but at Shishiku, the sports festival's where the second-years put the first-years to the test, right?",
+      "flat": 128
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 95,
+      "slot": 124,
+      "en": "In that case, as the top second-year, I think you should be there, too.",
+      "flat": 125
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 156,
+      "slot": 136,
+      "en": "The top, huh... I'm not interested in that, either.",
+      "flat": 137
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 95,
+      "slot": 165,
+      "en": "(Ugh, he's not giving me an inch!)"
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 156,
+      "slot": 140,
+      "en": "There's only one thing I'm interested in."
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 156,
+      "slot": 114,
+      "en": "...Who you really are."
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 95,
+      "slot": 119,
+      "en": "Huh? Who I-I really am?"
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 156,
+      "slot": 145,
+      "en": "Are you really Hikaru Onigashima...?"
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 95,
+      "slot": 148,
+      "en": "Kira-senpai?!"
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 156,
+      "slot": 121,
+      "en": "If you're not Hikaru Onigashima..."
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 156,
+      "slot": 146,
+      "en": "If you're really a girl..."
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 95,
+      "slot": 150,
+      "en": "!!"
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 95,
+      "slot": 168,
+      "en": "(Did he just say \"if you're really a girl\"?! How...?)",
+      "flat": 169
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 95,
+      "slot": 166,
+      "en": "(This is bad!)"
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 95,
+      "slot": 138,
+      "en": "What are you talking about? I go to Shishiku. Of course I'm a guy.",
+      "flat": 139
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 95,
+      "slot": 131,
+      "en": "I don't know why you think I'm a girl, Kira-senpai. We don't even know each other. You must have me confused with someone else.",
+      "flat": 132
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 156,
+      "slot": 141,
+      "en": "Confused...?"
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 95,
+      "slot": 123,
+      "en": "E-excuse me!"
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 156,
+      "slot": 126,
+      "en": "Wait...!"
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 156,
+      "slot": 112,
+      "en": "......"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "name": "kai1_1_04_3kira_03.ks",
+  "offset": 23203,
+  "head": 213,
+  "size": 2515,
+  "count": 105,
+  "tag": "0x9271365294172eb",
+  "source_sha256": "ec30fd172ce6ee7500d846ebf11968629fb90cf9e0b481eee3132d63421e836c",
+  "labels": {
+    "96": "Kira"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 64,
+      "slot": 79,
+      "en": "Um... Kira-senpai, do you have any hobbies?",
+      "flat": 80
+    },
+    {
+      "id": "start.002",
+      "speaker": 96,
+      "slot": 78,
+      "en": "...Nothing in particular."
+    },
+    {
+      "id": "start.003",
+      "speaker": 64,
+      "slot": 100,
+      "en": "(...Maybe I picked the wrong topic. How can I keep the conversation going?)",
+      "flat": 101
+    },
+    {
+      "id": "select01.001",
+      "speaker": 64,
+      "slot": 86,
+      "en": "Me too. I don't really have any hobbies.",
+      "flat": 87
+    },
+    {
+      "id": "select01.002",
+      "speaker": 96,
+      "slot": 77,
+      "en": "...I see."
+    },
+    {
+      "id": "select01.003",
+      "speaker": 64,
+      "slot": 102,
+      "en": "(...That was a mistake. How's he supposed to follow that up?)",
+      "flat": 103
+    },
+    {
+      "id": "select02.001",
+      "speaker": 64,
+      "slot": 81,
+      "en": "Um, I watch movies sometimes."
+    },
+    {
+      "id": "select02.002",
+      "speaker": 64,
+      "slot": 82,
+      "en": "The other day I saw that romance everyone's talking about and cried my eyes out...",
+      "flat": 83
+    },
+    {
+      "id": "dummy1.001",
+      "speaker": 96,
+      "slot": 89,
+      "en": "A romance..."
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 64,
+      "slot": 104,
+      "en": "(Oh no! Did I mess up?!)"
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 64,
+      "slot": 84,
+      "en": "Y-Yes! My little sister loves that stuff. She's always asking me to watch with her...",
+      "flat": 85
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 96,
+      "slot": 77,
+      "en": "...I see."
+    },
+    {
+      "id": "select_end.001",
+      "speaker": 96,
+      "slot": 90,
+      "en": "If that's all, I'm leaving."
+    },
+    {
+      "id": "select_end.002",
+      "speaker": 64,
+      "slot": 88,
+      "en": "Talking to Kira-senpai is hard..."
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "name": "kai1_1_04_2konn_04.ks",
+  "offset": 22124,
+  "head": 215,
+  "size": 2617,
+  "count": 106,
+  "tag": "0x56f3ef6f0ec20741",
+  "source_sha256": "da37c634a6a8d1eeee5c55fcd7a12853fe83df4e4b38868854dc7011feac9adb",
+  "labels": {
+    "103": "Konparu"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 66,
+      "slot": 96,
+      "en": "Do you hate fighting, Konparu-kun?"
+    },
+    {
+      "id": "start.002",
+      "speaker": 103,
+      "slot": 92,
+      "en": "Not particularly. I just don't get into pointless fights."
+    },
+    {
+      "id": "start.003",
+      "speaker": 103,
+      "slot": 87,
+      "en": "That's why I won't fight you, no matter how many times you ask."
+    },
+    {
+      "id": "select01.001",
+      "speaker": 66,
+      "slot": 80,
+      "en": "...But this fight means something to me.",
+      "flat": 81
+    },
+    {
+      "id": "select01.002",
+      "speaker": 66,
+      "slot": 85,
+      "en": "That's why I want you to face me one-on-one. Right now, everything rides on this fight...",
+      "flat": 86
+    },
+    {
+      "id": "dummy1.001",
+      "speaker": 103,
+      "slot": 93,
+      "en": "Your pride as a man is on the line, is that it...?",
+      "flat": 94
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 103,
+      "slot": 88,
+      "en": "My answer's still no. And it will be every time you ask.",
+      "flat": 89
+    },
+    {
+      "id": "select02.001",
+      "speaker": 66,
+      "slot": 83,
+      "en": "I still don't want to give up. No, I can't give up.",
+      "flat": 84
+    },
+    {
+      "id": "select02.002",
+      "speaker": 103,
+      "slot": 90,
+      "en": "Hmph. You'll keep at it till the bitter end, will you? You really don't know when to quit.",
+      "flat": 91
+    },
+    {
+      "id": "select02.003",
+      "speaker": 103,
+      "slot": 79,
+      "en": "...Talking any longer would be a waste of time."
+    },
+    {
+      "id": "select02.004",
+      "speaker": 103,
+      "slot": 82,
+      "en": "You should give up already."
+    },
+    {
+      "id": "select_end.001",
+      "speaker": 66,
+      "slot": 95,
+      "en": "Konparu-kun..."
+    }
+  ]
+}

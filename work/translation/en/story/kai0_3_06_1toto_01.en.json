@@ -1,0 +1,39 @@
+{
+  "name": "kai0_3_06_1toto_01.ks",
+  "offset": 65767,
+  "head": 674,
+  "size": 12127,
+  "count": 335,
+  "tag": "0xc0f8f4976cb0d935",
+  "source_sha256": "f987ef9afe260548d90bffae035a52698c59ec35c631fffff01bd7ef198fbc87",
+  "labels": {
+    "330": "Minowa"
+  },
+  "rows": [
+    {
+      "id": "repstart.001",
+      "speaker": 330,
+      "slot": 302,
+      "en": "Yaaawn..."
+    },
+    {
+      "id": "repstart.002",
+      "speaker": 257,
+      "slot": 305,
+      "en": "You look sleepy, Totomaru."
+    },
+    {
+      "id": "repstart.003",
+      "speaker": 330,
+      "slot": 303,
+      "en": "Man, I'm definitely gonna pass out at this rate. Talk to me, Hikaru.",
+      "flat": 304
+    },
+    {
+      "id": "repstart.004",
+      "speaker": 257,
+      "slot": 306,
+      "en": "To keep you awake? Okay, then..."
+    }
+  ]
+}

@@ -1,0 +1,463 @@
+{
+  "name": "1_04_06_01.ks",
+  "offset": 135768,
+  "head": 570,
+  "size": 9069,
+  "count": 283,
+  "tag": "0x2850a78c6b813883",
+  "source_sha256": "540fda83b63261cad8493ce1086b02a5db5a71df36197404dcaede24355215d7",
+  "labels": {
+    "248": "Rival Punk A",
+    "249": "Rival Punk B",
+    "260": "Minoru",
+    "261": "Schoolkid",
+    "250": "Rival Punk C",
+    "251": "Rival Punk D",
+    "252": "Rival Punk E",
+    "247": "Rival Punks",
+    "272": "Konparu"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": null,
+      "slot": 281,
+      "en": "The fight for the top spot among the first-years... The feuds between delinquents... I was right in the thick of it all.",
+      "flat": 282
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": null,
+      "slot": 241,
+      "en": "How was I supposed to get through school like this?",
+      "flat": 242
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": null,
+      "slot": 243,
+      "en": "And I hadn't heard a word from Hikaru-kun since that day."
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": null,
+      "slot": 244,
+      "en": "What was he thinking? Did he really expect me to keep going to Shishiku like this...?",
+      "flat": 245
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 248,
+      "slot": 220,
+      "en": "Come on, you get an allowance, don't you?"
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 249,
+      "slot": 208,
+      "en": "Then be a good kid and hand it over to your big brothers here.",
+      "flat": 209
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 260,
+      "slot": 195,
+      "en": "It's my lunch money... I have to turn it in at school.",
+      "display": 261,
+      "flat": 196
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 248,
+      "slot": 234,
+      "en": "Like I give a shit."
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 249,
+      "slot": 221,
+      "en": "I said hand it over!"
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 141,
+      "slot": 275,
+      "en": "(Are they shaking someone down? A little kid?!)"
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 249,
+      "slot": 183,
+      "en": "Hey, look. Ten thousand yen."
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 248,
+      "slot": 235,
+      "en": "That's a pretty nice haul. Lucky us."
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 260,
+      "slot": 236,
+      "en": "Give it back! I have to take that to school today!",
+      "display": 261
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 249,
+      "slot": 178,
+      "en": "Shut up!"
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 260,
+      "slot": 179,
+      "en": "Aah!",
+      "display": 261
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 141,
+      "slot": 279,
+      "en": "(He kicked a kid?!)"
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 248,
+      "slot": 215,
+      "en": "See? That's what you get for talking back to your elders.",
+      "flat": 216
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 249,
+      "slot": 232,
+      "en": "Now be a good little kid and take a nap right there. Hahaha!",
+      "flat": 233
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 141,
+      "slot": 202,
+      "en": "Hey, you two! What do you think you're doing?!",
+      "flat": 203
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 248,
+      "slot": 174,
+      "en": "Huh? Who the hell are you?"
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 141,
+      "slot": 197,
+      "en": "How could you take money from a little kid like that? Give it back!",
+      "flat": 198
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 248,
+      "slot": 238,
+      "en": "It's none of your business."
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 249,
+      "slot": 206,
+      "en": "What, you some kind of hero? Keep running your mouth and we'll kick your ass.",
+      "flat": 207
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 260,
+      "slot": 237,
+      "en": "Give it back!",
+      "display": 261
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 248,
+      "slot": 177,
+      "en": "Whoa!"
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 249,
+      "slot": 173,
+      "en": "Hey, get back here, you little shit!"
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 249,
+      "slot": 210,
+      "en": "Th-The kid got away..."
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 248,
+      "slot": 184,
+      "en": "Hey, hey, hey. What are you gonna do about our arcade money? Now we've got nothing to do all day!",
+      "flat": 185
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 249,
+      "slot": 226,
+      "en": "You're gonna pay us back, asshole!!"
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 141,
+      "slot": 276,
+      "en": "(I've got no choice. I'll have to fight.)"
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 141,
+      "slot": 280,
+      "en": "(There are two of them. I think I can handle that...)"
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 250,
+      "slot": 217,
+      "en": "Yo, what's going on?"
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 141,
+      "slot": 239,
+      "en": "!"
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 248,
+      "slot": 218,
+      "en": "Oh, hey, Tacchan. This guy just took our pocket money.",
+      "flat": 219
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 249,
+      "slot": 222,
+      "en": "Yeah, we were getting shaken down."
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 141,
+      "slot": 181,
+      "en": "What?! You're the ones who were..."
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 250,
+      "slot": 213,
+      "en": "Oh? You've got a lot of nerve picking on our boys. What school do you go to, anyway?",
+      "flat": 214
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 251,
+      "slot": 172,
+      "en": "Hey, this guy's from Shishiku."
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 252,
+      "slot": 229,
+      "en": "No shit? You're right. That's Shishiku's crest."
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 250,
+      "slot": 211,
+      "en": "Huh. Since when does Shishiku let in guys who look like little girls?",
+      "flat": 212
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 251,
+      "slot": 227,
+      "en": "Ha! He looks weak as hell. So much for the mighty Shishiku.",
+      "flat": 228
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 252,
+      "slot": 204,
+      "en": "Well, why don't we just kick his ass real quick and make ourselves a little spending money?",
+      "flat": 205
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 250,
+      "slot": 171,
+      "en": "Hey, great idea!"
+    },
+    {
+      "id": "dummy1.044",
+      "speaker": 248,
+      "slot": 199,
+      "en": "All right, time to pay up."
+    },
+    {
+      "id": "dummy1.045",
+      "speaker": 249,
+      "slot": 223,
+      "en": "You're paying every last yen. That's 10,000 from before, plus 100,000 more, so... 120,000 yen in all.",
+      "flat": 224
+    },
+    {
+      "id": "dummy1.046",
+      "speaker": 141,
+      "slot": 277,
+      "en": "(Now I'm in trouble. Taking on this many people all by myself...)",
+      "flat": 278
+    },
+    {
+      "id": "dummy1.047",
+      "speaker": 248,
+      "slot": 186,
+      "en": "Hand it over, you little shit!"
+    },
+    {
+      "id": "dummy1.048",
+      "speaker": 141,
+      "slot": 240,
+      "en": "!!"
+    },
+    {
+      "id": "dummy1.049",
+      "speaker": 252,
+      "slot": 190,
+      "en": "Gaaah?!"
+    },
+    {
+      "id": "dummy1.050",
+      "speaker": 141,
+      "slot": 182,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.051",
+      "speaker": 141,
+      "slot": 191,
+      "en": "T-Takayuki... Konparu..."
+    },
+    {
+      "id": "dummy1.052",
+      "speaker": 248,
+      "slot": 192,
+      "en": "K-Konparu?!",
+      "display": 247
+    },
+    {
+      "id": "dummy1.053",
+      "speaker": 272,
+      "slot": 225,
+      "en": "You're in my way. I can't get through."
+    },
+    {
+      "id": "dummy1.054",
+      "speaker": 248,
+      "slot": 182,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.055",
+      "speaker": 272,
+      "slot": 201,
+      "en": "I said I can't get through with you standing there."
+    },
+    {
+      "id": "dummy1.056",
+      "speaker": 248,
+      "slot": 170,
+      "en": "Oh, s-sorry..."
+    },
+    {
+      "id": "dummy1.057",
+      "speaker": 272,
+      "slot": 239,
+      "en": "!"
+    },
+    {
+      "id": "dummy1.058",
+      "speaker": 141,
+      "slot": 166,
+      "en": "Oh..."
+    },
+    {
+      "id": "dummy1.059",
+      "speaker": 272,
+      "slot": 187,
+      "en": "Are these guys giving you trouble?"
+    },
+    {
+      "id": "dummy1.060",
+      "speaker": 141,
+      "slot": 180,
+      "en": "Well, um..."
+    },
+    {
+      "id": "dummy1.061",
+      "speaker": 272,
+      "slot": 188,
+      "en": "You got business with one of ours?",
+      "flat": 189
+    },
+    {
+      "id": "dummy1.062",
+      "speaker": 248,
+      "slot": 169,
+      "en": "Oh, no, sir. We didn't really want anything..."
+    },
+    {
+      "id": "dummy1.063",
+      "speaker": 249,
+      "slot": 200,
+      "en": "R-Right. We're just a little lost."
+    },
+    {
+      "id": "dummy1.064",
+      "speaker": 250,
+      "slot": 193,
+      "en": "We were asking for directions! But we know the way now, right?",
+      "flat": 194
+    },
+    {
+      "id": "dummy1.065",
+      "speaker": 251,
+      "slot": 175,
+      "en": "Y-Yeah, crystal clear. So, uh, see ya!",
+      "flat": 176
+    },
+    {
+      "id": "dummy1.066",
+      "speaker": 141,
+      "slot": 167,
+      "en": "Um, excuse me..."
+    },
+    {
+      "id": "dummy1.067",
+      "speaker": 141,
+      "slot": 168,
+      "en": "Th-Thank you so much..."
+    },
+    {
+      "id": "dummy1.068",
+      "speaker": 272,
+      "slot": 230,
+      "en": "Don't thank me. They were in my way, so I moved them. I didn't do it to help you.",
+      "flat": 231
+    },
+    {
+      "id": "dummy1.069",
+      "speaker": 141,
+      "slot": 165,
+      "en": "..."
+    }
+  ]
+}

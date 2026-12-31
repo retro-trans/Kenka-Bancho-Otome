@@ -1,0 +1,36 @@
+{
+  "tables": [
+    {
+      "name": "config015",
+      "offset": 23986,
+      "head": 3430,
+      "size": 28364,
+      "count": 1713,
+      "tag": "0x1324becb737ded6d",
+      "source_sha256": "da8d4692e298c353e1e7360241fbce666255ed1f206073e395ddfa7112f39f79",
+      "prefix": "%C"
+    },
+    {
+      "name": "config016",
+      "offset": 23986,
+      "head": 3430,
+      "size": 24938,
+      "count": 1713,
+      "tag": "0x132a7faf4c5b553",
+      "source_sha256": "125d27e118a57162c367c2b13fd16db54781ad4d81befb106b38164f9bf8f88a",
+      "prefix": ""
+    }
+  ],
+  "notes": "Nine sets in source order. Each option contains the three fragments in reading order. Score 1 marks the normal taunt, 2 the hidden phrase, 0 a distractor. The two PSBs share one object layout. Group by occurrence before assigning English string indices. Keep the original numeric option values in each column.",
+  "files": [
+    "set1.en.json",
+    "set2.en.json",
+    "set3.en.json",
+    "set4.en.json",
+    "set5.en.json",
+    "set6.en.json",
+    "set7.en.json",
+    "set8.en.json",
+    "set9.en.json"
+  ]
+}

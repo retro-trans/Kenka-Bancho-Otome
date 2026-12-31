@@ -1,0 +1,28 @@
+{
+  "id": "PCSG00829.preview.first_meeting",
+  "source": "https://www.kenkabancho-otome.com/gallery/",
+  "source_section": "First illustrated excerpt, through the request to attend the entrance ceremony",
+  "status": "Reference translation only. Awaiting comparison with the Vita script.",
+  "insertable": false,
+  "rows": [
+    {"id":"fm01","speaker":"Protagonist","en":"Huh? Is something wrong?"},
+    {"id":"fm02","speaker":"Protagonist","kind":"thought","en":"(He's really staring at me...)"},
+    {"id":"fm03","speaker":"Schoolboy","en":"Y-you're..."},
+    {"id":"fm04","speaker":"Protagonist","en":"Y-yes?"},
+    {"id":"fm05","kind":"narration","en":"After studying my face for a while, the boy whipped off his glasses and mask."},
+    {"id":"fm06","kind":"narration","en":"And the face underneath was—"},
+    {"id":"fm07","speaker":"Protagonist","en":"W-wait, what?!"},
+    {"id":"fm08","speaker":"Schoolboy","en":"M-me?!"},
+    {"id":"fm09","speaker":"Protagonist","en":"Me...?!"},
+    {"id":"fm10","speaker":"Passerby","en":"Wh... What's going on? Do you two know each other or something?"},
+    {"id":"fm11","speaker":"Schoolboy","en":"No, not at all. We just happened to run into each other here."},
+    {"id":"fm12","speaker":"Protagonist","en":"That's right..."},
+    {"id":"fm13","speaker":"Passerby","en":"Still, I never knew two people could look so much alike..."},
+    {"id":"fm14","speaker":"Schoolboy","en":"It's a miracle..."},
+    {"id":"fm15","speaker":"Schoolboy","en":"A miracle? ...Th-that's it! This is a miracle! I'd be crazy not to use a miracle like this!"},
+    {"id":"fm16","speaker":"Protagonist","en":"Use it...?"},
+    {"id":"fm17","speaker":"Schoolboy","en":"Look at the state I'm in... I'm supposed to go to the entrance ceremony, but I can't go like this."},
+    {"id":"fm18","speaker":"Schoolboy","en":"I'm sorry to ask, but could you go to the entrance ceremony in my place?"},
+    {"id":"fm19","speaker":"Protagonist","en":"What?!"}
+  ]
+}

@@ -1,0 +1,610 @@
+{
+  "name": "kobe_3_06_2konn.ks",
+  "offset": 130694,
+  "head": 596,
+  "size": 12794,
+  "count": 296,
+  "tag": "0x1d10c8bb27524b76",
+  "source_sha256": "632faeae5c3b077ae4885af16bdaf1946b7147044f308d3ba420db8a21db254e",
+  "labels": {
+    "270": "Minoru",
+    "277": "Minoru",
+    "280": "Konparu",
+    "272": "Tadashi",
+    "278": "Tadashi",
+    "273": "Yuka",
+    "279": "Yuka",
+    "266": "Tomoko",
+    "276": "Tomoko"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 130,
+      "slot": 289,
+      "en": "(The shopping street's so quiet on a weekday afternoon. Makes it a lot easier to shop.)",
+      "flat": 290
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 270,
+      "slot": 154,
+      "en": "Oh, hey, mister!",
+      "display": 277
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 130,
+      "slot": 248,
+      "en": "Minoru-kun! And Konparu-kun, too."
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 270,
+      "slot": 196,
+      "en": "Hi!",
+      "display": 277
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 130,
+      "slot": 195,
+      "en": "Hi there. Fancy meeting you here."
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 280,
+      "slot": 253,
+      "en": "We were asked to pick up a few things."
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 130,
+      "slot": 207,
+      "en": "Oh, wow. Running errands after everything you went through yesterday? You're amazing, Konparu-kun.",
+      "flat": 208
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 280,
+      "slot": 147,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 130,
+      "slot": 294,
+      "en": "(He went quiet. He probably doesn't want to remember the sports festival...)",
+      "flat": 295
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 270,
+      "slot": 209,
+      "en": "You mean the sports festival? Was it that hard?",
+      "display": 277,
+      "flat": 210
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 280,
+      "slot": 257,
+      "en": "Oh! No, it was..."
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 130,
+      "slot": 170,
+      "en": "Y-yeah! Something like that! Konparu-kun worked really hard!",
+      "flat": 171
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 280,
+      "slot": 147,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 130,
+      "slot": 283,
+      "en": "(Bad choice of topic. We can't let him find out his brother dressed up as a girl...)",
+      "flat": 284
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 270,
+      "slot": 163,
+      "en": "Oh, hey, mister! Never mind that. Come play with us! Our house is tons of fun!",
+      "display": 277,
+      "flat": 164
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 130,
+      "slot": 189,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 280,
+      "slot": 245,
+      "en": "Minoru, he's got things to do."
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 270,
+      "slot": 230,
+      "en": "Aww, but I wanna play. You talk about him all the time, but you never bring him over.",
+      "display": 277,
+      "flat": 231
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 280,
+      "slot": 215,
+      "en": "What?! I don't talk about him all the time."
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 270,
+      "slot": 199,
+      "en": "You do too! You said you'd introduce us someday. We've all been waiting and waiting!",
+      "display": 277,
+      "flat": 200
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 130,
+      "slot": 259,
+      "en": "Oh, Konparu-kun..."
+    },
+    {
+      "id": "select01.001",
+      "speaker": 130,
+      "slot": 211,
+      "en": "I'm a little surprised. I didn't think you'd talk about school at home.",
+      "flat": 212
+    },
+    {
+      "id": "select01.002",
+      "speaker": 280,
+      "slot": 152,
+      "en": "...Hmph. I spend all day at school. Of course it comes up.",
+      "flat": 153
+    },
+    {
+      "id": "select01.003",
+      "speaker": 130,
+      "slot": 161,
+      "en": "Oh, right. I guess it would."
+    },
+    {
+      "id": "select01.004",
+      "speaker": 130,
+      "slot": 285,
+      "en": "(Still, I'm glad Konparu-kun talks about me.)",
+      "flat": 286
+    },
+    {
+      "id": "select02.001",
+      "speaker": 130,
+      "slot": 217,
+      "en": "That makes me happy. You talk about me with your family.",
+      "flat": 218
+    },
+    {
+      "id": "dummy2.001",
+      "speaker": 280,
+      "slot": 213,
+      "en": "Hey! You're not the only thing I talk about.",
+      "flat": 214
+    },
+    {
+      "id": "dummy2.002",
+      "speaker": 130,
+      "slot": 176,
+      "en": "I know, but it still makes me happy. It makes me feel like we're really friends.",
+      "flat": 177
+    },
+    {
+      "id": "dummy2.003",
+      "speaker": 280,
+      "slot": 226,
+      "en": "Hmph. Whatever you say..."
+    },
+    {
+      "id": "select_end.001",
+      "speaker": 270,
+      "slot": 220,
+      "en": "So you'll come over, right, mister? My little sisters are home, too!",
+      "display": 277,
+      "flat": 221
+    },
+    {
+      "id": "select_end.002",
+      "speaker": 130,
+      "slot": 180,
+      "en": "Sure. I'd love to, as long as it's okay with your family.",
+      "flat": 181
+    },
+    {
+      "id": "select_end.003",
+      "speaker": 130,
+      "slot": 185,
+      "en": "Um... Konparu-kun, would it be okay for me to come over?",
+      "flat": 186
+    },
+    {
+      "id": "select_end.004",
+      "speaker": 280,
+      "slot": 150,
+      "en": "...Sigh. If you're up for it, sure."
+    },
+    {
+      "id": "select_end.005",
+      "speaker": 130,
+      "slot": 167,
+      "en": "Thanks!"
+    },
+    {
+      "id": "select_end.006",
+      "speaker": 130,
+      "slot": 194,
+      "en": "Oh my...!"
+    },
+    {
+      "id": "select_end.007",
+      "speaker": 272,
+      "slot": 174,
+      "en": "Whoa, is this the person you keep telling us about?",
+      "display": 278,
+      "flat": 175
+    },
+    {
+      "id": "select_end.008",
+      "speaker": 273,
+      "slot": 237,
+      "en": "Yay! Come on, let's play! Let's play!",
+      "display": 279
+    },
+    {
+      "id": "select_end.009",
+      "speaker": 266,
+      "slot": 227,
+      "en": "Wait for me! I wanna play, too!",
+      "display": 276
+    },
+    {
+      "id": "select_end.010",
+      "speaker": 280,
+      "slot": 190,
+      "en": "Hey, settle down, all of you."
+    },
+    {
+      "id": "select_end.011",
+      "speaker": 130,
+      "slot": 260,
+      "en": "Ohhh, Konparu-kun!"
+    },
+    {
+      "id": "select_end.012",
+      "speaker": 280,
+      "slot": 258,
+      "en": "What?!"
+    },
+    {
+      "id": "select_end.013",
+      "speaker": 130,
+      "slot": 228,
+      "en": "They're all sooooo cute! So many little Konparu-kuns!",
+      "flat": 229
+    },
+    {
+      "id": "select_end.014",
+      "speaker": 280,
+      "slot": 151,
+      "en": "...Huh?"
+    },
+    {
+      "id": "select_end.015",
+      "speaker": 130,
+      "slot": 168,
+      "en": "I've thought so ever since I met Minoru-kun, but they're just so cute! I want to hug them!",
+      "flat": 169
+    },
+    {
+      "id": "select_end.016",
+      "speaker": 130,
+      "slot": 234,
+      "en": "I'm so jealous, Konparu-kun! I should've come over sooner!",
+      "flat": 235
+    },
+    {
+      "id": "select_end.017",
+      "speaker": 280,
+      "slot": 149,
+      "en": "...Did you hit your head?"
+    },
+    {
+      "id": "select_end.018",
+      "speaker": 130,
+      "slot": 197,
+      "en": "H-how rude! I'm just telling the truth!",
+      "flat": 198
+    },
+    {
+      "id": "select_end.019",
+      "speaker": 280,
+      "slot": 225,
+      "en": "Sigh... Forget it."
+    },
+    {
+      "id": "select_end.020",
+      "speaker": 130,
+      "slot": 157,
+      "en": "Oh, right. I should introduce myself. I'm Hikaru Onigashima, a buddy of your big brother Takayuki. Nice to meet you!",
+      "flat": 158
+    },
+    {
+      "id": "select_end.021",
+      "speaker": 273,
+      "slot": 241,
+      "en": "A buddy...? Aren't you his girlfriend, miss?",
+      "display": 279,
+      "flat": 242
+    },
+    {
+      "id": "select_end.022",
+      "speaker": 130,
+      "slot": 188,
+      "en": "Huh?!"
+    },
+    {
+      "id": "select_end.023",
+      "speaker": 280,
+      "slot": 216,
+      "en": "What?!"
+    },
+    {
+      "id": "select_end.024",
+      "speaker": 272,
+      "slot": 159,
+      "en": "Oh, that's it! He's got a girlfriend! A girlfriend! Way to go, Big Bro!",
+      "display": 278,
+      "flat": 160
+    },
+    {
+      "id": "select_end.025",
+      "speaker": 280,
+      "slot": 239,
+      "en": "What are you talking about?! He's a guy! The one I told you I hang out with at school all the time!",
+      "flat": 240
+    },
+    {
+      "id": "select_end.026",
+      "speaker": 270,
+      "slot": 204,
+      "en": "Yeah! He's the nice guy who saved me!",
+      "display": 277,
+      "flat": 205
+    },
+    {
+      "id": "select_end.027",
+      "speaker": 272,
+      "slot": 187,
+      "en": "Huh, really?",
+      "display": 278
+    },
+    {
+      "id": "select_end.028",
+      "speaker": 273,
+      "slot": 219,
+      "en": "Aww.",
+      "display": 279
+    },
+    {
+      "id": "select_end.029",
+      "speaker": 266,
+      "slot": 191,
+      "en": "The big girl's a big boy?",
+      "display": 276
+    },
+    {
+      "id": "select_end.030",
+      "speaker": 130,
+      "slot": 201,
+      "en": "Y-yeah! I'm a boy!"
+    },
+    {
+      "id": "select_end.031",
+      "speaker": 266,
+      "slot": 183,
+      "en": "Okay! Got it! Then, mister, play house with me!",
+      "display": 276,
+      "flat": 184
+    },
+    {
+      "id": "select_end.032",
+      "speaker": 130,
+      "slot": 232,
+      "en": "O-of course! I'll be the daddy or the big brother or whatever you want!",
+      "flat": 233
+    },
+    {
+      "id": "select_end.033",
+      "speaker": 272,
+      "slot": 155,
+      "en": "Hey, no fair! Wrestle with me afterward!",
+      "display": 278,
+      "flat": 156
+    },
+    {
+      "id": "select_end.034",
+      "speaker": 273,
+      "slot": 166,
+      "en": "I wanna draw pictures!",
+      "display": 279
+    },
+    {
+      "id": "select_end.035",
+      "speaker": 130,
+      "slot": 287,
+      "en": "(I'm so glad they believed me! Little kids might be sharper about these things...)",
+      "flat": 288
+    },
+    {
+      "id": "select_end.036",
+      "speaker": 280,
+      "slot": 249,
+      "en": "Sorry, Hikaru. You must've hated being mistaken for a girl.",
+      "flat": 250
+    },
+    {
+      "id": "select_end.037",
+      "speaker": 130,
+      "slot": 243,
+      "en": "It's okay. They're all such sweet kids. I'm really glad I got to meet them.",
+      "flat": 244
+    },
+    {
+      "id": "select_end.038",
+      "speaker": 280,
+      "slot": 202,
+      "en": "Yeah? Some guys can't handle all the noise around here. Looks like you're not one of them.",
+      "flat": 203
+    },
+    {
+      "id": "select_end.039",
+      "speaker": 130,
+      "slot": 178,
+      "en": "Yeah. If anything, I'm jealous. I've always pictured big families as these warm, loving places where everyone helps each other out.",
+      "flat": 179
+    },
+    {
+      "id": "select_end.040",
+      "speaker": 280,
+      "slot": 148,
+      "en": "...Yeah, I guess that's true."
+    },
+    {
+      "id": "select_end.041",
+      "speaker": 130,
+      "slot": 291,
+      "en": "(Konparu-kun looks so gentle right now. His family really means the world to him.)",
+      "flat": 292
+    },
+    {
+      "id": "select_end.042",
+      "speaker": 130,
+      "slot": 254,
+      "en": "You're such a kind big brother, Konparu-kun. You take really good care of your brothers and sisters.",
+      "flat": 255
+    },
+    {
+      "id": "select_end.043",
+      "speaker": 280,
+      "slot": 173,
+      "en": "Mom works, so..."
+    },
+    {
+      "id": "select_end.044",
+      "speaker": 130,
+      "slot": 206,
+      "en": "Oh, I see."
+    },
+    {
+      "id": "select_end.045",
+      "speaker": 270,
+      "slot": 223,
+      "en": "Hey, mister, stay for dinner! We've got food Mom made for us.",
+      "display": 277,
+      "flat": 224
+    },
+    {
+      "id": "select_end.046",
+      "speaker": 130,
+      "slot": 162,
+      "en": "Oh, but..."
+    },
+    {
+      "id": "select_end.047",
+      "speaker": 280,
+      "slot": 193,
+      "en": "If it's all right with you, stay and eat with them."
+    },
+    {
+      "id": "select_end.048",
+      "speaker": 130,
+      "slot": 251,
+      "en": "Really? Well, since I'm here, I'd love to join you all.",
+      "flat": 252
+    },
+    {
+      "id": "select_end.049",
+      "speaker": 273,
+      "slot": 238,
+      "en": "Yay! I'll heat it up!",
+      "display": 279
+    },
+    {
+      "id": "select_end.050",
+      "speaker": 272,
+      "slot": 192,
+      "en": "I'll dish out the rice!",
+      "display": 278
+    },
+    {
+      "id": "select_end.051",
+      "speaker": 266,
+      "slot": 165,
+      "en": "I'll get the chopsticks!",
+      "display": 276
+    },
+    {
+      "id": "select_end.052",
+      "speaker": 280,
+      "slot": 256,
+      "en": "Sorry about the racket."
+    },
+    {
+      "id": "select_end.053",
+      "speaker": 130,
+      "slot": 172,
+      "en": "No, I don't mind at all."
+    },
+    {
+      "id": "select_end.054",
+      "speaker": 270,
+      "slot": 222,
+      "en": "Hey, mister, come play with us again, okay?",
+      "display": 277
+    },
+    {
+      "id": "select_end.055",
+      "speaker": 130,
+      "slot": 246,
+      "en": "Thanks, Minoru-kun. I'll come again.",
+      "flat": 247
+    },
+    {
+      "id": "select_end.056",
+      "speaker": 270,
+      "slot": 236,
+      "en": "Yay! Promise?",
+      "display": 277
+    },
+    {
+      "id": "select_end.057",
+      "speaker": 130,
+      "slot": 182,
+      "en": "I promise."
+    },
+    {
+      "id": "select_end.058",
+      "speaker": 130,
+      "slot": 293,
+      "en": "(Konparu-kun's brothers and sisters are all such lovely kids.)"
+    }
+  ]
+}

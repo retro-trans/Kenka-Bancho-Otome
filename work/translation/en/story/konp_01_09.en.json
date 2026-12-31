@@ -1,0 +1,6372 @@
+{
+  "name": "konp_01_09.ks",
+  "offset": 1966107,
+  "head": 7441,
+  "size": 159720,
+  "count": 2479,
+  "tag": "0xd8cbdb545ba2331d",
+  "source_sha256": "9c3b49b39c71afda25c5443c89da06887626b473725752a423ee039a9bb97323",
+  "labels": {
+    "2194": "Minowa",
+    "2214": "Konparu",
+    "2139": "Thug A",
+    "2478": "???",
+    "2140": "Thug B",
+    "2141": "Thug C",
+    "2187": "Mirako",
+    "2165": "Kira",
+    "2188": "Tadashi",
+    "2212": "Tadashi",
+    "2191": "Yuka",
+    "2213": "Yuka",
+    "2161": "Tomoko",
+    "2210": "Tomoko",
+    "2160": "Doctor",
+    "2137": "Man in a Suit",
+    "2199": "Hebikawa",
+    "2173": "Minoru",
+    "2211": "Minoru",
+    "2175": "Muscular Man",
+    "2131": "Announcer",
+    "2200": "Spectator A",
+    "2201": "Spectator B",
+    "2202": "Spectator C",
+    "2203": "Spectator D",
+    "2204": "Spectator E",
+    "2166": "Sakaguchi"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 892,
+      "slot": 2371,
+      "en": "(First day of a new term, huh...)"
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 892,
+      "slot": 2321,
+      "en": "(Whatever else happened, I'm glad I made it through the first one.)",
+      "flat": 2322
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 892,
+      "slot": 2276,
+      "en": "(I have Totomaru and Konparu-kun to thank for that.)"
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 892,
+      "slot": 2477,
+      "en": "(And they're as lively as ever today.)"
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 2194,
+      "slot": 1796,
+      "en": "You've seriously never been, Konparu? Not even once? No way.",
+      "flat": 1797
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 2214,
+      "slot": 1371,
+      "en": "Give it a rest. What's so strange about never having set foot in one particular shop?",
+      "flat": 1372
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 2194,
+      "slot": 1689,
+      "en": "Well, everybody's been there at least once. You stop in with your buddies after school. Right, Hikaru?",
+      "flat": 1690
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 892,
+      "slot": 1005,
+      "en": "...What's Hoshiba?"
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 2194,
+      "slot": 1750,
+      "en": "You too?! It's a chain of coffee shops! Haven't you seen the ad for their new Caramel Mega Mountain Latte?",
+      "flat": 1751
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 892,
+      "slot": 973,
+      "en": "......"
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 2214,
+      "slot": 973,
+      "en": "......"
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 2194,
+      "slot": 2102,
+      "en": "Don't BOTH of you go quiet on me!"
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 892,
+      "slot": 1447,
+      "en": "Um... What's a Mounty Mountain Latte?",
+      "flat": 1448
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 2214,
+      "slot": 2055,
+      "en": "I've heard about this. Apparently you have to memorize a spell before you go to Hoshiba.",
+      "flat": 2056
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 892,
+      "slot": 1900,
+      "en": "A spell... Mounty Mountain Latte..."
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 2194,
+      "slot": 2044,
+      "en": "Quit feeding him nonsense when you've never even been! And it's a Caramel Mega Mountain Latte!",
+      "flat": 2045
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 2214,
+      "slot": 1675,
+      "en": "Sounds like a spell to me."
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 2194,
+      "slot": 960,
+      "en": "Okay, I got it. We're going to Hoshiba after school and ordering a Caramel Mega Mountain Latte. That's our mission for today!",
+      "flat": 961
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 2214,
+      "slot": 1597,
+      "en": "Why go to all that trouble...?"
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 892,
+      "slot": 2423,
+      "en": "(Totomaru just came up with that on the spot, but I'm glad I get to go somewhere with friends after school.)",
+      "flat": 2424
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 2194,
+      "slot": 1146,
+      "en": "I knew you'd come along, Konparu. Even with all that griping.",
+      "flat": 1147
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 2214,
+      "slot": 1831,
+      "en": "The gym's closed today. Besides, you're buying.",
+      "flat": 1832
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 2194,
+      "slot": 1616,
+      "en": "Huh? I never said I was buying.",
+      "flat": 1617
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 892,
+      "slot": 1273,
+      "en": "Oh, you're not? Do I have any money on me...?",
+      "flat": 1274
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 2214,
+      "slot": 1743,
+      "en": "If you're not treating us, I have no reason to go."
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 2194,
+      "slot": 1601,
+      "en": "The hell's with you two?! Quit mooching off me like it's the most natural thing in the world!",
+      "flat": 1602
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 892,
+      "slot": 1522,
+      "en": "But I don't have much money...",
+      "flat": 1523
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 2194,
+      "slot": 1325,
+      "en": "Gah... Fine! Just this once. And you're getting a medium.",
+      "flat": 1326
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 2214,
+      "slot": 1664,
+      "en": "Another spell?"
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 2194,
+      "slot": 1901,
+      "en": "It's a size, not a spell! The regular one!",
+      "flat": 1902
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 2214,
+      "slot": 1709,
+      "en": "Got it. The regular one."
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 892,
+      "slot": 1805,
+      "en": "The regular one."
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 2194,
+      "slot": 1752,
+      "en": "You sound like a couple of little kids on your first errand...",
+      "flat": 1753
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 2194,
+      "slot": 1280,
+      "en": "Oh, here we are. Pretty stylish little cafe, huh?",
+      "flat": 1281
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 892,
+      "slot": 1793,
+      "en": "It really is. There are lots of girls here too."
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 892,
+      "slot": 2397,
+      "en": "(If I'd gone to a girls' school, would I be hanging out at places like this with my girlfriends right about now?)",
+      "flat": 2398
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 2214,
+      "slot": 986,
+      "en": "...Are we really going in?"
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 2194,
+      "slot": 1935,
+      "en": "Where'd all that confidence go, Konparu? It's no big deal. If you feel weird drinking it here, just get takeout.",
+      "flat": 1936
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 2194,
+      "slot": 1085,
+      "en": "Oh, that means we take it with us."
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 2214,
+      "slot": 1465,
+      "en": "I know that much. We've come this far. Time to bite the bullet. I just recite the spell at the register, right?",
+      "flat": 1466
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 2194,
+      "slot": 1278,
+      "en": "Y-Yeah. I mean, I wouldn't put it quite like that...",
+      "flat": 1279
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 2214,
+      "slot": 1704,
+      "en": "All right. Here goes."
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 892,
+      "slot": 1319,
+      "en": "Good luck...!"
+    },
+    {
+      "id": "dummy1.044",
+      "speaker": 2194,
+      "slot": 1894,
+      "en": "His right arm and right leg are moving in sync. Huh. Guess even Konparu gets nervous.",
+      "flat": 1895
+    },
+    {
+      "id": "dummy1.045",
+      "speaker": 892,
+      "slot": 1760,
+      "en": "Caramel Mounty Mountain Latte, the regular one...",
+      "flat": 1761
+    },
+    {
+      "id": "dummy1.046",
+      "speaker": 2194,
+      "slot": 1032,
+      "en": "...You too? Man, you guys are a bundle of nerves... Oh, he's back. That was fast, Konparu!",
+      "flat": 1033
+    },
+    {
+      "id": "dummy1.047",
+      "speaker": 2214,
+      "slot": 973,
+      "en": "......"
+    },
+    {
+      "id": "dummy1.048",
+      "speaker": 892,
+      "slot": 1764,
+      "en": "Konparu-kun...?"
+    },
+    {
+      "id": "dummy1.049",
+      "speaker": 2214,
+      "slot": 1903,
+      "en": "I stumbled over the spell. Also, I forgot the money."
+    },
+    {
+      "id": "dummy1.050",
+      "speaker": 2194,
+      "slot": 1086,
+      "en": "Oh, I forgot to give it to you."
+    },
+    {
+      "id": "dummy1.051",
+      "speaker": 2214,
+      "slot": 1354,
+      "en": "So this was your plan all along... I'll never live down the shame...",
+      "flat": 1355
+    },
+    {
+      "id": "dummy1.052",
+      "speaker": 892,
+      "slot": 1668,
+      "en": "How cruel..."
+    },
+    {
+      "id": "dummy1.053",
+      "speaker": 2194,
+      "slot": 1851,
+      "en": "It wasn't a plan! You could've covered it till I paid you back. Didn't you even have 500 yen on you?",
+      "flat": 1852
+    },
+    {
+      "id": "dummy1.054",
+      "speaker": 2214,
+      "slot": 2058,
+      "en": "I didn't bring my wallet."
+    },
+    {
+      "id": "dummy1.055",
+      "speaker": 2194,
+      "slot": 1740,
+      "en": "Don't sound so proud of it. Fine, I'll show you how it's done. Watch a pro place an order at Hoshiba!",
+      "flat": 1741
+    },
+    {
+      "id": "dummy1.056",
+      "speaker": 892,
+      "slot": 1603,
+      "en": "Still, I didn't know you'd never been here either, Konparu-kun. I'm glad it wasn't just me.",
+      "flat": 1604
+    },
+    {
+      "id": "dummy1.057",
+      "speaker": 2214,
+      "slot": 1860,
+      "en": "I don't go around in a pack with my buddies like Totomaru does.",
+      "flat": 1861
+    },
+    {
+      "id": "dummy1.058",
+      "speaker": 892,
+      "slot": 1046,
+      "en": "...But you don't mind spending time with friends, do you?",
+      "flat": 1047
+    },
+    {
+      "id": "dummy1.059",
+      "speaker": 2214,
+      "slot": 968,
+      "en": "...If I did, I wouldn't be here.",
+      "flat": 972
+    },
+    {
+      "id": "dummy1.060",
+      "speaker": 2194,
+      "slot": 973,
+      "en": "......"
+    },
+    {
+      "id": "dummy1.061",
+      "speaker": 892,
+      "slot": 1209,
+      "en": "Whoa! Totomaru, when did you get back? You look a little pale.",
+      "flat": 1210
+    },
+    {
+      "id": "dummy1.062",
+      "speaker": 2194,
+      "slot": 1948,
+      "en": "I lost."
+    },
+    {
+      "id": "dummy1.063",
+      "speaker": 892,
+      "slot": 1949,
+      "en": "Lost?"
+    },
+    {
+      "id": "dummy1.064",
+      "speaker": 2194,
+      "slot": 1803,
+      "en": "There was a whole horde of high school girls at the register... I couldn't even get close...!!",
+      "flat": 1804
+    },
+    {
+      "id": "dummy1.065",
+      "speaker": 892,
+      "slot": 973,
+      "en": "......"
+    },
+    {
+      "id": "dummy1.066",
+      "speaker": 2214,
+      "slot": 1668,
+      "en": "How cruel..."
+    },
+    {
+      "id": "dummy1.067",
+      "speaker": 892,
+      "slot": 1239,
+      "en": "Huh? They're just high school girls. What's so scary about them...?",
+      "flat": 1240
+    },
+    {
+      "id": "dummy1.068",
+      "speaker": 2194,
+      "slot": 1530,
+      "en": "That's not it!! They've got this... aura! You know what I mean, right?!",
+      "flat": 1531
+    },
+    {
+      "id": "dummy1.069",
+      "speaker": 2214,
+      "slot": 1712,
+      "en": "I do. That aura girls give off is dangerous. I can't get near them and I don't want to.",
+      "flat": 1713
+    },
+    {
+      "id": "dummy1.070",
+      "speaker": 892,
+      "slot": 2254,
+      "en": "(Oh, right. Konparu-kun has trouble with girls.)",
+      "flat": 2255
+    },
+    {
+      "id": "dummy1.071",
+      "speaker": 892,
+      "slot": 1388,
+      "en": "Want me to go get all three drinks, then?"
+    },
+    {
+      "id": "dummy1.072",
+      "speaker": 2194,
+      "slot": 2091,
+      "en": "Please! With a girly face like yours, you can do it! Go show 'em what a man you are, Hikaru!!",
+      "flat": 2092
+    },
+    {
+      "id": "dummy1.073",
+      "speaker": 892,
+      "slot": 1197,
+      "en": "O-Okay."
+    },
+    {
+      "id": "dummy1.074",
+      "speaker": 2194,
+      "slot": 1546,
+      "en": "And what you came back with was... a Pink Chocolate Strawberry Berry Iced Latte?!",
+      "flat": 1547
+    },
+    {
+      "id": "dummy1.075",
+      "speaker": 892,
+      "slot": 1524,
+      "en": "They were sold out of everything else."
+    },
+    {
+      "id": "dummy1.076",
+      "speaker": 2194,
+      "slot": 1845,
+      "en": "How'd it come to this? Three guys in a row, sipping these little pink drinks...",
+      "flat": 1846
+    },
+    {
+      "id": "dummy1.077",
+      "speaker": 892,
+      "slot": 1395,
+      "en": "I went to all the trouble of getting them. See? Konparu-kun's drinking his without a word.",
+      "flat": 1396
+    },
+    {
+      "id": "dummy1.078",
+      "speaker": 2214,
+      "slot": 973,
+      "en": "......"
+    },
+    {
+      "id": "dummy1.079",
+      "speaker": 2194,
+      "slot": 1937,
+      "en": "He chugged it 'cause he was embarrassed!"
+    },
+    {
+      "id": "dummy1.080",
+      "speaker": 2194,
+      "slot": 1289,
+      "en": "Oops."
+    },
+    {
+      "id": "dummy1.081",
+      "speaker": 2139,
+      "slot": 1090,
+      "en": "Huh?!",
+      "display": 2478
+    },
+    {
+      "id": "dummy1.082",
+      "speaker": 2194,
+      "slot": 1141,
+      "en": "Oh, sorry."
+    },
+    {
+      "id": "dummy1.083",
+      "speaker": 2139,
+      "slot": 1393,
+      "en": "\"Oh, sorry\"? You little brat. You think that's all you gotta say after bumping into me?",
+      "flat": 1394
+    },
+    {
+      "id": "dummy1.084",
+      "speaker": 892,
+      "slot": 2318,
+      "en": "(This looks like trouble...)"
+    },
+    {
+      "id": "dummy1.085",
+      "speaker": 2140,
+      "slot": 1360,
+      "en": "Maybe if you weren't drinking this stupid pink crap, you'd watch where you were going. Think about that.",
+      "flat": 1361
+    },
+    {
+      "id": "dummy1.086",
+      "speaker": 2194,
+      "slot": 1109,
+      "en": "Hey!! Hikaru went to all the trouble of getting that for me!",
+      "flat": 1110
+    },
+    {
+      "id": "dummy1.087",
+      "speaker": 2141,
+      "slot": 1111,
+      "en": "Huh?! Before you start bitching, how about an apology, you little shits?",
+      "flat": 1112
+    },
+    {
+      "id": "dummy1.088",
+      "speaker": 2194,
+      "slot": 1368,
+      "en": "I already said I was sorry. Give it a rest, gramps.",
+      "flat": 1369
+    },
+    {
+      "id": "dummy1.089",
+      "speaker": 2139,
+      "slot": 2057,
+      "en": "I'm saying you don't LOOK very sorry."
+    },
+    {
+      "id": "dummy1.090",
+      "speaker": 892,
+      "slot": 2326,
+      "en": "(Oh, no. This could turn into a fight.)",
+      "flat": 2327
+    },
+    {
+      "id": "dummy1.091",
+      "speaker": 892,
+      "slot": 2429,
+      "en": "(There are only three of them, and they look like ordinary thugs. With Totomaru and Konparu-kun here, I doubt we'd lose.)",
+      "flat": 2430
+    },
+    {
+      "id": "dummy1.092",
+      "speaker": 892,
+      "slot": 2303,
+      "en": "(Still, I'd like to settle this as peacefully as possible...)"
+    },
+    {
+      "id": "dummy1.093",
+      "speaker": 892,
+      "slot": 1118,
+      "en": "Um, we're very sorry. It was an accident. We looked away for a second and...",
+      "flat": 1119
+    },
+    {
+      "id": "dummy1.094",
+      "speaker": 2214,
+      "slot": 995,
+      "en": "...Hey. Run for it."
+    },
+    {
+      "id": "dummy1.095",
+      "speaker": 892,
+      "slot": 950,
+      "en": "...Huh?!"
+    },
+    {
+      "id": "dummy1.096",
+      "speaker": 2194,
+      "slot": 1286,
+      "en": "Right!"
+    },
+    {
+      "id": "dummy1.097",
+      "speaker": 892,
+      "slot": 1532,
+      "en": "W-Wait a...!"
+    },
+    {
+      "id": "dummy1.098",
+      "speaker": 2139,
+      "slot": 1282,
+      "en": "Hey, you punks!!"
+    },
+    {
+      "id": "dummy1.099",
+      "speaker": 2140,
+      "slot": 2061,
+      "en": "Get back here!!"
+    },
+    {
+      "id": "dummy1.100",
+      "speaker": 892,
+      "slot": 2376,
+      "en": "(They're sprinting full tilt! Is that what we're supposed to do?!)",
+      "flat": 2377
+    },
+    {
+      "id": "dummy1.101",
+      "speaker": 2141,
+      "slot": 1283,
+      "en": "Don't you try running off too!"
+    },
+    {
+      "id": "dummy1.102",
+      "speaker": 892,
+      "slot": 1208,
+      "en": "Aah!"
+    },
+    {
+      "id": "dummy1.103",
+      "speaker": 892,
+      "slot": 1244,
+      "en": "Uh, um... I won't run away, so would you please let go of my arm?",
+      "flat": 1245
+    },
+    {
+      "id": "dummy1.104",
+      "speaker": 2141,
+      "slot": 1783,
+      "en": "Huh? What are you, stupid? Like hell I'm letting go.",
+      "flat": 1784
+    },
+    {
+      "id": "dummy1.105",
+      "speaker": 892,
+      "slot": 1548,
+      "en": "Right..."
+    },
+    {
+      "id": "dummy1.106",
+      "speaker": 2214,
+      "slot": 1634,
+      "en": "Hah!!"
+    },
+    {
+      "id": "dummy1.107",
+      "speaker": 2194,
+      "slot": 1534,
+      "en": "Take that!!"
+    },
+    {
+      "id": "dummy1.108",
+      "speaker": 892,
+      "slot": 1260,
+      "en": "Huh? What...?"
+    },
+    {
+      "id": "dummy1.109",
+      "speaker": 2141,
+      "slot": 1328,
+      "en": "Gah..."
+    },
+    {
+      "id": "dummy1.110",
+      "speaker": 2194,
+      "slot": 1911,
+      "en": "You okay, Hikaru?"
+    },
+    {
+      "id": "dummy1.111",
+      "speaker": 2214,
+      "slot": 1598,
+      "en": "Why didn't you run?"
+    },
+    {
+      "id": "dummy1.112",
+      "speaker": 892,
+      "slot": 1182,
+      "en": "Well, you sprang it on me so suddenly...!"
+    },
+    {
+      "id": "dummy1.113",
+      "speaker": 2214,
+      "slot": 1158,
+      "en": "Listen. Remember this. If someone tries to pick a fight, run. That's rule number one.",
+      "flat": 1159
+    },
+    {
+      "id": "dummy1.114",
+      "speaker": 892,
+      "slot": 1452,
+      "en": "Nobody ever picks fights with me in the first place! Oh, right. Where are the other two...?",
+      "flat": 1453
+    },
+    {
+      "id": "dummy1.115",
+      "speaker": 2214,
+      "slot": 1096,
+      "en": "We only shook them off. They'll catch up any sec--",
+      "flat": 1097
+    },
+    {
+      "id": "dummy1.116",
+      "speaker": 2194,
+      "slot": 1992,
+      "en": "And there they are."
+    },
+    {
+      "id": "dummy1.117",
+      "speaker": 2139,
+      "slot": 1777,
+      "en": "What the hell did you do to him?!"
+    },
+    {
+      "id": "dummy1.118",
+      "speaker": 2140,
+      "slot": 1918,
+      "en": "He's out cold! You little bastards!",
+      "flat": 1919
+    },
+    {
+      "id": "dummy1.119",
+      "speaker": 2214,
+      "slot": 2074,
+      "en": "I could dodge them easily enough, but it's a pain. Ready? Rule number one.",
+      "flat": 2075
+    },
+    {
+      "id": "dummy1.120",
+      "speaker": 2194,
+      "slot": 1772,
+      "en": "Run for it!"
+    },
+    {
+      "id": "dummy1.121",
+      "speaker": 892,
+      "slot": 1198,
+      "en": "R-Right!"
+    },
+    {
+      "id": "dummy1.122",
+      "speaker": 2139,
+      "slot": 1930,
+      "en": "Get back here, dammit!!"
+    },
+    {
+      "id": "dummy1.123",
+      "speaker": 2140,
+      "slot": 1807,
+      "en": "Go after the little one!"
+    },
+    {
+      "id": "dummy1.124",
+      "speaker": 892,
+      "slot": 2358,
+      "en": "(I can't keep this up. I've managed to stay ahead of them so far, but their legs are so much longer than mine.)",
+      "flat": 2359
+    },
+    {
+      "id": "dummy1.125",
+      "speaker": 892,
+      "slot": 2273,
+      "en": "(They're going to catch me...! In that case, I might as well fight.)",
+      "flat": 2274
+    },
+    {
+      "id": "dummy1.126",
+      "speaker": 2140,
+      "slot": 1285,
+      "en": "Oh, you've got guts, kid!!"
+    },
+    {
+      "id": "dummy1.127",
+      "speaker": 2139,
+      "slot": 1517,
+      "en": "You're gonna pay for this, squirt!!"
+    },
+    {
+      "id": "dummy1.128",
+      "speaker": 892,
+      "slot": 1537,
+      "en": "Wait, BOTH of you came after me?!"
+    },
+    {
+      "id": "dummy1.129",
+      "speaker": 2140,
+      "slot": 1806,
+      "en": "Course we went for the slowest one!"
+    },
+    {
+      "id": "dummy1.130",
+      "speaker": 2139,
+      "slot": 1775,
+      "en": "We're gonna use you as bait to lure those other two--",
+      "flat": 1776
+    },
+    {
+      "id": "dummy1.131",
+      "speaker": 892,
+      "slot": 1587,
+      "en": "Oh. You're not as tough as you look."
+    },
+    {
+      "id": "dummy1.132",
+      "speaker": 2139,
+      "slot": 1613,
+      "en": "The hell did you say?! Don't get cocky!",
+      "flat": 1614
+    },
+    {
+      "id": "dummy1.133",
+      "speaker": 892,
+      "slot": 2101,
+      "en": "Two against one... isn't fair!"
+    },
+    {
+      "id": "dummy15.001",
+      "speaker": 2139,
+      "slot": 1332,
+      "en": "Gwaah!"
+    },
+    {
+      "id": "dummy15.002",
+      "speaker": 892,
+      "slot": 2325,
+      "en": "(That's one down.)"
+    },
+    {
+      "id": "dummy15.003",
+      "speaker": 2140,
+      "slot": 1542,
+      "en": "Y-You little... How dare you!!"
+    },
+    {
+      "id": "dummy15.004",
+      "speaker": 892,
+      "slot": 1252,
+      "en": "Huh?! A stick?"
+    },
+    {
+      "id": "dummy15.005",
+      "speaker": 892,
+      "slot": 1997,
+      "en": "Surely using a weapon is cheating..."
+    },
+    {
+      "id": "dummy15.006",
+      "speaker": 2140,
+      "slot": 1763,
+      "en": "There's no such thing as cheating in a fight!"
+    },
+    {
+      "id": "dummy15.007",
+      "speaker": 2214,
+      "slot": 1418,
+      "en": "Agreed.",
+      "display": 2478
+    },
+    {
+      "id": "dummy15.008",
+      "speaker": 2140,
+      "slot": 1331,
+      "en": "Oof!"
+    },
+    {
+      "id": "dummy15.009",
+      "speaker": 2214,
+      "slot": 1164,
+      "en": "I don't usually attack people from behind, but it seems you won't mind making an exception.",
+      "flat": 1165
+    },
+    {
+      "id": "dummy15.010",
+      "speaker": 2140,
+      "slot": 1543,
+      "en": "Y-You bastard!"
+    },
+    {
+      "id": "dummy15.011",
+      "speaker": 2140,
+      "slot": 1720,
+      "en": "Hm...? Haven't I seen you somewh--"
+    },
+    {
+      "id": "dummy15.012",
+      "speaker": 2214,
+      "slot": 1397,
+      "en": "Hyaaah!!"
+    },
+    {
+      "id": "dummy15.013",
+      "speaker": 2140,
+      "slot": 992,
+      "en": "...Whoa!!"
+    },
+    {
+      "id": "dummy15.014",
+      "speaker": 2140,
+      "slot": 1333,
+      "en": "Guh..."
+    },
+    {
+      "id": "dummy15.015",
+      "speaker": 2214,
+      "slot": 1890,
+      "en": "Didn't even break your fall. You haven't been in as many fights as I thought. Where's the other... Oh, he's out already.",
+      "flat": 1891
+    },
+    {
+      "id": "dummy15.016",
+      "speaker": 892,
+      "slot": 2077,
+      "en": "Konparu-kun, you came after me."
+    },
+    {
+      "id": "dummy15.017",
+      "speaker": 2214,
+      "slot": 1334,
+      "en": "I heard them yelling. I doubt you needed me to step in, though.",
+      "flat": 1335
+    },
+    {
+      "id": "dummy15.018",
+      "speaker": 892,
+      "slot": 1499,
+      "en": "I did! Thank you. I'm so glad you came, Konparu-kun!",
+      "flat": 1500
+    },
+    {
+      "id": "dummy15.019",
+      "speaker": 2214,
+      "slot": 984,
+      "en": "...You're making too much of it. Anyway, let's go find Totomaru...",
+      "flat": 985
+    },
+    {
+      "id": "dummy15.020",
+      "speaker": 892,
+      "slot": 1218,
+      "en": "Yeah. Let's head back to the shopping district first and--",
+      "flat": 1222
+    },
+    {
+      "id": "dummy15.021",
+      "speaker": 2194,
+      "slot": 1629,
+      "en": "Hikaru! Look out!",
+      "display": 2478
+    },
+    {
+      "id": "dummy15.022",
+      "speaker": 892,
+      "slot": 1541,
+      "en": "?!"
+    },
+    {
+      "id": "dummy15.023",
+      "speaker": 2214,
+      "slot": 1966,
+      "en": "Totomaru!!"
+    },
+    {
+      "id": "dummy15.024",
+      "speaker": 2194,
+      "slot": 1008,
+      "en": "...Oww..."
+    },
+    {
+      "id": "dummy15.025",
+      "speaker": 892,
+      "slot": 1365,
+      "en": "I'm sorry! You took that hit for me..."
+    },
+    {
+      "id": "dummy15.026",
+      "speaker": 892,
+      "slot": 2328,
+      "en": "(He could still move! I let my guard down...!)"
+    },
+    {
+      "id": "dummy15.027",
+      "speaker": 2140,
+      "slot": 1622,
+      "en": "Hah... You went out of your way to get in the middle of that one. Here's another!!",
+      "flat": 1623
+    },
+    {
+      "id": "dummy15.028",
+      "speaker": 2194,
+      "slot": 1162,
+      "en": "You telegraph your moves enough without shouting 'em out too!!",
+      "flat": 1163
+    },
+    {
+      "id": "dummy15.029",
+      "speaker": 2140,
+      "slot": 1329,
+      "en": "Guh--!"
+    },
+    {
+      "id": "dummy15.030",
+      "speaker": 2194,
+      "slot": 1680,
+      "en": "He's not getting up again, is he? ...Good, his eyes rolled back.",
+      "flat": 1681
+    },
+    {
+      "id": "dummy15.031",
+      "speaker": 892,
+      "slot": 1952,
+      "en": "Totomaru... I'm sorry you had to cover for me.",
+      "flat": 1953
+    },
+    {
+      "id": "dummy15.032",
+      "speaker": 2194,
+      "slot": 1148,
+      "en": "Huh? Nah. This whole thing was kinda my fault. I just wanted to finish what I started.",
+      "flat": 1149
+    },
+    {
+      "id": "dummy15.033",
+      "speaker": 892,
+      "slot": 1492,
+      "en": "That's... Well, you saved me. Is your arm okay? He hit you with that stick.",
+      "flat": 1493
+    },
+    {
+      "id": "dummy15.034",
+      "speaker": 2194,
+      "slot": 1356,
+      "en": "This is nothing. You guys gotta keep your guard up till it's over, though. You too, Konparu--",
+      "flat": 1357
+    },
+    {
+      "id": "dummy15.035",
+      "speaker": 2194,
+      "slot": 1168,
+      "en": "Ow ow ow!!"
+    },
+    {
+      "id": "dummy15.036",
+      "speaker": 892,
+      "slot": 1696,
+      "en": "It does hurt, doesn't it?! Let's rinse the dirt off and get it patched up.",
+      "flat": 1697
+    },
+    {
+      "id": "dummy15.037",
+      "speaker": 2194,
+      "slot": 1177,
+      "en": "That's 'cause you're twisting my arm behind my back!",
+      "flat": 1178
+    },
+    {
+      "id": "dummy15.038",
+      "speaker": 892,
+      "slot": 1156,
+      "en": "Just let me take care of it. It's my fault you're hurt.",
+      "flat": 1157
+    },
+    {
+      "id": "dummy15.039",
+      "speaker": 2194,
+      "slot": 1030,
+      "en": "...Fine. Hey, Konparu. Don't let your guard down either.",
+      "flat": 1031
+    },
+    {
+      "id": "dummy15.040",
+      "speaker": 2214,
+      "slot": 965,
+      "en": "...Yeah... Sorry...",
+      "flat": 969
+    },
+    {
+      "id": "dummy15.041",
+      "speaker": 2187,
+      "slot": 1323,
+      "en": "You guys get into fights over the stupidest things.",
+      "flat": 1324
+    },
+    {
+      "id": "dummy15.042",
+      "speaker": 2165,
+      "slot": 1476,
+      "en": "And you got hurt to boot. Nice going."
+    },
+    {
+      "id": "dummy15.043",
+      "speaker": 892,
+      "slot": 1481,
+      "en": "That was... my fault..."
+    },
+    {
+      "id": "dummy15.044",
+      "speaker": 2187,
+      "slot": 1497,
+      "en": "I wouldn't say that. He could've saved you without taking a single hit, right?",
+      "flat": 1498
+    },
+    {
+      "id": "dummy15.045",
+      "speaker": 2194,
+      "slot": 1535,
+      "en": "Shut up, I know that. Next time I won't get so much as a scratch!",
+      "flat": 1536
+    },
+    {
+      "id": "dummy15.046",
+      "speaker": 2194,
+      "slot": 1007,
+      "en": "...Ngh!"
+    },
+    {
+      "id": "dummy15.047",
+      "speaker": 892,
+      "slot": 2024,
+      "en": "That looks painful. Were you reaching for your water? I'll get it.",
+      "flat": 2025
+    },
+    {
+      "id": "dummy15.048",
+      "speaker": 2194,
+      "slot": 1723,
+      "en": "Mm, thanks."
+    },
+    {
+      "id": "dummy15.049",
+      "speaker": 892,
+      "slot": 1621,
+      "en": "Here you go."
+    },
+    {
+      "id": "dummy15.050",
+      "speaker": 2187,
+      "slot": 1034,
+      "en": "...Isn't opening the bottle for him taking the whole mother hen thing a little far?",
+      "flat": 1035
+    },
+    {
+      "id": "dummy15.051",
+      "speaker": 892,
+      "slot": 1551,
+      "en": "But I can't just sit here and watch when he's in so much pain.",
+      "flat": 1552
+    },
+    {
+      "id": "dummy15.052",
+      "speaker": 2165,
+      "slot": 1013,
+      "en": "...And what's wrong with Konparu?"
+    },
+    {
+      "id": "dummy15.053",
+      "speaker": 2214,
+      "slot": 1882,
+      "en": "Nothing."
+    },
+    {
+      "id": "dummy15.054",
+      "speaker": 2187,
+      "slot": 1570,
+      "en": "It can't be nothing. You've been sitting there without a word this whole time... Oh, I get it.",
+      "flat": 1571
+    },
+    {
+      "id": "dummy15.055",
+      "speaker": 2187,
+      "slot": 2011,
+      "en": "You're kicking yourself because you let your guard down too. I know the feeling.",
+      "flat": 2012
+    },
+    {
+      "id": "dummy15.056",
+      "speaker": 2214,
+      "slot": 1011,
+      "en": "...! Please don't jump to conclusions."
+    },
+    {
+      "id": "dummy15.057",
+      "speaker": 2187,
+      "slot": 1181,
+      "en": "Come on, it's obvious."
+    },
+    {
+      "id": "dummy15.058",
+      "speaker": 2165,
+      "slot": 2026,
+      "en": "Giving him an opening without making sure he was out cold was careless.",
+      "flat": 2027
+    },
+    {
+      "id": "dummy15.059",
+      "speaker": 2194,
+      "slot": 1817,
+      "en": "We won't make the same mistake twice. Right, Konparu?",
+      "flat": 1818
+    },
+    {
+      "id": "dummy15.060",
+      "speaker": 2214,
+      "slot": 1091,
+      "en": "Yeah..."
+    },
+    {
+      "id": "select01_01.001",
+      "speaker": 892,
+      "slot": 1872,
+      "en": "I'll watch out too. I knew we were in trouble when he pulled out that weapon.",
+      "flat": 1873
+    },
+    {
+      "id": "select01_01.002",
+      "speaker": 2187,
+      "slot": 1456,
+      "en": "Sure. At that point, you've got every right to beat the crap out of him.",
+      "flat": 1457
+    },
+    {
+      "id": "select01_01.003",
+      "speaker": 2194,
+      "slot": 1527,
+      "en": "Yeah. At least till he can't stand up anymore.",
+      "flat": 1528
+    },
+    {
+      "id": "select01_01.004",
+      "speaker": 892,
+      "slot": 1484,
+      "en": "That's a little..."
+    },
+    {
+      "id": "select01_01.005",
+      "speaker": 2194,
+      "slot": 1727,
+      "en": "Go easy on 'em and they might keep coming after you for payback, you know. Gotta make it clear who won!",
+      "flat": 1728
+    },
+    {
+      "id": "select01_01.006",
+      "speaker": 2214,
+      "slot": 1451,
+      "en": "Exactly. I'll take that to heart."
+    },
+    {
+      "id": "select01_01.007",
+      "speaker": 892,
+      "slot": 2062,
+      "en": "It would've been best if I'd just outrun them. I'd better practice running...",
+      "flat": 2063
+    },
+    {
+      "id": "select01_01.008",
+      "speaker": 2165,
+      "slot": 1836,
+      "en": "Your build has a lot to do with that."
+    },
+    {
+      "id": "select01_01.009",
+      "speaker": 892,
+      "slot": 2059,
+      "en": "My height, huh? Maybe if I hang from the high bar long enough, I'll get taller.",
+      "flat": 2060
+    },
+    {
+      "id": "select01_01.010",
+      "speaker": 2165,
+      "slot": 2041,
+      "en": "Wouldn't that just stretch your arms?"
+    },
+    {
+      "id": "select01_01.011",
+      "speaker": 2214,
+      "slot": 1495,
+      "en": "It won't make you any taller. And for the record, it won't stretch your arms either.",
+      "flat": 1496
+    },
+    {
+      "id": "select01_01.012",
+      "speaker": 2194,
+      "slot": 974,
+      "en": "...Right."
+    },
+    {
+      "id": "select01_01.013",
+      "speaker": 892,
+      "slot": 2053,
+      "en": "So you've tried it."
+    },
+    {
+      "id": "select01_01.014",
+      "speaker": 2194,
+      "slot": 1290,
+      "en": "Hey! I was going out of my way not to say that!"
+    },
+    {
+      "id": "select01_01.015",
+      "speaker": 892,
+      "slot": 1362,
+      "en": "S-Sorry."
+    },
+    {
+      "id": "select01_01.016",
+      "speaker": 2214,
+      "slot": 973,
+      "en": "......"
+    },
+    {
+      "id": "select01_01.017",
+      "speaker": 2187,
+      "slot": 1351,
+      "en": "At this rate, I dread to think how your field trip's going to go. Coming up soon, isn't it?",
+      "flat": 1352
+    },
+    {
+      "id": "select01_01.018",
+      "speaker": 2194,
+      "slot": 1100,
+      "en": "Oh yeah, don't they take the first-years on an overnight trip every year?",
+      "flat": 1101
+    },
+    {
+      "id": "select01_02.001",
+      "speaker": 892,
+      "slot": 1559,
+      "en": "Still, you really helped me out by coming. I might not have managed on my own. Thank you, both of you.",
+      "flat": 1560
+    },
+    {
+      "id": "select01_02.002",
+      "speaker": 2214,
+      "slot": 1859,
+      "en": "I didn't really..."
+    },
+    {
+      "id": "select01_02.003",
+      "speaker": 2194,
+      "slot": 1442,
+      "en": "Just take the thanks, Konparu. You never can say what you mean, can you?",
+      "flat": 1443
+    },
+    {
+      "id": "select01_02.004",
+      "speaker": 2187,
+      "slot": 1962,
+      "en": "Then there's you, Totomaru. You say whatever pops into your head, and it's written all over your face anyway.",
+      "flat": 1963
+    },
+    {
+      "id": "select01_02.005",
+      "speaker": 2165,
+      "slot": 1960,
+      "en": "Totomaru couldn't lie to save his life."
+    },
+    {
+      "id": "select01_02.006",
+      "speaker": 2194,
+      "slot": 980,
+      "en": "...That's not true, is it? Right, Konparu?",
+      "flat": 981
+    },
+    {
+      "id": "select01_02.007",
+      "speaker": 2214,
+      "slot": 1857,
+      "en": "Don't ask me. Your eyes dart all over the place when you're unsure of yourself. Nobody'd ever buy a lie from you.",
+      "flat": 1858
+    },
+    {
+      "id": "select01_02.008",
+      "speaker": 2187,
+      "slot": 1444,
+      "en": "And he says \"don't ask me\" but answers him anyway. You first-years are adorable.",
+      "flat": 1445
+    },
+    {
+      "id": "select01_02.009",
+      "speaker": 892,
+      "slot": 2081,
+      "en": "You might not say what you're thinking, Konparu-kun, but you're really kind."
+    },
+    {
+      "id": "select01_02.010",
+      "speaker": 2214,
+      "slot": 1207,
+      "en": "Shut up...!"
+    },
+    {
+      "id": "select01_02.011",
+      "speaker": 2194,
+      "slot": 2018,
+      "en": "That's rich coming from you, Hikaru. You've got your softie stat maxed out...",
+      "flat": 2019
+    },
+    {
+      "id": "select01_02.012",
+      "speaker": 892,
+      "slot": 1256,
+      "en": "What?! R-Really?"
+    },
+    {
+      "id": "select01_02.013",
+      "speaker": 2187,
+      "slot": 1875,
+      "en": "Scary how none of you can see it yourselves."
+    },
+    {
+      "id": "select01_02.014",
+      "speaker": 2187,
+      "slot": 1351,
+      "en": "At this rate, I dread to think how your field trip's going to go. Coming up soon, isn't it?",
+      "flat": 1352
+    },
+    {
+      "id": "select01_02.015",
+      "speaker": 2194,
+      "slot": 1100,
+      "en": "Oh yeah, don't they take the first-years on an overnight trip every year?",
+      "flat": 1101
+    },
+    {
+      "id": "select01_03.001",
+      "speaker": 892,
+      "slot": 1954,
+      "en": "Totomaru, can you eat lunch on your own? Are you okay?",
+      "flat": 1955
+    },
+    {
+      "id": "select01_03.002",
+      "speaker": 2194,
+      "slot": 1748,
+      "en": "What were you gonna do if I said I couldn't?",
+      "flat": 1749
+    },
+    {
+      "id": "select01_03.003",
+      "speaker": 892,
+      "slot": 1264,
+      "en": "Um... I could roll everything in your lunch box into one big rice ball and feed it to you.",
+      "flat": 1265
+    },
+    {
+      "id": "select01_03.004",
+      "speaker": 2187,
+      "slot": 2069,
+      "en": "Mother hen."
+    },
+    {
+      "id": "select01_03.005",
+      "speaker": 2165,
+      "slot": 2068,
+      "en": "You think so?"
+    },
+    {
+      "id": "select01_03.006",
+      "speaker": 2187,
+      "slot": 1351,
+      "en": "At this rate, I dread to think how your field trip's going to go. Coming up soon, isn't it?",
+      "flat": 1352
+    },
+    {
+      "id": "select01_03.007",
+      "speaker": 2194,
+      "slot": 1100,
+      "en": "Oh yeah, don't they take the first-years on an overnight trip every year?",
+      "flat": 1101
+    },
+    {
+      "id": "select01_end.001",
+      "speaker": 892,
+      "slot": 2013,
+      "en": "An overnight trip?!"
+    },
+    {
+      "id": "select01_end.002",
+      "speaker": 892,
+      "slot": 2290,
+      "en": "(I didn't know we had one of those. Staying overnight is definitely a problem... I've got to find a way out of it.)",
+      "flat": 2291
+    },
+    {
+      "id": "select01_end.003",
+      "speaker": 2214,
+      "slot": 2032,
+      "en": "If I remember right, you can't get credit unless you go.",
+      "flat": 2033
+    },
+    {
+      "id": "select01_end.004",
+      "speaker": 892,
+      "slot": 1199,
+      "en": "Y-You're kidding...!"
+    },
+    {
+      "id": "select01_end.005",
+      "speaker": 2187,
+      "slot": 1094,
+      "en": "Oh, that. There's actually a trick to it. Do some volunteer work and fill out a worksheet and you're off the hook.",
+      "flat": 1095
+    },
+    {
+      "id": "select01_end.006",
+      "speaker": 892,
+      "slot": 1249,
+      "en": "What?"
+    },
+    {
+      "id": "select01_end.007",
+      "speaker": 2165,
+      "slot": 1000,
+      "en": "...You could've mentioned that sooner."
+    },
+    {
+      "id": "select01_end.008",
+      "speaker": 2187,
+      "slot": 1098,
+      "en": "Oh, right. You were a good little boy and went along last year, Rintaro. Good for you!",
+      "flat": 1099
+    },
+    {
+      "id": "select01_end.009",
+      "speaker": 892,
+      "slot": 1981,
+      "en": "Mirako-senpai, please tell me more! I don't think I'll be able to go either, for family reasons.",
+      "flat": 1982
+    },
+    {
+      "id": "select01_end.010",
+      "speaker": 2194,
+      "slot": 1798,
+      "en": "Seriously?! You're not coming, Hikaru?! But spending the night with the whole gang sounds like so much fun...",
+      "flat": 1799
+    },
+    {
+      "id": "select01_end.011",
+      "speaker": 892,
+      "slot": 1363,
+      "en": "S-Sorry, Totomaru."
+    },
+    {
+      "id": "select01_end.012",
+      "speaker": 2194,
+      "slot": 973,
+      "en": "......"
+    },
+    {
+      "id": "select01_end.013",
+      "speaker": 892,
+      "slot": 2253,
+      "en": "(Oh, he looks so sad.)"
+    },
+    {
+      "id": "select01_end.014",
+      "speaker": 892,
+      "slot": 2433,
+      "en": "(It really would have been fun going with Totomaru and Konparu-kun.)",
+      "flat": 2434
+    },
+    {
+      "id": "select01_end.015",
+      "speaker": 892,
+      "slot": 2428,
+      "en": "(It's a shame, but...)"
+    },
+    {
+      "id": "select01_end.016",
+      "speaker": 892,
+      "slot": 1088,
+      "en": "Oh! But you still can't use your hand properly, Totomaru. You'll need somebody to go with you, right...?",
+      "flat": 1089
+    },
+    {
+      "id": "select01_end.017",
+      "speaker": 2194,
+      "slot": 1174,
+      "en": "Come on, it's not that bad."
+    },
+    {
+      "id": "select01_end.018",
+      "speaker": 892,
+      "slot": 1567,
+      "en": "Wh-What do I do? I can't let Totomaru go alone after all... But...",
+      "flat": 1568
+    },
+    {
+      "id": "select01_end.019",
+      "speaker": 2214,
+      "slot": 1630,
+      "en": "Just let him go on his own."
+    },
+    {
+      "id": "select01_end.020",
+      "speaker": 892,
+      "slot": 2085,
+      "en": "Konparu-kun?"
+    },
+    {
+      "id": "select01_end.021",
+      "speaker": 2214,
+      "slot": 1305,
+      "en": "You've got other commitments, right? Then stop worrying about Totomaru. He's a big boy.",
+      "flat": 1306
+    },
+    {
+      "id": "select01_end.022",
+      "speaker": 2194,
+      "slot": 1416,
+      "en": "Yeah, Hikaru! My hand's fine! I'm bummed you can't come, but I'll have a blast with Konparu!",
+      "flat": 1417
+    },
+    {
+      "id": "select01_end.023",
+      "speaker": 2214,
+      "slot": 1175,
+      "en": "Actually, I'm sitting this one out too."
+    },
+    {
+      "id": "select01_end.024",
+      "speaker": 2194,
+      "slot": 1612,
+      "en": "WHAAAAAT?!"
+    },
+    {
+      "id": "select01_end.025",
+      "speaker": 892,
+      "slot": 1241,
+      "en": "Huh? You too, Konparu-kun?"
+    },
+    {
+      "id": "select01_end.026",
+      "speaker": 2214,
+      "slot": 1928,
+      "en": "I've got the kids to look after, and we don't have that kind of money to spare.",
+      "flat": 1929
+    },
+    {
+      "id": "select01_end.027",
+      "speaker": 892,
+      "slot": 1446,
+      "en": "I see."
+    },
+    {
+      "id": "select01_end.028",
+      "speaker": 2214,
+      "slot": 1405,
+      "en": "So Hikaru and I will hold down the fort. You go learn something.",
+      "flat": 1406
+    },
+    {
+      "id": "select01_end.029",
+      "speaker": 2194,
+      "slot": 1242,
+      "en": "Aw, man... Seriously?"
+    },
+    {
+      "id": "select01_end.030",
+      "speaker": 892,
+      "slot": 2421,
+      "en": "(I feel bad for Totomaru, but I really can't go. Maybe it's for the best.)",
+      "flat": 2422
+    },
+    {
+      "id": "select01_end.031",
+      "speaker": 892,
+      "slot": 2267,
+      "en": "(Hmm, Totomaru still looks like he's in pain... Did he ever go to the hospital? I'm starting to worry he might've broken something.)",
+      "flat": 2268
+    },
+    {
+      "id": "select01_end.032",
+      "speaker": 892,
+      "slot": 1964,
+      "en": "Totomaru! If your hand hurts that much, you'd better go back to the hospital. You did go afterward yesterday, didn't you?",
+      "flat": 1965
+    },
+    {
+      "id": "select01_end.033",
+      "speaker": 2194,
+      "slot": 1271,
+      "en": "Huh? Hospital? Uh... Doesn't hurt that bad. I'm sure it's fine.",
+      "flat": 1272
+    },
+    {
+      "id": "select01_end.034",
+      "speaker": 892,
+      "slot": 2046,
+      "en": "You didn't go?! You need to get it looked at! What if you broke something?",
+      "flat": 2047
+    },
+    {
+      "id": "select01_end.035",
+      "speaker": 892,
+      "slot": 2023,
+      "en": "Come on, we're going to the hospital!"
+    },
+    {
+      "id": "select01_end.036",
+      "speaker": 2194,
+      "slot": 1169,
+      "en": "Ow ow ow ow! Stop pulling my arm!!"
+    },
+    {
+      "id": "select01_end.037",
+      "speaker": 2214,
+      "slot": 1037,
+      "en": "...What are you two doing?"
+    },
+    {
+      "id": "select01_end.038",
+      "speaker": 892,
+      "slot": 2082,
+      "en": "Help me out here, Konparu-kun! Totomaru's being a little kid and saying he won't go to the hospital!",
+      "flat": 2083
+    },
+    {
+      "id": "select01_end.039",
+      "speaker": 2214,
+      "slot": 1985,
+      "en": "It's his responsibility. Leave him alone."
+    },
+    {
+      "id": "select01_end.040",
+      "speaker": 2194,
+      "slot": 1467,
+      "en": "Exactly. You worry too much."
+    },
+    {
+      "id": "select01_end.041",
+      "speaker": 892,
+      "slot": 1669,
+      "en": "Hmph... I don't care what you say. I'm taking you!",
+      "flat": 1670
+    },
+    {
+      "id": "select01_end.042",
+      "speaker": 2194,
+      "slot": 1762,
+      "en": "I give! I give!! Let me out of this arm lock!"
+    },
+    {
+      "id": "select01_end.043",
+      "speaker": 2214,
+      "slot": 975,
+      "en": "...Well, I'm going home."
+    },
+    {
+      "id": "select01_end.044",
+      "speaker": 892,
+      "slot": 2241,
+      "en": "(...Konparu-kun?)"
+    },
+    {
+      "id": "select01_end.045",
+      "speaker": 892,
+      "slot": 2079,
+      "en": "Konparu-kun seems a little down. I wonder what's wrong.",
+      "flat": 2080
+    },
+    {
+      "id": "select01_end.046",
+      "speaker": 2194,
+      "slot": 1939,
+      "en": "Ask me AFTER you LET GO!!"
+    },
+    {
+      "id": "select01_end.047",
+      "speaker": null,
+      "slot": 2189,
+      "en": "I finally got Totomaru to the hospital. The doctor said there was some nasty swelling, but his bones were fine.",
+      "flat": 2190
+    },
+    {
+      "id": "select01_end.048",
+      "speaker": null,
+      "slot": 2116,
+      "en": "That was a relief, but..."
+    },
+    {
+      "id": "select01_end.049",
+      "speaker": 2194,
+      "slot": 1676,
+      "en": "I told you I'm fine now! Quit fussing over me already! What are you, my mom?",
+      "flat": 1677
+    },
+    {
+      "id": "select01_end.050",
+      "speaker": 892,
+      "slot": 1485,
+      "en": "That's because you don't take your injury seriously enough, Totomaru.",
+      "flat": 1486
+    },
+    {
+      "id": "select01_end.051",
+      "speaker": 892,
+      "slot": 1508,
+      "en": "It's never going to heal if you keep swinging your arm around like that. Right, Konparu-kun?",
+      "flat": 1509
+    },
+    {
+      "id": "select01_end.052",
+      "speaker": 2214,
+      "slot": 973,
+      "en": "......"
+    },
+    {
+      "id": "select01_end.053",
+      "speaker": 892,
+      "slot": 2085,
+      "en": "Konparu-kun?"
+    },
+    {
+      "id": "select01_end.054",
+      "speaker": 2214,
+      "slot": 1069,
+      "en": "Oh, uh... Yeah. Though I do think you're fussing over him a bit...",
+      "flat": 1070
+    },
+    {
+      "id": "select01_end.055",
+      "speaker": 892,
+      "slot": 1058,
+      "en": "...Konparu-kun, is something bothering you? I'll listen if you want to talk.",
+      "flat": 1059
+    },
+    {
+      "id": "select01_end.056",
+      "speaker": 2214,
+      "slot": 1938,
+      "en": "It's not that anything's bothering me, exactly--"
+    },
+    {
+      "id": "select01_end.057",
+      "speaker": 2194,
+      "slot": 2008,
+      "en": "Aw, come on. Whatever it is, just spit it out. That's what friends are for!",
+      "flat": 2009
+    },
+    {
+      "id": "select01_end.058",
+      "speaker": 2214,
+      "slot": 1002,
+      "en": "...You're right... In that case, Hikaru, I have a favor to ask.",
+      "flat": 1003
+    },
+    {
+      "id": "select01_end.059",
+      "speaker": 892,
+      "slot": 1867,
+      "en": "Me?"
+    },
+    {
+      "id": "select01_end.060",
+      "speaker": 2188,
+      "slot": 1291,
+      "en": "It's been ages since you came over to our place!",
+      "display": 2212,
+      "flat": 1292
+    },
+    {
+      "id": "select01_end.061",
+      "speaker": 2191,
+      "slot": 1609,
+      "en": "Hey, hey, I drew a picture today. Wanna see?",
+      "display": 2213
+    },
+    {
+      "id": "select01_end.062",
+      "speaker": 2161,
+      "slot": 1113,
+      "en": "I'll draw one too! Watch me!",
+      "display": 2210
+    },
+    {
+      "id": "select01_end.063",
+      "speaker": 892,
+      "slot": 1211,
+      "en": "Sure, thanks. It's been a while, hasn't it, everyone?",
+      "flat": 1212
+    },
+    {
+      "id": "select01_end.064",
+      "speaker": 2188,
+      "slot": 1144,
+      "en": "Oh, right! The lady next door just gave us some dried sweet potatoes. Want some?",
+      "display": 2212,
+      "flat": 1145
+    },
+    {
+      "id": "select01_end.065",
+      "speaker": 892,
+      "slot": 1383,
+      "en": "I think I'll take you up on that."
+    },
+    {
+      "id": "select01_end.066",
+      "speaker": 2214,
+      "slot": 1307,
+      "en": "Settle down, you guys."
+    },
+    {
+      "id": "select01_end.067",
+      "speaker": 892,
+      "slot": 1122,
+      "en": "Ahaha, it's good to have so much energy."
+    },
+    {
+      "id": "select01_end.068",
+      "speaker": 892,
+      "slot": 2390,
+      "en": "(I'm glad they're happy to see me. I never would've guessed the favor was coming over to his house.)",
+      "flat": 2391
+    },
+    {
+      "id": "select01_end.069",
+      "speaker": 2214,
+      "slot": 1714,
+      "en": "Sorry to make you come all this way. They wouldn't stop pestering me to bring you over.",
+      "flat": 1715
+    },
+    {
+      "id": "select01_end.070",
+      "speaker": 892,
+      "slot": 1205,
+      "en": "Don't be. I'm glad you invited me."
+    },
+    {
+      "id": "select01_end.071",
+      "speaker": 2214,
+      "slot": 1808,
+      "en": "Minoru was looking forward to it most of all, but it looks like he's not home yet.",
+      "flat": 1809
+    },
+    {
+      "id": "select01_end.072",
+      "speaker": 892,
+      "slot": 1972,
+      "en": "It's okay, I've got time. I'll wait."
+    },
+    {
+      "id": "select01_end.073",
+      "speaker": 2214,
+      "slot": 1408,
+      "en": "All right. Thanks..."
+    },
+    {
+      "id": "select01_end.074",
+      "speaker": 2188,
+      "slot": 1607,
+      "en": "Hey, which do you like better? Big pieces of sweet potato or little ones?",
+      "display": 2212,
+      "flat": 1608
+    },
+    {
+      "id": "select01_end.075",
+      "speaker": 892,
+      "slot": 1248,
+      "en": "Huh? It doesn't really matter to me."
+    },
+    {
+      "id": "select01_end.076",
+      "speaker": 2191,
+      "slot": 1702,
+      "en": "It matters! They taste different depending on how big they are!",
+      "display": 2213,
+      "flat": 1703
+    },
+    {
+      "id": "select01_end.077",
+      "speaker": 892,
+      "slot": 1429,
+      "en": "They do?!"
+    },
+    {
+      "id": "select01_end.078",
+      "speaker": 2161,
+      "slot": 1424,
+      "en": "Uh-huh!!",
+      "display": 2210
+    },
+    {
+      "id": "select01_end.079",
+      "speaker": 2214,
+      "slot": 997,
+      "en": "...Just smile and nod when they get like this.",
+      "flat": 998
+    },
+    {
+      "id": "select01_end.080",
+      "speaker": 2188,
+      "slot": 1744,
+      "en": "I recommend the ones about this big! Go on, try it!",
+      "display": 2212,
+      "flat": 1745
+    },
+    {
+      "id": "select01_end.081",
+      "speaker": 892,
+      "slot": 1193,
+      "en": "O-Okay..."
+    },
+    {
+      "id": "select01_end.082",
+      "speaker": 892,
+      "slot": 2440,
+      "en": "(It's good, I guess...? Tastes like ordinary dried sweet potato to me.)"
+    },
+    {
+      "id": "select01_end.083",
+      "speaker": 2161,
+      "slot": 1276,
+      "en": "Nooo, the little ones are better! Here you go!",
+      "display": 2210,
+      "flat": 1277
+    },
+    {
+      "id": "select01_end.084",
+      "speaker": 892,
+      "slot": 1731,
+      "en": "Mmf, fank you."
+    },
+    {
+      "id": "select01_end.085",
+      "speaker": 892,
+      "slot": 2388,
+      "en": "(I can't tell the difference... Kids have the funniest ideas.)",
+      "flat": 2389
+    },
+    {
+      "id": "select01_end.086",
+      "speaker": 2214,
+      "slot": 1506,
+      "en": "You're going to make him choke, feeding him all that at once.",
+      "flat": 1507
+    },
+    {
+      "id": "select01_end.087",
+      "speaker": 2191,
+      "slot": 1619,
+      "en": "Here, have some tea!",
+      "display": 2213
+    },
+    {
+      "id": "select01_end.088",
+      "speaker": 2161,
+      "slot": 1569,
+      "en": "Here you go!",
+      "display": 2210
+    },
+    {
+      "id": "select01_end.089",
+      "speaker": 892,
+      "slot": 1125,
+      "en": "Thanks... You thought of everything. Your brothers and sisters are all so capable for their age, Konparu-kun.",
+      "flat": 1126
+    },
+    {
+      "id": "select01_end.090",
+      "speaker": 2214,
+      "slot": 1407,
+      "en": "You think so...?"
+    },
+    {
+      "id": "select01_end.091",
+      "speaker": 2188,
+      "slot": 1643,
+      "en": "Hehe, you can have more, you know. Try this one!",
+      "display": 2212,
+      "flat": 1644
+    },
+    {
+      "id": "select01_end.092",
+      "speaker": 2191,
+      "slot": 1346,
+      "en": "Have this one too!",
+      "display": 2213
+    },
+    {
+      "id": "select01_end.093",
+      "speaker": 2161,
+      "slot": 1358,
+      "en": "And this one!",
+      "display": 2210
+    },
+    {
+      "id": "select01_end.094",
+      "speaker": 892,
+      "slot": 1401,
+      "en": "I-I can't eat that much..."
+    },
+    {
+      "id": "select01_end.095",
+      "speaker": 2214,
+      "slot": 1605,
+      "en": "Minoru's awfully late, though. School's out by now, right?",
+      "flat": 1606
+    },
+    {
+      "id": "select01_end.096",
+      "speaker": 2188,
+      "slot": 1942,
+      "en": "Maybe it's his turn to clean the classroom. Okay, I'll go get him!",
+      "display": 2212,
+      "flat": 1943
+    },
+    {
+      "id": "select01_end.097",
+      "speaker": 2191,
+      "slot": 1716,
+      "en": "Me too!",
+      "display": 2213
+    },
+    {
+      "id": "select01_end.098",
+      "speaker": 2161,
+      "slot": 1114,
+      "en": "Me toooo!",
+      "display": 2210
+    },
+    {
+      "id": "select01_end.099",
+      "speaker": 2214,
+      "slot": 1060,
+      "en": "...Sorry about the noise."
+    },
+    {
+      "id": "select01_end.100",
+      "speaker": 892,
+      "slot": 1876,
+      "en": "I don't mind at all. It's nice and lively. Feels like a family.",
+      "flat": 1877
+    },
+    {
+      "id": "select01_end.101",
+      "speaker": 2214,
+      "slot": 1412,
+      "en": "I see."
+    },
+    {
+      "id": "select01_end.102",
+      "speaker": 892,
+      "slot": 2244,
+      "en": "(...Now that it's just the two of us, I have no idea what to talk about.)",
+      "flat": 2245
+    },
+    {
+      "id": "select01_end.103",
+      "speaker": 892,
+      "slot": 1320,
+      "en": "D-Don't you have work or training today? The rookie tournament's a ways off, but you have practice matches too, right?",
+      "flat": 1321
+    },
+    {
+      "id": "select01_end.104",
+      "speaker": 2214,
+      "slot": 1830,
+      "en": "My shift doesn't start till tonight."
+    },
+    {
+      "id": "select01_end.105",
+      "speaker": 892,
+      "slot": 1399,
+      "en": "I-I see. You've still got some time, then. Sounds like you're as busy as ever.",
+      "flat": 1400
+    },
+    {
+      "id": "select01_end.106",
+      "speaker": 2214,
+      "slot": 2049,
+      "en": "It's not that bad..."
+    },
+    {
+      "id": "select01_end.107",
+      "speaker": 892,
+      "slot": 1402,
+      "en": "No...?"
+    },
+    {
+      "id": "select01_end.108",
+      "speaker": 892,
+      "slot": 2236,
+      "en": "(...This is awkward... Come to think of it, I haven't talked to Konparu-kun much lately...)",
+      "flat": 2237
+    },
+    {
+      "id": "select01_end.109",
+      "speaker": 892,
+      "slot": 953,
+      "en": "...Was this what you had on your mind all this time?",
+      "flat": 954
+    },
+    {
+      "id": "select01_end.110",
+      "speaker": 2214,
+      "slot": 1275,
+      "en": "Huh?"
+    },
+    {
+      "id": "select01_end.111",
+      "speaker": 892,
+      "slot": 1347,
+      "en": "Totomaru and I were talking about how down you've seemed lately. That's why I asked if anything was bothering you.",
+      "flat": 1348
+    },
+    {
+      "id": "select01_end.112",
+      "speaker": 2214,
+      "slot": 1574,
+      "en": "I was wondering how to ask you over, but I wouldn't say it was bothering me. It's more that...",
+      "flat": 1575
+    },
+    {
+      "id": "select01_end.113",
+      "speaker": 892,
+      "slot": 1415,
+      "en": "More that...?"
+    },
+    {
+      "id": "select01_end.114",
+      "speaker": 2214,
+      "slot": 978,
+      "en": "...I was just thinking I need to get stronger. I still let my guard down too often. Leave too many openings.",
+      "flat": 979
+    },
+    {
+      "id": "select01_end.115",
+      "speaker": 892,
+      "slot": 1166,
+      "en": "You're always training at the gym and everything. I'm sure you're getting stronger without having to worry so much about it.",
+      "flat": 1167
+    },
+    {
+      "id": "select01_end.116",
+      "speaker": 2214,
+      "slot": 1582,
+      "en": "Then I should at least be able to protect one friend. I can't afford to let my guard down and get him hurt.",
+      "flat": 1583
+    },
+    {
+      "id": "select01_end.117",
+      "speaker": 892,
+      "slot": 2222,
+      "en": "(...I see. Konparu-kun's been blaming himself for Totomaru getting hurt too.)",
+      "flat": 2223
+    },
+    {
+      "id": "select01_end.118",
+      "speaker": 892,
+      "slot": 1386,
+      "en": "Then I'll train with you again! Whenever we've got some free time. Even on our lunch breaks.",
+      "flat": 1387
+    },
+    {
+      "id": "select01_end.119",
+      "speaker": 2214,
+      "slot": 1302,
+      "en": "I thought you were busy waiting on Totomaru hand and foot."
+    },
+    {
+      "id": "select01_end.120",
+      "speaker": 892,
+      "slot": 1931,
+      "en": "I wouldn't say I'm busy... I just think I should help him out when he needs it.",
+      "flat": 1932
+    },
+    {
+      "id": "select01_end.121",
+      "speaker": 2214,
+      "slot": 973,
+      "en": "......"
+    },
+    {
+      "id": "select01_end.122",
+      "speaker": 892,
+      "slot": 1518,
+      "en": "I-Is that so bad?"
+    },
+    {
+      "id": "select01_end.123",
+      "speaker": 2214,
+      "slot": 1773,
+      "en": "It's not bad, exactly. But for some reason, watching you do it... gets on my nerves.",
+      "flat": 1774
+    },
+    {
+      "id": "select01_end.124",
+      "speaker": 892,
+      "slot": 1243,
+      "en": "What?!"
+    },
+    {
+      "id": "select01_end.125",
+      "speaker": 2214,
+      "slot": 1736,
+      "en": "Maybe that's putting it too strongly... You fuss too much. I think you're too soft on everyone.",
+      "flat": 1737
+    },
+    {
+      "id": "select01_end.126",
+      "speaker": 892,
+      "slot": 1189,
+      "en": "Ugh... Everybody keeps saying that. What do you think I should do, then...?",
+      "flat": 1190
+    },
+    {
+      "id": "select01_end.127",
+      "speaker": 2214,
+      "slot": 1566,
+      "en": "For starters, be tougher on Totomaru."
+    },
+    {
+      "id": "select01_end.128",
+      "speaker": 892,
+      "slot": 1194,
+      "en": "O-Okay. So, what about training? Would mornings be better?",
+      "flat": 1195
+    },
+    {
+      "id": "select01_end.129",
+      "speaker": 2214,
+      "slot": 1986,
+      "en": "Are you really... all right with that? It'd help me, but it'd be hard on you.",
+      "flat": 1987
+    },
+    {
+      "id": "select01_end.130",
+      "speaker": 892,
+      "slot": 1687,
+      "en": "Of course! I'm going to whip you into shape so you can win that rookie tournament, Konparu-kun!",
+      "flat": 1688
+    },
+    {
+      "id": "select01_end.131",
+      "speaker": 2214,
+      "slot": 1001,
+      "en": "...I see. Then I'll take you up on it."
+    },
+    {
+      "id": "select01_end.132",
+      "speaker": 892,
+      "slot": 1226,
+      "en": "Great. Leave it to me."
+    },
+    {
+      "id": "select01_end.133",
+      "speaker": 2214,
+      "slot": 1048,
+      "en": "...Excuse me. I need to take this call."
+    },
+    {
+      "id": "select01_end.134",
+      "speaker": 892,
+      "slot": 1072,
+      "en": "Oh, sure."
+    },
+    {
+      "id": "select01_end.135",
+      "speaker": 892,
+      "slot": 2356,
+      "en": "(I hate fighting, but I love training. This is going to be fun.)",
+      "flat": 2357
+    },
+    {
+      "id": "select01_end.136",
+      "speaker": 892,
+      "slot": 2264,
+      "en": "(It's a good chance to work more jiu-jitsu into my routine and learn from Konparu-kun. That's his specialty...)",
+      "flat": 2265
+    },
+    {
+      "id": "select01_end.137",
+      "speaker": 892,
+      "slot": 2467,
+      "en": "(He's getting stronger by the day training for the tournament. I'd better make sure I can keep up.)",
+      "flat": 2468
+    },
+    {
+      "id": "select01_end.138",
+      "speaker": 892,
+      "slot": 2230,
+      "en": "(...Between the way he called me out about Totomaru and how he took me up on my offer to train, I'm really happy.)",
+      "flat": 2231
+    },
+    {
+      "id": "select01_end.139",
+      "speaker": 892,
+      "slot": 2380,
+      "en": "(We feel so much more like friends now. I think we're getting closer.)",
+      "flat": 2381
+    },
+    {
+      "id": "select01_end.140",
+      "speaker": 2214,
+      "slot": 1049,
+      "en": "...Sorry. Could you... head home? Something's come up. I've got to go out.",
+      "flat": 1050
+    },
+    {
+      "id": "select01_end.141",
+      "speaker": 892,
+      "slot": 1257,
+      "en": "What?! Wh-What's wrong?"
+    },
+    {
+      "id": "select01_end.142",
+      "speaker": 892,
+      "slot": 1557,
+      "en": "But what about the kids? Did they take a key with them?",
+      "flat": 1558
+    },
+    {
+      "id": "select01_end.143",
+      "speaker": 2214,
+      "slot": 1105,
+      "en": "Oh, right. Damn it, what do I do...?",
+      "flat": 1106
+    },
+    {
+      "id": "select01_end.144",
+      "speaker": 892,
+      "slot": 2383,
+      "en": "(Is he panicking...? I've never seen Konparu-kun like this.)",
+      "flat": 2384
+    },
+    {
+      "id": "select01_end.145",
+      "speaker": 892,
+      "slot": 1841,
+      "en": "Did something happen?"
+    },
+    {
+      "id": "select01_end.146",
+      "speaker": 2214,
+      "slot": 962,
+      "en": "...Minoru was in a traffic accident on his way home from school."
+    },
+    {
+      "id": "select01_end.147",
+      "speaker": 892,
+      "slot": 1259,
+      "en": "What?!"
+    },
+    {
+      "id": "select01_end.148",
+      "speaker": 2214,
+      "slot": 2002,
+      "en": "Mom said she'd go to the hospital too, but it'll take her a while to get there from work... I want to get to him right away.",
+      "flat": 2003
+    },
+    {
+      "id": "select01_end.149",
+      "speaker": 892,
+      "slot": 1819,
+      "en": "A traffic accident..."
+    },
+    {
+      "id": "select01_end.150",
+      "speaker": 2214,
+      "slot": 1519,
+      "en": "So I'm sorry, but if you could just head home for today--"
+    },
+    {
+      "id": "select01_end.151",
+      "speaker": 892,
+      "slot": 1378,
+      "en": "Th-Then I'll wait here for the kids. That way you can go to the hospital right now.",
+      "flat": 1379
+    },
+    {
+      "id": "select01_end.152",
+      "speaker": 2214,
+      "slot": 973,
+      "en": "......"
+    },
+    {
+      "id": "select01_end.153",
+      "speaker": 892,
+      "slot": 2070,
+      "en": "If you're worried about imposing, don't be! We're friends, right?",
+      "flat": 2071
+    },
+    {
+      "id": "select01_end.154",
+      "speaker": 2214,
+      "slot": 1044,
+      "en": "...Thanks. If I see them on the way, I'll tell them to go straight home.",
+      "flat": 1045
+    },
+    {
+      "id": "select01_end.155",
+      "speaker": 892,
+      "slot": 1225,
+      "en": "Okay. Go on, hurry!"
+    },
+    {
+      "id": "select01_end.156",
+      "speaker": 2214,
+      "slot": 1380,
+      "en": "I'll leave them to you, then."
+    },
+    {
+      "id": "select01_end.157",
+      "speaker": 892,
+      "slot": 2400,
+      "en": "(Is Minoru-kun going to be okay? I couldn't bring myself to ask, but how badly is he hurt?)",
+      "flat": 2401
+    },
+    {
+      "id": "select01_end.158",
+      "speaker": 892,
+      "slot": 2416,
+      "en": "(My hands are starting to shake a little... I'm so worried...)"
+    },
+    {
+      "id": "select01_end.159",
+      "speaker": 2160,
+      "slot": 1310,
+      "en": "I'm sorry to have kept you waiting. You're a relative of Minoru Konparu's, correct? Is a parent here?",
+      "flat": 1311
+    },
+    {
+      "id": "select01_end.160",
+      "speaker": 2214,
+      "slot": 1674,
+      "en": "My mother should be here soon."
+    },
+    {
+      "id": "select01_end.161",
+      "speaker": 2160,
+      "slot": 1425,
+      "en": "I see. I'll speak to her when she gets here, then, but...",
+      "flat": 1426
+    },
+    {
+      "id": "select01_end.162",
+      "speaker": 2214,
+      "slot": 1019,
+      "en": "...What is it?"
+    },
+    {
+      "id": "select01_end.163",
+      "speaker": 2160,
+      "slot": 1160,
+      "en": "Well, I'm a little concerned about the medical bills. His rehabilitation is likely to take a lot of time and money.",
+      "flat": 1161
+    },
+    {
+      "id": "select01_end.164",
+      "speaker": 2214,
+      "slot": 1887,
+      "en": "Medical bills..."
+    },
+    {
+      "id": "select01_end.165",
+      "speaker": 2160,
+      "slot": 1662,
+      "en": "I'll explain everything in detail when your mother gets here.",
+      "flat": 1663
+    },
+    {
+      "id": "select01_end.166",
+      "speaker": 2214,
+      "slot": 973,
+      "en": "......"
+    },
+    {
+      "id": "select01_end.167",
+      "speaker": 2187,
+      "slot": 1472,
+      "en": "So Protect Totomaru Week is officially over?"
+    },
+    {
+      "id": "select01_end.168",
+      "speaker": 892,
+      "slot": 1853,
+      "en": "\"Protect Totomaru Week\"... Well, even Totomaru said he didn't need the help.",
+      "flat": 1854
+    },
+    {
+      "id": "select01_end.169",
+      "speaker": 892,
+      "slot": 1470,
+      "en": "Anyway, did you need something, Mirako-senpai? You don't usually come all the way down to the first-year classrooms.",
+      "flat": 1471
+    },
+    {
+      "id": "select01_end.170",
+      "speaker": 2187,
+      "slot": 1077,
+      "en": "Oh, right. I went to Wisteria Class to see Konparu about something, but he wasn't there.",
+      "flat": 1078
+    },
+    {
+      "id": "select01_end.171",
+      "speaker": 2187,
+      "slot": 2089,
+      "en": "I tried calling him too, but he won't pick up. I wondered if something was wrong.",
+      "flat": 2090
+    },
+    {
+      "id": "select01_end.172",
+      "speaker": 2194,
+      "slot": 1917,
+      "en": "Maybe he hates your guts."
+    },
+    {
+      "id": "select01_end.173",
+      "speaker": 2187,
+      "slot": 1269,
+      "en": "What's that? You want both arms broken so Hikaru can take care of you?",
+      "flat": 1270
+    },
+    {
+      "id": "select01_end.174",
+      "speaker": 2187,
+      "slot": 1153,
+      "en": "Boy, am I glad Protect Totomaru Week is over. Nobody'll mind if I break a bone or two now, right?",
+      "flat": 1154
+    },
+    {
+      "id": "select01_end.175",
+      "speaker": 2194,
+      "slot": 1904,
+      "en": "The hell they won't!!"
+    },
+    {
+      "id": "select01_end.176",
+      "speaker": 892,
+      "slot": 1237,
+      "en": "U-Um... Mirako-senpai? Konparu-kun said he's got a lot going on right now. Maybe that's why.",
+      "flat": 1238
+    },
+    {
+      "id": "select01_end.177",
+      "speaker": 2187,
+      "slot": 1641,
+      "en": "Oh, really? Guess he won't have time for a part-time job, then.",
+      "flat": 1642
+    },
+    {
+      "id": "select01_end.178",
+      "speaker": 892,
+      "slot": 1788,
+      "en": "A job?"
+    },
+    {
+      "id": "select01_end.179",
+      "speaker": 2187,
+      "slot": 1815,
+      "en": "My agency's looking for somebody young to do some heavy lifting for a little while. It pays well, so I thought he might be interested.",
+      "flat": 1816
+    },
+    {
+      "id": "select01_end.180",
+      "speaker": 2187,
+      "slot": 1650,
+      "en": "Well, just mention it to him if you see him. Thanks.",
+      "flat": 1651
+    },
+    {
+      "id": "select01_end.181",
+      "speaker": 892,
+      "slot": 1711,
+      "en": "I will."
+    },
+    {
+      "id": "select01_end.182",
+      "speaker": 2194,
+      "slot": 1734,
+      "en": "So he's busy these days, huh? I was wondering why I hardly ever see him.",
+      "flat": 1735
+    },
+    {
+      "id": "select01_end.183",
+      "speaker": 892,
+      "slot": 1193,
+      "en": "Y-Yeah..."
+    },
+    {
+      "id": "select01_end.184",
+      "speaker": 892,
+      "slot": 2329,
+      "en": "(Nobody knows about Minoru-kun's accident. It's not my place to tell them, though. I'd better keep quiet.)",
+      "flat": 2330
+    },
+    {
+      "id": "select01_end.185",
+      "speaker": 892,
+      "slot": 2408,
+      "en": "(I want to ask how Minoru-kun's doing, but maybe I should wait till things settle down a little...)",
+      "flat": 2409
+    },
+    {
+      "id": "select01_end.186",
+      "speaker": 2137,
+      "slot": 2088,
+      "en": "Takayuki Konparu?",
+      "display": 2478
+    },
+    {
+      "id": "select01_end.187",
+      "speaker": 2214,
+      "slot": 1066,
+      "en": "...?"
+    },
+    {
+      "id": "select01_end.188",
+      "speaker": 2137,
+      "slot": 1533,
+      "en": "Could I have a moment of your time?"
+    },
+    {
+      "id": "select01_end.189",
+      "speaker": 2214,
+      "slot": 1589,
+      "en": "Who are you?"
+    },
+    {
+      "id": "select01_end.190",
+      "speaker": 2137,
+      "slot": 2034,
+      "en": "They showed me a list at one of our affiliated gyms. You caught my eye. Ah, here's my card.",
+      "flat": 2035
+    },
+    {
+      "id": "select01_end.191",
+      "speaker": 2214,
+      "slot": 1565,
+      "en": "So?"
+    },
+    {
+      "id": "select01_end.192",
+      "speaker": 2137,
+      "slot": 1510,
+      "en": "No need to glare at me like that. I really do just want to talk.",
+      "flat": 1511
+    },
+    {
+      "id": "select01_end.193",
+      "speaker": 2137,
+      "slot": 1336,
+      "en": "We're a little exposed here. Shall we go sit down somewhere? I'll let you pick the place.",
+      "flat": 1337
+    },
+    {
+      "id": "select01_end.194",
+      "speaker": 2214,
+      "slot": 1338,
+      "en": "If you can't say it here, I'll pass."
+    },
+    {
+      "id": "select01_end.195",
+      "speaker": 2137,
+      "slot": 1413,
+      "en": "Are you sure? I have a feeling you'll regret it if you turn me down...",
+      "flat": 1414
+    },
+    {
+      "id": "select01_end.196",
+      "speaker": 892,
+      "slot": 2084,
+      "en": "Konparu-kun!!"
+    },
+    {
+      "id": "select01_end.197",
+      "speaker": 2214,
+      "slot": 1588,
+      "en": "What?"
+    },
+    {
+      "id": "select01_end.198",
+      "speaker": 892,
+      "slot": 1585,
+      "en": "What do you mean, \"what\"? It's been ages. You're hardly ever in school lately, and when you do come, you rush off like you did today.",
+      "flat": 1586
+    },
+    {
+      "id": "select01_end.199",
+      "speaker": 2214,
+      "slot": 2020,
+      "en": "I've had things to do."
+    },
+    {
+      "id": "select01_end.200",
+      "speaker": 892,
+      "slot": 1250,
+      "en": "Um, would those things have anything to do with Minoru-kun...?",
+      "flat": 1251
+    },
+    {
+      "id": "select01_end.201",
+      "speaker": 2214,
+      "slot": 1092,
+      "en": "Oh, I never told you. Minoru's... still in the hospital, but he's out of danger and he's his usual chatty self.",
+      "flat": 1093
+    },
+    {
+      "id": "select01_end.202",
+      "speaker": 892,
+      "slot": 1438,
+      "en": "Oh, that's great...! Wait, that's a strange thing to say. Sorry...",
+      "flat": 1439
+    },
+    {
+      "id": "select01_end.203",
+      "speaker": 2214,
+      "slot": 987,
+      "en": "...No... Don't worry about it."
+    },
+    {
+      "id": "select01_end.204",
+      "speaker": 892,
+      "slot": 1127,
+      "en": "Thanks. Um, and... Mirako-senpai wanted to talk to you.",
+      "flat": 1128
+    },
+    {
+      "id": "select01_end.205",
+      "speaker": 892,
+      "slot": 1590,
+      "en": "He said he had a job that pays pretty well and wanted to know if you were interested.",
+      "flat": 1591
+    },
+    {
+      "id": "select01_end.206",
+      "speaker": 2214,
+      "slot": 1787,
+      "en": "A job..."
+    },
+    {
+      "id": "select01_end.207",
+      "speaker": 892,
+      "slot": 1561,
+      "en": "But you seem pretty busy. Want me to turn him down for you?",
+      "flat": 1562
+    },
+    {
+      "id": "select01_end.208",
+      "speaker": 2214,
+      "slot": 990,
+      "en": "...No. I'll get in touch with him. Is that everything?",
+      "flat": 991
+    },
+    {
+      "id": "select01_end.209",
+      "speaker": 892,
+      "slot": 1398,
+      "en": "Y-Yeah... That's everything..."
+    },
+    {
+      "id": "select01_end.210",
+      "speaker": 892,
+      "slot": 2452,
+      "en": "(Is Konparu-kun in a hurry again today? Maybe he wants to get to the hospital to see Minoru-kun as soon as he can...)",
+      "flat": 2453
+    },
+    {
+      "id": "select01_end.211",
+      "speaker": 2214,
+      "slot": 1411,
+      "en": "Right. I'll be going, then."
+    },
+    {
+      "id": "select01_end.212",
+      "speaker": 892,
+      "slot": 1213,
+      "en": "Okay, see you."
+    },
+    {
+      "id": "select01_end.213",
+      "speaker": 892,
+      "slot": 2475,
+      "en": "(I wonder if our plans to train together are just going to fizzle out...)",
+      "flat": 2476
+    },
+    {
+      "id": "select01_end.214",
+      "speaker": 2214,
+      "slot": 958,
+      "en": "...Hikaru."
+    },
+    {
+      "id": "select01_end.215",
+      "speaker": 892,
+      "slot": 1275,
+      "en": "Huh?"
+    },
+    {
+      "id": "select01_end.216",
+      "speaker": 2214,
+      "slot": 1978,
+      "en": "Morning or lunchtime? Which works better?"
+    },
+    {
+      "id": "select01_end.217",
+      "speaker": 892,
+      "slot": 1023,
+      "en": "...What?"
+    },
+    {
+      "id": "select01_end.218",
+      "speaker": 2214,
+      "slot": 1778,
+      "en": "Training. We're still on, right?"
+    },
+    {
+      "id": "select01_end.219",
+      "speaker": 892,
+      "slot": 1061,
+      "en": "...! Morning, then!!",
+      "flat": 1062
+    },
+    {
+      "id": "select01_end.220",
+      "speaker": 2214,
+      "slot": 1710,
+      "en": "Got it."
+    },
+    {
+      "id": "select02_01.001",
+      "speaker": 892,
+      "slot": 1927,
+      "en": "Don't oversleep."
+    },
+    {
+      "id": "select02_01.002",
+      "speaker": 2214,
+      "slot": 1344,
+      "en": "That's my line. If you're still half asleep, I'll wake you up with a straight to the face.",
+      "flat": 1345
+    },
+    {
+      "id": "select02_01.003",
+      "speaker": 892,
+      "slot": 1483,
+      "en": "Then... I'd better be careful...!"
+    },
+    {
+      "id": "select02_01.004",
+      "speaker": 2214,
+      "slot": 1024,
+      "en": "...Honestly, just having you as a sparring partner is a big help. Don't hold back.",
+      "flat": 1025
+    },
+    {
+      "id": "select02_01.005",
+      "speaker": 892,
+      "slot": 1685,
+      "en": "Of course. You'd wipe the floor with me if I did.",
+      "flat": 1686
+    },
+    {
+      "id": "select02_01.006",
+      "speaker": 2214,
+      "slot": 1431,
+      "en": "I'll be doing my best to make sure of it. ...See you.",
+      "flat": 1432
+    },
+    {
+      "id": "select02_01.007",
+      "speaker": 892,
+      "slot": 1214,
+      "en": "Yeah, see you tomorrow."
+    },
+    {
+      "id": "select02_02.001",
+      "speaker": 892,
+      "slot": 1665,
+      "en": "See you tomorrow. Say hi to Minoru-kun for me."
+    },
+    {
+      "id": "select02_02.002",
+      "speaker": 2214,
+      "slot": 973,
+      "en": "......"
+    },
+    {
+      "id": "select02_02.003",
+      "speaker": 892,
+      "slot": 1064,
+      "en": "...Did I say something weird...? I thought you were going to visit Minoru-kun after this. Was I wrong?",
+      "flat": 1065
+    },
+    {
+      "id": "select02_02.004",
+      "speaker": 2214,
+      "slot": 1036,
+      "en": "...I have work today."
+    },
+    {
+      "id": "select02_02.005",
+      "speaker": 892,
+      "slot": 1079,
+      "en": "Oh, I see. Good luck at work, then!",
+      "flat": 1080
+    },
+    {
+      "id": "select02_02.006",
+      "speaker": 2214,
+      "slot": 1091,
+      "en": "Yeah..."
+    },
+    {
+      "id": "select02_02.007",
+      "speaker": 892,
+      "slot": 1017,
+      "en": "...Are you tired, Konparu-kun? I wouldn't blame you, with everything going on. Um, let's see if I've got--",
+      "flat": 1018
+    },
+    {
+      "id": "select02_02.008",
+      "speaker": 2214,
+      "slot": 1848,
+      "en": "What are you doing?"
+    },
+    {
+      "id": "select02_02.009",
+      "speaker": 892,
+      "slot": 1843,
+      "en": "I was wondering if I had anything sweet in here. Nothing like a little sugar when you're tired, right?",
+      "flat": 1844
+    },
+    {
+      "id": "select02_02.010",
+      "speaker": 2214,
+      "slot": 1299,
+      "en": "You... There you go acting like a girl again."
+    },
+    {
+      "id": "select02_02.011",
+      "speaker": 892,
+      "slot": 1253,
+      "en": "What?! Th-Then never mind...",
+      "flat": 1255
+    },
+    {
+      "id": "select02_02.012",
+      "speaker": 2214,
+      "slot": 2006,
+      "en": "It's the thought that counts. Thanks. ...See you tomorrow.",
+      "flat": 2007
+    },
+    {
+      "id": "select02_02.013",
+      "speaker": 892,
+      "slot": 1196,
+      "en": "Y-Yeah. See you tomorrow."
+    },
+    {
+      "id": "select02_end.001",
+      "speaker": 892,
+      "slot": 2465,
+      "en": "(Konparu-kun hadn't forgotten... about training together.)",
+      "flat": 2466
+    },
+    {
+      "id": "select02_end.002",
+      "speaker": 892,
+      "slot": 1022,
+      "en": "...Hehe."
+    },
+    {
+      "id": "select02_end.003",
+      "speaker": 2194,
+      "slot": 1847,
+      "en": "What're you grinning about?"
+    },
+    {
+      "id": "select02_end.004",
+      "speaker": 892,
+      "slot": 1708,
+      "en": "Aaah?!"
+    },
+    {
+      "id": "select02_end.005",
+      "speaker": 892,
+      "slot": 2378,
+      "en": "(It's not like we were talking about anything strange, but somehow I feel a little embarrassed...)",
+      "flat": 2379
+    },
+    {
+      "id": "select02_end.006",
+      "speaker": 2194,
+      "slot": 2086,
+      "en": "Did you get to talk to Konparu? I caught a glimpse of him from behind.",
+      "flat": 2087
+    },
+    {
+      "id": "select02_end.007",
+      "speaker": 892,
+      "slot": 1610,
+      "en": "I-I did. He's still pretty busy, I guess. He left right away.",
+      "flat": 1611
+    },
+    {
+      "id": "select02_end.008",
+      "speaker": 2194,
+      "slot": 1639,
+      "en": "Huh. Busy, busy, busy. What the heck's he so busy with?",
+      "flat": 1640
+    },
+    {
+      "id": "select02_end.009",
+      "speaker": 892,
+      "slot": 993,
+      "en": "...Yeah..."
+    },
+    {
+      "id": "select02_end.010",
+      "speaker": 2194,
+      "slot": 1648,
+      "en": "Well, as long as he's doing okay. All right, let's go have our rematch with Hoshiba!",
+      "flat": 1649
+    },
+    {
+      "id": "select02_end.011",
+      "speaker": 892,
+      "slot": 1353,
+      "en": "You never learn, do you, Totomaru...?"
+    },
+    {
+      "id": "select02_end.012",
+      "speaker": 892,
+      "slot": 1631,
+      "en": "Yaaawn..."
+    },
+    {
+      "id": "select02_end.013",
+      "speaker": 892,
+      "slot": 2425,
+      "en": "(Maybe I went a little overboard with practice yesterday. I'm still sleepy...)",
+      "flat": 2426
+    },
+    {
+      "id": "select02_end.014",
+      "speaker": 2214,
+      "slot": 1970,
+      "en": "Too early? Maybe mornings aren't such a good idea after all.",
+      "flat": 1971
+    },
+    {
+      "id": "select02_end.015",
+      "speaker": 892,
+      "slot": 1073,
+      "en": "Oh, good morning! That yawn was just because I got a little too fired up. I'm fine!",
+      "flat": 1074
+    },
+    {
+      "id": "select02_end.016",
+      "speaker": 2214,
+      "slot": 1592,
+      "en": "What does that even mean...? Well, as long as you're all right. Shall we get started?",
+      "flat": 1593
+    },
+    {
+      "id": "select02_end.017",
+      "speaker": 892,
+      "slot": 1219,
+      "en": "Sure. Want to practice some jiu-jitsu moves? Or--",
+      "flat": 1223
+    },
+    {
+      "id": "select02_end.018",
+      "speaker": 2214,
+      "slot": 1176,
+      "en": "No. I want you to teach me some stand-up techniques."
+    },
+    {
+      "id": "select02_end.019",
+      "speaker": 892,
+      "slot": 1771,
+      "en": "Stand-up...?"
+    },
+    {
+      "id": "select02_end.020",
+      "speaker": 892,
+      "slot": 2352,
+      "en": "(Konparu-kun's always been all about ground fighting. Now he wants to learn stand-up?)",
+      "flat": 2353
+    },
+    {
+      "id": "select02_end.021",
+      "speaker": 892,
+      "slot": 1993,
+      "en": "Sure, but why the sudden interest?"
+    },
+    {
+      "id": "select02_end.022",
+      "speaker": 2214,
+      "slot": 1123,
+      "en": "I want practical techniques I can use against any style in a real fight.",
+      "flat": 1124
+    },
+    {
+      "id": "select02_end.023",
+      "speaker": 892,
+      "slot": 1924,
+      "en": "A real fight...?"
+    },
+    {
+      "id": "select02_end.024",
+      "speaker": 2214,
+      "slot": 1014,
+      "en": "...Anyway, I want to steal a few of your moves. Spar with me for a round. Let's focus on stand-up.",
+      "flat": 1015
+    },
+    {
+      "id": "select02_end.025",
+      "speaker": 892,
+      "slot": 1878,
+      "en": "Okay. No ground fighting or mounts today.",
+      "flat": 1879
+    },
+    {
+      "id": "select02_end.026",
+      "speaker": 2214,
+      "slot": 1104,
+      "en": "Right. Here I come!"
+    },
+    {
+      "id": "select02_end.027",
+      "speaker": 892,
+      "slot": 2076,
+      "en": "Konparu-kun, are you okay?"
+    },
+    {
+      "id": "select02_end.028",
+      "speaker": 2214,
+      "slot": 1322,
+      "en": "Damn it. I couldn't land a single hit..."
+    },
+    {
+      "id": "select02_end.029",
+      "speaker": 892,
+      "slot": 1135,
+      "en": "Huh? Did I graze you somewhere? Your arm's bleeding.",
+      "flat": 1136
+    },
+    {
+      "id": "select02_end.030",
+      "speaker": 2214,
+      "slot": 1172,
+      "en": "No, that's... An old cut opened up. It didn't happen just now.",
+      "flat": 1173
+    },
+    {
+      "id": "select02_end.031",
+      "speaker": 892,
+      "slot": 1430,
+      "en": "Oh, really? I've got a bandage on me."
+    },
+    {
+      "id": "select02_end.032",
+      "speaker": 2214,
+      "slot": 1185,
+      "en": "I don't need it. You're as prepared as ever for the oddest things.",
+      "flat": 1186
+    },
+    {
+      "id": "select02_end.033",
+      "speaker": 892,
+      "slot": 1626,
+      "en": "Haha, am I...?"
+    },
+    {
+      "id": "select02_end.034",
+      "speaker": 2214,
+      "slot": 1488,
+      "en": "Let's get back to training. There's too big a gap between us on our feet. How do I close it...?",
+      "flat": 1489
+    },
+    {
+      "id": "select02_end.035",
+      "speaker": 892,
+      "slot": 2014,
+      "en": "Instead of forcing yourself to learn stand-up, wouldn't it be better to work out a surefire way to take your opponent to the ground?",
+      "flat": 2015
+    },
+    {
+      "id": "select02_end.036",
+      "speaker": 2214,
+      "slot": 1864,
+      "en": "That's what I thought too. Until now."
+    },
+    {
+      "id": "select02_end.037",
+      "speaker": 892,
+      "slot": 1529,
+      "en": "Right? So why...?"
+    },
+    {
+      "id": "select02_end.038",
+      "speaker": 2214,
+      "slot": 967,
+      "en": "...How do you decide what to do in a split second like that? Your moves aren't quite karate or boxing.",
+      "flat": 971
+    },
+    {
+      "id": "select02_end.039",
+      "speaker": 2214,
+      "slot": 1813,
+      "en": "When someone comes at me with an attack I wasn't expecting, I can't react at all. Am I reading them wrong? Do I lack experience...?",
+      "flat": 1814
+    },
+    {
+      "id": "select02_end.040",
+      "speaker": 892,
+      "slot": 2238,
+      "en": "(...He's not going to answer me.)"
+    },
+    {
+      "id": "select02_end.041",
+      "speaker": 892,
+      "slot": 1868,
+      "en": "Some of my moves are things I came up with myself. I had plenty of time on my hands, so I studied all kinds of martial arts.",
+      "flat": 1869
+    },
+    {
+      "id": "select02_end.042",
+      "speaker": 2214,
+      "slot": 955,
+      "en": "...I see. Then I'll just have to keep sparring with you and stealing everything I can...!",
+      "flat": 956
+    },
+    {
+      "id": "select02_end.043",
+      "speaker": 892,
+      "slot": 1717,
+      "en": "Whoa!! Tell me when you're about to start!",
+      "flat": 1718
+    },
+    {
+      "id": "select02_end.044",
+      "speaker": 2214,
+      "slot": 1916,
+      "en": "I'm starting."
+    },
+    {
+      "id": "select02_end.045",
+      "speaker": 892,
+      "slot": 1117,
+      "en": "Before, not after!"
+    },
+    {
+      "id": "select02_end.046",
+      "speaker": 892,
+      "slot": 2323,
+      "en": "(What is it...? There's this hint of desperation in every move he makes.)",
+      "flat": 2324
+    },
+    {
+      "id": "select02_end.047",
+      "speaker": 892,
+      "slot": 2410,
+      "en": "(I know he wants to get stronger, but his mind's racing and he's rushing his moves too.)",
+      "flat": 2411
+    },
+    {
+      "id": "select02_end.048",
+      "speaker": 892,
+      "slot": 2295,
+      "en": "(That's why he's missing punches that should land...)",
+      "flat": 2296
+    },
+    {
+      "id": "select02_end.049",
+      "speaker": 892,
+      "slot": 1200,
+      "en": "Hmmm..."
+    },
+    {
+      "id": "select02_end.050",
+      "speaker": 2194,
+      "slot": 1839,
+      "en": "What's with the groaning? Stomachache? Want me to eat your lunch for you?",
+      "flat": 1840
+    },
+    {
+      "id": "select02_end.051",
+      "speaker": 892,
+      "slot": 1170,
+      "en": "No, my stomach's fine... I was just thinking.",
+      "flat": 1171
+    },
+    {
+      "id": "select02_end.052",
+      "speaker": 2194,
+      "slot": 1637,
+      "en": "Huh. Well, let's head up to the roof. You can tell me all about it over lunch.",
+      "flat": 1638
+    },
+    {
+      "id": "select02_end.053",
+      "speaker": 892,
+      "slot": 1229,
+      "en": "Okay. Let's stop by Konparu-kun's classroom on the way."
+    },
+    {
+      "id": "select02_end.054",
+      "speaker": 892,
+      "slot": 1068,
+      "en": "Oh, huh? Konparu-kun's not here."
+    },
+    {
+      "id": "select02_end.055",
+      "speaker": 2199,
+      "slot": 1700,
+      "en": "Yo, Hikaru, Totomaru. Looking for Konparu-kun? He's gone.",
+      "flat": 1701
+    },
+    {
+      "id": "select02_end.056",
+      "speaker": 892,
+      "slot": 1246,
+      "en": "What? He can't be. He was here this morning...",
+      "flat": 1247
+    },
+    {
+      "id": "select02_end.057",
+      "speaker": 2199,
+      "slot": 1950,
+      "en": "Haven't seen him in class all day. Maybe he got bored and went home?",
+      "flat": 1951
+    },
+    {
+      "id": "select02_end.058",
+      "speaker": 892,
+      "slot": 973,
+      "en": "......"
+    },
+    {
+      "id": "select02_end.059",
+      "speaker": 2194,
+      "slot": 1729,
+      "en": "Don't look so worried. Happens all the time at Shishiku.",
+      "flat": 1730
+    },
+    {
+      "id": "select02_end.060",
+      "speaker": 892,
+      "slot": 2320,
+      "en": "(Something about this bothers me...)"
+    },
+    {
+      "id": "select02_end.061",
+      "speaker": 2187,
+      "slot": 1645,
+      "en": "Wow, he's missed that much school? I always thought he was the diligent type. We're polar opposites.",
+      "flat": 1646
+    },
+    {
+      "id": "select02_end.062",
+      "speaker": 2165,
+      "slot": 1980,
+      "en": "Mirako's actually been showing up lately."
+    },
+    {
+      "id": "select02_end.063",
+      "speaker": 2187,
+      "slot": 1366,
+      "en": "I've missed so many days I'm running out of credits. Gotta show off my serious side once in a while.",
+      "flat": 1367
+    },
+    {
+      "id": "select02_end.064",
+      "speaker": 892,
+      "slot": 2029,
+      "en": "Your serious side...?"
+    },
+    {
+      "id": "select02_end.065",
+      "speaker": 2165,
+      "slot": 1577,
+      "en": "Doesn't exist."
+    },
+    {
+      "id": "select02_end.066",
+      "speaker": 2187,
+      "slot": 1898,
+      "en": "You could've given it a second's thought... Oh, that reminds me, Hikaru. Thanks for telling Konparu about the job.",
+      "flat": 1899
+    },
+    {
+      "id": "select02_end.067",
+      "speaker": 892,
+      "slot": 1695,
+      "en": "So he took it after all?"
+    },
+    {
+      "id": "select02_end.068",
+      "speaker": 2187,
+      "slot": 1220,
+      "en": "Yeah. He'll show up for work even if he won't show up for school, I guess.",
+      "flat": 1224
+    },
+    {
+      "id": "select02_end.069",
+      "speaker": 892,
+      "slot": 2404,
+      "en": "(I thought he was busy visiting Minoru-kun. He must still have his job at the gym, and now he's taking on another one...)",
+      "flat": 2405
+    },
+    {
+      "id": "select02_end.070",
+      "speaker": 892,
+      "slot": 2317,
+      "en": "(I've got this nagging feeling...)"
+    },
+    {
+      "id": "select02_end.071",
+      "speaker": 2194,
+      "slot": 1544,
+      "en": "So what were you thinking so hard about, anyway?",
+      "flat": 1545
+    },
+    {
+      "id": "select02_end.072",
+      "speaker": 892,
+      "slot": 1874,
+      "en": "Me? I was..."
+    },
+    {
+      "id": "select02_end.073",
+      "speaker": 892,
+      "slot": 2457,
+      "en": "(I thought I was trying to figure out how to help Konparu-kun get stronger.)",
+      "flat": 2458
+    },
+    {
+      "id": "select02_end.074",
+      "speaker": 892,
+      "slot": 2319,
+      "en": "(But now... I'm not so sure...)"
+    },
+    {
+      "id": "select02_end.075",
+      "speaker": 2165,
+      "slot": 2028,
+      "en": "You're going to wear a groove between your eyebrows."
+    },
+    {
+      "id": "select02_end.076",
+      "speaker": 892,
+      "slot": 1896,
+      "en": "Kira-senpai, what do you usually do when something's bothering you?",
+      "flat": 1897
+    },
+    {
+      "id": "select02_end.077",
+      "speaker": 2165,
+      "slot": 1055,
+      "en": "...Think it through on my own."
+    },
+    {
+      "id": "select02_end.078",
+      "speaker": 892,
+      "slot": 1961,
+      "en": "What about you, Totomaru?"
+    },
+    {
+      "id": "select02_end.079",
+      "speaker": 2194,
+      "slot": 1756,
+      "en": "Me? Let's see... If I can't figure it out myself, I just ask around.",
+      "flat": 1757
+    },
+    {
+      "id": "select02_end.080",
+      "speaker": 892,
+      "slot": 1584,
+      "en": "I see..."
+    },
+    {
+      "id": "select02_end.081",
+      "speaker": 2187,
+      "slot": 1134,
+      "en": "Hey, aren't you going to ask me?"
+    },
+    {
+      "id": "select02_end.082",
+      "speaker": 892,
+      "slot": 1983,
+      "en": "I thought you'd probably dodge the question, Mirako-senpai...",
+      "flat": 1984
+    },
+    {
+      "id": "select02_end.083",
+      "speaker": 2187,
+      "slot": 1656,
+      "en": "Well, I won't deny it... But if you came to me for advice, I'd give you a straight answer, you know. If I felt like it.",
+      "flat": 1657
+    },
+    {
+      "id": "select02_end.084",
+      "speaker": 892,
+      "slot": 1230,
+      "en": "Hmm... I'm still not sure what it is. What's bothering me so much...?",
+      "flat": 1231
+    },
+    {
+      "id": "select02_end.085",
+      "speaker": 2194,
+      "slot": 1725,
+      "en": "Well, whenever you feel like talking, just say the word. I'm all ears!",
+      "flat": 1726
+    },
+    {
+      "id": "select02_end.086",
+      "speaker": 2165,
+      "slot": 1038,
+      "en": "...It's not my way of handling things, but sometimes talking helps.",
+      "flat": 1039
+    },
+    {
+      "id": "select02_end.087",
+      "speaker": 892,
+      "slot": 1130,
+      "en": "Thank you."
+    },
+    {
+      "id": "select02_end.088",
+      "speaker": 2187,
+      "slot": 1137,
+      "en": "You guys really are a whole bunch of softies.",
+      "flat": 1138
+    },
+    {
+      "id": "select02_end.089",
+      "speaker": 892,
+      "slot": 2349,
+      "en": "(I didn't have any family or friends... I always had to figure everything out for myself.)",
+      "flat": 2350
+    },
+    {
+      "id": "select02_end.090",
+      "speaker": 892,
+      "slot": 2304,
+      "en": "(Moments like this really bring home how much that's changed.)",
+      "flat": 2305
+    },
+    {
+      "id": "select02_end.091",
+      "speaker": 892,
+      "slot": 2469,
+      "en": "(If only Konparu-kun were here to talk things over with us... I bet that'd put my mind at ease.)",
+      "flat": 2470
+    },
+    {
+      "id": "select02_end.092",
+      "speaker": null,
+      "slot": 2197,
+      "en": "For all the thoughts going around in my head, the days went by much as usual.",
+      "flat": 2198
+    },
+    {
+      "id": "select02_end.093",
+      "speaker": null,
+      "slot": 2127,
+      "en": "A week passed since Konparu-kun and I started our morning training sessions.",
+      "flat": 2128
+    },
+    {
+      "id": "select02_end.094",
+      "speaker": null,
+      "slot": 2112,
+      "en": "I think he figured I hadn't noticed, but...",
+      "flat": 2113
+    },
+    {
+      "id": "select02_end.095",
+      "speaker": null,
+      "slot": 2208,
+      "en": "Day after day, he'd leave school before lunch once we finished training. It seemed like he was barely going to class.",
+      "flat": 2209
+    },
+    {
+      "id": "select02_end.096",
+      "speaker": 892,
+      "slot": 1826,
+      "en": "That was a good one."
+    },
+    {
+      "id": "select02_end.097",
+      "speaker": 2214,
+      "slot": 1318,
+      "en": "I barely grazed you."
+    },
+    {
+      "id": "select02_end.098",
+      "speaker": 892,
+      "slot": 1087,
+      "en": "Oh, that's five minutes."
+    },
+    {
+      "id": "select02_end.099",
+      "speaker": 2214,
+      "slot": 1835,
+      "en": "Still couldn't score a single point today..."
+    },
+    {
+      "id": "select02_end.100",
+      "speaker": 892,
+      "slot": 1026,
+      "en": "...Want to go one more round? I think you've gotten a lot better.",
+      "flat": 1027
+    },
+    {
+      "id": "select02_end.101",
+      "speaker": 892,
+      "slot": 1833,
+      "en": "I've got pads on today, so really let me have it. I'll go on the offensive too.",
+      "flat": 1834
+    },
+    {
+      "id": "select02_end.102",
+      "speaker": 2214,
+      "slot": 2050,
+      "en": "You asked for it. I'm going all out."
+    },
+    {
+      "id": "select02_end.103",
+      "speaker": 892,
+      "slot": 2337,
+      "en": "(Konparu-kun really does pick things up fast. His speed makes up for his weight, so his strikes pack a decent punch.)",
+      "flat": 2338
+    },
+    {
+      "id": "select02_end.104",
+      "speaker": 892,
+      "slot": 2447,
+      "en": "(He closes the distance so fast. If I let my guard down, he'll be on me in a flash. I'd better keep as much space between us as--)",
+      "flat": 2448
+    },
+    {
+      "id": "select02_end.105",
+      "speaker": 2214,
+      "slot": 1636,
+      "en": "Hah!"
+    },
+    {
+      "id": "select02_end.106",
+      "speaker": 892,
+      "slot": 2299,
+      "en": "(And before I can finish that thought...)"
+    },
+    {
+      "id": "select02_end.107",
+      "speaker": 892,
+      "slot": 1615,
+      "en": "Hah!"
+    },
+    {
+      "id": "select02_end.108",
+      "speaker": 892,
+      "slot": 2271,
+      "en": "(I'm not landing any hits on him today either.)",
+      "flat": 2272
+    },
+    {
+      "id": "select02_end.109",
+      "speaker": 2214,
+      "slot": 1633,
+      "en": "Hah! Hah!!"
+    },
+    {
+      "id": "select02_end.110",
+      "speaker": 892,
+      "slot": 2451,
+      "en": "(He's fast...!!)"
+    },
+    {
+      "id": "select02_end.111",
+      "speaker": 892,
+      "slot": 1618,
+      "en": "Haaah!!"
+    },
+    {
+      "id": "select02_end.112",
+      "speaker": 2214,
+      "slot": 1330,
+      "en": "Guh!"
+    },
+    {
+      "id": "select02_end.113",
+      "speaker": 892,
+      "slot": 2417,
+      "en": "(He got so caught up in attacking that he left himself open... I think I caught him square in the chest.)",
+      "flat": 2418
+    },
+    {
+      "id": "select02_end.114",
+      "speaker": 2214,
+      "slot": 947,
+      "en": "...Aah!!"
+    },
+    {
+      "id": "select02_end.115",
+      "speaker": 892,
+      "slot": 1259,
+      "en": "Huh?!"
+    },
+    {
+      "id": "select02_end.116",
+      "speaker": 892,
+      "slot": 1719,
+      "en": "Whoa!"
+    },
+    {
+      "id": "select02_end.117",
+      "speaker": 2214,
+      "slot": 1012,
+      "en": "...Ngh!"
+    },
+    {
+      "id": "select02_end.118",
+      "speaker": 892,
+      "slot": 2441,
+      "en": "(He grabbed my arm and pulled me to the ground... There's really no mistaking this one...)",
+      "flat": 2442
+    },
+    {
+      "id": "select02_end.119",
+      "speaker": 892,
+      "slot": 1263,
+      "en": "Um... That's a takedown."
+    },
+    {
+      "id": "select02_end.120",
+      "speaker": 2214,
+      "slot": 1391,
+      "en": "Sorry. Force of habit."
+    },
+    {
+      "id": "select02_end.121",
+      "speaker": 892,
+      "slot": 1192,
+      "en": "N-No, it's totally fine..."
+    },
+    {
+      "id": "select02_end.122",
+      "speaker": 892,
+      "slot": 2262,
+      "en": "(It's fine, but he went straight for a choke hold, and now his face is so close...!!)",
+      "flat": 2263
+    },
+    {
+      "id": "select02_end.123",
+      "speaker": 2214,
+      "slot": 1647,
+      "en": "Here. Give me your hand."
+    },
+    {
+      "id": "select02_end.124",
+      "speaker": 892,
+      "slot": 1129,
+      "en": "Thanks."
+    },
+    {
+      "id": "select02_end.125",
+      "speaker": 2214,
+      "slot": 1789,
+      "en": "Even with the pads on, you're so... You really are delicate--",
+      "flat": 1790
+    },
+    {
+      "id": "select02_end.126",
+      "speaker": 892,
+      "slot": 994,
+      "en": "...Huh?"
+    },
+    {
+      "id": "select02_end.127",
+      "speaker": 2214,
+      "slot": 1155,
+      "en": "N-No... Never mind."
+    },
+    {
+      "id": "select02_end.128",
+      "speaker": 892,
+      "slot": 2269,
+      "en": "(Wait, he hasn't figured out I'm a girl... has he? That gave me a scare...)",
+      "flat": 2270
+    },
+    {
+      "id": "select02_end.129",
+      "speaker": 2214,
+      "slot": 1673,
+      "en": "It's almost time. Let's get back to class."
+    },
+    {
+      "id": "select02_end.130",
+      "speaker": 892,
+      "slot": 2250,
+      "en": "(Oh...)"
+    },
+    {
+      "id": "select02_end.131",
+      "speaker": 892,
+      "slot": 1478,
+      "en": "About that, Konparu-kun."
+    },
+    {
+      "id": "select02_end.132",
+      "speaker": 2214,
+      "slot": 1596,
+      "en": "What is it?"
+    },
+    {
+      "id": "select02_end.133",
+      "speaker": 892,
+      "slot": 1781,
+      "en": "I'm glad you're keeping your promise to train with me, but you haven't been going to class lately, have you?",
+      "flat": 1782
+    },
+    {
+      "id": "select02_end.134",
+      "speaker": 2214,
+      "slot": 973,
+      "en": "......"
+    },
+    {
+      "id": "select02_end.135",
+      "speaker": 892,
+      "slot": 1449,
+      "en": "And those cuts... You've had more and more fresh ones since last week. Have you been pushing yourself too hard in practice?",
+      "flat": 1450
+    },
+    {
+      "id": "select02_end.136",
+      "speaker": 892,
+      "slot": 1865,
+      "en": "I kept quiet because I thought it wasn't my place to say anything... But I wish you'd at least tell me what's going through your head.",
+      "flat": 1866
+    },
+    {
+      "id": "select02_end.137",
+      "speaker": 892,
+      "slot": 2406,
+      "en": "(I'm the only one who knows about Minoru-kun's accident, or that he's only been coming to school in the mornings.)",
+      "flat": 2407
+    },
+    {
+      "id": "select02_end.138",
+      "speaker": 892,
+      "slot": 2346,
+      "en": "(That gives me the right to ask, doesn't it? No... It's up to me to ask.)",
+      "flat": 2347
+    },
+    {
+      "id": "select02_end.139",
+      "speaker": 2214,
+      "slot": 982,
+      "en": "...It's nothing. You don't have to worry.",
+      "flat": 983
+    },
+    {
+      "id": "select02_end.140",
+      "speaker": 892,
+      "slot": 1578,
+      "en": "N-No way is it nothing! Tell me where you go when you skip class, then.",
+      "flat": 1579
+    },
+    {
+      "id": "select02_end.141",
+      "speaker": 2214,
+      "slot": 1300,
+      "en": "What's it got to do with you?"
+    },
+    {
+      "id": "select02_end.142",
+      "speaker": 892,
+      "slot": 1671,
+      "en": "Hmph..."
+    },
+    {
+      "id": "select02_end.143",
+      "speaker": 892,
+      "slot": 2472,
+      "en": "(What's it got to do with me...? Okay, maybe it is none of my business, but...)"
+    },
+    {
+      "id": "select02_end.144",
+      "speaker": 892,
+      "slot": 1381,
+      "en": "Fine! I want to visit Minoru-kun. Tell me which hospital he's in...!",
+      "flat": 1382
+    },
+    {
+      "id": "select02_end.145",
+      "speaker": 2214,
+      "slot": 2048,
+      "en": "Visit him?"
+    },
+    {
+      "id": "select02_end.146",
+      "speaker": 892,
+      "slot": 1403,
+      "en": "Yes. He wanted to see me, right? Then I have to go see him!",
+      "flat": 1404
+    },
+    {
+      "id": "select02_end.147",
+      "speaker": 892,
+      "slot": 2385,
+      "en": "(I just blurted that out... But if I'm not at least a little pushy, he'll never tell me...!)",
+      "flat": 2386
+    },
+    {
+      "id": "select02_end.148",
+      "speaker": 2214,
+      "slot": 1967,
+      "en": "No. You can wait till he's out of the hospital."
+    },
+    {
+      "id": "select02_end.149",
+      "speaker": 892,
+      "slot": 1698,
+      "en": "N-No, I can't. I'm the one who wants to see Minoru-kun. It's got nothing to do with what you want.",
+      "flat": 1699
+    },
+    {
+      "id": "select02_end.150",
+      "speaker": 2214,
+      "slot": 973,
+      "en": "......"
+    },
+    {
+      "id": "select02_end.151",
+      "speaker": 892,
+      "slot": 2266,
+      "en": "(Ugh... Was that too harsh...?)"
+    },
+    {
+      "id": "select02_end.152",
+      "speaker": 2214,
+      "slot": 1040,
+      "en": "...Fine. I'll text you the address later.",
+      "flat": 1041
+    },
+    {
+      "id": "select02_end.153",
+      "speaker": 892,
+      "slot": 1132,
+      "en": "Thanks!"
+    },
+    {
+      "id": "select02_end.154",
+      "speaker": 2214,
+      "slot": 1556,
+      "en": "But we can stop the morning training now."
+    },
+    {
+      "id": "select02_end.155",
+      "speaker": 892,
+      "slot": 1268,
+      "en": "What?! A-Are you mad at me...?"
+    },
+    {
+      "id": "select02_end.156",
+      "speaker": 2214,
+      "slot": 1933,
+      "en": "I'm not mad. I don't have time for it. Like you said, it's practically the only reason I come to school.",
+      "flat": 1934
+    },
+    {
+      "id": "select02_end.157",
+      "speaker": 892,
+      "slot": 1553,
+      "en": "But then you'll--"
+    },
+    {
+      "id": "select02_end.158",
+      "speaker": 2214,
+      "slot": 1678,
+      "en": "Just leave me alone. Right now there's so much going on... I don't have room to think about anything else.",
+      "flat": 1679
+    },
+    {
+      "id": "select02_end.159",
+      "speaker": 892,
+      "slot": 1067,
+      "en": "Oh..."
+    },
+    {
+      "id": "select02_end.160",
+      "speaker": 892,
+      "slot": 2219,
+      "en": "(He told me to leave him alone...)"
+    },
+    {
+      "id": "select02_end.161",
+      "speaker": 892,
+      "slot": 2431,
+      "en": "(I know I got a little pushy, but I really do want to visit Minoru-kun. I only asked what's going on because I'm worried about him.)",
+      "flat": 2432
+    },
+    {
+      "id": "select02_end.162",
+      "speaker": 892,
+      "slot": 2292,
+      "en": "(He didn't have to put it like that...)"
+    },
+    {
+      "id": "select02_end.163",
+      "speaker": 892,
+      "slot": 2412,
+      "en": "(My chest hurts...)"
+    },
+    {
+      "id": "select02_end.164",
+      "speaker": 892,
+      "slot": 1672,
+      "en": "...I don't even have the energy to go to class anymore."
+    },
+    {
+      "id": "select02_end.165",
+      "speaker": 892,
+      "slot": 2419,
+      "en": "(I never knew how much it could hurt to hear someone say \"leave me alone\"...)",
+      "flat": 2420
+    },
+    {
+      "id": "select02_end.166",
+      "speaker": 892,
+      "slot": 2387,
+      "en": "(I ended up skipping all my morning classes...)"
+    },
+    {
+      "id": "select02_end.167",
+      "speaker": 892,
+      "slot": 2339,
+      "en": "(I can't make myself do anything. I just want to lie here forever...)",
+      "flat": 2340
+    },
+    {
+      "id": "select02_end.168",
+      "speaker": 2187,
+      "slot": 1359,
+      "en": "Well, look at this. Somebody left a corpse lying around."
+    },
+    {
+      "id": "select02_end.169",
+      "speaker": 892,
+      "slot": 1053,
+      "en": "...I'm not a corpse."
+    },
+    {
+      "id": "select02_end.170",
+      "speaker": 2187,
+      "slot": 1376,
+      "en": "Pretty lively corpse if you can talk. Let's see now, what color underwear have we got on today...?",
+      "flat": 1377
+    },
+    {
+      "id": "select02_end.171",
+      "speaker": 892,
+      "slot": 1580,
+      "en": "Wh-What are you doing?! Are you interested in guys' underwear too, Mirako-senpai?!",
+      "flat": 1581
+    },
+    {
+      "id": "select02_end.172",
+      "speaker": 2187,
+      "slot": 1820,
+      "en": "Don't make me out to be some kind of underwear freak. I'm more interested in what's inside.",
+      "flat": 1821
+    },
+    {
+      "id": "select02_end.173",
+      "speaker": 892,
+      "slot": 1849,
+      "en": "What are you even talking about? Honestly... There goes the last of my energy...",
+      "flat": 1850
+    },
+    {
+      "id": "select02_end.174",
+      "speaker": 2165,
+      "slot": 1979,
+      "en": "Mirako, quit toying with Hikaru."
+    },
+    {
+      "id": "select02_end.175",
+      "speaker": 2194,
+      "slot": 1115,
+      "en": "Oh, there you are!! Your bag was in the classroom but you were nowhere in sight. I was worried sick!",
+      "flat": 1116
+    },
+    {
+      "id": "select02_end.176",
+      "speaker": 892,
+      "slot": 1364,
+      "en": "Sorry. I just felt like cutting class."
+    },
+    {
+      "id": "select02_end.177",
+      "speaker": 2194,
+      "slot": 2016,
+      "en": "Now there's a first. Something happen? I'm here if you need advice!",
+      "flat": 2017
+    },
+    {
+      "id": "select02_end.178",
+      "speaker": 2165,
+      "slot": 1956,
+      "en": "Am I the only one slightly concerned at the idea of Totomaru giving advice?",
+      "flat": 1957
+    },
+    {
+      "id": "select02_end.179",
+      "speaker": 2187,
+      "slot": 1810,
+      "en": "Don't worry. I'm deeply concerned."
+    },
+    {
+      "id": "select02_end.180",
+      "speaker": 892,
+      "slot": 2307,
+      "en": "(What should I do...? Konparu-kun told me to leave him alone, and this is his private business.)",
+      "flat": 2308
+    },
+    {
+      "id": "select02_end.181",
+      "speaker": 892,
+      "slot": 2335,
+      "en": "(It still feels wrong for me to tell them...)",
+      "flat": 2336
+    },
+    {
+      "id": "select02_end.182",
+      "speaker": 2194,
+      "slot": 1370,
+      "en": "I got it... It's Konparu, isn't it!"
+    },
+    {
+      "id": "select02_end.183",
+      "speaker": 892,
+      "slot": 1254,
+      "en": "What?! H-How did you know...?",
+      "flat": 1258
+    },
+    {
+      "id": "select02_end.184",
+      "speaker": 2187,
+      "slot": 1179,
+      "en": "Who wouldn't? You looked awfully serious when we talked about that job.",
+      "flat": 1180
+    },
+    {
+      "id": "select02_end.185",
+      "speaker": 2165,
+      "slot": 1339,
+      "en": "And we haven't seen Konparu around lately."
+    },
+    {
+      "id": "select02_end.186",
+      "speaker": 2194,
+      "slot": 1266,
+      "en": "Aw, what? I thought I had a pretty good hunch there. You guys knew too?",
+      "flat": 1267
+    },
+    {
+      "id": "select02_end.187",
+      "speaker": 2187,
+      "slot": 1303,
+      "en": "You really have no idea how dense you are. You're glued to Hikaru's side all day. You should've been the first to notice.",
+      "flat": 1304
+    },
+    {
+      "id": "select02_end.188",
+      "speaker": 892,
+      "slot": 1235,
+      "en": "Um, well... I was hoping to keep it to myself as long as I could...",
+      "flat": 1236
+    },
+    {
+      "id": "select02_end.189",
+      "speaker": 2187,
+      "slot": 1187,
+      "en": "Who cares? We figured it out anyway. Might as well tell us the whole story.",
+      "flat": 1188
+    },
+    {
+      "id": "select02_end.190",
+      "speaker": 892,
+      "slot": 2054,
+      "en": "Tell you..."
+    },
+    {
+      "id": "select02_end.191",
+      "speaker": 2194,
+      "slot": 1944,
+      "en": "You're worried 'cause he's not going to class, right?",
+      "flat": 1945
+    },
+    {
+      "id": "select02_end.192",
+      "speaker": 892,
+      "slot": 1654,
+      "en": "Well, that's most of it... But when I tried to find out why, he told me to leave him alone.",
+      "flat": 1655
+    },
+    {
+      "id": "select02_end.193",
+      "speaker": 2187,
+      "slot": 1287,
+      "en": "Oh, that old teenage classic? That's what you say when you want attention.",
+      "flat": 1288
+    },
+    {
+      "id": "select02_end.194",
+      "speaker": 2165,
+      "slot": 1503,
+      "en": "I wouldn't say that. Sometimes the kindest thing to do is leave someone alone.",
+      "flat": 1504
+    },
+    {
+      "id": "select02_end.195",
+      "speaker": 2187,
+      "slot": 1988,
+      "en": "If he really wanted to be left alone, he'd cut himself off from everything. School, all of us, the works.",
+      "flat": 1989
+    },
+    {
+      "id": "select02_end.196",
+      "speaker": 2194,
+      "slot": 1732,
+      "en": "Hmm. Kinda feels like that's exactly what he's trying to do right now.",
+      "flat": 1733
+    },
+    {
+      "id": "select02_end.197",
+      "speaker": 892,
+      "slot": 1389,
+      "en": "I think so too. I've been training with Konparu-kun in the mornings for the past week or so, but he said he wants to stop that too...",
+      "flat": 1390
+    },
+    {
+      "id": "select02_end.198",
+      "speaker": 2165,
+      "slot": 1505,
+      "en": "You have?"
+    },
+    {
+      "id": "select02_end.199",
+      "speaker": 892,
+      "slot": 1071,
+      "en": "Oh, um... Yes."
+    },
+    {
+      "id": "select02_end.200",
+      "speaker": 2187,
+      "slot": 1892,
+      "en": "That's kinda sweet of him. Won't show up for class, but he'll come train with you.",
+      "flat": 1893
+    },
+    {
+      "id": "select02_end.201",
+      "speaker": 2194,
+      "slot": 1594,
+      "en": "Aw, man, secret training sessions? Let me in on that!",
+      "flat": 1595
+    },
+    {
+      "id": "select02_end.202",
+      "speaker": 2187,
+      "slot": 1627,
+      "en": "Konparu wanted Hikaru. That should give you some idea how much he likes you.",
+      "flat": 1628
+    },
+    {
+      "id": "select02_end.203",
+      "speaker": 2165,
+      "slot": 1888,
+      "en": "He might just think highly of your skills... Either way, this doesn't square with what I heard.",
+      "flat": 1889
+    },
+    {
+      "id": "select02_end.204",
+      "speaker": 892,
+      "slot": 2037,
+      "en": "What did you hear...?"
+    },
+    {
+      "id": "select02_end.205",
+      "speaker": 2165,
+      "slot": 1885,
+      "en": "Apparently Maekawa and Kikukawa went to sign up at Konparu's gym. They said they didn't see him there.",
+      "flat": 1886
+    },
+    {
+      "id": "select02_end.206",
+      "speaker": 892,
+      "slot": 1883,
+      "en": "Maekawa-san and Kikukawa-san? What made them want to join Konparu-kun's gym?",
+      "flat": 1884
+    },
+    {
+      "id": "select02_end.207",
+      "speaker": 2165,
+      "slot": 988,
+      "en": "...Well, that's... The reason's so spectacularly stupid I'd rather skip it.",
+      "flat": 989
+    },
+    {
+      "id": "select02_end.208",
+      "speaker": 2194,
+      "slot": 1083,
+      "en": "Oh! Did they get a taste for it when Konparu put 'em in a hold in his cheerleader outfit at the sports festival?!",
+      "flat": 1084
+    },
+    {
+      "id": "select02_end.209",
+      "speaker": 892,
+      "slot": 1232,
+      "en": "Huh...?"
+    },
+    {
+      "id": "select02_end.210",
+      "speaker": 2165,
+      "slot": 973,
+      "en": "......"
+    },
+    {
+      "id": "select02_end.211",
+      "speaker": 892,
+      "slot": 1996,
+      "en": "He got it right?!"
+    },
+    {
+      "id": "select02_end.212",
+      "speaker": 892,
+      "slot": 2427,
+      "en": "(That really was a spectacularly stupid reason.)"
+    },
+    {
+      "id": "select02_end.213",
+      "speaker": 2187,
+      "slot": 1837,
+      "en": "Cheerleaders at the sports festival, huh... Brings back memories, doesn't it, Rintaro?",
+      "flat": 1838
+    },
+    {
+      "id": "select02_end.214",
+      "speaker": 892,
+      "slot": 2093,
+      "en": "Wait! D-Don't tell me last year you two...",
+      "flat": 2094
+    },
+    {
+      "id": "select02_end.215",
+      "speaker": 2165,
+      "slot": 1691,
+      "en": "We didn't! Anyway, according to those two, Konparu's taken about two weeks off from his job at the gym.",
+      "flat": 1692
+    },
+    {
+      "id": "select02_end.216",
+      "speaker": 2165,
+      "slot": 1907,
+      "en": "I figured he was busy, but he's been training with Hikaru and working at Mirako's agency.",
+      "flat": 1908
+    },
+    {
+      "id": "select02_end.217",
+      "speaker": 2187,
+      "slot": 2103,
+      "en": "Two weeks away from the gym? That's kind of important! Why didn't you say so sooner?!",
+      "flat": 2104
+    },
+    {
+      "id": "select02_end.218",
+      "speaker": 2165,
+      "slot": 2010,
+      "en": "You're the one who interrupted me."
+    },
+    {
+      "id": "select02_end.219",
+      "speaker": 892,
+      "slot": 1767,
+      "en": "He hasn't been to the gym...? But I'm pretty sure Konparu-kun's been getting hurt outside our training sessions.",
+      "flat": 1768
+    },
+    {
+      "id": "select02_end.220",
+      "speaker": 2187,
+      "slot": 1183,
+      "en": "Now it's really getting weird. By the way, I took a day off school for a photo shoot the other day, and he was at the agency.",
+      "flat": 1184
+    },
+    {
+      "id": "select02_end.221",
+      "speaker": 2194,
+      "slot": 1487,
+      "en": "You! Could've said that! Sooner!!"
+    },
+    {
+      "id": "select02_end.222",
+      "speaker": 892,
+      "slot": 1261,
+      "en": "Um... I'm starting to lose track of what's going on.",
+      "flat": 1262
+    },
+    {
+      "id": "select02_end.223",
+      "speaker": 2194,
+      "slot": 1151,
+      "en": "Oh, for crying out loud! He only started at the agency last week, right? So that's not why he took time off from the gym.",
+      "flat": 1152
+    },
+    {
+      "id": "select02_end.224",
+      "speaker": 2194,
+      "slot": 1769,
+      "en": "His gym shift runs from late afternoon into the evening. Makes sense he'd take time off if he's got something else going on then.",
+      "flat": 1770
+    },
+    {
+      "id": "select02_end.225",
+      "speaker": 2194,
+      "slot": 1563,
+      "en": "But he wants the money. So he took the job at the agency 'cause it pays well. Now he doesn't have time for classes or training.",
+      "flat": 1564
+    },
+    {
+      "id": "select02_end.226",
+      "speaker": 2194,
+      "slot": 1538,
+      "en": "That's how it looks to me, going by the timing. What do you think?",
+      "flat": 1539
+    },
+    {
+      "id": "select02_end.227",
+      "speaker": 2187,
+      "slot": 1051,
+      "en": "...Totomaru... You're pretty dense, but you're quick on the uptake.",
+      "flat": 1052
+    },
+    {
+      "id": "select02_end.228",
+      "speaker": 2194,
+      "slot": 1150,
+      "en": "Huh? You making fun of me?"
+    },
+    {
+      "id": "select02_end.229",
+      "speaker": 2187,
+      "slot": 1373,
+      "en": "No, no. But what could he be doing in the evenings that'd get him hurt? Now you've really got me curious.",
+      "flat": 1374,
+      "reading": 1375
+    },
+    {
+      "id": "select02_end.230",
+      "speaker": 892,
+      "slot": 2394,
+      "en": "(Getting hurt in the evenings...? I thought he was visiting Minoru-kun in the hospital. Maybe this has nothing to do with that...?)",
+      "flat": 2395
+    },
+    {
+      "id": "select02_end.231",
+      "speaker": 2194,
+      "slot": 2004,
+      "en": "Yeah. I'm dying to know. All right, Hikaru!",
+      "flat": 2005
+    },
+    {
+      "id": "select02_end.232",
+      "speaker": 892,
+      "slot": 1275,
+      "en": "Huh?"
+    },
+    {
+      "id": "select02_end.233",
+      "speaker": 2194,
+      "slot": 1342,
+      "en": "You've come this far. Go on the offensive! Do whatever it takes to get Konparu to tell you what's keeping him so busy!",
+      "flat": 1343
+    },
+    {
+      "id": "select02_end.234",
+      "speaker": 892,
+      "slot": 1233,
+      "en": "Wh-What...? He told me to leave him alone just this morning...",
+      "flat": 1234
+    },
+    {
+      "id": "select02_end.235",
+      "speaker": 2194,
+      "slot": 1512,
+      "en": "Who cares?! Beat it out of him if you have to! You're a man, aren't you?! Don't back down! Stick to him like glue!!",
+      "flat": 1513
+    },
+    {
+      "id": "select02_end.236",
+      "speaker": 892,
+      "slot": 2348,
+      "en": "(I'm a girl, actually...)"
+    },
+    {
+      "id": "select02_end.237",
+      "speaker": 2187,
+      "slot": 1721,
+      "en": "Hmm, might be worth a shot. He probably trusts you more than anyone else here.",
+      "flat": 1722
+    },
+    {
+      "id": "select02_end.238",
+      "speaker": 2165,
+      "slot": 1312,
+      "en": "Bunch of busybodies. Though I do wonder where he's going if he's skipping both school and the gym.",
+      "flat": 1313
+    },
+    {
+      "id": "select02_end.239",
+      "speaker": 892,
+      "slot": 2281,
+      "en": "(That's right. Konparu-kun had his heart set on winning the rookie tournament...)",
+      "flat": 2282
+    },
+    {
+      "id": "select02_end.240",
+      "speaker": 892,
+      "slot": 1693,
+      "en": "Something really is wrong, isn't it...? I just want to know what Konparu-kun's thinking. Even that would be enough.",
+      "flat": 1694
+    },
+    {
+      "id": "select02_end.241",
+      "speaker": 2187,
+      "slot": 1706,
+      "en": "There you go. Give it a try. If it hit you so hard you can't even get up, it's worth doing something about it yourself, right?",
+      "flat": 1707
+    },
+    {
+      "id": "select02_end.242",
+      "speaker": 892,
+      "slot": 1020,
+      "en": "...Right."
+    },
+    {
+      "id": "select02_end.243",
+      "speaker": 2194,
+      "slot": 1652,
+      "en": "Seriously, though, I'm worried about Konparu too. But if anybody can get through to him, it's you, Hikaru.",
+      "flat": 1653
+    },
+    {
+      "id": "select02_end.244",
+      "speaker": 2194,
+      "slot": 1683,
+      "en": "If it gets to be too much, I'll come running anytime. For now, just keep at it till you're satisfied, okay?",
+      "flat": 1684
+    },
+    {
+      "id": "select02_end.245",
+      "speaker": 892,
+      "slot": 1042,
+      "en": "...Okay! I'll go punch him till I'm satisfied!!",
+      "flat": 1043
+    },
+    {
+      "id": "select02_end.246",
+      "speaker": 2194,
+      "slot": 1316,
+      "en": "Huh? Oh, yeah. Don't think that's quite what I meant, but good luck!",
+      "flat": 1317
+    },
+    {
+      "id": "select02_end.247",
+      "speaker": 2187,
+      "slot": 1812,
+      "en": "I'm a little concerned."
+    },
+    {
+      "id": "select02_end.248",
+      "speaker": 2165,
+      "slot": 1811,
+      "en": "I'm deeply concerned."
+    },
+    {
+      "id": "select02_end.249",
+      "speaker": 892,
+      "slot": 2399,
+      "en": "(I wonder how Minoru-kun's doing...)"
+    },
+    {
+      "id": "select02_end.250",
+      "speaker": 892,
+      "slot": 2436,
+      "en": "(I never did ask how badly he was hurt, but Konparu-kun said he was his usual chatty self.)",
+      "flat": 2437
+    },
+    {
+      "id": "select02_end.251",
+      "speaker": 2173,
+      "slot": 1295,
+      "en": "Hey! Sorry I made you wait!",
+      "display": 2211
+    },
+    {
+      "id": "select02_end.252",
+      "speaker": 892,
+      "slot": 1920,
+      "en": "Minoru-kun. I'm sorry, you were in the middle of rehab, weren't you?",
+      "flat": 1921
+    },
+    {
+      "id": "select02_end.253",
+      "speaker": 2173,
+      "slot": 1201,
+      "en": "No, it's fine! I'm really happy you came to see me!",
+      "display": 2211,
+      "flat": 1202
+    },
+    {
+      "id": "select02_end.254",
+      "speaker": 892,
+      "slot": 1440,
+      "en": "You are? Oh, sit down here. It must be hard to stand for long.",
+      "flat": 1441
+    },
+    {
+      "id": "select02_end.255",
+      "speaker": 892,
+      "slot": 2402,
+      "en": "(Minoru-kun looks a lot better than I expected. He's dragging one leg a little, but he can walk with a cane.)",
+      "flat": 2403
+    },
+    {
+      "id": "select02_end.256",
+      "speaker": 892,
+      "slot": 1802,
+      "en": "How's rehab going? Is it tough?"
+    },
+    {
+      "id": "select02_end.257",
+      "speaker": 2173,
+      "slot": 1501,
+      "en": "Not really. It's actually kind of fun, and they tell me I'm doing great.",
+      "display": 2211,
+      "flat": 1502
+    },
+    {
+      "id": "select02_end.258",
+      "speaker": 892,
+      "slot": 1435,
+      "en": "That's good. Sounds like you won't need that cane much longer, then.",
+      "flat": 1436
+    },
+    {
+      "id": "select02_end.259",
+      "speaker": 2173,
+      "slot": 1215,
+      "en": "Yeah. I wanna get out of here and go home soon. It's boring in the hospital, and Mom and my big brother are too busy to visit much...",
+      "display": 2211,
+      "flat": 1216
+    },
+    {
+      "id": "select02_end.260",
+      "speaker": 892,
+      "slot": 1004,
+      "en": "...Really?"
+    },
+    {
+      "id": "select02_end.261",
+      "speaker": 2173,
+      "slot": 1075,
+      "en": "Oh, it's not their fault! I know they're both really busy.",
+      "display": 2211,
+      "flat": 1076
+    },
+    {
+      "id": "select02_end.262",
+      "speaker": 892,
+      "slot": 973,
+      "en": "......"
+    },
+    {
+      "id": "select02_end.263",
+      "speaker": 2173,
+      "slot": 2021,
+      "en": "I bet it's hard paying for the hospital and stuff too. They said we might get some money if they found the person driving the car that hit me.",
+      "display": 2211,
+      "flat": 2022
+    },
+    {
+      "id": "select02_end.264",
+      "speaker": 2173,
+      "slot": 2036,
+      "en": "But I guess they still don't know who it was...",
+      "display": 2211
+    },
+    {
+      "id": "select02_end.265",
+      "speaker": 892,
+      "slot": 2225,
+      "en": "(...So it was a hit-and-run.)"
+    },
+    {
+      "id": "select02_end.266",
+      "speaker": 892,
+      "slot": 1482,
+      "en": "That's... really tough."
+    },
+    {
+      "id": "select02_end.267",
+      "speaker": 2173,
+      "slot": 1217,
+      "en": "Yeah. So don't tell them I was feeling down, okay...?",
+      "display": 2211,
+      "flat": 1221
+    },
+    {
+      "id": "select02_end.268",
+      "speaker": 892,
+      "slot": 1056,
+      "en": "...I won't. You just concentrate on getting better, Minoru-kun.",
+      "flat": 1057
+    },
+    {
+      "id": "select02_end.269",
+      "speaker": 2173,
+      "slot": 1420,
+      "en": "Right. I'm my big brother's little brother, you know. I'm pretty good at sports.",
+      "display": 2211,
+      "flat": 1421
+    },
+    {
+      "id": "select02_end.270",
+      "speaker": 2173,
+      "slot": 1296,
+      "en": "I can't fight like him, but I'm the fastest runner in my class. He always tells me how great I did on sports day.",
+      "display": 2211,
+      "flat": 1297
+    },
+    {
+      "id": "select02_end.271",
+      "speaker": 892,
+      "slot": 1437,
+      "en": "Really? You have a great big brother."
+    },
+    {
+      "id": "select02_end.272",
+      "speaker": 2173,
+      "slot": 1422,
+      "en": "I sure do! He's super strong, and he's definitely gonna be world champion one day! Then I'll be the champ's little brother!",
+      "display": 2211,
+      "flat": 1423
+    },
+    {
+      "id": "select02_end.273",
+      "speaker": 892,
+      "slot": 1635,
+      "en": "Hehe, that's right."
+    },
+    {
+      "id": "select02_end.274",
+      "speaker": 2173,
+      "slot": 1293,
+      "en": "And you'll be the champ's friend! I can't wait.",
+      "display": 2211,
+      "flat": 1294
+    },
+    {
+      "id": "select02_end.275",
+      "speaker": 892,
+      "slot": 1419,
+      "en": "Yeah..."
+    },
+    {
+      "id": "select02_end.276",
+      "speaker": 892,
+      "slot": 2413,
+      "en": "(That hit me harder than I expected...)"
+    },
+    {
+      "id": "select02_end.277",
+      "speaker": 892,
+      "slot": 2463,
+      "en": "(I was hoping to ask about Konparu-kun too, but how could I...?)",
+      "flat": 2464
+    },
+    {
+      "id": "select02_end.278",
+      "speaker": 892,
+      "slot": 2300,
+      "en": "(I'm so glad Minoru-kun seemed to be doing well, though. At this rate, he should be able to come home soon.)",
+      "flat": 2301
+    },
+    {
+      "id": "select02_end.279",
+      "speaker": 892,
+      "slot": 2226,
+      "en": "(...A hit-and-run... If they don't catch the driver, the family has to cover the medical bills. And they don't have a lot of money.)",
+      "flat": 2227
+    },
+    {
+      "id": "select02_end.280",
+      "speaker": 892,
+      "slot": 2461,
+      "en": "(Maybe that's why Konparu-kun and his mom are both so busy... They've had to take on extra work...)",
+      "flat": 2462
+    },
+    {
+      "id": "select02_end.281",
+      "speaker": 892,
+      "slot": 2297,
+      "en": "(If that's it, then maybe it really is none of my business...)",
+      "flat": 2298
+    },
+    {
+      "id": "select02_end.282",
+      "speaker": 892,
+      "slot": 2218,
+      "en": "(But...!)"
+    },
+    {
+      "id": "select02_end.283",
+      "speaker": 892,
+      "slot": 1705,
+      "en": "All right."
+    },
+    {
+      "id": "select02_end.284",
+      "speaker": 892,
+      "slot": 2456,
+      "en": "(I'm going to follow Konparu-kun and see where he goes.)"
+    },
+    {
+      "id": "select02_end.285",
+      "speaker": 892,
+      "slot": 2443,
+      "en": "(I decided I wouldn't back down until I was satisfied. I can't go home feeling like this.)",
+      "flat": 2444
+    },
+    {
+      "id": "select02_end.286",
+      "speaker": 892,
+      "slot": 2341,
+      "en": "(I finally made a friend. I want to understand what he's doing, come to terms with it... and give him my full support.)",
+      "flat": 2342
+    },
+    {
+      "id": "select02_end.287",
+      "speaker": 892,
+      "slot": 2286,
+      "en": "(Besides, if he's going to be the champion Minoru-kun dreams of seeing, he has to enter the rookie tournament and win it first.)",
+      "flat": 2287
+    },
+    {
+      "id": "select02_end.288",
+      "speaker": 892,
+      "slot": 2283,
+      "en": "(And I promised I'd help him do that...!)",
+      "flat": 2284
+    },
+    {
+      "id": "select02_end.289",
+      "speaker": 892,
+      "slot": 1682,
+      "en": "Hello?"
+    },
+    {
+      "id": "select02_end.290",
+      "speaker": 2187,
+      "slot": 1142,
+      "en": "Oh, Hikaru? Just as we thought. Konparu's here for work.",
+      "flat": 1143
+    },
+    {
+      "id": "select02_end.291",
+      "speaker": 892,
+      "slot": 1827,
+      "en": "Is he still at the agency?"
+    },
+    {
+      "id": "select02_end.292",
+      "speaker": 2187,
+      "slot": 1666,
+      "en": "He's still here, but I think he's about to finish up. If you want to see him, you'd better hurry.",
+      "flat": 1667
+    },
+    {
+      "id": "select02_end.293",
+      "speaker": 892,
+      "slot": 1880,
+      "en": "Got it! I'm not actually going to meet him. I'm going to tail him.",
+      "flat": 1881
+    },
+    {
+      "id": "select02_end.294",
+      "speaker": 2187,
+      "slot": 1624,
+      "en": "Haha, nice. Sounds like fun. I asked around a little. Apparently Konparu's shifts always end in the late afternoon.",
+      "flat": 1625
+    },
+    {
+      "id": "select02_end.295",
+      "speaker": 2187,
+      "slot": 1958,
+      "en": "Looks like Totomaru called it. Now, where could he be going from here? Have fun trying not to get caught.",
+      "flat": 1959
+    },
+    {
+      "id": "select02_end.296",
+      "speaker": 892,
+      "slot": 1131,
+      "en": "Thank you!"
+    },
+    {
+      "id": "select02_end.297",
+      "speaker": 892,
+      "slot": 2343,
+      "en": "(Okay, I'd better hurry. If I follow Konparu-kun now, I should be able to find out where he goes and what he does there.)",
+      "flat": 2344
+    },
+    {
+      "id": "select02_end.298",
+      "speaker": 892,
+      "slot": 2309,
+      "en": "(He's in a hurry to get somewhere... He's definitely not headed home, or to the gym or the hospital.)",
+      "flat": 2310
+    },
+    {
+      "id": "select02_end.299",
+      "speaker": 892,
+      "slot": 2311,
+      "en": "(Where's he going? I don't know this area very well. I'm afraid I'm going to lose him.)",
+      "flat": 2312
+    },
+    {
+      "id": "select02_end.300",
+      "speaker": 892,
+      "slot": 2251,
+      "en": "(Oh, he went into a building. That must be it.)"
+    },
+    {
+      "id": "select02_end.301",
+      "speaker": 892,
+      "slot": 2246,
+      "en": "(...Huh? It looks like an ordinary office building... but there's no sign saying which companies are in it.)",
+      "flat": 2247
+    },
+    {
+      "id": "select02_end.302",
+      "speaker": 892,
+      "slot": 2374,
+      "en": "(Guess I won't know till I go in. I'll just step inside and have a look--)",
+      "flat": 2375
+    },
+    {
+      "id": "select02_end.303",
+      "speaker": 892,
+      "slot": 1133,
+      "en": "Huh?"
+    },
+    {
+      "id": "select02_end.304",
+      "speaker": 892,
+      "slot": 2471,
+      "en": "(It's locked...)"
+    },
+    {
+      "id": "select02_end.305",
+      "speaker": 892,
+      "slot": 2360,
+      "en": "(No good. I think this card reader controls the lock. So I can't get in without a card...)",
+      "flat": 2361
+    },
+    {
+      "id": "select02_end.306",
+      "speaker": 2175,
+      "slot": 1284,
+      "en": "Hey, kid. Move it."
+    },
+    {
+      "id": "select02_end.307",
+      "speaker": 892,
+      "slot": 1724,
+      "en": "Hm?"
+    },
+    {
+      "id": "select02_end.308",
+      "speaker": 2175,
+      "slot": 1759,
+      "en": "This ain't a place for kids. Get lost."
+    },
+    {
+      "id": "select02_end.309",
+      "speaker": 892,
+      "slot": 973,
+      "en": "......"
+    },
+    {
+      "id": "select02_end.310",
+      "speaker": 892,
+      "slot": 2279,
+      "en": "(He looks like he works out a lot. And he's got a card...)",
+      "flat": 2280
+    },
+    {
+      "id": "select02_end.311",
+      "speaker": 892,
+      "slot": 1341,
+      "en": "What do people do here?"
+    },
+    {
+      "id": "select02_end.312",
+      "speaker": 2175,
+      "slot": 2039,
+      "en": "Didn't you hear me? I said get the hell out of here.",
+      "flat": 2040
+    },
+    {
+      "id": "select02_end.313",
+      "speaker": 892,
+      "slot": 2038,
+      "en": "I heard you. That's why I asked."
+    },
+    {
+      "id": "select02_end.314",
+      "speaker": 2175,
+      "slot": 1107,
+      "en": "Huh?! Guess I gotta beat it into you!",
+      "flat": 1108
+    },
+    {
+      "id": "select02_end.315",
+      "speaker": 892,
+      "slot": 2351,
+      "en": "(It might be quicker to just \"borrow\" his card.)"
+    },
+    {
+      "id": "select02_end.316",
+      "speaker": 892,
+      "slot": 1392,
+      "en": "Excuse me, could I borrow that?"
+    },
+    {
+      "id": "select02_end.317",
+      "speaker": 2175,
+      "slot": 1572,
+      "en": "You really do have a death wish, huh? Get ready, you little shit!!",
+      "flat": 1573
+    },
+    {
+      "id": "dummy29.001",
+      "speaker": 892,
+      "slot": 1758,
+      "en": "I'll be borrowing your card."
+    },
+    {
+      "id": "dummy29.002",
+      "speaker": 2175,
+      "slot": 1327,
+      "en": "Guh... Ugh..."
+    },
+    {
+      "id": "dummy29.003",
+      "speaker": 892,
+      "slot": 2345,
+      "en": "(Good, it's open.)"
+    },
+    {
+      "id": "dummy29.004",
+      "speaker": 892,
+      "slot": 2392,
+      "en": "(Stairs leading underground... This is getting awfully suspicious. I'd better keep an eye out for escape routes as I go.)",
+      "flat": 2393
+    },
+    {
+      "id": "dummy29.005",
+      "speaker": 892,
+      "slot": 1340,
+      "en": "What is this place...?"
+    },
+    {
+      "id": "dummy29.006",
+      "speaker": 892,
+      "slot": 2366,
+      "en": "(A ring and a crowd... A martial arts venue? But something feels very wrong here.)",
+      "flat": 2367
+    },
+    {
+      "id": "dummy29.007",
+      "speaker": 2131,
+      "slot": 1994,
+      "en": "Coming up next! Number 16 versus Number 55! A veteran boxer takes on a newcomer to the ring who fights with jiu-jitsu!",
+      "flat": 1995
+    },
+    {
+      "id": "dummy29.008",
+      "speaker": 2131,
+      "slot": 1828,
+      "en": "This is a no-rules match! Anything goes in this fight, and there are only two ways to lose. Pass out or tap out!",
+      "flat": 1829
+    },
+    {
+      "id": "dummy29.009",
+      "speaker": 2131,
+      "slot": 1998,
+      "en": "Will the veteran pound the rookie into the mat? Or will the little grappler force him into submission? Don't miss this one!",
+      "flat": 1999
+    },
+    {
+      "id": "dummy29.010",
+      "speaker": 2131,
+      "slot": 1746,
+      "en": "Check the board on your right for the odds. Betting closes soon!",
+      "flat": 1747
+    },
+    {
+      "id": "dummy29.011",
+      "speaker": 892,
+      "slot": 2473,
+      "en": "(Those numbers on the board are the odds. Could this be...?)",
+      "flat": 2474
+    },
+    {
+      "id": "dummy29.012",
+      "speaker": 2200,
+      "slot": 1785,
+      "en": "Ha! Sixteen's up against a rookie? He wins over eighty percent of his fights as it is. Where's the fun in betting on that?",
+      "flat": 1786
+    },
+    {
+      "id": "dummy29.013",
+      "speaker": 2201,
+      "slot": 2030,
+      "en": "You haven't heard? That rookie's three for three. Every guy he's fought has tapped out in under three minutes.",
+      "flat": 2031
+    },
+    {
+      "id": "dummy29.014",
+      "speaker": 2200,
+      "slot": 1054,
+      "en": "...Maybe they were just lousy fighters."
+    },
+    {
+      "id": "dummy29.015",
+      "speaker": 2201,
+      "slot": 1738,
+      "en": "Take a chance on him. You'll see. My money's on him winning again today.",
+      "flat": 1739
+    },
+    {
+      "id": "dummy29.016",
+      "speaker": 2202,
+      "slot": 1742,
+      "en": "Hey, who'd you pick?"
+    },
+    {
+      "id": "dummy29.017",
+      "speaker": 2203,
+      "slot": 1968,
+      "en": "Put a hundred grand on the rookie. He'd better win.",
+      "flat": 1969
+    },
+    {
+      "id": "dummy29.018",
+      "speaker": 2202,
+      "slot": 1794,
+      "en": "No shit? You went all out. Can't wait to see how that pans out.",
+      "flat": 1795
+    },
+    {
+      "id": "dummy29.019",
+      "speaker": 892,
+      "slot": 2239,
+      "en": "(...Illegal gambling... Why would he come to a place like this...? I've got a really bad feeling about this.)",
+      "flat": 2240
+    },
+    {
+      "id": "dummy29.020",
+      "speaker": 2131,
+      "slot": 1791,
+      "en": "Betting is closed! It's time for our match! Fighters, step into the ring!!",
+      "flat": 1792
+    },
+    {
+      "id": "dummy29.021",
+      "speaker": 2131,
+      "slot": 2097,
+      "en": "Number 16! A veteran boxer known for the heavy punches he honed in the pros!",
+      "flat": 2099
+    },
+    {
+      "id": "dummy29.022",
+      "speaker": 892,
+      "slot": 2368,
+      "en": "(No referee. Nobody in either corner. Just the fighters and the crowd...)",
+      "flat": 2369
+    },
+    {
+      "id": "dummy29.023",
+      "speaker": 2131,
+      "slot": 2105,
+      "en": "Number 55! An undefeated rising star in jiu-jitsu! Can he show us what he's made of against a veteran?!",
+      "flat": 2106
+    },
+    {
+      "id": "dummy29.024",
+      "speaker": 892,
+      "slot": 2252,
+      "en": "(Oh...)"
+    },
+    {
+      "id": "dummy29.025",
+      "speaker": 892,
+      "slot": 2331,
+      "en": "(This is... the worst.)"
+    },
+    {
+      "id": "dummy29.026",
+      "speaker": 2131,
+      "slot": 1475,
+      "en": "And now... FIGHT!!"
+    },
+    {
+      "id": "dummy29.027",
+      "speaker": 2203,
+      "slot": 1754,
+      "en": "Come on, rookie!! You better be ready to die for my hundred grand!",
+      "flat": 1755
+    },
+    {
+      "id": "dummy29.028",
+      "speaker": 2204,
+      "slot": 2098,
+      "en": "Sixteen! Put that little runt down in one punch!!",
+      "flat": 2100
+    },
+    {
+      "id": "dummy29.029",
+      "speaker": 892,
+      "slot": 2364,
+      "en": "(No rules, no referee, and the only way out is to lose consciousness or tap out. Of course people get hurt.)",
+      "flat": 2365
+    },
+    {
+      "id": "dummy29.030",
+      "speaker": 892,
+      "slot": 2362,
+      "en": "(So this is where he got those cuts I saw during training...)",
+      "flat": 2363
+    },
+    {
+      "id": "dummy29.031",
+      "speaker": 2131,
+      "slot": 2095,
+      "en": "A flurry of jabs from Number 16, and not one connects! Number 55 calmly keeps his distance!",
+      "flat": 2096
+    },
+    {
+      "id": "dummy29.032",
+      "speaker": 892,
+      "slot": 2382,
+      "en": "(He's slow. Against someone like that... Konparu-kun can win.)"
+    },
+    {
+      "id": "dummy29.033",
+      "speaker": 2131,
+      "slot": 2066,
+      "en": "A lightning-fast tackle! Sixteen's caught in a full mount! He's in trouble now!",
+      "flat": 2067
+    },
+    {
+      "id": "dummy29.034",
+      "speaker": 892,
+      "slot": 2242,
+      "en": "(...! That boxer's going for his eyes! Even in a no-rules match, that's too dangerous!)",
+      "flat": 2243
+    },
+    {
+      "id": "dummy29.035",
+      "speaker": 2131,
+      "slot": 2064,
+      "en": "That was FAST!! From a full mount straight into a foot choke! Number 16 taps out! It's over!!",
+      "flat": 2065
+    },
+    {
+      "id": "dummy29.036",
+      "speaker": 2200,
+      "slot": 1206,
+      "en": "YEAHHHH!!"
+    },
+    {
+      "id": "dummy29.037",
+      "speaker": 2204,
+      "slot": 1632,
+      "en": "You've gotta be kidding me!!"
+    },
+    {
+      "id": "dummy29.038",
+      "speaker": 2203,
+      "slot": 1977,
+      "en": "You're the best, Fifty-Five!!"
+    },
+    {
+      "id": "dummy29.039",
+      "speaker": 892,
+      "slot": 2354,
+      "en": "(He won without getting hurt. Thank goodness... But...)",
+      "flat": 2355
+    },
+    {
+      "id": "dummy29.040",
+      "speaker": 892,
+      "slot": 2278,
+      "en": "(There's no way this is okay.)"
+    },
+    {
+      "id": "dummy29.041",
+      "speaker": 2214,
+      "slot": 973,
+      "en": "......"
+    },
+    {
+      "id": "dummy29.042",
+      "speaker": 892,
+      "slot": 2435,
+      "en": "(How am I supposed to come to terms with this?)"
+    },
+    {
+      "id": "dummy29.043",
+      "speaker": 892,
+      "slot": 2277,
+      "en": "(This... This is wrong...)"
+    },
+    {
+      "id": "dummy29.044",
+      "speaker": 892,
+      "slot": 1516,
+      "en": "I'm home..."
+    },
+    {
+      "id": "dummy29.045",
+      "speaker": 2166,
+      "slot": 1308,
+      "en": "Welcome home, Young Miss. You're quite late today.",
+      "flat": 1309
+    },
+    {
+      "id": "dummy29.046",
+      "speaker": 892,
+      "slot": 1620,
+      "en": "Yes, I... got held up a little..."
+    },
+    {
+      "id": "dummy29.047",
+      "speaker": 2166,
+      "slot": 1842,
+      "en": "Did something happen?"
+    },
+    {
+      "id": "dummy29.048",
+      "speaker": 892,
+      "slot": 2232,
+      "en": "(...Maybe Sakaguchi-san's heard rumors, at least.)",
+      "flat": 2233
+    },
+    {
+      "id": "dummy29.049",
+      "speaker": 892,
+      "slot": 1120,
+      "en": "Um, Sakaguchi-san, have you ever heard of an underground fighting arena where people gamble illegally...?",
+      "flat": 1121
+    },
+    {
+      "id": "dummy29.050",
+      "speaker": 2166,
+      "slot": 1905,
+      "en": "An underground fighting arena? I hear about illegal gambling all over the place, but... Hmm...",
+      "flat": 1906
+    },
+    {
+      "id": "dummy29.051",
+      "speaker": 892,
+      "slot": 1576,
+      "en": "You haven't...?"
+    },
+    {
+      "id": "dummy29.052",
+      "speaker": 2166,
+      "slot": 1462,
+      "en": "Why do you ask?"
+    },
+    {
+      "id": "dummy29.053",
+      "speaker": 892,
+      "slot": 1203,
+      "en": "Oh, if you don't know, it's fine. I just wanted to ask you about it if you did.",
+      "flat": 1204
+    },
+    {
+      "id": "dummy29.054",
+      "speaker": 2166,
+      "slot": 1427,
+      "en": "I see. Well, with people in illegal gambling, money comes first, last and always. A young lady like you should steer clear of them.",
+      "flat": 1428
+    },
+    {
+      "id": "dummy29.055",
+      "speaker": 892,
+      "slot": 1314,
+      "en": "Money..."
+    },
+    {
+      "id": "dummy29.056",
+      "speaker": 2166,
+      "slot": 1660,
+      "en": "Mind you, plenty of our own boys are in on it, so I'm hardly one to talk...",
+      "flat": 1661
+    },
+    {
+      "id": "dummy29.057",
+      "speaker": 2166,
+      "slot": 1081,
+      "en": "Oh, I'll just warm up your dinner. Give me a minute.",
+      "flat": 1082
+    },
+    {
+      "id": "dummy29.058",
+      "speaker": 892,
+      "slot": 1912,
+      "en": "It's okay, I can do that myself. Thank you for always cooking for me.",
+      "flat": 1913
+    },
+    {
+      "id": "dummy29.059",
+      "speaker": 2166,
+      "slot": 1599,
+      "en": "Oh, you honor me... You're too kind, Young Miss. Never once have I heard those words from the Young Master.",
+      "flat": 1600
+    },
+    {
+      "id": "dummy29.060",
+      "speaker": 2166,
+      "slot": 1658,
+      "en": "Then again, you know what they say about the children who give you the most trouble. That's part of his charm.",
+      "flat": 1659
+    },
+    {
+      "id": "dummy29.061",
+      "speaker": 892,
+      "slot": 1021,
+      "en": "...Haha."
+    },
+    {
+      "id": "dummy29.062",
+      "speaker": 892,
+      "slot": 959,
+      "en": "...Whew."
+    },
+    {
+      "id": "dummy29.063",
+      "speaker": 892,
+      "slot": 2438,
+      "en": "(A good dinner's given me a little energy to think...)",
+      "flat": 2439
+    },
+    {
+      "id": "dummy29.064",
+      "speaker": 892,
+      "slot": 2234,
+      "en": "(I spent the whole way home wondering why Konparu-kun was fighting in a place like that.)",
+      "flat": 2235
+    },
+    {
+      "id": "dummy29.065",
+      "speaker": 2166,
+      "slot": 2107,
+      "en": "I see. Well, with people in illegal gambling, money comes first, last and always. A young lady like you should steer clear of them.",
+      "flat": 2108
+    },
+    {
+      "id": "dummy29.066",
+      "speaker": 892,
+      "slot": 2333,
+      "en": "(Maybe Sakaguchi-san's right after all... The only explanation I can think of is the prize money.)",
+      "flat": 2334
+    },
+    {
+      "id": "dummy29.067",
+      "speaker": 892,
+      "slot": 2372,
+      "en": "(Even in the little time I spent there, I saw a lot of money changing hands. The fighters must get a big cut too.)",
+      "flat": 2373
+    },
+    {
+      "id": "dummy29.068",
+      "speaker": 892,
+      "slot": 2454,
+      "en": "(I hate to think Konparu-kun would do something illegal for money...)",
+      "flat": 2455
+    },
+    {
+      "id": "dummy29.069",
+      "speaker": 892,
+      "slot": 2224,
+      "en": "(...But now it all fits.)"
+    },
+    {
+      "id": "dummy29.070",
+      "speaker": 892,
+      "slot": 2258,
+      "en": "(If anyone found out he was fighting there, it would cause trouble for the gym he belongs to.)",
+      "flat": 2259
+    },
+    {
+      "id": "dummy29.071",
+      "speaker": 892,
+      "slot": 2293,
+      "en": "(So he stopped going to the gym. He started training with me instead. To win those fights.)",
+      "flat": 2294
+    },
+    {
+      "id": "dummy29.072",
+      "speaker": 892,
+      "slot": 2414,
+      "en": "(That's why he suddenly wanted to work on his stand-up.)",
+      "flat": 2415
+    },
+    {
+      "id": "dummy29.073",
+      "speaker": 892,
+      "slot": 2256,
+      "en": "(He set aside his usual focus on grappling and went back to the basics of striking so he'd be ready for any opponent.)",
+      "flat": 2257
+    },
+    {
+      "id": "dummy29.074",
+      "speaker": 892,
+      "slot": 2288,
+      "en": "(There's... nothing wrong with that. It's just like Konparu-kun to go all out to get stronger.)",
+      "flat": 2289
+    },
+    {
+      "id": "dummy29.075",
+      "speaker": 892,
+      "slot": 2302,
+      "en": "(But Konparu-kun said...)"
+    },
+    {
+      "id": "dummy29.076",
+      "speaker": 2214,
+      "slot": 1975,
+      "en": "I don't want to waste time. If there's something I can do for my future, I give it my all.",
+      "flat": 1976
+    },
+    {
+      "id": "dummy29.077",
+      "speaker": 892,
+      "slot": 1409,
+      "en": "Right. You're aiming to be world champion, after all.",
+      "flat": 1410
+    },
+    {
+      "id": "dummy29.078",
+      "speaker": 2214,
+      "slot": 1102,
+      "en": "Yeah. It'll take extraordinary effort. But if I keep training day after day, I'm sure I can get there.",
+      "flat": 1103
+    },
+    {
+      "id": "dummy29.079",
+      "speaker": 892,
+      "slot": 2370,
+      "en": "(Weren't you going to be world champion?)"
+    },
+    {
+      "id": "dummy29.080",
+      "speaker": 892,
+      "slot": 2260,
+      "en": "(If you keep taking money to fight like that, you'll never be able to fight in a legitimate ring again.)",
+      "flat": 2261
+    },
+    {
+      "id": "dummy29.081",
+      "speaker": 892,
+      "slot": 996,
+      "en": "...Ngh."
+    },
+    {
+      "id": "dummy29.082",
+      "speaker": 892,
+      "slot": 2228,
+      "en": "(...I'll talk to him one more time. Whatever it takes, I'll get Konparu-kun to meet me and we'll talk.)",
+      "flat": 2229
+    },
+    {
+      "id": "dummy29.083",
+      "speaker": 892,
+      "slot": 2313,
+      "en": "(Some things are wrong no matter what your circumstances are.)",
+      "flat": 2314
+    },
+    {
+      "id": "dummy29.084",
+      "speaker": 892,
+      "slot": 2315,
+      "en": "(And some dreams... you should never give up on, no matter what...)",
+      "flat": 2316
+    },
+    {
+      "id": "dummy29.085",
+      "speaker": 2214,
+      "slot": 973,
+      "en": "......"
+    },
+    {
+      "id": "dummy29.086",
+      "speaker": 892,
+      "slot": 2220,
+      "en": "(...There he is. He looks furious, but I guess I can't blame him...)",
+      "flat": 2221
+    },
+    {
+      "id": "dummy29.087",
+      "speaker": 2214,
+      "slot": 1301,
+      "en": "I didn't think you were that kind of person."
+    },
+    {
+      "id": "dummy29.088",
+      "speaker": 892,
+      "slot": 1800,
+      "en": "You mean my message? I'm sorry I threatened you. I didn't think you'd come unless I wrote that.",
+      "flat": 1801
+    },
+    {
+      "id": "dummy29.089",
+      "speaker": null,
+      "slot": 2148,
+      "en": "Here's what I sent him."
+    },
+    {
+      "id": "dummy29.090",
+      "speaker": null,
+      "slot": 945,
+      "en": "\"Meet me at school at seven in the morning. If you don't come, I'll tell Minoru-kun about Saturday's fight.\"",
+      "flat": 946
+    },
+    {
+      "id": "dummy29.091",
+      "speaker": null,
+      "slot": 2123,
+      "en": "Even I had to admit it was a pretty good threat.",
+      "flat": 2124
+    },
+    {
+      "id": "dummy29.092",
+      "speaker": 2214,
+      "slot": 1006,
+      "en": "...I can guess what this is about, but let's hear it."
+    },
+    {
+      "id": "dummy29.093",
+      "speaker": 892,
+      "slot": 1227,
+      "en": "Okay. I'm sure you know this already, but... I saw your match the other day.",
+      "flat": 1228
+    },
+    {
+      "id": "dummy29.094",
+      "speaker": 2214,
+      "slot": 1477,
+      "en": "And?"
+    },
+    {
+      "id": "dummy29.095",
+      "speaker": 892,
+      "slot": 1473,
+      "en": "And...? Konparu-kun, are you fighting there because you want to? Or is somebody forcing you?",
+      "flat": 1474
+    },
+    {
+      "id": "dummy29.096",
+      "speaker": 2214,
+      "slot": 2042,
+      "en": "It's my choice. ...You're going to tell me never to go back there, aren't you?",
+      "flat": 2043
+    },
+    {
+      "id": "dummy29.097",
+      "speaker": 892,
+      "slot": 1454,
+      "en": "Of course I am. You can't fight in a place like that.",
+      "flat": 1455
+    },
+    {
+      "id": "dummy29.098",
+      "speaker": 892,
+      "slot": 1824,
+      "en": "There's still time. If you don't quit before everybody knows your face, you'll never be able to fight aboveboard again.",
+      "flat": 1825
+    },
+    {
+      "id": "dummy29.099",
+      "speaker": 2214,
+      "slot": 1862,
+      "en": "I have no intention of quitting. I told you to leave me alone.",
+      "flat": 1863
+    },
+    {
+      "id": "dummy29.100",
+      "speaker": 892,
+      "slot": 1946,
+      "en": "How can I leave you alone?! Do you know what you're doing? Those fights are illegal!",
+      "flat": 1947
+    },
+    {
+      "id": "dummy29.101",
+      "speaker": 2214,
+      "slot": 1940,
+      "en": "Of course I know that. ...Why do you have to stick your nose into everything I do?",
+      "flat": 1941
+    },
+    {
+      "id": "dummy29.102",
+      "speaker": 2214,
+      "slot": 1855,
+      "en": "Whether I go to school or make money fighting in illegal matches, it's got nothing to do with you.",
+      "flat": 1856
+    },
+    {
+      "id": "dummy29.103",
+      "speaker": 892,
+      "slot": 1384,
+      "en": "Then what about your dream of becoming world champion?! That has something to do with me! I thought it was such a cool dream!",
+      "flat": 1385
+    },
+    {
+      "id": "dummy29.104",
+      "speaker": 2214,
+      "slot": 1007,
+      "en": "...!"
+    },
+    {
+      "id": "dummy29.105",
+      "speaker": 892,
+      "slot": 1520,
+      "en": "That's why I wanted to cheer you on! Winning the rookie tournament was supposed to be your first step, wasn't it?!",
+      "flat": 1521
+    },
+    {
+      "id": "dummy29.106",
+      "speaker": 892,
+      "slot": 1765,
+      "en": "You've stopped going to the gym. You're fighting with one eye out for dirty tricks, cutting your career short with every match.",
+      "flat": 1766
+    },
+    {
+      "id": "dummy29.107",
+      "speaker": 892,
+      "slot": 1139,
+      "en": "Keep fighting like that and you'll never be world champion. You won't even win the rookie tournament...!!",
+      "flat": 1140
+    },
+    {
+      "id": "dummy29.108",
+      "speaker": 2214,
+      "slot": 957,
+      "en": "So what if I don't?!!"
+    },
+    {
+      "id": "dummy29.109",
+      "speaker": 892,
+      "slot": 1540,
+      "en": "!"
+    },
+    {
+      "id": "dummy29.110",
+      "speaker": 2214,
+      "slot": 2072,
+      "en": "Even if I never get to enter the tournament... Even if I never become world champion, it's not that big a deal.",
+      "flat": 2073
+    },
+    {
+      "id": "dummy29.111",
+      "speaker": 892,
+      "slot": 1016,
+      "en": "...What are you saying...?"
+    },
+    {
+      "id": "dummy29.112",
+      "speaker": 2214,
+      "slot": 1490,
+      "en": "There are things I can't afford to lose. Compared to those... something like that...",
+      "flat": 1491
+    },
+    {
+      "id": "dummy29.113",
+      "speaker": 892,
+      "slot": 973,
+      "en": "......"
+    },
+    {
+      "id": "dummy29.114",
+      "speaker": 2214,
+      "slot": 963,
+      "en": "...At first, I just thought it'd be nice to make money doing something I was good at.",
+      "flat": 964
+    },
+    {
+      "id": "dummy29.115",
+      "speaker": 2214,
+      "slot": 1458,
+      "en": "Somewhere along the way, it turned into a dream. That's all. So it's easy to throw away. As long as I get paid, anything will do.",
+      "flat": 1459
+    },
+    {
+      "id": "dummy29.116",
+      "speaker": 892,
+      "slot": 1468,
+      "en": "That's just what you're telling yourself... isn't it?",
+      "flat": 1469
+    },
+    {
+      "id": "dummy29.117",
+      "speaker": 2214,
+      "slot": 976,
+      "en": "...Even if it is, that's fine. I don't need a dream that gets in my way.",
+      "flat": 977
+    },
+    {
+      "id": "dummy29.118",
+      "speaker": 2214,
+      "slot": 1914,
+      "en": "All I need is to protect what's precious to me. As long as I can do that... I'm sure I'll be able to let go someday...",
+      "flat": 1915
+    },
+    {
+      "id": "dummy29.119",
+      "speaker": 892,
+      "slot": 2446,
+      "en": "(Something he can't afford to lose... Something precious to him.)"
+    },
+    {
+      "id": "dummy29.120",
+      "speaker": 892,
+      "slot": 2449,
+      "en": "(I've spent enough time with him to know what that is. Konparu-kun hates pointless fights. The reason he fought me...)",
+      "flat": 2450
+    },
+    {
+      "id": "dummy29.121",
+      "speaker": 892,
+      "slot": 2396,
+      "en": "(...was to protect his family. To protect Minoru-kun.)"
+    },
+    {
+      "id": "dummy29.122",
+      "speaker": 892,
+      "slot": 1028,
+      "en": "...So there really is something you need a lot of money for?",
+      "flat": 1029
+    },
+    {
+      "id": "dummy29.123",
+      "speaker": 2214,
+      "slot": 1063,
+      "en": "...!!"
+    },
+    {
+      "id": "dummy29.124",
+      "speaker": 892,
+      "slot": 1433,
+      "en": "I see... I know it's hard to talk about.",
+      "flat": 1434
+    },
+    {
+      "id": "dummy29.125",
+      "speaker": 892,
+      "slot": 1554,
+      "en": "But is it more embarrassing than fighting in those matches?",
+      "flat": 1555
+    },
+    {
+      "id": "dummy29.126",
+      "speaker": 892,
+      "slot": 1909,
+      "en": "If it means so much to you that you'd give up your dream for it, you should be able to hold your head high and tell me.",
+      "flat": 1910
+    },
+    {
+      "id": "dummy29.127",
+      "speaker": 2214,
+      "slot": 1298,
+      "en": "You..."
+    },
+    {
+      "id": "dummy29.128",
+      "speaker": 2214,
+      "slot": 2051,
+      "en": "You don't pull your punches. You're right. I've never once been ashamed of protecting my family.",
+      "flat": 2052
+    },
+    {
+      "id": "dummy29.129",
+      "speaker": 892,
+      "slot": 2332,
+      "en": "(I knew it...)"
+    },
+    {
+      "id": "dummy29.130",
+      "speaker": 2214,
+      "slot": 1922,
+      "en": "I have to earn the money for Minoru's treatment. They told us he'll have permanent damage to his leg without surgery and specialized rehab.",
+      "flat": 1923
+    },
+    {
+      "id": "dummy29.131",
+      "speaker": 892,
+      "slot": 1063,
+      "en": "...!!"
+    },
+    {
+      "id": "dummy29.132",
+      "speaker": 2214,
+      "slot": 1973,
+      "en": "The longer we wait, the more likely it is he'll never fully recover. I need to make money as fast as I can.",
+      "flat": 1974
+    },
+    {
+      "id": "dummy29.133",
+      "speaker": 2214,
+      "slot": 2000,
+      "en": "Mom's looking into borrowing against her insurance policy or taking out a loan, but even getting approved takes time.",
+      "flat": 2001
+    },
+    {
+      "id": "dummy29.134",
+      "speaker": 2214,
+      "slot": 1479,
+      "en": "And either way we'd have to pay it all back. It's just too much money...",
+      "flat": 1480
+    },
+    {
+      "id": "dummy29.135",
+      "speaker": 892,
+      "slot": 1494,
+      "en": "How... How much could it cost?"
+    },
+    {
+      "id": "dummy29.136",
+      "speaker": 2214,
+      "slot": 1822,
+      "en": "More than I could ever hope to cover with ten or twenty years of earning a regular wage.",
+      "flat": 1823
+    },
+    {
+      "id": "dummy29.137",
+      "speaker": 2214,
+      "slot": 1549,
+      "en": "But they pay cash on the spot for those fights. Keep it up for a year or so and I should be able to cover the whole thing.",
+      "flat": 1550
+    },
+    {
+      "id": "dummy29.138",
+      "speaker": 892,
+      "slot": 2285,
+      "en": "(Even then, a whole year...)"
+    },
+    {
+      "id": "dummy29.139",
+      "speaker": 2214,
+      "slot": 951,
+      "en": "...That's my situation. Whatever you say, I've already made up my mind.",
+      "flat": 952
+    },
+    {
+      "id": "dummy29.140",
+      "speaker": 892,
+      "slot": 973,
+      "en": "......"
+    },
+    {
+      "id": "dummy29.141",
+      "speaker": 2214,
+      "slot": 999,
+      "en": "...I'll be going, then."
+    },
+    {
+      "id": "dummy29.142",
+      "speaker": 892,
+      "slot": 2275,
+      "en": "(Am I really going to stand here and let him walk away...?)"
+    },
+    {
+      "id": "dummy29.143",
+      "speaker": 892,
+      "slot": 2459,
+      "en": "(While Konparu-kun struggles all on his own and gives up on his dream...)",
+      "flat": 2460
+    },
+    {
+      "id": "dummy29.144",
+      "speaker": 892,
+      "slot": 2248,
+      "en": "(We're friends. We're supposed to be in this together. How can I let that happen?!)",
+      "flat": 2249
+    },
+    {
+      "id": "select03_01.001",
+      "speaker": 892,
+      "slot": 1315,
+      "en": "If you had the money...!!"
+    },
+    {
+      "id": "select03_01.002",
+      "speaker": 2214,
+      "slot": 1541,
+      "en": "?!"
+    },
+    {
+      "id": "select03_01.003",
+      "speaker": 892,
+      "slot": 948,
+      "en": "...You wouldn't have to fight there. Right?",
+      "flat": 949
+    },
+    {
+      "id": "select03_01.004",
+      "speaker": 2214,
+      "slot": 1525,
+      "en": "Even if that's true, it's got nothing to do with you. ...This is why I didn't want to tell you. Stay out of other people's family business.",
+      "flat": 1526
+    },
+    {
+      "id": "select03_01.005",
+      "speaker": 2214,
+      "slot": 1463,
+      "en": "Especially when there's money involved. I'll take care of my family myself. Nobody else gets a say in it.",
+      "flat": 1464
+    },
+    {
+      "id": "select03_02.001",
+      "speaker": 892,
+      "slot": 2078,
+      "en": "Konparu-kun!!"
+    },
+    {
+      "id": "select03_02.002",
+      "speaker": 2214,
+      "slot": 1009,
+      "en": "...! Let go of me. What else is there to say?",
+      "flat": 1010
+    },
+    {
+      "id": "select03_02.003",
+      "speaker": 892,
+      "slot": 1870,
+      "en": "I'm... not giving up! I know how serious you were about becoming world champion. And so does your family.",
+      "flat": 1871
+    },
+    {
+      "id": "select03_02.004",
+      "speaker": 892,
+      "slot": 1990,
+      "en": "We all shared that dream of seeing you on the world stage... So I'm going to look for another way.",
+      "flat": 1991
+    },
+    {
+      "id": "select03_02.005",
+      "speaker": 2214,
+      "slot": 966,
+      "en": "...You were the last person I wanted to tell about this.",
+      "flat": 970
+    },
+    {
+      "id": "select03_02.006",
+      "speaker": 892,
+      "slot": 1249,
+      "en": "Huh?"
+    },
+    {
+      "id": "select03_02.007",
+      "speaker": 2214,
+      "slot": 1514,
+      "en": "Because I knew you'd say that. Don't get so involved in other people's problems. Especially when there's money involved.",
+      "flat": 1515
+    },
+    {
+      "id": "select03_02.008",
+      "speaker": 2214,
+      "slot": 1460,
+      "en": "Even if you're doing it out of kindness, right now it just feels like you're interfering.",
+      "flat": 1461
+    },
+    {
+      "id": "select03_02.009",
+      "speaker": 892,
+      "slot": 1191,
+      "en": "Ugh..."
+    },
+    {
+      "id": "select03_02.010",
+      "speaker": 2214,
+      "slot": 1925,
+      "en": "My family, the money... I'll take care of it all myself.",
+      "flat": 1926
+    },
+    {
+      "id": "select03_02.011",
+      "speaker": 2214,
+      "slot": 1779,
+      "en": "You trained with me, shared my dream... and I gave up without a word. I'm sorry. That's why I can't keep dragging you into this.",
+      "flat": 1780
+    },
+    {
+      "id": "select03_02.012",
+      "speaker": 2214,
+      "slot": 1349,
+      "en": "We're done talking. It's got nothing to do with you. Forget it.",
+      "flat": 1350
+    },
+    {
+      "id": "select03_end.001",
+      "speaker": 892,
+      "slot": 2445,
+      "en": "(He's gone...)"
+    },
+    {
+      "id": "select03_end.002",
+      "speaker": null,
+      "slot": 2206,
+      "en": "Konparu-kun had a point. For all my big talk, I couldn't even begin to imagine how to come up with that much money.",
+      "flat": 2207
+    },
+    {
+      "id": "select03_end.003",
+      "speaker": null,
+      "slot": 943,
+      "en": "\"I'll take care of my family myself.\" I'd never known what it was like to have a family. I couldn't understand that feeling.",
+      "flat": 944
+    },
+    {
+      "id": "select03_end.004",
+      "speaker": null,
+      "slot": 2121,
+      "en": "But..."
+    },
+    {
+      "id": "select03_end.005",
+      "speaker": null,
+      "slot": 2114,
+      "en": "Even I knew how precious a family was.",
+      "flat": 2115
+    },
+    {
+      "id": "select03_end.006",
+      "speaker": null,
+      "slot": 2110,
+      "en": "I'd always wanted one so badly. A family to protect me. A family I could protect.",
+      "flat": 2111
+    },
+    {
+      "id": "select03_end.007",
+      "speaker": null,
+      "slot": 2117,
+      "en": "I envied Konparu-kun for being able to go to such lengths to protect his family. I even admired him for it.",
+      "flat": 2118
+    },
+    {
+      "id": "select03_end.008",
+      "speaker": null,
+      "slot": 2119,
+      "en": "And that was exactly why... I couldn't just stand by and watch him suffer.",
+      "flat": 2120
+    },
+    {
+      "id": "select03_end.009",
+      "speaker": 892,
+      "slot": 2306,
+      "en": "(I don't know what to do...)"
+    },
+    {
+      "id": "select03_end.010",
+      "speaker": null,
+      "slot": 2129,
+      "en": "I stood there in the empty classroom that morning, unable to move.",
+      "flat": 2130
+    }
+  ]
+}

@@ -1,0 +1,269 @@
+{
+  "name": "4_07_11_01.ks",
+  "offset": 45746,
+  "head": 369,
+  "size": 5209,
+  "count": 183,
+  "tag": "0xd4c362a57ba00a19",
+  "source_sha256": "a9afe5b613223063e06278984c4826bac6050a72a347bee642e48dffedd1c93c",
+  "labels": {
+    "170": "Mirako Fan A",
+    "160": "Fan A",
+    "171": "Mirako Fan B",
+    "161": "Fan B",
+    "172": "Mirako Fan C",
+    "162": "Fan C",
+    "168": "Mirako"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 170,
+      "slot": 125,
+      "en": "Eeeee! Looking gorgeous as ever, Mirako-kun!!",
+      "display": 160,
+      "flat": 126
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 171,
+      "slot": 146,
+      "en": "Yuta! Look over here!",
+      "display": 161
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 172,
+      "slot": 145,
+      "en": "Can I have your autograph?!",
+      "display": 162
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 168,
+      "slot": 141,
+      "en": "Haha, take it easy. I'm not going anywhere."
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 98,
+      "slot": 177,
+      "en": "(Oh no. Mirako-senpai and his fans are right in front of the gate...)",
+      "flat": 178
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 98,
+      "slot": 179,
+      "en": "(I really don't want to see him now, but I have to get through there to get to school.)",
+      "flat": 180
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 168,
+      "slot": 116,
+      "en": "Oh, morning, Hikaru."
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 98,
+      "slot": 182,
+      "en": "(He spotted me!)"
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 168,
+      "slot": 137,
+      "en": "How long were you planning to keep me waiting? Not a morning person?",
+      "flat": 138
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 98,
+      "slot": 119,
+      "en": "Huh? You were waiting for me? Why?",
+      "flat": 120
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 168,
+      "slot": 130,
+      "en": "Because I wanted to see you, obviously.",
+      "flat": 131
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 168,
+      "slot": 134,
+      "en": "And on that note..."
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 98,
+      "slot": 144,
+      "en": "Whoa!"
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 170,
+      "slot": 124,
+      "en": "Eeeee! Mirako-kun's hugging someone!",
+      "display": 160,
+      "flat": 127
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 171,
+      "slot": 148,
+      "en": "What's going on?!",
+      "display": 161
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 98,
+      "slot": 176,
+      "en": "(That's what I'd like to know!)"
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 168,
+      "slot": 142,
+      "en": "Haha, surprised? I like that look on you."
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 98,
+      "slot": 139,
+      "en": "L-let go! What do you think you're doing?!",
+      "flat": 140
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 168,
+      "slot": 149,
+      "en": "Nothing special. Just felt like giving you some attention."
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 172,
+      "slot": 150,
+      "en": "No way! What's Mirako-kun doing getting cozy with someone like that?!",
+      "display": 162,
+      "flat": 151
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 170,
+      "slot": 128,
+      "en": "What's with this kid lately?! He's a guy, for crying out loud!",
+      "display": 160,
+      "flat": 129
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 168,
+      "slot": 118,
+      "en": "Oh, no. She's a girl."
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 98,
+      "slot": 121,
+      "en": "What?!"
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 170,
+      "slot": 135,
+      "en": "Wh-what do you mean?! But that's a boy's uniform...",
+      "display": 160,
+      "flat": 136
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 168,
+      "slot": 152,
+      "en": "It's just a disguise, right? She's actually a girl.",
+      "flat": 153
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 98,
+      "slot": 132,
+      "en": "Hey, Senpai! Cut it out!"
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 168,
+      "slot": 122,
+      "en": "Oops, slipped away. I hear you're a good fighter. Guess you're stronger than most girls.",
+      "flat": 123
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 98,
+      "slot": 158,
+      "en": "No! It's because I'm a guy!"
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 168,
+      "slot": 143,
+      "en": "There you go again. I won't fall for that lie."
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 171,
+      "slot": 133,
+      "en": "Hey, are you really a girl?!",
+      "display": 161
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 170,
+      "slot": 156,
+      "en": "Pretending to be a boy to get close to Mirako-kun? That's unforgivable!",
+      "display": 160,
+      "flat": 157
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 98,
+      "slot": 181,
+      "en": "(I need to get out of here!)"
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 98,
+      "slot": 154,
+      "en": "Excuse me!"
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 170,
+      "slot": 117,
+      "en": "Hey, get back here!",
+      "display": 160
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 171,
+      "slot": 147,
+      "en": "Is that true?!",
+      "display": 161
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 172,
+      "slot": 155,
+      "en": "Mirako-kun, tell us what's going on!",
+      "display": 162
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 168,
+      "slot": 115,
+      "en": "..."
+    }
+  ]
+}

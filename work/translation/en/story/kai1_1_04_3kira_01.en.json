@@ -1,0 +1,128 @@
+{
+  "name": "kai1_1_04_3kira_01.ks",
+  "offset": 27167,
+  "head": 223,
+  "size": 3026,
+  "count": 110,
+  "tag": "0x81940170eb2c9512",
+  "source_sha256": "ed381acf9bb20292c042f9c9b8b5e632bd82c68b18dbb270fbfe669647ea2612",
+  "labels": {
+    "99": "Kira"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 64,
+      "slot": 86,
+      "en": "Why were you watching me the other day?",
+      "flat": 87
+    },
+    {
+      "id": "start.002",
+      "speaker": 99,
+      "slot": 82,
+      "en": "That's..."
+    },
+    {
+      "id": "start.003",
+      "speaker": 64,
+      "slot": 83,
+      "en": "That's what?"
+    },
+    {
+      "id": "start.004",
+      "speaker": 99,
+      "slot": 80,
+      "en": "...It's nothing. I was a little curious."
+    },
+    {
+      "id": "start.005",
+      "speaker": 64,
+      "slot": 91,
+      "en": "Curious about me?"
+    },
+    {
+      "id": "start.006",
+      "speaker": 99,
+      "slot": 77,
+      "en": "..."
+    },
+    {
+      "id": "start.007",
+      "speaker": 64,
+      "slot": 105,
+      "en": "(...He's gone quiet. Oh, maybe he was worried about me because I look so frail?)",
+      "flat": 106
+    },
+    {
+      "id": "select01.001",
+      "speaker": 64,
+      "slot": 90,
+      "en": "I'm fine! I may not look it, but I train!"
+    },
+    {
+      "id": "select01.002",
+      "speaker": 64,
+      "slot": 92,
+      "en": "I work out and go for long runs. People tend to underestimate me, so I make sure I can defend myself.",
+      "flat": 93
+    },
+    {
+      "id": "select01.003",
+      "speaker": 64,
+      "slot": 84,
+      "en": "I know I'm short compared to you, senpai, but I don't think I'm so weak you need to worry about me.",
+      "flat": 85
+    },
+    {
+      "id": "dummy1.001",
+      "speaker": 99,
+      "slot": 78,
+      "en": "...I see."
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 64,
+      "slot": 94,
+      "en": "Huh? He left... I wonder if that put his mind at ease.",
+      "flat": 95
+    },
+    {
+      "id": "select02.001",
+      "speaker": 64,
+      "slot": 89,
+      "en": "Were you worried about me because I'm your junior, senpai?"
+    },
+    {
+      "id": "select02.002",
+      "speaker": 99,
+      "slot": 79,
+      "en": "...Who knows?"
+    },
+    {
+      "id": "select02.003",
+      "speaker": 64,
+      "slot": 107,
+      "en": "(Judging by that reaction, maybe that's not quite it?)"
+    },
+    {
+      "id": "select02.004",
+      "speaker": 99,
+      "slot": 88,
+      "en": "Pay no attention to me."
+    },
+    {
+      "id": "select02.005",
+      "speaker": 64,
+      "slot": 81,
+      "en": "Huh?! Oh... He's gone."
+    },
+    {
+      "id": "select02.006",
+      "speaker": 64,
+      "slot": 108,
+      "en": "(How am I supposed to stop wondering about him now...?)",
+      "flat": 109
+    }
+  ]
+}

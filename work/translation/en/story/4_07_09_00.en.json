@@ -1,0 +1,25 @@
+{
+  "name": "4_07_09_00.ks",
+  "offset": 6680,
+  "head": 149,
+  "size": 1067,
+  "count": 73,
+  "tag": "0xb2a8bfb34b927ac9",
+  "source_sha256": "f49189c3ff4c096a268d6f4e5dffabe29a0d5ed9c82548fbcce18cae693c709b",
+  "labels": {},
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 53,
+      "slot": 66,
+      "en": "Whew, it just keeps getting hotter..."
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 53,
+      "slot": 64,
+      "en": "Still, it feels good to have such nice weather. I hope I can get through today in one piece.",
+      "flat": 65
+    }
+  ]
+}

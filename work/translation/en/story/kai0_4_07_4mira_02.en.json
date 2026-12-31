@@ -1,0 +1,66 @@
+{
+  "name": "kai0_4_07_4mira_02.ks",
+  "offset": 71417,
+  "head": 702,
+  "size": 13009,
+  "count": 349,
+  "tag": "0xcd729c350d13879",
+  "source_sha256": "9e51f1daf4550cb32034716d5b9b5da79b04f6a7978656a5b8a3e7102a568394",
+  "labels": {
+    "341": "Mirako"
+  },
+  "rows": [
+    {
+      "id": "repstart.001",
+      "speaker": 341,
+      "slot": 314,
+      "en": "Hey, got a minute?"
+    },
+    {
+      "id": "repstart.002",
+      "speaker": 265,
+      "slot": 317,
+      "en": "Mirako-senpai! Wh-what is it?"
+    },
+    {
+      "id": "repstart.003",
+      "speaker": 341,
+      "slot": 315,
+      "en": "Hehe, don't look so scared. You're making it look like I'm bullying you.",
+      "flat": 316
+    },
+    {
+      "id": "repstart.004",
+      "speaker": 341,
+      "slot": 312,
+      "en": "I'm just interested in you. In all sorts of ways...",
+      "flat": 313
+    },
+    {
+      "id": "repstart.005",
+      "speaker": 265,
+      "slot": 308,
+      "en": "Oh, I've got somewhere to be..."
+    },
+    {
+      "id": "repstart.006",
+      "speaker": 341,
+      "slot": 310,
+      "en": "Really? Sure you want to run away? That's as good as admitting it, you know.",
+      "flat": 311
+    },
+    {
+      "id": "repstart.007",
+      "speaker": 265,
+      "slot": 309,
+      "en": "Ugh..."
+    },
+    {
+      "id": "repstart.008",
+      "speaker": 265,
+      "slot": 347,
+      "en": "(No choice... I'll play along for a bit and get away before I slip up!)",
+      "flat": 348
+    }
+  ]
+}

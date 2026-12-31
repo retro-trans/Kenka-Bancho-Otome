@@ -1,0 +1,390 @@
+{
+  "name": "2_05_10_01.ks",
+  "offset": 82380,
+  "head": 479,
+  "size": 10054,
+  "count": 238,
+  "tag": "0xa339cdba4ff1aac1",
+  "source_sha256": "4586b9d58e58a0d7dac7f9fe1623cae1c0675162f72ba398321c78a35aeeee73",
+  "labels": {
+    "201": "Sakaguchi",
+    "208": "Konparu",
+    "206": "Minowa"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 112,
+      "slot": 182,
+      "en": "Good morning, Sakaguchi-san. Huh? Where's Hikaru-kun?",
+      "flat": 183
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 201,
+      "slot": 149,
+      "en": "Good morning, Young Miss! He's taking the morning off. Said, \"My blood pressure's, like, sooo low. I'm beat.\"",
+      "flat": 150
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 112,
+      "slot": 227,
+      "en": "(Even his excuses for calling in sick sound girly now...)"
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 112,
+      "slot": 224,
+      "en": "(I wanted to ask Hikaru-kun about that man I met yesterday.)",
+      "flat": 225
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 112,
+      "slot": 230,
+      "en": "(Maybe I should ask Sakaguchi-san.)"
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 112,
+      "slot": 184,
+      "en": "Sakaguchi-san, do you have a minute?"
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 201,
+      "slot": 163,
+      "en": "What is it?"
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 112,
+      "slot": 186,
+      "en": "Well, yesterday I met someone who said he was part of Hikaru-kun's family...",
+      "flat": 187
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 112,
+      "slot": 171,
+      "en": "Whoa! Sakaguchi-san, are you okay?!"
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 201,
+      "slot": 190,
+      "en": "The young master's family...? Wh-what did this man look like?",
+      "flat": 191
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 112,
+      "slot": 144,
+      "en": "Um, about as tall as you, pretty muscular, maybe in his early twenties...?",
+      "flat": 145
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 201,
+      "slot": 137,
+      "en": "...I see. That was probably Houoh-san."
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 112,
+      "slot": 193,
+      "en": "Houoh?"
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 201,
+      "slot": 192,
+      "en": "Houoh Onigashima. ...The young master's older brother."
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 112,
+      "slot": 142,
+      "en": "What?! Hikaru-kun's older brother?!"
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 112,
+      "slot": 223,
+      "en": "(Then he's my... big brother, too?)"
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 201,
+      "slot": 178,
+      "en": "They have different mothers, mind you. The two of them have never even lived under the same roof.",
+      "flat": 179
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 112,
+      "slot": 143,
+      "en": "Oh!"
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 112,
+      "slot": 221,
+      "en": "(Maybe that's why he didn't realize I wasn't Hikaru.)",
+      "flat": 222
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 201,
+      "slot": 174,
+      "en": "He's a hell of a fighter. A legendary bancho who took over Shishiku of all places in his first month there.",
+      "flat": 175
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 112,
+      "slot": 177,
+      "en": "A legendary bancho..."
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 201,
+      "slot": 151,
+      "en": "Nobody's seen him in about six months, but it seems he's back...",
+      "flat": 152
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 112,
+      "slot": 185,
+      "en": "Nobody's seen him?"
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 201,
+      "slot": 164,
+      "en": "That's right. Six months ago, Houoh-san was a third-year at Shishiku. One day he just vanished. Apparently he never went home, either.",
+      "flat": 165
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 112,
+      "slot": 155,
+      "en": "I see..."
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 112,
+      "slot": 135,
+      "en": "...Wait. If he was a third-year at Shishiku, then...",
+      "flat": 136
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 112,
+      "slot": 141,
+      "en": "Is he... eighteen?"
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 201,
+      "slot": 158,
+      "en": "Yes."
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 112,
+      "slot": 196,
+      "en": "!"
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 112,
+      "slot": 234,
+      "en": "(He doesn't look it...! I think I'll keep the part about him looking twenty-four to myself...)",
+      "flat": 235
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 201,
+      "slot": 161,
+      "en": "By the way, Young Miss, you might want to keep this from the young master.",
+      "flat": 162
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 112,
+      "slot": 138,
+      "en": "Oh, right. Hikaru-kun said he hates even talking about his family.",
+      "flat": 139
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 201,
+      "slot": 159,
+      "en": "That, too, but he's always had a particular dislike for Houoh-san...",
+      "flat": 160
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 201,
+      "slot": 180,
+      "en": "As potential heirs to the Onigashima Family, they've been compared to each other all their lives.",
+      "flat": 181
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 112,
+      "slot": 236,
+      "en": "(Heirs, huh? Even if they only share one parent, they're still brothers. And they've never lived together...)",
+      "flat": 237
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 112,
+      "slot": 233,
+      "en": "(It must be complicated.)"
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 112,
+      "slot": 167,
+      "en": "I understand. I won't say anything to Hikaru-kun.",
+      "flat": 168
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 112,
+      "slot": 226,
+      "en": "(Hikaru-kun's got a lot on his plate, too.)"
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 112,
+      "slot": 219,
+      "en": "(Still, I never dreamed I had another brother.)",
+      "flat": 220
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 112,
+      "slot": 213,
+      "en": "(A big brother... Come to think of it, there was someone like that for me once. Someone I called Big Brother...)",
+      "flat": 214
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 112,
+      "slot": 231,
+      "en": "(We were only together at the home for a little while, but he was always there to protect me.)",
+      "flat": 232
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 112,
+      "slot": 215,
+      "en": "(I wanted to be just like him. That's why I worked so hard to get stronger.)",
+      "flat": 216
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 112,
+      "slot": 211,
+      "en": "(...Who'd have thought getting stronger would land me at Shishiku, though?)",
+      "flat": 212
+    },
+    {
+      "id": "dummy1.044",
+      "speaker": 112,
+      "slot": 140,
+      "en": "Oh, good morning, Konparu-kun."
+    },
+    {
+      "id": "dummy1.045",
+      "speaker": 208,
+      "slot": 146,
+      "en": "Morning. Are we looking for those Ushimata guys again after school?",
+      "flat": 147
+    },
+    {
+      "id": "dummy1.046",
+      "speaker": 112,
+      "slot": 156,
+      "en": "Yeah... We still haven't solved anything. But...",
+      "flat": 157
+    },
+    {
+      "id": "dummy1.047",
+      "speaker": 112,
+      "slot": 217,
+      "en": "(What do we do now that we know Totomaru's best friend is behind it all?)",
+      "flat": 218
+    },
+    {
+      "id": "dummy1.048",
+      "speaker": 206,
+      "slot": 172,
+      "en": "Mornin'! What's with the long faces, you two?",
+      "flat": 173
+    },
+    {
+      "id": "dummy1.049",
+      "speaker": 112,
+      "slot": 189,
+      "en": "Totomaru!"
+    },
+    {
+      "id": "dummy1.050",
+      "speaker": 206,
+      "slot": 176,
+      "en": "We're heading out after school again, right?"
+    },
+    {
+      "id": "dummy1.051",
+      "speaker": 208,
+      "slot": 148,
+      "en": "You're okay with that?"
+    },
+    {
+      "id": "dummy1.052",
+      "speaker": 206,
+      "slot": 194,
+      "en": "You mean Tatsuo? Honestly, I dunno if I'm okay with it or not.",
+      "flat": 195
+    },
+    {
+      "id": "dummy1.053",
+      "speaker": 206,
+      "slot": 169,
+      "en": "So I'll track him down and ask him what's going on! Either way, I ain't letting anyone pick a fight with Shishiku and get away with it!",
+      "flat": 170
+    },
+    {
+      "id": "dummy1.054",
+      "speaker": 112,
+      "slot": 188,
+      "en": "Totomaru...!"
+    },
+    {
+      "id": "dummy1.055",
+      "speaker": 208,
+      "slot": 166,
+      "en": "Heh... Good point."
+    },
+    {
+      "id": "dummy1.056",
+      "speaker": 112,
+      "slot": 153,
+      "en": "Then we've got to find Tatsuo-kun, whatever it takes.",
+      "flat": 154
+    },
+    {
+      "id": "dummy1.057",
+      "speaker": 112,
+      "slot": 228,
+      "en": "(I want to know, too. Why would Totomaru's best friend pick a fight with Shishiku?)",
+      "flat": 229
+    }
+  ]
+}

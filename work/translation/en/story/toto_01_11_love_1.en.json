@@ -1,0 +1,1347 @@
+{
+  "name": "toto_01_11_love_1.ks",
+  "offset": 402694,
+  "head": 1104,
+  "size": 29134,
+  "count": 550,
+  "tag": "0xb28ebce1895cff01",
+  "source_sha256": "e971e2c210b5dbd6f120cbb4989eef1fbfdd14a1af4b9165b145c3c4464c4a23",
+  "labels": {
+    "509": "Minowa",
+    "498": "Ushimata C",
+    "499": "Ushimata D",
+    "500": "Ushimata E",
+    "501": "Ushimata F",
+    "495": "Yamamoto",
+    "502": "Ushimata G",
+    "515": "Hikaru"
+  },
+  "rows": [
+    {
+      "id": "normal.001",
+      "speaker": 509,
+      "slot": 282,
+      "en": "Hyaah!"
+    },
+    {
+      "id": "normal.002",
+      "speaker": 498,
+      "slot": 307,
+      "en": "Aaargh!"
+    },
+    {
+      "id": "normal.003",
+      "speaker": 509,
+      "slot": 413,
+      "en": "Take that!"
+    },
+    {
+      "id": "normal.004",
+      "speaker": 499,
+      "slot": 314,
+      "en": "Oof!"
+    },
+    {
+      "id": "normal.005",
+      "speaker": 113,
+      "slot": 537,
+      "en": "(Totomaru's amazing! I've got to keep up...!)",
+      "flat": 538
+    },
+    {
+      "id": "normal.006",
+      "speaker": 113,
+      "slot": 391,
+      "en": "Hah!!"
+    },
+    {
+      "id": "normal.007",
+      "speaker": 500,
+      "slot": 308,
+      "en": "Gah!"
+    },
+    {
+      "id": "normal.008",
+      "speaker": 501,
+      "slot": 306,
+      "en": "G-Guh!"
+    },
+    {
+      "id": "normal.009",
+      "speaker": 113,
+      "slot": 373,
+      "en": "Hah... Hah... Two more to go..."
+    },
+    {
+      "id": "normal.010",
+      "speaker": 495,
+      "slot": 302,
+      "en": "Dammit...!"
+    },
+    {
+      "id": "normal.011",
+      "speaker": 509,
+      "slot": 475,
+      "en": "Give it up, Tatsuo! You can't beat us!",
+      "flat": 476
+    },
+    {
+      "id": "normal.012",
+      "speaker": 495,
+      "slot": 382,
+      "en": "Fuck you!!"
+    },
+    {
+      "id": "normal.013",
+      "speaker": 113,
+      "slot": 479,
+      "en": "!"
+    },
+    {
+      "id": "normal.014",
+      "speaker": 495,
+      "slot": 274,
+      "en": "You're always looking down on me...! That's what I hate most about you!",
+      "flat": 275
+    },
+    {
+      "id": "normal.015",
+      "speaker": 495,
+      "slot": 472,
+      "en": "This isn't Samejima Middle anymore! I'm not below you now!",
+      "flat": 473
+    },
+    {
+      "id": "normal.016",
+      "speaker": 509,
+      "slot": 474,
+      "en": "Tatsuo..."
+    },
+    {
+      "id": "normal.017",
+      "speaker": 495,
+      "slot": 249,
+      "en": "...I'll show you. I'll make you see I'm better than you!!",
+      "flat": 250
+    },
+    {
+      "id": "normal.018",
+      "speaker": 113,
+      "slot": 419,
+      "en": "A knife?!"
+    },
+    {
+      "id": "normal.019",
+      "speaker": 509,
+      "slot": 483,
+      "en": "What the hell are you...?!"
+    },
+    {
+      "id": "normal.020",
+      "speaker": 495,
+      "slot": 466,
+      "en": "Hikaru Onigashima. Once I take you out, I'll finally get some respect.",
+      "flat": 467
+    },
+    {
+      "id": "normal.021",
+      "speaker": 113,
+      "slot": 294,
+      "en": "What...?"
+    },
+    {
+      "id": "normal.022",
+      "speaker": 495,
+      "slot": 450,
+      "en": "Dieeee!"
+    },
+    {
+      "id": "normal.023",
+      "speaker": 509,
+      "slot": 379,
+      "en": "Hikaru! Dodge!!"
+    },
+    {
+      "id": "normal.024",
+      "speaker": 113,
+      "slot": 313,
+      "en": "At this distance, I can make it..."
+    },
+    {
+      "id": "normal.025",
+      "speaker": 113,
+      "slot": 549,
+      "en": "(My legs are giving out?!)"
+    },
+    {
+      "id": "normal.026",
+      "speaker": 509,
+      "slot": 482,
+      "en": "!!"
+    },
+    {
+      "id": "normal.027",
+      "speaker": 113,
+      "slot": 283,
+      "en": "Aaah!"
+    },
+    {
+      "id": "normal.028",
+      "speaker": 509,
+      "slot": 380,
+      "en": "Hikaru!!"
+    },
+    {
+      "id": "normal.029",
+      "speaker": 495,
+      "slot": 348,
+      "en": "Tch, too shallow! Take that!"
+    },
+    {
+      "id": "normal.030",
+      "speaker": 113,
+      "slot": 280,
+      "en": "Aagh!"
+    },
+    {
+      "id": "normal.031",
+      "speaker": 509,
+      "slot": 480,
+      "en": "You had to kick him, too... You son of a bitch!!",
+      "flat": 481
+    },
+    {
+      "id": "normal.032",
+      "speaker": 502,
+      "slot": 314,
+      "en": "Oof!"
+    },
+    {
+      "id": "normal.033",
+      "speaker": 495,
+      "slot": 304,
+      "en": "Shit, I was so close! Pull out before this turns into a scene!",
+      "flat": 305
+    },
+    {
+      "id": "normal.034",
+      "speaker": 509,
+      "slot": 432,
+      "en": "Wait, Tatsuo! Damn it! Forget him, Hikaru...!",
+      "flat": 433
+    },
+    {
+      "id": "normal.035",
+      "speaker": 509,
+      "slot": 301,
+      "en": "Hey, Hikaru! Are you okay?!"
+    },
+    {
+      "id": "normal.036",
+      "speaker": 113,
+      "slot": 362,
+      "en": "T-Toto...maru... Sorry, I haven't been sleeping. My legs...",
+      "flat": 363
+    },
+    {
+      "id": "normal.037",
+      "speaker": 509,
+      "slot": 394,
+      "en": "Okay, I get it! We gotta stop the bleeding!",
+      "flat": 395
+    },
+    {
+      "id": "normal.038",
+      "speaker": 113,
+      "slot": 546,
+      "en": "(Bleeding? Oh, right. I got stabbed, didn't I?)"
+    },
+    {
+      "id": "normal.039",
+      "speaker": 113,
+      "slot": 531,
+      "en": "(My side feels so hot... Am I losing a lot of blood...?)",
+      "flat": 532
+    },
+    {
+      "id": "normal.040",
+      "speaker": 113,
+      "slot": 262,
+      "en": "Ah...!"
+    },
+    {
+      "id": "normal.041",
+      "speaker": 113,
+      "slot": 258,
+      "en": "...W-Wait... Totomaru, don't take my clothes off...!",
+      "flat": 259
+    },
+    {
+      "id": "normal.042",
+      "speaker": 113,
+      "slot": 545,
+      "en": "(He'll see I've been binding my chest...!)"
+    },
+    {
+      "id": "normal.043",
+      "speaker": 509,
+      "slot": 367,
+      "en": "What are you talking about?! I've gotta stop the bleeding before... Huh?",
+      "flat": 368
+    },
+    {
+      "id": "normal.044",
+      "speaker": 509,
+      "slot": 402,
+      "en": "You... What's this...?"
+    },
+    {
+      "id": "normal.045",
+      "speaker": 113,
+      "slot": 479,
+      "en": "!"
+    },
+    {
+      "id": "normal.046",
+      "speaker": 113,
+      "slot": 547,
+      "en": "(He saw... Totomaru knows... I'm a girl...)",
+      "flat": 548
+    },
+    {
+      "id": "normal.047",
+      "speaker": 509,
+      "slot": 345,
+      "en": "Hey, Hikaru?! Hikaru!!"
+    },
+    {
+      "id": "normal.048",
+      "speaker": 113,
+      "slot": 518,
+      "en": "(Huh? What was I doing? I was on my way to school, and...)",
+      "flat": 519
+    },
+    {
+      "id": "normal.049",
+      "speaker": 113,
+      "slot": 539,
+      "en": "(I made up with Totomaru. I was so happy. And then...)",
+      "flat": 540
+    },
+    {
+      "id": "normal.050",
+      "speaker": 113,
+      "slot": 353,
+      "en": "!!"
+    },
+    {
+      "id": "normal.051",
+      "speaker": 113,
+      "slot": 260,
+      "en": "Ah... Huh? This is my room... Ow!",
+      "flat": 261
+    },
+    {
+      "id": "normal.052",
+      "speaker": 113,
+      "slot": 524,
+      "en": "(That's right. One of the guys from Ushimata stabbed me with a knife.)"
+    },
+    {
+      "id": "normal.053",
+      "speaker": 113,
+      "slot": 242,
+      "en": "...Ngh!"
+    },
+    {
+      "id": "normal.054",
+      "speaker": 113,
+      "slot": 533,
+      "en": "(My side hurts. But it's bandaged. Someone must have carried me here and put me to bed...)",
+      "flat": 534
+    },
+    {
+      "id": "normal.055",
+      "speaker": 509,
+      "slot": 455,
+      "en": "You're awake?!"
+    },
+    {
+      "id": "normal.056",
+      "speaker": 113,
+      "slot": 346,
+      "en": "Totomaru! Wh-What are you doing here?",
+      "flat": 347
+    },
+    {
+      "id": "normal.057",
+      "speaker": 113,
+      "slot": 299,
+      "en": "Huh? Oh..."
+    },
+    {
+      "id": "normal.058",
+      "speaker": 509,
+      "slot": 365,
+      "en": "What do you think I'm doing here...?!"
+    },
+    {
+      "id": "normal.059",
+      "speaker": 113,
+      "slot": 364,
+      "en": "T-Totomaru..."
+    },
+    {
+      "id": "normal.060",
+      "speaker": 509,
+      "slot": 406,
+      "en": "When you got stabbed, I thought my heart was gonna stop... There was so much blood.",
+      "flat": 407
+    },
+    {
+      "id": "normal.061",
+      "speaker": 509,
+      "slot": 311,
+      "en": "I kept thinking, what if you never wake up...? I was so scared.",
+      "flat": 312
+    },
+    {
+      "id": "normal.062",
+      "speaker": 113,
+      "slot": 544,
+      "en": "(Totomaru's trembling. He even sounds a little teary...)"
+    },
+    {
+      "id": "normal.063",
+      "speaker": 113,
+      "slot": 517,
+      "en": "(...He's been holding my hand this whole time.)"
+    },
+    {
+      "id": "normal.064",
+      "speaker": 113,
+      "slot": 522,
+      "en": "(Thank you for caring so much about me, Totomaru...)"
+    },
+    {
+      "id": "normal.065",
+      "speaker": 113,
+      "slot": 525,
+      "en": "(But...)"
+    },
+    {
+      "id": "normal.066",
+      "speaker": 113,
+      "slot": 267,
+      "en": "Um, Totomaru... You saw my body, didn't you?",
+      "flat": 268
+    },
+    {
+      "id": "normal.067",
+      "speaker": 509,
+      "slot": 352,
+      "en": "!"
+    },
+    {
+      "id": "normal.068",
+      "speaker": 113,
+      "slot": 392,
+      "en": "I knew it..."
+    },
+    {
+      "id": "normal.069",
+      "speaker": 113,
+      "slot": 541,
+      "en": "(Totomaru found out. It's all over now.)"
+    },
+    {
+      "id": "normal.070",
+      "speaker": 113,
+      "slot": 529,
+      "en": "(I can't go to Shishiku anymore. I can't spend time with Totomaru.)",
+      "flat": 530
+    },
+    {
+      "id": "normal.071",
+      "speaker": 113,
+      "slot": 523,
+      "en": "(And we'd only just made up...)"
+    },
+    {
+      "id": "normal.072",
+      "speaker": 509,
+      "slot": 238,
+      "en": "..."
+    },
+    {
+      "id": "normal.073",
+      "speaker": 509,
+      "slot": 251,
+      "en": "...I've been thinking the whole time I was waiting for you to wake up."
+    },
+    {
+      "id": "normal.074",
+      "speaker": 113,
+      "slot": 300,
+      "en": "Huh?"
+    },
+    {
+      "id": "normal.075",
+      "speaker": 509,
+      "slot": 371,
+      "en": "About why you're doing this. And if this explains all the stuff that didn't add up before...",
+      "flat": 372
+    },
+    {
+      "id": "normal.076",
+      "speaker": 509,
+      "slot": 458,
+      "en": "I thought about asking somebody, but I figured I had to hear it from you. ...Will you tell me the whole story?",
+      "flat": 459
+    },
+    {
+      "id": "normal.077",
+      "speaker": 113,
+      "slot": 436,
+      "en": "Totomaru..."
+    },
+    {
+      "id": "normal.078",
+      "speaker": 113,
+      "slot": 542,
+      "en": "(He's trying to face this head-on.)",
+      "flat": 543
+    },
+    {
+      "id": "normal.079",
+      "speaker": 113,
+      "slot": 527,
+      "en": "(Maybe we can't be friends anymore. But I have to tell him everything...)",
+      "flat": 528
+    },
+    {
+      "id": "normal.080",
+      "speaker": 113,
+      "slot": 393,
+      "en": "Okay. I'll tell you everything."
+    },
+    {
+      "id": "normal.081",
+      "speaker": 509,
+      "slot": 238,
+      "en": "..."
+    },
+    {
+      "id": "normal.082",
+      "speaker": 113,
+      "slot": 247,
+      "en": "...First, let me apologize. I'm so sorry I kept this from you all this time.",
+      "flat": 248
+    },
+    {
+      "id": "normal.083",
+      "speaker": 113,
+      "slot": 468,
+      "en": "Hikaru Onigashima is my... He's my older twin brother. The one I've been calling my little sister is the real Hikaru.",
+      "flat": 469
+    },
+    {
+      "id": "normal.084",
+      "speaker": 509,
+      "slot": 424,
+      "en": "You and your brother switched places?! Why would you...?",
+      "flat": 425
+    },
+    {
+      "id": "normal.085",
+      "speaker": 113,
+      "slot": 470,
+      "en": "Apparently there's a tradition in the Onigashima family. The sons have to go to Shishiku and take the top spot before they leave.",
+      "flat": 471
+    },
+    {
+      "id": "normal.086",
+      "speaker": 113,
+      "slot": 375,
+      "en": "But Hikaru hates fighting. So he sent me, his twin sister, to Shishiku in his place because I was good at it.",
+      "flat": 376
+    },
+    {
+      "id": "normal.087",
+      "speaker": 509,
+      "slot": 333,
+      "en": "That's insane! How'd you get so good at fighting in the first place?",
+      "flat": 334
+    },
+    {
+      "id": "normal.088",
+      "speaker": 113,
+      "slot": 396,
+      "en": "I grew up in a children's home. They made us take martial arts lessons from an early age so we wouldn't get bullied.",
+      "flat": 397
+    },
+    {
+      "id": "normal.089",
+      "speaker": 509,
+      "slot": 445,
+      "en": "A children's home?"
+    },
+    {
+      "id": "normal.090",
+      "speaker": 113,
+      "slot": 286,
+      "en": "Yeah... I'd been there as long as I could remember. I didn't know a thing about my family.",
+      "flat": 289
+    },
+    {
+      "id": "normal.091",
+      "speaker": 113,
+      "slot": 464,
+      "en": "I always thought I was all alone, with no family to turn to. So when Hikaru showed up, it was a huge shock.",
+      "flat": 465
+    },
+    {
+      "id": "normal.092",
+      "speaker": 509,
+      "slot": 238,
+      "en": "..."
+    },
+    {
+      "id": "normal.093",
+      "speaker": 113,
+      "slot": 377,
+      "en": "Hikaru was pushy, and his whole plan was so crazy I didn't know what to think. But having the first family I'd ever met depend on me made me happy...",
+      "flat": 378
+    },
+    {
+      "id": "normal.094",
+      "speaker": 509,
+      "slot": 327,
+      "en": "So you just did what your brother told you and kept going to Shishiku? Even so, a girl going to Shishiku...!",
+      "flat": 328
+    },
+    {
+      "id": "normal.095",
+      "speaker": 113,
+      "slot": 281,
+      "en": "No, that's not it."
+    },
+    {
+      "id": "normal.096",
+      "speaker": 113,
+      "slot": 456,
+      "en": "At first, sure, I went because Hikaru told me to. But little by little, I started wanting to go for myself.",
+      "flat": 457
+    },
+    {
+      "id": "normal.097",
+      "speaker": 113,
+      "slot": 341,
+      "en": "Because you and the others were there, Totomaru."
+    },
+    {
+      "id": "normal.098",
+      "speaker": 509,
+      "slot": 294,
+      "en": "Oh..."
+    },
+    {
+      "id": "normal.099",
+      "speaker": 113,
+      "slot": 256,
+      "en": "...I was so happy I got to meet so many friends at Shishiku and make all those memories with them.",
+      "flat": 257
+    },
+    {
+      "id": "normal.100",
+      "speaker": 113,
+      "slot": 426,
+      "en": "You made friends with me right after we started school, remember? I'd never made a friend at school before. I was so happy...",
+      "flat": 427
+    },
+    {
+      "id": "normal.101",
+      "speaker": 113,
+      "slot": 325,
+      "en": "And then I made even more friends. Being with everyone... being with you, Totomaru, was so much fun. I was happy every single day...",
+      "flat": 326
+    },
+    {
+      "id": "normal.102",
+      "speaker": 509,
+      "slot": 238,
+      "en": "..."
+    },
+    {
+      "id": "normal.103",
+      "speaker": 113,
+      "slot": 356,
+      "en": "But all that time, I was lying to the friends I cared so much about.",
+      "flat": 357
+    },
+    {
+      "id": "normal.104",
+      "speaker": 113,
+      "slot": 448,
+      "en": "I stood right beside you, pretending to be someone else like it was nothing, and called myself your friend...!",
+      "flat": 449
+    },
+    {
+      "id": "normal.105",
+      "speaker": 113,
+      "slot": 255,
+      "en": "...I'm so, so sorry!"
+    },
+    {
+      "id": "normal.106",
+      "speaker": 509,
+      "slot": 238,
+      "en": "..."
+    },
+    {
+      "id": "normal.107",
+      "speaker": 113,
+      "slot": 440,
+      "en": "It hurts to think we can't be together anymore, just when we finally made up...",
+      "flat": 441
+    },
+    {
+      "id": "normal.108",
+      "speaker": 113,
+      "slot": 442,
+      "en": "But I really did think of you as my friend, Totomaru...",
+      "flat": 443
+    },
+    {
+      "id": "normal.109",
+      "speaker": 509,
+      "slot": 239,
+      "en": "...Wait a second. Are you planning to stop being my friend over this?",
+      "flat": 240
+    },
+    {
+      "id": "normal.110",
+      "speaker": 113,
+      "slot": 300,
+      "en": "Huh?"
+    },
+    {
+      "id": "normal.111",
+      "speaker": 509,
+      "slot": 408,
+      "en": "Yeah, it was a shock to find out you're actually a girl and you're not Hikaru.",
+      "flat": 409
+    },
+    {
+      "id": "normal.112",
+      "speaker": 509,
+      "slot": 460,
+      "en": "I mean, I spent more time with you than anyone, and I never had a clue.",
+      "flat": 461
+    },
+    {
+      "id": "normal.113",
+      "speaker": 113,
+      "slot": 238,
+      "en": "..."
+    },
+    {
+      "id": "normal.114",
+      "speaker": 509,
+      "slot": 309,
+      "en": "But that doesn't mean I feel like you tricked me.",
+      "flat": 310
+    },
+    {
+      "id": "normal.115",
+      "speaker": 113,
+      "slot": 300,
+      "en": "Huh?"
+    },
+    {
+      "id": "normal.116",
+      "speaker": 509,
+      "slot": 339,
+      "en": "I mean, even if you were pretending to be someone else, you're the one I've been hanging out with this whole time, right?",
+      "flat": 340
+    },
+    {
+      "id": "normal.117",
+      "speaker": 509,
+      "slot": 276,
+      "en": "The Hikaru who was always by my side... that was you, right?",
+      "flat": 277
+    },
+    {
+      "id": "normal.118",
+      "speaker": 113,
+      "slot": 292,
+      "en": "Yeah..."
+    },
+    {
+      "id": "normal.119",
+      "speaker": 509,
+      "slot": 370,
+      "en": "Then that's all I need to hear."
+    },
+    {
+      "id": "normal.120",
+      "speaker": 113,
+      "slot": 295,
+      "en": "Huh... B-But..."
+    },
+    {
+      "id": "normal.121",
+      "speaker": 509,
+      "slot": 244,
+      "en": "...Hey, remember what I said when I picked a fight with you the day of the entrance ceremony?",
+      "flat": 245
+    },
+    {
+      "id": "normal.122",
+      "speaker": 509,
+      "slot": 233,
+      "en": "I said, \"I don't give a damn if you're heir to a yakuza family!\" Remember?",
+      "flat": 234
+    },
+    {
+      "id": "normal.123",
+      "speaker": 509,
+      "slot": 320,
+      "en": "That's what I mean. To me, you're you. I don't care about your family background, obviously, and...",
+      "flat": 321
+    },
+    {
+      "id": "normal.124",
+      "speaker": 509,
+      "slot": 405,
+      "en": "I don't give a damn who you are."
+    },
+    {
+      "id": "normal.125",
+      "speaker": 113,
+      "slot": 482,
+      "en": "!!"
+    },
+    {
+      "id": "normal.126",
+      "speaker": 509,
+      "slot": 337,
+      "en": "We're friends, right? What matters to me is the bond we've got. That doesn't just disappear 'cause you're a girl.",
+      "flat": 338
+    },
+    {
+      "id": "normal.127",
+      "speaker": 113,
+      "slot": 437,
+      "en": "Totomaru...!"
+    },
+    {
+      "id": "normal.128",
+      "speaker": 509,
+      "slot": 414,
+      "en": "I still wanna be with you. How about you?",
+      "flat": 415
+    },
+    {
+      "id": "normal.129",
+      "speaker": 113,
+      "slot": 272,
+      "en": "I do! I want to stay with you forever, too, Totomaru!",
+      "flat": 273
+    },
+    {
+      "id": "normal.130",
+      "speaker": 509,
+      "slot": 369,
+      "en": "Then what's the problem?"
+    },
+    {
+      "id": "normal.131",
+      "speaker": 113,
+      "slot": 241,
+      "en": "...!"
+    },
+    {
+      "id": "normal.132",
+      "speaker": 113,
+      "slot": 444,
+      "en": "Totomaru!"
+    },
+    {
+      "id": "normal.133",
+      "speaker": 509,
+      "slot": 398,
+      "en": "Whoa, hey, don't cry! Wh-Wh-What am I supposed to do here?!",
+      "flat": 399
+    },
+    {
+      "id": "normal.134",
+      "speaker": 113,
+      "slot": 316,
+      "en": "Sorry... I can't stop..."
+    },
+    {
+      "id": "normal.135",
+      "speaker": 113,
+      "slot": 389,
+      "en": "I thought we couldn't be friends anymore... That we couldn't be together...",
+      "flat": 390
+    },
+    {
+      "id": "normal.136",
+      "speaker": 113,
+      "slot": 271,
+      "en": "Thank you, Totomaru. Thank you so much...!"
+    },
+    {
+      "id": "normal.137",
+      "speaker": 509,
+      "slot": 430,
+      "en": "You're making a big deal out of nothing. ...Man, I never would've guessed you were such a crybaby.",
+      "flat": 431
+    },
+    {
+      "id": "normal.138",
+      "speaker": 113,
+      "slot": 351,
+      "en": "Hey! You don't have to pat my head."
+    },
+    {
+      "id": "normal.139",
+      "speaker": 509,
+      "slot": 400,
+      "en": "What? I'm trying to calm you down here.",
+      "flat": 401
+    },
+    {
+      "id": "normal.140",
+      "speaker": 113,
+      "slot": 253,
+      "en": "...You were on the verge of tears yourself a minute ago, Totomaru.",
+      "flat": 254
+    },
+    {
+      "id": "normal.141",
+      "speaker": 509,
+      "slot": 278,
+      "en": "Sh-Shut up. I was worried about you, so I just...",
+      "flat": 279
+    },
+    {
+      "id": "normal.142",
+      "speaker": 113,
+      "slot": 293,
+      "en": "Yeah... I know. I'm sorry I made you worry."
+    },
+    {
+      "id": "normal.143",
+      "speaker": 509,
+      "slot": 238,
+      "en": "..."
+    },
+    {
+      "id": "normal.144",
+      "speaker": 509,
+      "slot": 243,
+      "en": "...Hey, can I ask you one thing?"
+    },
+    {
+      "id": "normal.145",
+      "speaker": 509,
+      "slot": 412,
+      "en": "Tell me your name."
+    },
+    {
+      "id": "normal.146",
+      "speaker": 113,
+      "slot": 300,
+      "en": "Huh?"
+    },
+    {
+      "id": "normal.147",
+      "speaker": 509,
+      "slot": 428,
+      "en": "Your name. I wanna call you by your real name.",
+      "flat": 429
+    },
+    {
+      "id": "dummy2.001",
+      "speaker": 113,
+      "slot": 285,
+      "en": "Okay... My name's Hinako.",
+      "flat": 288
+    },
+    {
+      "id": "name01_01.001",
+      "speaker": 113,
+      "slot": 284,
+      "en": "Okay... My name's $myname2();.",
+      "flat": 287,
+      "flat_en": "Okay... My name's ${myname2()}."
+    },
+    {
+      "id": "name01_02.001",
+      "speaker": 509,
+      "slot": 322,
+      "en": "I see..."
+    },
+    {
+      "id": "name01_02.002",
+      "speaker": 113,
+      "slot": 526,
+      "en": "(Why do I feel a little shy all of a sudden?)"
+    },
+    {
+      "id": "dummy3.001",
+      "speaker": 509,
+      "slot": 246,
+      "en": "...Hinako, I'm sorry."
+    },
+    {
+      "id": "name02_01.001",
+      "speaker": 509,
+      "slot": 235,
+      "en": "...$myname2();, I'm sorry.",
+      "flat": 236,
+      "flat_en": "...${myname2()}, I'm sorry."
+    },
+    {
+      "id": "name02_02.001",
+      "speaker": 113,
+      "slot": 477,
+      "en": "What? Why are you apologizing, Totomaru?"
+    },
+    {
+      "id": "name02_02.002",
+      "speaker": 509,
+      "slot": 342,
+      "en": "I had no idea you were a girl. I picked a fight with you, told you to aim for the top...",
+      "flat": 343
+    },
+    {
+      "id": "name02_02.003",
+      "speaker": 509,
+      "slot": 265,
+      "en": "And in the end, I couldn't protect you. I let you get hurt like this...",
+      "flat": 266
+    },
+    {
+      "id": "name02_02.004",
+      "speaker": 113,
+      "slot": 436,
+      "en": "Totomaru..."
+    },
+    {
+      "id": "name02_02.005",
+      "speaker": 113,
+      "slot": 451,
+      "en": "Don't worry about it. The wound wasn't anything serious.",
+      "flat": 452
+    },
+    {
+      "id": "dummy4.001",
+      "speaker": 509,
+      "slot": 360,
+      "en": "But you're a girl, Hinako. What if it leaves a scar...?",
+      "flat": 361
+    },
+    {
+      "id": "name03_01.001",
+      "speaker": 509,
+      "slot": 354,
+      "en": "But you're a girl, $myname2();. What if it leaves a scar...?",
+      "flat": 355,
+      "flat_en": "But you're a girl, ${myname2()}. What if it leaves a scar...?"
+    },
+    {
+      "id": "name03_02.001",
+      "speaker": 113,
+      "slot": 241,
+      "en": "...!"
+    },
+    {
+      "id": "name03_02.002",
+      "speaker": 509,
+      "slot": 366,
+      "en": "What's wrong?"
+    },
+    {
+      "id": "name03_02.003",
+      "speaker": 113,
+      "slot": 297,
+      "en": "Oh, um... It feels a little funny hearing you call me by my real name, Totomaru...",
+      "flat": 298
+    },
+    {
+      "id": "name03_02.004",
+      "speaker": 113,
+      "slot": 329,
+      "en": "And I'm not used to being treated like a girl like that...",
+      "flat": 330
+    },
+    {
+      "id": "name03_02.005",
+      "speaker": 509,
+      "slot": 296,
+      "en": "Oh, uh, well..."
+    },
+    {
+      "id": "name03_02.006",
+      "speaker": 113,
+      "slot": 263,
+      "en": "Oh, don't worry about it! I'm sure I'll get used to it!",
+      "flat": 264
+    },
+    {
+      "id": "name03_02.007",
+      "speaker": 515,
+      "slot": 344,
+      "en": "Got a minute?"
+    },
+    {
+      "id": "name03_02.008",
+      "speaker": 509,
+      "slot": 484,
+      "en": "?!"
+    },
+    {
+      "id": "name03_02.009",
+      "speaker": 113,
+      "slot": 478,
+      "en": "H-Hikaru?!"
+    },
+    {
+      "id": "name03_02.010",
+      "speaker": 515,
+      "slot": 462,
+      "en": "I thought I heard you wake up, so I brought you some painkillers. Am I interrupting something?",
+      "flat": 463
+    },
+    {
+      "id": "name03_02.011",
+      "speaker": 113,
+      "slot": 319,
+      "en": "N-No, of course not!"
+    },
+    {
+      "id": "name03_02.012",
+      "speaker": 113,
+      "slot": 331,
+      "en": "Anyway, why did they bring me here? I thought I'd be in the hospital...",
+      "flat": 332
+    },
+    {
+      "id": "name03_02.013",
+      "speaker": 509,
+      "slot": 434,
+      "en": "After I called an ambulance, I called your family. Then Sakaguchi showed up and said to bring you here. We got a doctor to come patch you up.",
+      "flat": 435
+    },
+    {
+      "id": "name03_02.014",
+      "speaker": 515,
+      "slot": 335,
+      "en": "If you showed up at a hospital with a stab wound like that, the police would get involved, right? That would be a very big problem for me, too.",
+      "flat": 336
+    },
+    {
+      "id": "name03_02.015",
+      "speaker": 509,
+      "slot": 252,
+      "en": "...Because they'd find out you switched places?"
+    },
+    {
+      "id": "name03_02.016",
+      "speaker": 515,
+      "slot": 383,
+      "en": "Oh, so you know. Did you tell him everything?",
+      "flat": 384
+    },
+    {
+      "id": "name03_02.017",
+      "speaker": 113,
+      "slot": 315,
+      "en": "Sorry..."
+    },
+    {
+      "id": "name03_02.018",
+      "speaker": 509,
+      "slot": 410,
+      "en": "What are you apologizing for? This whole thing started 'cause this guy had to have his way.",
+      "flat": 411
+    },
+    {
+      "id": "name03_02.019",
+      "speaker": 509,
+      "slot": 403,
+      "en": "Don't you feel anything? If you hadn't asked her to take your place, she wouldn't have gotten stabbed!",
+      "flat": 404
+    },
+    {
+      "id": "name03_02.020",
+      "speaker": 515,
+      "slot": 420,
+      "en": "Got a problem with me? You were right there and couldn't do a thing. You're the last person I want to hear that from.",
+      "flat": 421
+    },
+    {
+      "id": "name03_02.021",
+      "speaker": 509,
+      "slot": 303,
+      "en": "Ghh...!"
+    },
+    {
+      "id": "name03_02.022",
+      "speaker": 113,
+      "slot": 374,
+      "en": "Hikaru, don't talk to him like that!"
+    },
+    {
+      "id": "name03_02.023",
+      "speaker": 515,
+      "slot": 416,
+      "en": "And you're no better. Honestly, I told you not to let your guard down, and you went and let yourself get stabbed.",
+      "flat": 417
+    },
+    {
+      "id": "name03_02.024",
+      "speaker": 509,
+      "slot": 418,
+      "en": "You little...!"
+    },
+    {
+      "id": "name03_02.025",
+      "speaker": 515,
+      "slot": 358,
+      "en": "Still, I'm glad you weren't seriously hurt. You gave me quite a scare when I heard you'd been stabbed.",
+      "flat": 359
+    },
+    {
+      "id": "name03_02.026",
+      "speaker": 113,
+      "slot": 381,
+      "en": "Hikaru?"
+    },
+    {
+      "id": "name03_02.027",
+      "speaker": 515,
+      "slot": 349,
+      "en": "That said, the doctor says it'll take three weeks to heal completely. You needed a few stitches, so as of today, you're on strict bed rest.",
+      "flat": 350
+    },
+    {
+      "id": "name03_02.028",
+      "speaker": 113,
+      "slot": 485,
+      "en": "Three whole weeks..."
+    },
+    {
+      "id": "name03_02.029",
+      "speaker": 113,
+      "slot": 535,
+      "en": "(How can I be away from school that long with everything that's going on?)",
+      "flat": 536
+    },
+    {
+      "id": "name03_02.030",
+      "speaker": 113,
+      "slot": 438,
+      "en": "Totomaru, can I ask you a favor? Please don't tell the others I was stabbed.",
+      "flat": 439
+    },
+    {
+      "id": "name03_02.031",
+      "speaker": 509,
+      "slot": 238,
+      "en": "..."
+    },
+    {
+      "id": "name03_02.032",
+      "speaker": 113,
+      "slot": 453,
+      "en": "Everyone at Shishiku cares so much about their friends. If they heard I'd been stabbed, I think they'd be furious.",
+      "flat": 454
+    },
+    {
+      "id": "name03_02.033",
+      "speaker": 515,
+      "slot": 385,
+      "en": "Well, they're big on giving as good as they get. They might even start carrying knives themselves.",
+      "flat": 386
+    },
+    {
+      "id": "name03_02.034",
+      "speaker": 113,
+      "slot": 290,
+      "en": "Yeah... That'd be a disaster. Things would be completely out of control.",
+      "flat": 291
+    },
+    {
+      "id": "name03_02.035",
+      "speaker": 509,
+      "slot": 323,
+      "en": "You're right. Okay. I won't tell anyone.",
+      "flat": 324
+    },
+    {
+      "id": "name03_02.036",
+      "speaker": 509,
+      "slot": 422,
+      "en": "I'll tell the guys you're out sick.",
+      "flat": 423
+    },
+    {
+      "id": "name03_02.037",
+      "speaker": 113,
+      "slot": 270,
+      "en": "Thanks, Totomaru."
+    },
+    {
+      "id": "name03_02.038",
+      "speaker": 113,
+      "slot": 317,
+      "en": "I'm sorry I'll be away so long when things with Ushimata are this bad.",
+      "flat": 318
+    },
+    {
+      "id": "name03_02.039",
+      "speaker": 113,
+      "slot": 446,
+      "en": "I'll get better and come back as soon as I can. I'm counting on you till then.",
+      "flat": 447
+    },
+    {
+      "id": "name03_02.040",
+      "speaker": 509,
+      "slot": 237,
+      "en": "......Yeah. Leave it to me."
+    },
+    {
+      "id": "name03_02.041",
+      "speaker": 515,
+      "slot": 387,
+      "en": "Well, now that someone's actually been stabbed, I'll take some responsibility and help out where I can, too.",
+      "flat": 388
+    },
+    {
+      "id": "name03_02.042",
+      "speaker": 113,
+      "slot": 269,
+      "en": "Thanks, Hikaru."
+    },
+    {
+      "id": "name03_02.043",
+      "speaker": 113,
+      "slot": 520,
+      "en": "(We have to settle this before something even worse happens...!)",
+      "flat": 521
+    },
+    {
+      "id": "name03_02.044",
+      "speaker": 509,
+      "slot": 238,
+      "en": "..."
+    }
+  ]
+}

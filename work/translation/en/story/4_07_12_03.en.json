@@ -1,0 +1,185 @@
+{
+  "name": "4_07_12_03.ks",
+  "offset": 40261,
+  "head": 325,
+  "size": 4650,
+  "count": 161,
+  "tag": "0x6fcf8ed6f4a03b26",
+  "source_sha256": "a6b62fee668982933f51427b4f29d81a2cb7165ecafca8883b31d4e2b425dc4d",
+  "labels": {
+    "157": "Hikaru",
+    "160": "???",
+    "148": "Sakaguchi"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 90,
+      "slot": 130,
+      "en": "Sigh... What am I going to do...?"
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 90,
+      "slot": 158,
+      "en": "(It was so uncomfortable after swimming. Totomaru stayed by my side the whole time, but the way everyone stared at me was scary...)",
+      "flat": 159
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 90,
+      "slot": 141,
+      "en": "I made Konparu-kun worry, too. Ugh, I don't want to go to school...",
+      "flat": 142
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 157,
+      "slot": 110,
+      "en": "...You don't WANT to go to school?",
+      "display": 160
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 90,
+      "slot": 114,
+      "en": "Huh? ...H-Hikaru?!"
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 157,
+      "slot": 124,
+      "en": "Hey... What's the meaning of this?"
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 90,
+      "slot": 113,
+      "en": "Oh! That's the social media site...!"
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 157,
+      "slot": 127,
+      "en": "What's with these posts?! How badly did you screw up?!"
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 157,
+      "slot": 136,
+      "en": "Getting yourself plastered all over the Mirako fan club message board?! You idiot! You absolute idiot!",
+      "flat": 137
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 90,
+      "slot": 118,
+      "en": "I-I'm sorry... But Mirako-senpai was the one who--",
+      "flat": 119
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 157,
+      "slot": 139,
+      "en": "Enough excuses! What are you going to do about it?!",
+      "flat": 140
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 157,
+      "slot": 115,
+      "en": "You know if they find out, you're fired on the spot, right?"
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 90,
+      "slot": 143,
+      "en": "What?! No!"
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 148,
+      "slot": 132,
+      "en": "Now, now, both of you, please calm down!"
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 157,
+      "slot": 135,
+      "en": "Stay out of this, Sakaguchi!"
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 148,
+      "slot": 111,
+      "en": "Oh, yes... Wait, no! You've got it all wrong, Young Master!",
+      "flat": 112
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 157,
+      "slot": 144,
+      "en": "Huh? What have I got wrong?"
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 148,
+      "slot": 116,
+      "en": "Leave this to me! I've got a great idea. Why don't we give it a shot?",
+      "flat": 117
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 148,
+      "slot": 133,
+      "en": "If it works, we can put an end to the rumors that the young miss is a girl once and for all!",
+      "flat": 134
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 90,
+      "slot": 138,
+      "en": "Really?!"
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 157,
+      "slot": 122,
+      "en": "Well, if you're that sure, let's hear it. If it's stupid, I'm kicking you.",
+      "flat": 123
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 148,
+      "slot": 109,
+      "en": "...That has its charms, too."
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 90,
+      "slot": 120,
+      "en": "S-Sakaguchi-san! Don't tell us something stupid on purpose!",
+      "flat": 121
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 148,
+      "slot": 125,
+      "en": "Wh-what are you saying, Young Miss?! I'd never do such a thing!",
+      "flat": 126
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 157,
+      "slot": 128,
+      "en": "Ugh, whatever. Just get on with this idea of yours.",
+      "flat": 129
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 148,
+      "slot": 131,
+      "en": "Right. Here's what I have in mind..."
+    }
+  ]
+}

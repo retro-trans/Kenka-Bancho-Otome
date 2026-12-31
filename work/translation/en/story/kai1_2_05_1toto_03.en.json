@@ -1,0 +1,135 @@
+{
+  "name": "kai1_2_05_1toto_03.ks",
+  "offset": 29656,
+  "head": 229,
+  "size": 3264,
+  "count": 113,
+  "tag": "0xdd576ccad97edc28",
+  "source_sha256": "5f66f11bbde46c2b75e64eabcd7b321759ebb1d8a61245317e7f158e38c9042e",
+  "labels": {
+    "107": "Minowa"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 63,
+      "slot": 85,
+      "en": "Come to think of it, Totomaru, is there anything you can't handle?",
+      "flat": 86
+    },
+    {
+      "id": "start.002",
+      "speaker": 107,
+      "slot": 100,
+      "en": "Can't handle, huh... I'll tell you, but don't go telling anyone else.",
+      "flat": 101
+    },
+    {
+      "id": "start.003",
+      "speaker": 107,
+      "slot": 87,
+      "en": "It's... horror movies. Can't handle 'em."
+    },
+    {
+      "id": "start.004",
+      "speaker": 63,
+      "slot": 78,
+      "en": "Oh, like ghosts and gore?"
+    },
+    {
+      "id": "start.005",
+      "speaker": 107,
+      "slot": 79,
+      "en": "Nah, it's more the jump scares. Sudden loud noises and stuff. How about you, Hikaru?",
+      "flat": 80
+    },
+    {
+      "id": "start.006",
+      "speaker": 63,
+      "slot": 112,
+      "en": "(I'm not great with those, either...)"
+    },
+    {
+      "id": "select01.001",
+      "speaker": 63,
+      "slot": 99,
+      "en": "Actually, I can't handle them, either. My heart can't take it."
+    },
+    {
+      "id": "select01.002",
+      "speaker": 107,
+      "slot": 93,
+      "en": "Right?! I'd love to ask someone who's good with that stuff what the trick is to not freaking out.",
+      "flat": 94
+    },
+    {
+      "id": "select01.003",
+      "speaker": 107,
+      "slot": 97,
+      "en": "Wonder how Konparu handles it. Maybe I'll try it on him sometime.",
+      "flat": 98
+    },
+    {
+      "id": "select02.001",
+      "speaker": 63,
+      "slot": 90,
+      "en": "I-I'm fine with them!"
+    },
+    {
+      "id": "select02.002",
+      "speaker": 107,
+      "slot": 91,
+      "en": "Oh, really...? BOO!!"
+    },
+    {
+      "id": "select02.003",
+      "speaker": 63,
+      "slot": 83,
+      "en": "Eeeek!"
+    },
+    {
+      "id": "dummy1.001",
+      "speaker": 107,
+      "slot": 92,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 63,
+      "slot": 111,
+      "en": "(Oh no! I just screamed like a girl!!)"
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 63,
+      "slot": 88,
+      "en": "Y-you startled me, Totomaru! That's why my voice came out all weird!",
+      "flat": 89
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 107,
+      "slot": 95,
+      "en": "S-sorry. Didn't think you'd jump that much...",
+      "flat": 96
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 63,
+      "slot": 81,
+      "en": "No, I'm fine. Don't worry about it."
+    },
+    {
+      "id": "select_end.001",
+      "speaker": 63,
+      "slot": 84,
+      "en": "Well, I'd better get going. See you, Totomaru."
+    },
+    {
+      "id": "select_end.002",
+      "speaker": 107,
+      "slot": 82,
+      "en": "Yeah, later."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "name": "kai1_4_07_3kira_01_si.ks",
+  "offset": 12103,
+  "head": 171,
+  "size": 2432,
+  "count": 84,
+  "tag": "0x3639d9c24c0882de",
+  "source_sha256": "56aade556327203401a2b754b4da0989c1ad979d6cb13e71dbf1d67353ef2615",
+  "labels": {
+    "75": "Kira"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 51,
+      "slot": 70,
+      "en": "Are you disappointed... that I'm not the girl you were looking for?",
+      "flat": 71
+    },
+    {
+      "id": "start.002",
+      "speaker": 75,
+      "slot": 63,
+      "en": "Yes. I'd be lying if I said I wasn't. When I saw you at the sports festival, I was almost certain.",
+      "flat": 64
+    },
+    {
+      "id": "start.003",
+      "speaker": 75,
+      "slot": 68,
+      "en": "But... when we traded blows, I got a real sense of who Hikaru Onigashima is. I think I see you for yourself now.",
+      "flat": 69
+    },
+    {
+      "id": "start.004",
+      "speaker": 75,
+      "slot": 65,
+      "en": "You may not need my help very often, but it's yours if you want it.",
+      "flat": 66
+    },
+    {
+      "id": "start.005",
+      "speaker": 51,
+      "slot": 72,
+      "en": "Oh... Thank you. I'm really happy to hear you say that.",
+      "flat": 73
+    },
+    {
+      "id": "start.006",
+      "speaker": 51,
+      "slot": 82,
+      "en": "(I can't tell him the truth... But I hope at least we can grow closer as an upperclassman and his junior.)",
+      "flat": 83
+    },
+    {
+      "id": "start.007",
+      "speaker": 51,
+      "slot": 67,
+      "en": "I hope I can keep counting on you!"
+    },
+    {
+      "id": "start.008",
+      "speaker": 75,
+      "slot": 62,
+      "en": "Yeah. Same goes for me."
+    }
+  ]
+}

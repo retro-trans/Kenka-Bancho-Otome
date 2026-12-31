@@ -1,0 +1,110 @@
+{
+  "name": "4_07_13_01be.ks",
+  "offset": 8924,
+  "head": 147,
+  "size": 2672,
+  "count": 72,
+  "tag": "0x75074cb95f0295ce",
+  "source_sha256": "c3281ac674f7c24168e6594d57ab86f7161ef3b40684c5d046aeeff202571e56",
+  "labels": {},
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": null,
+      "slot": 55,
+      "en": "The moment of truth had finally arrived."
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": null,
+      "slot": 51,
+      "en": "I headed to school, ready to put Sakaguchi-san's plan into action.",
+      "flat": 52
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": null,
+      "slot": 47,
+      "en": "But it was already too late..."
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": null,
+      "slot": 60,
+      "en": "I'd failed to show everyone how manly I was, and now no one would listen to a word I said.",
+      "flat": 61
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": null,
+      "slot": 56,
+      "en": "I never even got to try the plan."
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": null,
+      "slot": 68,
+      "en": "The uproar grew until I finally had no choice but to leave Shishiku.",
+      "flat": 69
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": null,
+      "slot": 48,
+      "en": "And I had to move out."
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 36,
+      "slot": 70,
+      "en": "(What am I supposed to do now...?)"
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": null,
+      "slot": 49,
+      "en": "If only I'd done more to show everyone how manly I was, they would've heard me out...",
+      "flat": 50
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": null,
+      "slot": 71,
+      "en": "(My only option now is to become a mercenary...)"
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": null,
+      "slot": 62,
+      "en": "Before I could even think about manliness, I had to face what I truly lacked. Resolve.",
+      "flat": 63
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": null,
+      "slot": 57,
+      "en": "I was ashamed of how comfortable I'd gotten, enjoying the easy life with my friends and letting peace go to my head.",
+      "flat": 58
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": null,
+      "slot": 53,
+      "en": "There was only one thing I needed now. A battle where death was always right beside me.",
+      "flat": 54
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": null,
+      "slot": 45,
+      "en": "And so I bid farewell to my peaceful life and set off for the front lines.",
+      "flat": 46
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": null,
+      "slot": 65,
+      "en": "The End"
+    }
+  ]
+}

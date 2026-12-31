@@ -1,0 +1,115 @@
+{
+  "name": "kai1_1_04_3kira_04.ks",
+  "offset": 25341,
+  "head": 219,
+  "size": 2640,
+  "count": 108,
+  "tag": "0xe9d63115a2287fe2",
+  "source_sha256": "991cc67a54d7020740fd7eb5829d1eb8ddb69b7ae69b7bb72504cbfbe2528458",
+  "labels": {
+    "100": "Kira"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 65,
+      "slot": 93,
+      "en": "Kira-senpai, you're a good fighter, right?"
+    },
+    {
+      "id": "start.002",
+      "speaker": 100,
+      "slot": 91,
+      "en": "Not especially. I hardly ever fight."
+    },
+    {
+      "id": "start.003",
+      "speaker": 65,
+      "slot": 105,
+      "en": "(Huh? But isn't he the leader of the second-years...?)"
+    },
+    {
+      "id": "start.004",
+      "speaker": 100,
+      "slot": 88,
+      "en": "You're better off staying out of fights."
+    },
+    {
+      "id": "start.005",
+      "speaker": 65,
+      "slot": 92,
+      "en": "Kira-senpai..."
+    },
+    {
+      "id": "select01.001",
+      "speaker": 65,
+      "slot": 89,
+      "en": "I think so too. You shouldn't hurt people for no reason.",
+      "flat": 90
+    },
+    {
+      "id": "select01.002",
+      "speaker": 65,
+      "slot": 86,
+      "en": "I guess... I think you should only fight when you can't back down. Like when you want to protect someone.",
+      "flat": 87
+    },
+    {
+      "id": "dummy1.001",
+      "speaker": 100,
+      "slot": 79,
+      "en": "...Right."
+    },
+    {
+      "id": "select02.001",
+      "speaker": 65,
+      "slot": 83,
+      "en": "That surprised me. I thought everyone at Shishiku was always getting into fights...",
+      "flat": 84
+    },
+    {
+      "id": "select02.002",
+      "speaker": 100,
+      "slot": 85,
+      "en": "Maybe. I don't know about the others."
+    },
+    {
+      "id": "select02.003",
+      "speaker": 100,
+      "slot": 78,
+      "en": "..."
+    },
+    {
+      "id": "select02.004",
+      "speaker": 65,
+      "slot": 106,
+      "en": "(Ugh, Kira-senpai really is a man of few words. I can't keep a conversation going at all...)",
+      "flat": 107
+    },
+    {
+      "id": "select_end.001",
+      "speaker": 100,
+      "slot": 95,
+      "en": "Are you finished?"
+    },
+    {
+      "id": "select_end.002",
+      "speaker": 65,
+      "slot": 82,
+      "en": "Huh?"
+    },
+    {
+      "id": "select_end.003",
+      "speaker": 100,
+      "slot": 94,
+      "en": "If there's nothing else, I'm leaving."
+    },
+    {
+      "id": "select_end.004",
+      "speaker": 65,
+      "slot": 80,
+      "en": "...He's gone. Kira-senpai's hard to figure out.",
+      "flat": 81
+    }
+  ]
+}

@@ -1,0 +1,369 @@
+{
+  "name": "3_06_01_02.ks",
+  "offset": 114995,
+  "head": 522,
+  "size": 10145,
+  "count": 259,
+  "tag": "0xf7cdbe4f3e907f78",
+  "source_sha256": "c5d831e45d1df830b0c63db824db7f70bc4c13ecc8307b087bcef425b1826891",
+  "labels": {
+    "238": "Minowa",
+    "240": "Konparu",
+    "256": "1st Year A",
+    "257": "1st Year B",
+    "258": "1st Year C",
+    "255": "First-Years"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 130,
+      "slot": 158,
+      "en": "Huh? There's a crowd around the bulletin board."
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 238,
+      "slot": 184,
+      "en": "Jeez, we can't get through. Hey, Konparu-chan, wanna go grab lunch?",
+      "flat": 185
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 240,
+      "slot": 173,
+      "en": "Seen this?"
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 130,
+      "slot": 162,
+      "en": "Um... \"Sports Festival Announcement\"? Oh, right, that's in June. June 8th. A week from today.",
+      "flat": 163
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 238,
+      "slot": 201,
+      "en": "What a drag. Who'd wanna be part of something that lame?",
+      "flat": 202
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 256,
+      "slot": 188,
+      "en": "Wh-what are you talking about?! We're screwed if you guys sit this out, Totomaru!",
+      "flat": 189
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 257,
+      "slot": 197,
+      "en": "This is where we go head-to-head with the second-years for real!",
+      "flat": 198
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 130,
+      "slot": 207,
+      "en": "Head-to-head?"
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 256,
+      "slot": 176,
+      "en": "Yeah. Apparently it's tradition for the second-years to put us first-years to the test.",
+      "flat": 177
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 257,
+      "slot": 160,
+      "en": "There's a reason they call our sports festival the Fight Festival!",
+      "flat": 161
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 130,
+      "slot": 210,
+      "en": "Fight Festival?!"
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 130,
+      "slot": 253,
+      "en": "(First the entrance ceremony, now this. These school events are nothing like the ones I know...)",
+      "flat": 254
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 240,
+      "slot": 174,
+      "en": "Come to think of it, I've heard about this. It's a Shishiku tradition. A rite of passage.",
+      "flat": 175
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 240,
+      "slot": 222,
+      "en": "The first-years challenge the second-years. If we win, they acknowledge us... In other words, it's as good as taking over their year.",
+      "flat": 223
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 130,
+      "slot": 199,
+      "en": "As good as taking over?"
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 130,
+      "slot": 248,
+      "en": "(Then if we win the sports festival, does that count as taking over the second year like Hikaru-kun wants...?)",
+      "flat": 249
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 238,
+      "slot": 190,
+      "en": "Makes sense. Here at Shishiku you fight your way to the top, and this is the proper way to do it.",
+      "flat": 191
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 238,
+      "slot": 224,
+      "en": "I figured we'd have to start an all-out war to take over the second year. We gotta get in on this!",
+      "flat": 225
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 240,
+      "slot": 182,
+      "en": "But this year, winning the sports festival alone might not be enough to take over the second year.",
+      "flat": 183
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 130,
+      "slot": 165,
+      "en": "Huh?! Why?"
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 240,
+      "slot": 215,
+      "en": "Rintaro Kira's the top second-year right now. I can't imagine him taking part in the sports festival.",
+      "flat": 216
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 240,
+      "slot": 203,
+      "en": "In past years, the top first-year and the top second-year probably faced off for the title at some point...",
+      "flat": 204
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 130,
+      "slot": 205,
+      "en": "But this time, that might not happen?",
+      "flat": 206
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 238,
+      "slot": 193,
+      "en": "Well, maybe. But we're still out to beat the second-years, right?",
+      "flat": 194
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 238,
+      "slot": 213,
+      "en": "All we gotta do is drag Kira out by the big day and take him down with the rest of 'em!",
+      "flat": 214
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 256,
+      "slot": 166,
+      "en": "Now that's a guy we can count on, Totomaru!"
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 257,
+      "slot": 168,
+      "en": "Still, a whole week till the sports festival... Wonder if I'll make it out alive.",
+      "flat": 169
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 130,
+      "slot": 218,
+      "en": "Alive?"
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 258,
+      "slot": 180,
+      "en": "See... at Shishiku, the real test is making it to the day of the festival.",
+      "flat": 181
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 258,
+      "slot": 208,
+      "en": "If you're gonna have a Fight Festival, naturally you'll wanna thin the enemy's ranks ahead of time...",
+      "flat": 209
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 238,
+      "slot": 221,
+      "en": "Wait! You don't mean..."
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 240,
+      "slot": 170,
+      "en": "They've got a week to injure enough first-years to keep them out of the festival.",
+      "flat": 171
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 130,
+      "slot": 164,
+      "en": "What?!"
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 256,
+      "slot": 178,
+      "en": "Right! The march of death leading up to the sports festival! We call it the dreaded Death Parade!",
+      "flat": 179
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 130,
+      "slot": 200,
+      "en": "Death Parade?!"
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 238,
+      "slot": 211,
+      "en": "Like a parade of the desperate? A despair-ade?",
+      "flat": 212
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 256,
+      "slot": 156,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 240,
+      "slot": 156,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 257,
+      "slot": 156,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 238,
+      "slot": 192,
+      "en": "How come nobody's saying anything?!"
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 130,
+      "slot": 245,
+      "en": "(Probably because they honestly have no idea what you're talking about, Totomaru.)",
+      "flat": 246
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 257,
+      "slot": 186,
+      "en": "Anyway! We've gotta dodge the second-years' attacks all week and make it out alive!",
+      "flat": 187
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 130,
+      "slot": 217,
+      "en": "Make it out alive..."
+    },
+    {
+      "id": "dummy1.044",
+      "speaker": 130,
+      "slot": 250,
+      "en": "(Is this the apocalypse?!)"
+    },
+    {
+      "id": "dummy1.045",
+      "speaker": 238,
+      "slot": 219,
+      "en": "I get the picture... But if that's how they wanna play it, we'll turn the tables on 'em!",
+      "flat": 220
+    },
+    {
+      "id": "dummy1.046",
+      "speaker": 240,
+      "slot": 157,
+      "en": "Yeah. We won't just stand there and take it."
+    },
+    {
+      "id": "dummy1.047",
+      "speaker": 256,
+      "slot": 167,
+      "en": "Man, you two are so damn cool!"
+    },
+    {
+      "id": "dummy1.048",
+      "speaker": 257,
+      "slot": 172,
+      "en": "I'm starting to think we might all make it through this!"
+    },
+    {
+      "id": "dummy1.049",
+      "speaker": 238,
+      "slot": 195,
+      "en": "Hell yeah! Let's show those second-years what we're made of!",
+      "flat": 196
+    },
+    {
+      "id": "dummy1.050",
+      "speaker": 256,
+      "slot": 159,
+      "en": "YEAHHHH!!",
+      "display": 255
+    },
+    {
+      "id": "dummy1.051",
+      "speaker": 130,
+      "slot": 251,
+      "en": "(The sports festival... If we can't beat the second-years there, I won't be able to take over.)",
+      "flat": 252
+    },
+    {
+      "id": "dummy1.052",
+      "speaker": 130,
+      "slot": 243,
+      "en": "(And on top of that, we have to get Kira-senpai to show up...)",
+      "flat": 244
+    },
+    {
+      "id": "dummy1.053",
+      "speaker": 130,
+      "slot": 247,
+      "en": "(But I've come this far. I have to go for it!)"
+    }
+  ]
+}

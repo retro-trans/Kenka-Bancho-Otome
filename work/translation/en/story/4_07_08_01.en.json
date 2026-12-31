@@ -1,0 +1,118 @@
+{
+  "name": "4_07_08_01.ks",
+  "offset": 25643,
+  "head": 233,
+  "size": 2115,
+  "count": 115,
+  "tag": "0xba085692a9577bb5",
+  "source_sha256": "716547d795456caee919fec626b24131752110c4d40bbd292fe80a8bec8ef6fa",
+  "labels": {
+    "104": "Kira"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 72,
+      "slot": 93,
+      "en": "Sigh..."
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 72,
+      "slot": 113,
+      "en": "(Mirako-senpai's getting more suspicious by the day. I can't keep running from him forever.)",
+      "flat": 114
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 72,
+      "slot": 90,
+      "en": "Oh, what do I do...?"
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 104,
+      "slot": 99,
+      "en": "Something's really weighing on you."
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 72,
+      "slot": 96,
+      "en": "Kira-senpai!"
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 104,
+      "slot": 89,
+      "en": "...Mirako?"
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 72,
+      "slot": 100,
+      "en": "How did you know?!"
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 104,
+      "slot": 91,
+      "en": "I hear he's been bothering you."
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 72,
+      "slot": 87,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 104,
+      "slot": 97,
+      "en": "Mirako's just amusing himself. Ignore him. Stay away from him as much as you can.",
+      "flat": 98
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 104,
+      "slot": 92,
+      "en": "He'll get bored eventually."
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 72,
+      "slot": 88,
+      "en": "...Okay. I understand."
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 72,
+      "slot": 112,
+      "en": "(I wish he'd hurry up and get bored.)"
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 104,
+      "slot": 94,
+      "en": "If anything happens, tell me."
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 72,
+      "slot": 95,
+      "en": "Kira-senpai..."
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 72,
+      "slot": 111,
+      "en": "(Is he worrying about me again...?)"
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 72,
+      "slot": 110,
+      "en": "(What should I do?)"
+    }
+  ]
+}

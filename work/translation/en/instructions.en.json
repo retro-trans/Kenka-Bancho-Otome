@@ -1,0 +1,260 @@
+{
+  "game": "PCSG00829",
+  "notes": "Keep the original map markers and controller symbols. The example in 2-1 to 2-4 uses taunt set 2, challenge 2, and reaction 659.",
+  "entries": [
+    {
+      "asset": "ev_kbo_a-1",
+      "title": "Using the Map",
+      "lines": [
+        "Choose a destination and press Circle, or tap it on the screen to go there.",
+        "A character icon shows you who is at that location.",
+        "You can choose up to three actions a day, one each morning, noon and evening.",
+        "",
+        "You can't choose an action on some days or at certain times."
+      ],
+      "detail": {
+        "month": "April",
+        "locations": [
+          "Rooftop",
+          "Classroom",
+          "Gym",
+          "Entrance"
+        ],
+        "area": "Shishiku Academy",
+        "buttons": "D-pad  Select    {circle}  Confirm"
+      }
+    },
+    {
+      "asset": "ev_kbo_b-1",
+      "title": "1   Staredown",
+      "lines": [
+        "A glare is a polite way of saying, \"I'd like to pick a fight with you.\"",
+        "Pick one of three expressions drawn at random from a set of nine.",
+        "The glare you choose determines which taunt you get in Trash Talk.",
+        "Choose Throw a Punch to skip Trash Talk and go straight to the Brawl.",
+        "If you do, your opponent starts with the upper hand."
+      ],
+      "detail": {
+        "top": "Guts",
+        "left": "Rage",
+        "right": "Cool",
+        "skip": "Throw a Punch",
+        "buttons": "D-pad  Select    {circle}  Confirm"
+      }
+    },
+    {
+      "asset": "ev_kbo_b-2-1",
+      "title": "2-1   Memorize Your Taunt",
+      "lines": [
+        "Trash Talk is your chance to rattle your opponent before the fists start flying.",
+        "The taunt you see here is the one you'll need to put together next.",
+        "It won't stay on screen for long, so memorize it!"
+      ],
+      "detail": {
+        "taunt": "I'll protect everyone!"
+      }
+    },
+    {
+      "asset": "ev_kbo_b-2-2",
+      "title": "2-2   Trash Talk",
+      "lines": [
+        "Press the button next to the word or phrase you think comes next.",
+        "Use Circle, Cross, Triangle and Square to build your taunt.",
+        "Keep an eye on the clock!",
+        "You might even find a hidden taunt that differs from the one you saw."
+      ],
+      "detail": {
+        "triangle": "Guts!",
+        "circle": "You'll",
+        "square": "You can",
+        "cross": "I'll",
+        "timer": "Time left",
+        "unit": "sec"
+      }
+    },
+    {
+      "asset": "ev_kbo_b-2-3",
+      "title": "2-3   Your Taunt",
+      "lines": [
+        "Here's the taunt you put together.",
+        "Get it right and you'll have the upper hand going into the Brawl.",
+        "Make a mistake or run out of time",
+        "and your opponent gets the advantage instead."
+      ],
+      "detail": {
+        "taunt": "I'll protect everyone!"
+      }
+    },
+    {
+      "asset": "ev_kbo_b-2-4",
+      "title": "2-4   Your Opponent's Reply",
+      "lines": [
+        "Now you'll see how your opponent reacts to your taunt.",
+        "His answer depends on whether you got it right",
+        "and on what you actually said.",
+        "Try putting different phrases together!"
+      ],
+      "detail": {
+        "reply": "Not bad at all!!"
+      }
+    },
+    {
+      "asset": "ev_kbo_b-3-1",
+      "title": "3-1   Brawl Basics",
+      "lines": [
+        "Watch the symbols coming down the middle of the screen.",
+        "Press Circle, Cross, Triangle, Square, L or R as its symbol hits the flame.",
+        "Get it right and you score a point. Miss and your opponent scores.",
+        "Points fill the school crests below your health bar.",
+        "Fill them all to land a hit and drain your opponent's health."
+      ]
+    },
+    {
+      "asset": "ev_kbo_b-3-2",
+      "title": "3-2   Fever Time",
+      "lines": [
+        "As you score points, the flame turns red and a red bar fills up around it.",
+        "When it's full, Fever Time starts! You'll only need one button until it ends."
+      ]
+    },
+    {
+      "asset": "ev_kbo_b-3-3",
+      "title": "3-3   Fight Results",
+      "lines": [
+        "Winning a fight raises your Manliness.",
+        "",
+        "Outside the main story, fighting is just another way to get to know people.",
+        "You can fight someone who's been avoiding you or even beat the legendary",
+        "bancho, Houoh Onigashima. Neither will change the course of the story."
+      ],
+      "detail": {
+        "result": "Victory"
+      }
+    },
+    {
+      "asset": "ev_kbo_d",
+      "title": "Manliness and Femininity",
+      "lines": [
+        "Manliness and Femininity show how masculine or feminine you come across.",
+        "Your choices in the story, conversations and Character Events can change either stat.",
+        "Winning a fight also raises your Manliness.",
+        "",
+        "Which stat is higher affects how the story unfolds."
+      ],
+      "detail": {
+        "speaker": "Minowa",
+        "line": "Hey, Hikaru! Morning!",
+        "gauge": [
+          "M",
+          "F"
+        ]
+      }
+    },
+    {
+      "asset": "ev_mission_4",
+      "title": "New Mission",
+      "lines": [
+        "You've got 10 days to become the top first-year!",
+        "Beat the leaders of Plum, Peach and Camellia Classes."
+      ],
+      "detail": {
+        "hint": "Select the red {mission} on the map and win the fight that follows."
+      }
+    },
+    {
+      "asset": "ev_kbo_c-1",
+      "title": "Events   1",
+      "lines": [
+        "There are four types of events."
+      ],
+      "detail": {
+        "example": "ev_kbo_a-1",
+        "chart": "Events",
+        "spark": "Character Event",
+        "portrait": "Main Character Encounter",
+        "yellow": "Other Encounter",
+        "red": "Mission",
+        "branches": [
+          "Talk",
+          "Fight"
+        ]
+      }
+    },
+    {
+      "asset": "ev_kbo_c-2",
+      "title": "Events   2",
+      "lines": [],
+      "detail": {
+        "example": "ev_mission_4",
+        "choices": [
+          "Talk",
+          "Stare Him Down"
+        ],
+        "sections": [
+          {
+            "heading": "Missions",
+            "lines": [
+              "As the story unfolds, you'll get missions",
+              "to complete by a deadline.",
+              "Look for the red {mission} on the map.",
+              "If you fail a mission, it's game over."
+            ]
+          },
+          {
+            "heading": "Encounters",
+            "lines": [
+              "Choose Talk to start a conversation or",
+              "Stare Him Down to pick a fight.",
+              "From your second playthrough on, you can",
+              "also choose Skip the Fight. You'll get",
+              "credit for winning without fighting."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "asset": "ev_kbo_c-3",
+      "title": "Events   3",
+      "lines": [
+        "To follow a main character's story, you need to see all his Character Events.",
+        "Talk to him often to raise his affection and unlock those events."
+      ],
+      "detail": {
+        "section": "Character Events"
+      }
+    },
+    {
+      "asset": "ev_mission_5",
+      "title": "New Mission",
+      "lines": [
+        "Catch Tatsuo!"
+      ],
+      "detail": {
+        "hint": "Select the red {mission} on the map and win the fight that follows."
+      }
+    },
+    {
+      "asset": "ev_mission_6",
+      "title": "New Mission",
+      "lines": [
+        "Protect at least two first-years from the second-years",
+        "before the sports festival on June 8!"
+      ],
+      "detail": {
+        "hint": "Select the red {mission} on the map and win the fight that follows."
+      }
+    },
+    {
+      "asset": "ev_mission_7",
+      "title": "New Mission",
+      "lines": [
+        "Show them what you're made of!",
+        "Challenge two third-years and beat them both!"
+      ],
+      "detail": {
+        "hint": "Select the red {mission} on the map and win the fight that follows."
+      }
+    }
+  ]
+}

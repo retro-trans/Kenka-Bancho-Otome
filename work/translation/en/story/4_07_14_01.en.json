@@ -1,0 +1,203 @@
+{
+  "name": "4_07_14_01.ks",
+  "offset": 52715,
+  "head": 355,
+  "size": 6120,
+  "count": 176,
+  "tag": "0xf7ff7109d6eff045",
+  "source_sha256": "180e1c4b22ebf5bef99c30aff2032ba2191990deca7b0031a51c86dd48486649",
+  "labels": {
+    "161": "Sakaguchi",
+    "167": "Minowa",
+    "171": "Hikaru",
+    "172": "Houoh"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 97,
+      "slot": 173,
+      "en": "(Today's the day. Swimming class. Please let Sakaguchi-san's plan work.)",
+      "flat": 174
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 161,
+      "slot": 127,
+      "en": "The big day's here, Young Miss. Leave it to me. I'll see my part of the mission through.",
+      "flat": 128
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 97,
+      "slot": 143,
+      "en": "Okay. I'm counting on you!"
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 97,
+      "slot": 175,
+      "en": "(All right! I'm going to make this work!)"
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 167,
+      "slot": 125,
+      "en": "Oh, there you are! Hey! Morning, Hikaru!",
+      "flat": 126
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 97,
+      "slot": 156,
+      "en": "!"
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 167,
+      "slot": 123,
+      "en": "Today's the day, huh? Let's get it over with and kill that stupid rumor once and for all!",
+      "flat": 124
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 97,
+      "slot": 116,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 167,
+      "slot": 157,
+      "en": "Hm? Hikaru? What's up?"
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 167,
+      "slot": 119,
+      "en": "Hey, wait! ...What's gotten into him?",
+      "flat": 120
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 171,
+      "slot": 116,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 172,
+      "slot": 139,
+      "en": "What's up? It's not often you call me out like this, Sakaguchi.",
+      "flat": 140
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 161,
+      "slot": 129,
+      "en": "It's been a while, Houoh-san. Oh, nothing much. I heard you were back and thought it'd be nice to see you again.",
+      "flat": 130
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 172,
+      "slot": 154,
+      "en": "Sorry I made you worry. I hear you're still looking after Hikaru for me?",
+      "flat": 155
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 161,
+      "slot": 144,
+      "en": "Yes, sir. I have the honor."
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 172,
+      "slot": 131,
+      "en": "I see. Speaking of Hikaru, he sure surprised me. Never thought he'd make it this far at Shishiku.",
+      "flat": 132
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 172,
+      "slot": 152,
+      "en": "You'd never believe it if you knew him as a kid. Like a whole different person.",
+      "flat": 153
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 161,
+      "slot": 141,
+      "en": "H-haha, you think so? The young master's been working hard in his own way!",
+      "flat": 142
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 172,
+      "slot": 137,
+      "en": "Yeah. With those looks, a lot of people must've underestimated him. But he pushed right past all that. Pretty impressive.",
+      "flat": 138
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 172,
+      "slot": 150,
+      "en": "Even now that I'm back, I don't get to school much. I'd like to spend more time with him.",
+      "flat": 151
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 161,
+      "slot": 121,
+      "en": "You haven't been going to school much?"
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 172,
+      "slot": 135,
+      "en": "No. Though I was just thinking I'd head over there today...",
+      "flat": 136
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 161,
+      "slot": 122,
+      "en": "No, no! Absolutely not today!"
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 172,
+      "slot": 149,
+      "en": "Hm? Why not?"
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 161,
+      "slot": 117,
+      "en": "Oh, I mean, you're spending the whole day with me! We've got so much catching up to do.",
+      "flat": 118
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 172,
+      "slot": 133,
+      "en": "Yeah? Well, I'd like to hear how Hikaru and the old man are doing, too.",
+      "flat": 134
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 172,
+      "slot": 147,
+      "en": "All right. I'm all yours for the day.",
+      "flat": 148
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 161,
+      "slot": 145,
+      "en": "Yes! Thank you!",
+      "flat": 146
+    }
+  ]
+}

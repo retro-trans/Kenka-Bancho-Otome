@@ -1,0 +1,75 @@
+{
+  "name": "kai1_4_07_2konn_01.ks",
+  "offset": 12356,
+  "head": 167,
+  "size": 2511,
+  "count": 82,
+  "tag": "0xf5b10c287711cdca",
+  "source_sha256": "927b5445c9d1a7a0f17c0b3ca39f425963d7c3a39491ec132fbf75a450d2c514",
+  "labels": {
+    "77": "Konparu"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 49,
+      "slot": 66,
+      "en": "Hey, Konparu-kun. I'm glad I'm leaving fewer openings, but is there anything else you've noticed?",
+      "flat": 67
+    },
+    {
+      "id": "start.002",
+      "speaker": 77,
+      "slot": 61,
+      "en": "About you? ...Well, you beat Kira-senpai. Your skills have clearly improved by leaps and bounds since you started here.",
+      "flat": 62
+    },
+    {
+      "id": "start.003",
+      "speaker": 49,
+      "slot": 80,
+      "en": "(We're still talking about fighting... That's Konparu-kun for you, I guess.)",
+      "flat": 81
+    },
+    {
+      "id": "start.004",
+      "speaker": 49,
+      "slot": 70,
+      "en": "Maybe it's thanks to those times we train together?",
+      "flat": 71
+    },
+    {
+      "id": "start.005",
+      "speaker": 49,
+      "slot": 72,
+      "en": "I used to just practice in silence all by myself. It's nice having someone to train with.",
+      "flat": 73
+    },
+    {
+      "id": "start.006",
+      "speaker": 77,
+      "slot": 68,
+      "en": "Heh. I get a lot out of training with you, too.",
+      "flat": 69
+    },
+    {
+      "id": "start.007",
+      "speaker": 49,
+      "slot": 64,
+      "en": "Then let's keep training together. Though I'd like to go out and have fun sometimes, too.",
+      "flat": 65
+    },
+    {
+      "id": "start.008",
+      "speaker": 77,
+      "slot": 60,
+      "en": "Yeah, sounds good."
+    },
+    {
+      "id": "start.009",
+      "speaker": 49,
+      "slot": 63,
+      "en": "Let's invite Totomaru and go out together next time."
+    }
+  ]
+}

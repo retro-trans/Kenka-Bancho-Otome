@@ -1,0 +1,30 @@
+# Game files, licences, saves and local builds
+/incoming/
+/work/output/
+/work/source/
+/work/emulator/
+/work/playtests/
+*.pkg
+*.rif
+*.vpk
+*.xdelta
+*.self
+work.bin
+/tools/*.zrif.txt
+/tools/*.notes.txt
+/tools/PSV_GAMES.tsv
+/tools/zrif_decode.py
+
+# Captures from the game
+/work/ui/**/*.png
+/work/ui/**/session.jsonl
+*.log
+
+# Working translations hold Japanese text. Only *.en.json is shared.
+/work/translation/**/*
+!/work/translation/**/
+!/work/translation/**/*.en.json
+/work/translation/*/drafts/
+
+__pycache__/
+/.claude/

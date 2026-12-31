@@ -1,0 +1,47 @@
+{
+  "name": "kai0_3_06_1toto_02.ks",
+  "offset": 67378,
+  "head": 682,
+  "size": 12447,
+  "count": 339,
+  "tag": "0xaf62da681d2ead4e",
+  "source_sha256": "5e3d4b16934067ed5b2606da5ad6b24b8a8bc99b860b487e8e8d10264d1b7ad9",
+  "labels": {
+    "334": "Minowa"
+  },
+  "rows": [
+    {
+      "id": "repstart.001",
+      "speaker": 334,
+      "slot": 303,
+      "en": "Ugh, I'm starving!"
+    },
+    {
+      "id": "repstart.002",
+      "speaker": 258,
+      "slot": 310,
+      "en": "Totomaru, you just ate a bunch of stuff."
+    },
+    {
+      "id": "repstart.003",
+      "speaker": 334,
+      "slot": 308,
+      "en": "I'm hungry again... I could go for a chocolate bar or something. Anything.",
+      "flat": 309
+    },
+    {
+      "id": "repstart.004",
+      "speaker": 334,
+      "slot": 306,
+      "en": "But I'm broke right now... Guess I'll have to clear my mind and will the hunger away.",
+      "flat": 307
+    },
+    {
+      "id": "repstart.005",
+      "speaker": 258,
+      "slot": 304,
+      "en": "Want to talk about something besides food, then? Let's see...",
+      "flat": 305
+    }
+  ]
+}

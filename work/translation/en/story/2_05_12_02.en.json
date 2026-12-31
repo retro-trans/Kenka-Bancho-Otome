@@ -1,0 +1,865 @@
+{
+  "name": "2_05_12_02.ks",
+  "offset": 347468,
+  "head": 1346,
+  "size": 30209,
+  "count": 671,
+  "tag": "0xdf0a11612577e12e",
+  "source_sha256": "cf8d026b7bc50c5cfa96741acb6cc8bb4bb852cea976edc2831d797351ace393",
+  "labels": {
+    "651": "Konparu",
+    "646": "Minowa",
+    "649": "Hebikawa",
+    "640": "Ushimata A",
+    "641": "Ushimata B",
+    "630": "Tatsuo",
+    "638": "Sakuragi",
+    "670": "???",
+    "639": "Ryoji Sakuragi"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 651,
+      "slot": 533,
+      "en": "We've got to find him today, one way or another."
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 393,
+      "slot": 443,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 646,
+      "slot": 529,
+      "en": "What's up? You look like somebody died."
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 393,
+      "slot": 474,
+      "en": "Well, the thing is..."
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 651,
+      "slot": 590,
+      "en": "Snake said that to you?"
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 646,
+      "slot": 467,
+      "en": "That bastard! Picking a fight with you at a time like this...",
+      "flat": 468
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 393,
+      "slot": 574,
+      "en": "Wait, Totomaru! Snake-kun has a point. I need to get my act together.",
+      "flat": 575
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 649,
+      "slot": 470,
+      "en": "Well, that saves me some explaining."
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 651,
+      "slot": 591,
+      "en": "Snake?!"
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 649,
+      "slot": 504,
+      "en": "Now, your little friends here are hopeless. Especially you, Totomaru.",
+      "flat": 505
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 646,
+      "slot": 462,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 649,
+      "slot": 588,
+      "en": "I heard. Tatsuo's the one who ordered the Shishiku hunt? What's gotten into Samejima's number one and number two?",
+      "flat": 589
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 646,
+      "slot": 450,
+      "en": "...! That's why we're trying to find Tatsuo and hear him out!",
+      "flat": 451
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 649,
+      "slot": 515,
+      "en": "That's what I mean. You're naive. You gotta look at this from more than one angle.",
+      "flat": 516
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 651,
+      "slot": 479,
+      "en": "Do you know something?"
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 649,
+      "slot": 564,
+      "en": "Oh, nothing big. But it's the little things that get to the heart of the matter.",
+      "flat": 565
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 646,
+      "slot": 562,
+      "en": "What's your point...?!"
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 649,
+      "slot": 585,
+      "en": "Tatsuo ordered the hunt? Do you even understand what it means to pick a fight with Shishiku?",
+      "flat": 586
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 649,
+      "slot": 568,
+      "en": "What first-year would make that call all on his own when he just got there? He could start an all-out war.",
+      "flat": 569
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 393,
+      "slot": 456,
+      "en": "...You think someone else is giving the orders? Someone above Tatsuo-kun?",
+      "flat": 457
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 646,
+      "slot": 607,
+      "en": "Above Tatsuo? Then...!",
+      "flat": 608
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 651,
+      "slot": 478,
+      "en": "Hey! Who's running Ushimata these days?!"
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 649,
+      "slot": 613,
+      "en": "A third-year named Sakuragi. ...Used to be the bancho at Samejima."
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 646,
+      "slot": 584,
+      "en": "Sakuragi-senpai?!"
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 393,
+      "slot": 567,
+      "en": "If he was the bancho at Samejima, then..."
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 646,
+      "slot": 550,
+      "en": "He was a third-year when Tatsuo and I were first-years."
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 393,
+      "slot": 609,
+      "en": "!"
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 393,
+      "slot": 497,
+      "en": "So if he's running Ushimata, do you think he could be the one behind all this?",
+      "flat": 498
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 646,
+      "slot": 463,
+      "en": "Yeah, could be..."
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 651,
+      "slot": 577,
+      "en": "Totomaru, do you know where this guy hangs out?",
+      "flat": 578
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 646,
+      "slot": 465,
+      "en": "Yeah, I do. Back in middle school, there was this place the third-years always hung out...",
+      "flat": 466
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 646,
+      "slot": 587,
+      "en": "Down by the river in Ayanari!"
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 393,
+      "slot": 546,
+      "en": "Okay, let's go! Thanks, Snake-kun!",
+      "flat": 547
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 649,
+      "slot": 570,
+      "en": "Don't go thinking I'm helping you. I'd be perfectly happy if you went down there and got your ass handed to you.",
+      "flat": 571
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 646,
+      "slot": 557,
+      "en": "The hell's that supposed to mean?!"
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 393,
+      "slot": 572,
+      "en": "Don't worry. I won't lose. I promise I'll have this sorted out by the time I get back!",
+      "flat": 573
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 649,
+      "slot": 541,
+      "en": "Heh! I'll be waiting. Won't get my hopes up, though."
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 646,
+      "slot": 487,
+      "en": "Right around here. The third-years used to hang out here all the time.",
+      "flat": 488
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 651,
+      "slot": 604,
+      "en": "Hey! Aren't those guys from Ushimata?",
+      "flat": 605
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 393,
+      "slot": 609,
+      "en": "!"
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 640,
+      "slot": 582,
+      "en": "Haven't seen any Shishiku boys around lately. Guess we scared 'em off.",
+      "flat": 583
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 641,
+      "slot": 560,
+      "en": "Ha! So much for the toughest school in the prefecture. It's Ushimata's time to shine. Right, Tatsuo?",
+      "flat": 561
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 630,
+      "slot": 464,
+      "en": "Yeah. That's right."
+    },
+    {
+      "id": "dummy1.044",
+      "speaker": 646,
+      "slot": 602,
+      "en": "Tatsuo!"
+    },
+    {
+      "id": "dummy1.045",
+      "speaker": 393,
+      "slot": 667,
+      "en": "(That's Tatsuo-kun?!)"
+    },
+    {
+      "id": "dummy1.046",
+      "speaker": 630,
+      "slot": 581,
+      "en": "Totomaru?!"
+    },
+    {
+      "id": "dummy1.047",
+      "speaker": 640,
+      "slot": 476,
+      "en": "Hey, assholes! You're from Shishiku, huh? Think we'll just let you walk outta here?",
+      "flat": 477
+    },
+    {
+      "id": "dummy1.048",
+      "speaker": 641,
+      "slot": 522,
+      "en": "Perfect timing! Let's add a few more pins to the collection!",
+      "flat": 523
+    },
+    {
+      "id": "dummy1.049",
+      "speaker": 393,
+      "slot": 492,
+      "en": "I won't let you get away with this any longer!"
+    },
+    {
+      "id": "dummy15.001",
+      "speaker": 640,
+      "slot": 484,
+      "en": "Gah! D-damn it..."
+    },
+    {
+      "id": "dummy15.002",
+      "speaker": 630,
+      "slot": 480,
+      "en": "Tch...!"
+    },
+    {
+      "id": "dummy15.003",
+      "speaker": 646,
+      "slot": 599,
+      "en": "Answer me, Tatsuo. Are you the one giving the orders to take our school pins?",
+      "flat": 600
+    },
+    {
+      "id": "dummy15.004",
+      "speaker": 646,
+      "slot": 502,
+      "en": "Or did Sakuragi-senpai put you up to it?",
+      "flat": 503
+    },
+    {
+      "id": "dummy15.005",
+      "speaker": 630,
+      "slot": 449,
+      "en": "...!"
+    },
+    {
+      "id": "dummy15.006",
+      "speaker": 630,
+      "slot": 520,
+      "en": "No! I did it all on my own! He's got nothing to do with it.",
+      "flat": 521
+    },
+    {
+      "id": "dummy15.007",
+      "speaker": 393,
+      "slot": 666,
+      "en": "(Tatsuo-kun did it all on his own?)"
+    },
+    {
+      "id": "dummy15.008",
+      "speaker": 646,
+      "slot": 603,
+      "en": "Then why the hell are you doing this?!",
+      "flat": 606
+    },
+    {
+      "id": "dummy15.009",
+      "speaker": 393,
+      "slot": 495,
+      "en": "Yeah! Your best friend Totomaru goes to Shishiku...!",
+      "flat": 496
+    },
+    {
+      "id": "dummy15.010",
+      "speaker": 630,
+      "slot": 592,
+      "en": "Best friend?"
+    },
+    {
+      "id": "dummy15.011",
+      "speaker": 630,
+      "slot": 444,
+      "en": "...Heh heh heh. Best friend, huh?"
+    },
+    {
+      "id": "dummy15.012",
+      "speaker": 393,
+      "slot": 475,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy15.013",
+      "speaker": 630,
+      "slot": 511,
+      "en": "That's why! I'm hunting Shishiku kids because YOU go there, Totomaru!",
+      "flat": 512
+    },
+    {
+      "id": "dummy15.014",
+      "speaker": 646,
+      "slot": 530,
+      "en": "What the...?!"
+    },
+    {
+      "id": "dummy15.015",
+      "speaker": 393,
+      "slot": 609,
+      "en": "!"
+    },
+    {
+      "id": "dummy15.016",
+      "speaker": 651,
+      "slot": 526,
+      "en": "What's that supposed to mean?"
+    },
+    {
+      "id": "dummy15.017",
+      "speaker": 630,
+      "slot": 471,
+      "en": "Shut it! I don't need a reason! I was pissed off, so I went hunting. That's all.",
+      "flat": 472
+    },
+    {
+      "id": "dummy15.018",
+      "speaker": 393,
+      "slot": 508,
+      "en": "That's it?! You could've started an all-out war...",
+      "flat": 509
+    },
+    {
+      "id": "dummy15.019",
+      "speaker": 630,
+      "slot": 579,
+      "en": "Totomaru, you're the reason I never made it to the top in middle school. I couldn't stand the sight of you!",
+      "flat": 580
+    },
+    {
+      "id": "dummy15.020",
+      "speaker": 393,
+      "slot": 609,
+      "en": "!"
+    },
+    {
+      "id": "dummy15.021",
+      "speaker": 630,
+      "slot": 517,
+      "en": "But I'm the top first-year at Ushimata now. I'm not second to you anymore!",
+      "flat": 518
+    },
+    {
+      "id": "dummy15.022",
+      "speaker": 646,
+      "slot": 594,
+      "en": "Tatsuo... You really mean that?"
+    },
+    {
+      "id": "dummy15.023",
+      "speaker": 630,
+      "slot": 460,
+      "en": "Huh? You calling me a liar?! Anyway, what I do is none of your damn business!",
+      "flat": 461
+    },
+    {
+      "id": "dummy15.024",
+      "speaker": 646,
+      "slot": 443,
+      "en": "..."
+    },
+    {
+      "id": "dummy15.025",
+      "speaker": 630,
+      "slot": 539,
+      "en": "Heh, look at your face... Hit you pretty hard, huh?",
+      "flat": 540
+    },
+    {
+      "id": "dummy15.026",
+      "speaker": 630,
+      "slot": 499,
+      "en": "Well, sure it did. Here you thought I owed you one, and all you did was make me hate you!",
+      "flat": 500
+    },
+    {
+      "id": "dummy15.027",
+      "speaker": 646,
+      "slot": 452,
+      "en": "...!"
+    },
+    {
+      "id": "dummy15.028",
+      "speaker": 630,
+      "slot": 542,
+      "en": "Having second thoughts now? Your buddy stabbed you in the back, and you threw away that recommendation for nothing.",
+      "flat": 543
+    },
+    {
+      "id": "dummy15.029",
+      "speaker": 393,
+      "slot": 662,
+      "en": "(Recommendation?)"
+    },
+    {
+      "id": "dummy15.030",
+      "speaker": 646,
+      "slot": 519,
+      "en": "No. You've got it all wrong..."
+    },
+    {
+      "id": "dummy15.031",
+      "speaker": 646,
+      "slot": 597,
+      "en": "Tatsuo, you said you wanted to beat me and take the top spot. There's just one reason you couldn't.",
+      "flat": 598
+    },
+    {
+      "id": "dummy15.032",
+      "speaker": 630,
+      "slot": 563,
+      "en": "What?"
+    },
+    {
+      "id": "dummy15.033",
+      "speaker": 646,
+      "slot": 506,
+      "en": "You were weaker than me. That's all there is to it.",
+      "flat": 507
+    },
+    {
+      "id": "dummy15.034",
+      "speaker": 630,
+      "slot": 534,
+      "en": "What?!"
+    },
+    {
+      "id": "dummy15.035",
+      "speaker": 646,
+      "slot": 558,
+      "en": "A guy who ain't cut out for the top can bark all he wants. He'll never get there. You're an idiot if you can't see that.",
+      "flat": 559
+    },
+    {
+      "id": "dummy15.036",
+      "speaker": 646,
+      "slot": 454,
+      "en": "...Took me meeting this guy at Shishiku to figure it out myself, though.",
+      "flat": 455
+    },
+    {
+      "id": "dummy15.037",
+      "speaker": 393,
+      "slot": 566,
+      "en": "Me?"
+    },
+    {
+      "id": "dummy15.038",
+      "speaker": 646,
+      "slot": 551,
+      "en": "I lost to him. Pissed me off so much I stayed up all night thinking about it... Then it hit me.",
+      "flat": 552
+    },
+    {
+      "id": "dummy15.039",
+      "speaker": 646,
+      "slot": 527,
+      "en": "When there's someone you can't beat no matter what you do, you just gotta admit it.",
+      "flat": 528
+    },
+    {
+      "id": "dummy15.040",
+      "speaker": 393,
+      "slot": 576,
+      "en": "Totomaru..."
+    },
+    {
+      "id": "dummy15.041",
+      "speaker": 646,
+      "slot": 524,
+      "en": "Hell, I've got too much pride to sit around getting jealous over it.",
+      "flat": 525
+    },
+    {
+      "id": "dummy15.042",
+      "speaker": 646,
+      "slot": 555,
+      "en": "Hikaru beat me. He's got what it takes to lead. I believe in his strength. I'm backing him all the way to the top of Shishiku.",
+      "flat": 556
+    },
+    {
+      "id": "dummy15.043",
+      "speaker": 630,
+      "slot": 537,
+      "en": "B-bullshit! You believe in him? There's no way in hell you feel that way!",
+      "flat": 538
+    },
+    {
+      "id": "dummy15.044",
+      "speaker": 646,
+      "slot": 447,
+      "en": "...That so? Well, Hikaru's the one who's gonna settle this with you.",
+      "flat": 448
+    },
+    {
+      "id": "dummy15.045",
+      "speaker": 646,
+      "slot": 548,
+      "en": "This pin hunt you started goes way beyond you and me. Shishiku's name is on the line.",
+      "flat": 549
+    },
+    {
+      "id": "dummy15.046",
+      "speaker": 393,
+      "slot": 668,
+      "en": "(That's right. Shishiku's name... It's my job to protect it.)",
+      "flat": 669
+    },
+    {
+      "id": "dummy15.047",
+      "speaker": 393,
+      "slot": 664,
+      "en": "(Totomaru, Konparu-kun, the other first-years... They've put their trust in me. I have to live up to that when I fight.)",
+      "flat": 665
+    },
+    {
+      "id": "dummy15.048",
+      "speaker": 646,
+      "slot": 535,
+      "en": "Hikaru. If you lose, I'm ready to bow down to Tatsuo for the rest of my life.",
+      "flat": 536
+    },
+    {
+      "id": "dummy15.049",
+      "speaker": 646,
+      "slot": 510,
+      "en": "So... you gotta win this for me."
+    },
+    {
+      "id": "dummy15.050",
+      "speaker": 651,
+      "slot": 593,
+      "en": "We're counting on you, Hikaru."
+    },
+    {
+      "id": "dummy15.051",
+      "speaker": 393,
+      "slot": 453,
+      "en": "...You can count on me!"
+    },
+    {
+      "id": "dummy15.052",
+      "speaker": 630,
+      "slot": 531,
+      "en": "What the hell is wrong with all of you?! Fine! I'll take him down and prove how strong I am!",
+      "flat": 532
+    },
+    {
+      "id": "dummy29.001",
+      "speaker": 630,
+      "slot": 483,
+      "en": "Gaaaah!"
+    },
+    {
+      "id": "dummy29.002",
+      "speaker": 630,
+      "slot": 486,
+      "en": "Th-this guy... How's he so strong...?"
+    },
+    {
+      "id": "dummy29.003",
+      "speaker": 646,
+      "slot": 553,
+      "en": "Even I call him my boss. Like he'd ever lose to you.",
+      "flat": 554
+    },
+    {
+      "id": "dummy29.004",
+      "speaker": 630,
+      "slot": 481,
+      "en": "Ghh... Damn it!!"
+    },
+    {
+      "id": "dummy29.005",
+      "speaker": 393,
+      "slot": 490,
+      "en": "I hope you've learned your lesson. Please don't ever go after Shishiku's school pins again.",
+      "flat": 491
+    },
+    {
+      "id": "dummy29.006",
+      "speaker": 393,
+      "slot": 544,
+      "en": "If you do it again, I'll beat you again. As many times as it takes.",
+      "flat": 545
+    },
+    {
+      "id": "dummy29.007",
+      "speaker": 630,
+      "slot": 482,
+      "en": "Ghh...!"
+    },
+    {
+      "id": "dummy29.008",
+      "speaker": 651,
+      "slot": 489,
+      "en": "That settles it. Let's go home."
+    },
+    {
+      "id": "dummy29.009",
+      "speaker": 393,
+      "slot": 473,
+      "en": "Yeah..."
+    },
+    {
+      "id": "dummy29.010",
+      "speaker": 646,
+      "slot": 595,
+      "en": "Tatsuo... Take another look at what's under your feet. The ground you're standing on right now...",
+      "flat": 596
+    },
+    {
+      "id": "dummy29.011",
+      "speaker": 630,
+      "slot": 443,
+      "en": "..."
+    },
+    {
+      "id": "dummy30.001",
+      "speaker": 393,
+      "slot": 660,
+      "en": "(I managed to beat Tatsuo-kun. I hope that'll put an end to the pin hunt...)",
+      "flat": 661
+    },
+    {
+      "id": "dummy30.002",
+      "speaker": 393,
+      "slot": 656,
+      "en": "(Still, did Tatsuo-kun really come up with all this himself?)",
+      "flat": 657
+    },
+    {
+      "id": "dummy30.003",
+      "speaker": 393,
+      "slot": 654,
+      "en": "(If he did, why was he down at that particular spot by the river?)",
+      "flat": 655
+    },
+    {
+      "id": "dummy30.004",
+      "speaker": 393,
+      "slot": 658,
+      "en": "(And I'm worried about Totomaru... Hearing all that from someone who used to be his best friend...)",
+      "flat": 659
+    },
+    {
+      "id": "dummy30.005",
+      "speaker": 393,
+      "slot": 663,
+      "en": "(I hope he's okay...)"
+    },
+    {
+      "id": "dummy30.006",
+      "speaker": 630,
+      "slot": 442,
+      "en": "......"
+    },
+    {
+      "id": "dummy30.007",
+      "speaker": 630,
+      "slot": 445,
+      "en": "...Damn it! What the hell am I supposed to do?!",
+      "flat": 446
+    },
+    {
+      "id": "dummy30.008",
+      "speaker": 638,
+      "slot": 601,
+      "en": "Oh, Tatsuo...",
+      "display": 670
+    },
+    {
+      "id": "dummy30.009",
+      "speaker": 630,
+      "slot": 610,
+      "en": "!!"
+    },
+    {
+      "id": "dummy30.010",
+      "speaker": 638,
+      "slot": 611,
+      "en": "Heard from the first-years you lost to some kid from Shishiku. That true?",
+      "display": 670,
+      "flat": 612
+    },
+    {
+      "id": "dummy30.011",
+      "speaker": 630,
+      "slot": 493,
+      "en": "S-Sakuragi-san..."
+    },
+    {
+      "id": "dummy30.012",
+      "speaker": 638,
+      "slot": 501,
+      "en": "Was it little Totomaru-chan?",
+      "display": 639
+    },
+    {
+      "id": "dummy30.013",
+      "speaker": 630,
+      "slot": 469,
+      "en": "N-no... It wasn't."
+    },
+    {
+      "id": "dummy30.014",
+      "speaker": 638,
+      "slot": 458,
+      "en": "The hell?! You mean there's someone besides Totomaru-chan who can kick your ass?! How weak are you?!",
+      "display": 639,
+      "flat": 459
+    },
+    {
+      "id": "dummy30.015",
+      "speaker": 630,
+      "slot": 485,
+      "en": "Gaaah!"
+    },
+    {
+      "id": "dummy30.016",
+      "speaker": 638,
+      "slot": 513,
+      "en": "See, that's why I wanted Totomaru-chan. So why the hell did I end up with YOU at Ushimata?!",
+      "display": 639,
+      "flat": 514
+    },
+    {
+      "id": "dummy30.017",
+      "speaker": 630,
+      "slot": 494,
+      "en": "I-I'm sorry..."
+    }
+  ]
+}

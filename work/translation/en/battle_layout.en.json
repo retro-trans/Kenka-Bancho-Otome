@@ -1,0 +1,2741 @@
+{
+ "notes": "Match the full card to the text motion at the indicated frame. Read the icon ID from the motion instead of assuming a fixed texture index. Use white text and keep the tilted band. Opponent replies use word breaks in a 300 x 200 box at 32px. Retain the four individual input labels in config015.",
+ "cards": {
+  "tanka_serifu_otoko": {
+   "source": "set1.en.json",
+   "style": "glare.otoko",
+   "designs": [
+    {
+     "frame": 0,
+     "lines": [
+      "I'll teach you",
+      "how to use your fists!"
+     ]
+    },
+    {
+     "frame": 1,
+     "lines": [
+      "You can't stop me!"
+     ]
+    },
+    {
+     "frame": 2,
+     "lines": [
+      "I stake it all",
+      "on this fist!"
+     ]
+    },
+    {
+     "frame": 3,
+     "lines": [
+      "I'll show you",
+      "what a real fight is!"
+     ]
+    },
+    {
+     "frame": 4,
+     "lines": [
+      "Spare me",
+      "your cheap taunts."
+     ]
+    },
+    {
+     "frame": 5,
+     "lines": [
+      "There's",
+      "no going back now!"
+     ]
+    },
+    {
+     "frame": 6,
+     "lines": [
+      "You'd better",
+      "steel yourself too."
+     ]
+    },
+    {
+     "frame": 7,
+     "lines": [
+      "You know how to",
+      "make it right."
+     ]
+    },
+    {
+     "frame": 8,
+     "lines": [
+      "Quit yapping and",
+      "come at me!"
+     ]
+    },
+    {
+     "frame": 9,
+     "lines": [
+      "I'm here to win!"
+     ]
+    },
+    {
+     "frame": 10,
+     "lines": [
+      "From here on,",
+      "we fight with fists."
+     ]
+    },
+    {
+     "frame": 11,
+     "lines": [
+      "Your opponent",
+      "is me!"
+     ]
+    },
+    {
+     "frame": 12,
+     "lines": [
+      "Let's settle this",
+      "for good!"
+     ]
+    },
+    {
+     "frame": 13,
+     "lines": [
+      "How about",
+      "you let me through?"
+     ]
+    },
+    {
+     "frame": 14,
+     "lines": [
+      "Well, it's time to",
+      "fight."
+     ]
+    },
+    {
+     "frame": 15,
+     "lines": [
+      "You ready",
+      "to throw down?"
+     ]
+    },
+    {
+     "frame": 16,
+     "lines": [
+      "Time to",
+      "let our fists talk...!"
+     ]
+    }
+   ]
+  },
+  "tanka_serifu_ki": {
+   "source": "set2.en.json",
+   "style": "glare.ki",
+   "designs": [
+    {
+     "frame": 0,
+     "lines": [
+      "I stake it all",
+      "on this fist!"
+     ]
+    },
+    {
+     "frame": 1,
+     "lines": [
+      "I'll protect",
+      "everyone!"
+     ]
+    },
+    {
+     "frame": 2,
+     "lines": [
+      "One punch",
+      "and you're out cold!"
+     ]
+    },
+    {
+     "frame": 3,
+     "lines": [
+      "Try taking",
+      "this punch!"
+     ]
+    },
+    {
+     "frame": 4,
+     "lines": [
+      "Now THIS",
+      "is a real fist!"
+     ]
+    },
+    {
+     "frame": 5,
+     "lines": [
+      "I'll take that fight",
+      "at full power!"
+     ]
+    },
+    {
+     "frame": 6,
+     "lines": [
+      "I'll put a stop",
+      "to this!"
+     ]
+    },
+    {
+     "frame": 7,
+     "lines": [
+      "A fair fight?",
+      "You're on!"
+     ]
+    },
+    {
+     "frame": 8,
+     "lines": [
+      "They're counting on me.",
+      "I can't lose!"
+     ]
+    },
+    {
+     "frame": 9,
+     "lines": [
+      "Your fight is",
+      "with me!"
+     ]
+    },
+    {
+     "frame": 10,
+     "lines": [
+      "Sorry, but I'm",
+      "taking the win!"
+     ]
+    },
+    {
+     "frame": 11,
+     "lines": [
+      "Leave this match",
+      "to me."
+     ]
+    },
+    {
+     "frame": 12,
+     "lines": [
+      "I won't let",
+      "a single one get hurt!"
+     ]
+    },
+    {
+     "frame": 13,
+     "lines": [
+      "I'll win! I swear it",
+      "as bancho!"
+     ]
+    },
+    {
+     "frame": 14,
+     "lines": [
+      "Time for me",
+      "to get serious too."
+     ]
+    },
+    {
+     "frame": 15,
+     "lines": [
+      "Think you",
+      "can win? Try me!"
+     ]
+    },
+    {
+     "frame": 16,
+     "lines": [
+      "I never pick a fight",
+      "I can't win."
+     ]
+    }
+   ]
+  },
+  "tanka_serifu_kaku": {
+   "source": "set3.en.json",
+   "style": "glare.kaku",
+   "designs": [
+    {
+     "frame": 0,
+     "lines": [
+      "I break things.",
+      "That's all."
+     ]
+    },
+    {
+     "frame": 1,
+     "lines": [
+      "I can't",
+      "promise you'll live."
+     ]
+    },
+    {
+     "frame": 2,
+     "lines": [
+      "Are you",
+      "ready to die?"
+     ]
+    },
+    {
+     "frame": 3,
+     "lines": [
+      "Pay with your life."
+     ]
+    },
+    {
+     "frame": 4,
+     "lines": [
+      "Get out",
+      "of my sight."
+     ]
+    },
+    {
+     "frame": 5,
+     "lines": [
+      "Don't expect to get home",
+      "in one piece."
+     ]
+    },
+    {
+     "frame": 6,
+     "lines": [
+      "Sink to the ocean",
+      "floor!"
+     ]
+    },
+    {
+     "frame": 7,
+     "lines": [
+      "The real terror",
+      "starts now."
+     ]
+    },
+    {
+     "frame": 8,
+     "lines": [
+      "I'll send you",
+      "to hell."
+     ]
+    },
+    {
+     "frame": 9,
+     "lines": [
+      "Brace for a few",
+      "broken bones."
+     ]
+    },
+    {
+     "frame": 10,
+     "lines": [
+      "Your fists? I'll",
+      "smash 'em."
+     ]
+    },
+    {
+     "frame": 11,
+     "lines": [
+      "You're no match",
+      "for me."
+     ]
+    },
+    {
+     "frame": 12,
+     "lines": [
+      "I take you down.",
+      "That's all."
+     ]
+    },
+    {
+     "frame": 13,
+     "lines": [
+      "Want me to beat you",
+      "that badly?"
+     ]
+    },
+    {
+     "frame": 14,
+     "lines": [
+      "I won't let you",
+      "escape."
+     ]
+    },
+    {
+     "frame": 15,
+     "lines": [
+      "Time to see",
+      "your life flash by."
+     ]
+    },
+    {
+     "frame": 16,
+     "lines": [
+      "You're as good as",
+      "finished."
+     ]
+    }
+   ]
+  },
+  "tanka_serifu_rei": {
+   "source": "set4.en.json",
+   "style": "glare.rei",
+   "designs": [
+    {
+     "frame": 0,
+     "lines": [
+      "I'll show you",
+      "what real fear is."
+     ]
+    },
+    {
+     "frame": 1,
+     "lines": [
+      "Save that sleep talk",
+      "for bed."
+     ]
+    },
+    {
+     "frame": 2,
+     "lines": [
+      "Don't judge",
+      "me by my looks."
+     ]
+    },
+    {
+     "frame": 3,
+     "lines": [
+      "You're not worth",
+      "my time."
+     ]
+    },
+    {
+     "frame": 4,
+     "lines": [
+      "Go on, struggle",
+      "all you want."
+     ]
+    },
+    {
+     "frame": 5,
+     "lines": [
+      "Come on, I'll knock",
+      "you down."
+     ]
+    },
+    {
+     "frame": 6,
+     "lines": [
+      "Don't get so cocky."
+     ]
+    },
+    {
+     "frame": 7,
+     "lines": [
+      "How dare you say that",
+      "to my face?"
+     ]
+    },
+    {
+     "frame": 8,
+     "lines": [
+      "Don't make me",
+      "mad, okay?"
+     ]
+    },
+    {
+     "frame": 9,
+     "lines": [
+      "Even your stance",
+      "looks weak."
+     ]
+    },
+    {
+     "frame": 10,
+     "lines": [
+      "You're the one getting",
+      "pounded, right?"
+     ]
+    },
+    {
+     "frame": 11,
+     "lines": [
+      "If you want to run,",
+      "now's the time."
+     ]
+    },
+    {
+     "frame": 12,
+     "lines": [
+      "You serious",
+      "about taking me on?"
+     ]
+    },
+    {
+     "frame": 13,
+     "lines": [
+      "I'll prove",
+      "how strong I am."
+     ]
+    },
+    {
+     "frame": 14,
+     "lines": [
+      "Don't regret",
+      "picking this fight."
+     ]
+    },
+    {
+     "frame": 15,
+     "lines": [
+      "You really think you can",
+      "win like that?"
+     ]
+    },
+    {
+     "frame": 16,
+     "lines": [
+      "Who do you think you're",
+      "mouthing off to?"
+     ]
+    }
+   ]
+  },
+  "tanka_serifu_waza": {
+   "source": "set5.en.json",
+   "style": "glare.waza",
+   "designs": [
+    {
+     "frame": 0,
+     "lines": [
+      "I'll see what",
+      "you've got."
+     ]
+    },
+    {
+     "frame": 1,
+     "lines": [
+      "I'll teach you",
+      "the basics of fighting."
+     ]
+    },
+    {
+     "frame": 2,
+     "lines": [
+      "Think you can win? Then",
+      "come at me!"
+     ]
+    },
+    {
+     "frame": 3,
+     "lines": [
+      "I'll show you",
+      "the gap between us."
+     ]
+    },
+    {
+     "frame": 4,
+     "lines": [
+      "I'll beat that bad streak",
+      "out of you."
+     ]
+    },
+    {
+     "frame": 5,
+     "lines": [
+      "You don't have nearly",
+      "what it takes."
+     ]
+    },
+    {
+     "frame": 6,
+     "lines": [
+      "Struggling in vain",
+      "is pathetic."
+     ]
+    },
+    {
+     "frame": 7,
+     "lines": [
+      "Show me",
+      "just how strong you are."
+     ]
+    },
+    {
+     "frame": 8,
+     "lines": [
+      "Come at me",
+      "from any angle."
+     ]
+    },
+    {
+     "frame": 9,
+     "lines": [
+      "Today you'll learn",
+      "some manners."
+     ]
+    },
+    {
+     "frame": 10,
+     "lines": [
+      "I can handle you",
+      "on my own."
+     ]
+    },
+    {
+     "frame": 11,
+     "lines": [
+      "Why don't you",
+      "cool down a little?"
+     ]
+    },
+    {
+     "frame": 12,
+     "lines": [
+      "Try a lower stance."
+     ]
+    },
+    {
+     "frame": 13,
+     "lines": [
+      "Let's see",
+      "what you can do."
+     ]
+    },
+    {
+     "frame": 14,
+     "lines": [
+      "Hurry up",
+      "and come at me."
+     ]
+    },
+    {
+     "frame": 15,
+     "lines": [
+      "Give it a shot",
+      "if you dare."
+     ]
+    },
+    {
+     "frame": 16,
+     "lines": [
+      "You sure you've got",
+      "the nerve?"
+     ]
+    }
+   ]
+  },
+  "tanka_serifu_ikari": {
+   "source": "set6.en.json",
+   "style": "glare.ikari",
+   "designs": [
+    {
+     "frame": 0,
+     "lines": [
+      "Quit acting tough!"
+     ]
+    },
+    {
+     "frame": 1,
+     "lines": [
+      "You wanna",
+      "get hurt that bad?"
+     ]
+    },
+    {
+     "frame": 2,
+     "lines": [
+      "I'll end this quick!"
+     ]
+    },
+    {
+     "frame": 3,
+     "lines": [
+      "Never show your face",
+      "here again!"
+     ]
+    },
+    {
+     "frame": 4,
+     "lines": [
+      "Hurry up",
+      "and come at me!"
+     ]
+    },
+    {
+     "frame": 5,
+     "lines": [
+      "I'll shut that mouth",
+      "in a flash!"
+     ]
+    },
+    {
+     "frame": 6,
+     "lines": [
+      "Save the",
+      "sleep talk for bed!"
+     ]
+    },
+    {
+     "frame": 7,
+     "lines": [
+      "I'll make you",
+      "regret that in a second."
+     ]
+    },
+    {
+     "frame": 8,
+     "lines": [
+      "Don't you",
+      "get smart with me!"
+     ]
+    },
+    {
+     "frame": 9,
+     "lines": [
+      "Quit pulling that",
+      "crap."
+     ]
+    },
+    {
+     "frame": 10,
+     "lines": [
+      "Clench",
+      "your damn teeth!"
+     ]
+    },
+    {
+     "frame": 11,
+     "lines": [
+      "Shut your damn",
+      "trap!"
+     ]
+    },
+    {
+     "frame": 12,
+     "lines": [
+      "I'll flatten you in",
+      "a heartbeat."
+     ]
+    },
+    {
+     "frame": 13,
+     "lines": [
+      "Quit staring at me!"
+     ]
+    },
+    {
+     "frame": 14,
+     "lines": [
+      "Do you know",
+      "who I am?"
+     ]
+    },
+    {
+     "frame": 15,
+     "lines": [
+      "Stop messing",
+      "with me!"
+     ]
+    },
+    {
+     "frame": 16,
+     "lines": [
+      "One punch",
+      "and you're done."
+     ]
+    }
+   ]
+  },
+  "tanka_serifu_koi": {
+   "source": "set7.en.json",
+   "style": "glare.koi",
+   "designs": [
+    {
+     "frame": 0,
+     "lines": [
+      "My heart won't stop",
+      "pounding."
+     ]
+    },
+    {
+     "frame": 1,
+     "lines": [
+      "Tell me what I'm",
+      "feeling."
+     ]
+    },
+    {
+     "frame": 2,
+     "lines": [
+      "You make me",
+      "blush when you stare."
+     ]
+    },
+    {
+     "frame": 3,
+     "lines": [
+      "Somehow my heart",
+      "feels warm."
+     ]
+    },
+    {
+     "frame": 4,
+     "lines": [
+      "Just talking",
+      "to you makes me happy."
+     ]
+    },
+    {
+     "frame": 5,
+     "lines": [
+      "Do you hate me?"
+     ]
+    },
+    {
+     "frame": 6,
+     "lines": [
+      "It hurts too much",
+      "to fight you."
+     ]
+    },
+    {
+     "frame": 7,
+     "lines": [
+      "Could this be my heart",
+      "fluttering?!"
+     ]
+    },
+    {
+     "frame": 8,
+     "lines": [
+      "I want to tell you",
+      "how I feel."
+     ]
+    },
+    {
+     "frame": 9,
+     "lines": [
+      "That glare",
+      "of yours hurts."
+     ]
+    },
+    {
+     "frame": 10,
+     "lines": [
+      "We can't",
+      "leave things like this!"
+     ]
+    },
+    {
+     "frame": 11,
+     "lines": [
+      "I want to",
+      "get closer to you!"
+     ]
+    },
+    {
+     "frame": 12,
+     "lines": [
+      "I'll fight with all",
+      "my heart!"
+     ]
+    },
+    {
+     "frame": 13,
+     "lines": [
+      "Do you really",
+      "know how I feel?"
+     ]
+    },
+    {
+     "frame": 14,
+     "lines": [
+      "No joke. I mean",
+      "every word."
+     ]
+    },
+    {
+     "frame": 15,
+     "lines": [
+      "You're",
+      "special to me!"
+     ]
+    },
+    {
+     "frame": 16,
+     "lines": [
+      "I'm sure",
+      "this is fate."
+     ]
+    }
+   ]
+  },
+  "tanka_serifu_tyou": {
+   "source": "set8.en.json",
+   "style": "glare.tyou",
+   "designs": [
+    {
+     "frame": 0,
+     "lines": [
+      "Get down",
+      "in the dirt!"
+     ]
+    },
+    {
+     "frame": 1,
+     "lines": [
+      "I'd love",
+      "to see you cry."
+     ]
+    },
+    {
+     "frame": 2,
+     "lines": [
+      "How long can you last",
+      "against me?"
+     ]
+    },
+    {
+     "frame": 3,
+     "lines": [
+      "Get serious",
+      "or you'll get hurt."
+     ]
+    },
+    {
+     "frame": 4,
+     "lines": [
+      "The weakest",
+      "dogs bark the loudest."
+     ]
+    },
+    {
+     "frame": 5,
+     "lines": [
+      "Spare me",
+      "the lame taunts."
+     ]
+    },
+    {
+     "frame": 6,
+     "lines": [
+      "Quit running",
+      "and come at me."
+     ]
+    },
+    {
+     "frame": 7,
+     "lines": [
+      "Lose that sorry",
+      "look."
+     ]
+    },
+    {
+     "frame": 8,
+     "lines": [
+      "Bow down",
+      "at my feet."
+     ]
+    },
+    {
+     "frame": 9,
+     "lines": [
+      "You, beat me?",
+      "Good one."
+     ]
+    },
+    {
+     "frame": 10,
+     "lines": [
+      "It's too late for tears",
+      "to save you."
+     ]
+    },
+    {
+     "frame": 11,
+     "lines": [
+      "You might",
+      "help me kill time."
+     ]
+    },
+    {
+     "frame": 12,
+     "lines": [
+      "Small fry,",
+      "get out of my way."
+     ]
+    },
+    {
+     "frame": 13,
+     "lines": [
+      "It's obvious",
+      "who's stronger, right?"
+     ]
+    },
+    {
+     "frame": 14,
+     "lines": [
+      "Apologize",
+      "with your life!"
+     ]
+    },
+    {
+     "frame": 15,
+     "lines": [
+      "Are your legs",
+      "shaking?"
+     ]
+    },
+    {
+     "frame": 16,
+     "lines": [
+      "Scared? Wanna",
+      "call it off?"
+     ]
+    }
+   ]
+  },
+  "tanka_serifu_wara": {
+   "source": "set9.en.json",
+   "style": "glare.wara",
+   "designs": [
+    {
+     "frame": 0,
+     "lines": [
+      "You really",
+      "think you can win?"
+     ]
+    },
+    {
+     "frame": 1,
+     "lines": [
+      "Care to",
+      "try dying once?"
+     ]
+    },
+    {
+     "frame": 2,
+     "lines": [
+      "I'd love",
+      "to see you scared."
+     ]
+    },
+    {
+     "frame": 3,
+     "lines": [
+      "You're 100 years",
+      "from beating me."
+     ]
+    },
+    {
+     "frame": 4,
+     "lines": [
+      "Hurry up",
+      "and come at me."
+     ]
+    },
+    {
+     "frame": 5,
+     "lines": [
+      "Can you",
+      "entertain me a little?"
+     ]
+    },
+    {
+     "frame": 6,
+     "lines": [
+      "You okay? You're",
+      "backing away."
+     ]
+    },
+    {
+     "frame": 7,
+     "lines": [
+      "Don't come",
+      "crying to me later."
+     ]
+    },
+    {
+     "frame": 8,
+     "lines": [
+      "I'll end it in",
+      "one hit."
+     ]
+    },
+    {
+     "frame": 9,
+     "lines": [
+      "Fine, I'll take",
+      "you on."
+     ]
+    },
+    {
+     "frame": 10,
+     "lines": [
+      "You've got",
+      "some nerve."
+     ]
+    },
+    {
+     "frame": 11,
+     "lines": [
+      "Guess you won't learn",
+      "till you die."
+     ]
+    },
+    {
+     "frame": 12,
+     "lines": [
+      "Don't do",
+      "anything stupid."
+     ]
+    },
+    {
+     "frame": 13,
+     "lines": [
+      "Take me lightly and",
+      "you'll be sorry."
+     ]
+    },
+    {
+     "frame": 14,
+     "lines": [
+      "I'll beat that attitude",
+      "out of you."
+     ]
+    },
+    {
+     "frame": 15,
+     "lines": [
+      "Looks like",
+      "you need training."
+     ]
+    },
+    {
+     "frame": 16,
+     "lines": [
+      "Are you ready for",
+      "this yet?"
+     ]
+    }
+   ]
+  }
+ },
+ "replies": {
+  "400": [
+   "..."
+  ],
+  "401": [
+   "...Huh?"
+  ],
+  "402": [
+   "...Enough.",
+   "Shut up."
+  ],
+  "403": [
+   "...Get to",
+   "the point."
+  ],
+  "404": [
+   "...What",
+   "was that?"
+  ],
+  "405": [
+   "...What's",
+   "the big idea?"
+  ],
+  "406": [
+   "...Makes",
+   "no sense."
+  ],
+  "407": [
+   "Fine. I'll",
+   "take you on!"
+  ],
+  "408": [
+   "Shut up!",
+   "Get lost!"
+  ],
+  "409": [
+   "Huh...? Isn't",
+   "that cheating?"
+  ],
+  "410": [
+   "T-Threats won't",
+   "work on me!"
+  ],
+  "411": [
+   "Damn it! I'm not",
+   "going down!"
+  ],
+  "412": [
+   "Watch",
+   "that tone."
+  ],
+  "413": [
+   "I'm not falling",
+   "for that!"
+  ],
+  "414": [
+   "It'll take more",
+   "to break me!"
+  ],
+  "415": [
+   "So that's",
+   "the kind of",
+   "guy you are..."
+  ],
+  "416": [
+   "Wha... Huh?",
+   "You're kidding,",
+   "right?"
+  ],
+  "417": [
+   "Who do you",
+   "think you are?!"
+  ],
+  "418": [
+   "Aw, what",
+   "a buzzkill."
+  ],
+  "419": [
+   "You've gone",
+   "too far...!"
+  ],
+  "420": [
+   "Cut it out!",
+   "That's gross!"
+  ],
+  "421": [
+   "Stop! You trying",
+   "to kill me?!"
+  ],
+  "422": [
+   "How the hell",
+   "would I know?"
+  ],
+  "423": [
+   "I don't",
+   "remember",
+   "that stuff!"
+  ],
+  "424": [
+   "Don't tease an",
+   "old guy like me!"
+  ],
+  "425": [
+   "You mean",
+   "that for real?!"
+  ],
+  "426": [
+   "Even I",
+   "know that!"
+  ],
+  "427": [
+   "So this is",
+   "what they",
+   "call cringe..."
+  ],
+  "428": [
+   "I'm just as",
+   "cool as you!"
+  ],
+  "429": [
+   "Trying to",
+   "scare me?!"
+  ],
+  "430": [
+   "Like I'd be",
+   "scared!"
+  ],
+  "431": [
+   "That fire in your",
+   "eyes... Damn!"
+  ],
+  "432": [
+   "You plan",
+   "to teach me?"
+  ],
+  "433": [
+   "Beating you",
+   "should be",
+   "worth it."
+  ],
+  "434": [
+   "Like hell I'm",
+   "gonna study!"
+  ],
+  "435": [
+   "Enough with",
+   "the studying."
+  ],
+  "436": [
+   "Are you here to",
+   "fight or what?!"
+  ],
+  "437": [
+   "Like I'd",
+   "be happy",
+   "to hear that!"
+  ],
+  "438": [
+   "Your fists better",
+   "be tough, too!"
+  ],
+  "439": [
+   "Even a dog",
+   "on a walk",
+   "finds trouble."
+  ],
+  "440": [
+   "A man's",
+   "word is iron."
+  ],
+  "441": [
+   "Trying to sound",
+   "like a bancho?"
+  ],
+  "442": [
+   "Acting all",
+   "serious, huh?!"
+  ],
+  "443": [
+   "Enough with",
+   "the lectures!"
+  ],
+  "444": [
+   "Like I'd fall for",
+   "that cutesy act!"
+  ],
+  "445": [
+   "Huh?! What's",
+   "that mean?"
+  ],
+  "446": [
+   "Don't just",
+   "make stuff up!"
+  ],
+  "447": [
+   "Quit acting",
+   "tough!"
+  ],
+  "448": [
+   "Think you're",
+   "tough, huh?!"
+  ],
+  "449": [
+   "Cramming for",
+   "a test NOW?!"
+  ],
+  "450": [
+   "Where the",
+   "hell did that",
+   "come from?!"
+  ],
+  "451": [
+   "Even for you,",
+   "that's...!"
+  ],
+  "452": [
+   "Ooh, you're",
+   "game..."
+  ],
+  "453": [
+   "Shut up and",
+   "come at me!"
+  ],
+  "454": [
+   "Go study",
+   "somewhere",
+   "else!"
+  ],
+  "455": [
+   "Quit trying",
+   "to look cool!"
+  ],
+  "456": [
+   "Heh heh.",
+   "Love that face!"
+  ],
+  "457": [
+   "Gah! A sneak",
+   "attack",
+   "like that..."
+  ],
+  "458": [
+   "Damn it,",
+   "I won't lose!"
+  ],
+  "459": [
+   "Grr... I've",
+   "heard enough!"
+  ],
+  "460": [
+   "Damn! You're",
+   "fired up!"
+  ],
+  "461": [
+   "I'll give it all",
+   "I've got, too!"
+  ],
+  "462": [
+   "That won't",
+   "make me flinch!"
+  ],
+  "463": [
+   "What's with",
+   "the sudden",
+   "change?!"
+  ],
+  "464": [
+   "I've heard",
+   "enough!"
+  ],
+  "465": [
+   "Like I'd be",
+   "scared of",
+   "this guy!"
+  ],
+  "466": [
+   "I'll make",
+   "this quick."
+  ],
+  "467": [
+   "R-Right",
+   "back at you!"
+  ],
+  "468": [
+   "D-Don't say",
+   "another word!!"
+  ],
+  "469": [
+   "D-Don't say",
+   "another word!"
+  ],
+  "470": [
+   "That's what",
+   "you're into?!"
+  ],
+  "471": [
+   "Yeah?",
+   "I could get",
+   "used to that."
+  ],
+  "472": [
+   "I'll shut that",
+   "mouth for you!"
+  ],
+  "473": [
+   "Hell, even I",
+   "could say that!"
+  ],
+  "474": [
+   "I know",
+   "THAT much,",
+   "you know."
+  ],
+  "475": [
+   "Think that",
+   "makes",
+   "you cool?!"
+  ],
+  "476": [
+   "Can't say",
+   "I like that."
+  ],
+  "477": [
+   "What's that",
+   "supposed",
+   "to mean?"
+  ],
+  "478": [
+   "That's what",
+   "you're like?!"
+  ],
+  "479": [
+   "I'm not",
+   "into that!"
+  ],
+  "480": [
+   "Gah! I didn't",
+   "expect",
+   "such fire...!"
+  ],
+  "481": [
+   "Gah! That look",
+   "in your eyes...!"
+  ],
+  "482": [
+   "Gah! You won't",
+   "shout me down!"
+  ],
+  "483": [
+   "No way my",
+   "heart just",
+   "skipped a beat!"
+  ],
+  "484": [
+   "Wh-What are",
+   "you saying?!"
+  ],
+  "485": [
+   "Not half bad."
+  ],
+  "486": [
+   "You've got",
+   "some nerve!"
+  ],
+  "487": [
+   "Get off your",
+   "high horse!"
+  ],
+  "488": [
+   "What was",
+   "that spell...?"
+  ],
+  "489": [
+   "How could you",
+   "say that...?!"
+  ],
+  "490": [
+   "What're",
+   "you trying",
+   "to prove?!"
+  ],
+  "491": [
+   "Why'd I get",
+   "my hopes up?"
+  ],
+  "492": [
+   "Huh? Come",
+   "again?"
+  ],
+  "493": [
+   "Quit screwing",
+   "around!"
+  ],
+  "494": [
+   "Quit screwing",
+   "around!!"
+  ],
+  "495": [
+   "Hehe. Teach",
+   "me something",
+   "more fun."
+  ],
+  "496": [
+   "Oh, playing",
+   "tough?"
+  ],
+  "497": [
+   "Oh? Trying",
+   "to scare me?"
+  ],
+  "498": [
+   "I'll start by",
+   "shutting",
+   "you up."
+  ],
+  "499": [
+   "Learn to",
+   "talk trash!"
+  ],
+  "500": [
+   "Y-You wanna",
+   "go, punk?!"
+  ],
+  "501": [
+   "That's my line!"
+  ],
+  "502": [
+   "Hm? Did I hear",
+   "that right?"
+  ],
+  "503": [
+   "Your choice",
+   "of lines..."
+  ],
+  "504": [
+   "I can feel that",
+   "fighting spirit!"
+  ],
+  "505": [
+   "What are you,",
+   "my teacher?!"
+  ],
+  "506": [
+   "You suck at",
+   "talking trash!"
+  ],
+  "507": [
+   "Think that",
+   "makes",
+   "you cool?"
+  ],
+  "508": [
+   "Big talk for such",
+   "a cute face."
+  ],
+  "509": [
+   "Watch how",
+   "you use those",
+   "words, kid."
+  ],
+  "510": [
+   "Talk alone",
+   "won't scare me!"
+  ],
+  "511": [
+   "You're good",
+   "with words,",
+   "at least."
+  ],
+  "512": [
+   "This guy's",
+   "pretty good..."
+  ],
+  "513": [
+   "Tch. Come at",
+   "me already!"
+  ],
+  "514": [
+   "Tch! Quit",
+   "playing tough!"
+  ],
+  "515": [
+   "Ooh, I'm about",
+   "to wet myself."
+  ],
+  "516": [
+   "Trying to gross",
+   "me out?"
+  ],
+  "517": [
+   "Give the",
+   "bullshit a rest!"
+  ],
+  "518": [
+   "Think you're",
+   "scaring me?"
+  ],
+  "519": [
+   "Quit flapping",
+   "your gums!"
+  ],
+  "520": [
+   "Get that out",
+   "of a manga?!"
+  ],
+  "521": [
+   "You're",
+   "ready, I see."
+  ],
+  "522": [
+   "I'll give you",
+   "points for guts."
+  ],
+  "523": [
+   "Smooth",
+   "talker, huh?"
+  ],
+  "524": [
+   "Even your dirty",
+   "talk's cute."
+  ],
+  "525": [
+   "Chase two",
+   "hares and",
+   "catch neither."
+  ],
+  "526": [
+   "Things come",
+   "in threes."
+  ],
+  "527": [
+   "To fell a rider,",
+   "shoot his horse."
+  ],
+  "528": [
+   "Now? Are you",
+   "kidding me?"
+  ],
+  "529": [
+   "Quit acting so",
+   "damn smug!"
+  ],
+  "530": [
+   "Gotta show you",
+   "how it's done?"
+  ],
+  "531": [
+   "Playing the",
+   "model student?"
+  ],
+  "532": [
+   "Go home if you",
+   "wanna study!"
+  ],
+  "533": [
+   "Telling me",
+   "to study, huh?!"
+  ],
+  "534": [
+   "Wanna take me",
+   "on in class?"
+  ],
+  "535": [
+   "To hell with",
+   "studying!"
+  ],
+  "536": [
+   "Like that'd",
+   "throw me off!"
+  ],
+  "537": [
+   "Trying to",
+   "throw me off?"
+  ],
+  "538": [
+   "Winners",
+   "are heroes,",
+   "losers outlaws."
+  ],
+  "539": [
+   "Love your",
+   "child? Let",
+   "'em travel."
+  ],
+  "540": [
+   "That's some",
+   "big talk!"
+  ],
+  "541": [
+   "Love",
+   "breeds skill."
+  ],
+  "542": [
+   "Watch your",
+   "damn mouth!"
+  ],
+  "543": [
+   "You get a",
+   "passing grade",
+   "for spirit."
+  ],
+  "544": [
+   "I've got",
+   "a decent",
+   "education."
+  ],
+  "545": [
+   "A student's",
+   "duty is to",
+   "study, huh?"
+  ],
+  "546": [
+   "Cut it out with",
+   "the big words!"
+  ],
+  "547": [
+   "Too late",
+   "for threats!"
+  ],
+  "548": [
+   "Go play",
+   "lovebirds",
+   "somewhere",
+   "else!"
+  ],
+  "549": [
+   "That makes",
+   "no sense!"
+  ],
+  "550": [
+   "I threw my",
+   "textbooks out!"
+  ],
+  "551": [
+   "That what the",
+   "kids say now?"
+  ],
+  "552": [
+   "You really think",
+   "I'm a joke?"
+  ],
+  "553": [
+   "You really",
+   "wanna pick",
+   "a fight!"
+  ],
+  "554": [
+   "Are you",
+   "serious?"
+  ],
+  "555": [
+   "This is gonna",
+   "be fun!"
+  ],
+  "556": [
+   "All fired",
+   "up, huh?"
+  ],
+  "557": [
+   "I'm not backing",
+   "down to a glare!"
+  ],
+  "558": [
+   "A worthy",
+   "opponent!"
+  ],
+  "559": [
+   "Give up flesh",
+   "to break bone."
+  ],
+  "560": [
+   "Threats won't",
+   "work on me!"
+  ],
+  "561": [
+   "You mouthy",
+   "little punk!"
+  ],
+  "562": [
+   "I see you're",
+   "dead serious."
+  ],
+  "563": [
+   "Someone's got",
+   "a mouth on him."
+  ],
+  "564": [
+   "Like hell I'm",
+   "running away!"
+  ],
+  "565": [
+   "You're the",
+   "one who's",
+   "scared, huh?"
+  ],
+  "566": [
+   "Caught me",
+   "off guard.",
+   "Well played."
+  ],
+  "567": [
+   "I'm not shaking!"
+  ],
+  "568": [
+   "You outta",
+   "your mind?!"
+  ],
+  "569": [
+   "Looks like",
+   "you've got",
+   "brains."
+  ],
+  "570": [
+   "Cute face,",
+   "filthy mouth!"
+  ],
+  "571": [
+   "Quit talking",
+   "nonsense."
+  ],
+  "573": [
+   "Oh, yeah...?"
+  ],
+  "574": [
+   "Out of the",
+   "question."
+  ],
+  "575": [
+   "Wait, do you",
+   "think I'm dumb?"
+  ],
+  "576": [
+   "You",
+   "disappoint me."
+  ],
+  "577": [
+   "Ah, I'll pass",
+   "on that."
+  ],
+  "578": [
+   "Quit playing",
+   "the good kid!"
+  ],
+  "579": [
+   "Good attitude."
+  ],
+  "580": [
+   "Nice spirit.",
+   "Impressive."
+  ],
+  "581": [
+   "I like that look."
+  ],
+  "582": [
+   "Where'd THAT",
+   "come from?!"
+  ],
+  "583": [
+   "No, wait",
+   "a second."
+  ],
+  "584": [
+   "Yeah, that's",
+   "a no from me."
+  ],
+  "585": [
+   "Yikes..."
+  ],
+  "586": [
+   "Whoa, a little",
+   "too fired",
+   "up, huh?"
+  ],
+  "587": [
+   "WHAAAAAT?!"
+  ],
+  "588": [
+   "Huh?! What",
+   "did you say?!"
+  ],
+  "589": [
+   "Huh? What",
+   "was that?"
+  ],
+  "590": [
+   "O-Oh, right..."
+  ],
+  "591": [
+   "Hey, now..."
+  ],
+  "592": [
+   "Oh, big talk."
+  ],
+  "593": [
+   "You're the",
+   "real deal?!"
+  ],
+  "594": [
+   "You messing",
+   "with me?"
+  ],
+  "595": [
+   "Spare me the",
+   "corny lines!"
+  ],
+  "596": [
+   "Tch. You won't",
+   "shake me!"
+  ],
+  "597": [
+   "Tch. Not bad...!"
+  ],
+  "598": [
+   "I do this for",
+   "a living, kid."
+  ],
+  "600": [
+   "You little runt!"
+  ],
+  "601": [
+   "Don't think",
+   "you've won yet."
+  ],
+  "602": [
+   "Shut up",
+   "already!"
+  ],
+  "603": [
+   "O-Oh, okay..."
+  ],
+  "604": [
+   "I see..."
+  ],
+  "605": [
+   "Looks like",
+   "you're",
+   "serious, too."
+  ],
+  "606": [
+   "Like that's",
+   "gonna",
+   "scare me!"
+  ],
+  "607": [
+   "That's quite",
+   "a mouth on you."
+  ],
+  "608": [
+   "I'll take those",
+   "feelings",
+   "to heart."
+  ],
+  "609": [
+   "Any grown-up",
+   "knows",
+   "that much."
+  ],
+  "610": [
+   "That's",
+   "playing dirty!"
+  ],
+  "611": [
+   "You say",
+   "that and I..."
+  ],
+  "612": [
+   "Took the",
+   "words outta",
+   "my mouth!"
+  ],
+  "613": [
+   "Think that'll",
+   "scare me?"
+  ],
+  "614": [
+   "Everybody",
+   "knows that!"
+  ],
+  "615": [
+   "You shouldn't",
+   "say things",
+   "like that."
+  ],
+  "616": [
+   "You can't",
+   "scare me off",
+   "that easy!"
+  ],
+  "617": [
+   "Quit glaring at",
+   "me like that!"
+  ],
+  "618": [
+   "Hey, don't",
+   "threaten",
+   "an idol!"
+  ],
+  "619": [
+   "Kinda creeping",
+   "me out here."
+  ],
+  "620": [
+   "Tch. Quite a",
+   "mouth on you."
+  ],
+  "621": [
+   "Damn, that's",
+   "one hell of",
+   "a glare...!"
+  ],
+  "622": [
+   "What a",
+   "damn fool!"
+  ],
+  "623": [
+   "What's that",
+   "supposed",
+   "to mean?"
+  ],
+  "624": [
+   "What are you",
+   "playing at?"
+  ],
+  "625": [
+   "What's",
+   "that mean?"
+  ],
+  "626": [
+   "Bet you're",
+   "all talk!"
+  ],
+  "627": [
+   "Wha-- Uh..."
+  ],
+  "628": [
+   "Wha--",
+   "Where'd that",
+   "come from?!"
+  ],
+  "629": [
+   "What're you",
+   "talking about?"
+  ],
+  "630": [
+   "You... what...?"
+  ],
+  "631": [
+   "What's",
+   "with all this",
+   "pressure...?!"
+  ],
+  "632": [
+   "What was",
+   "that...?"
+  ],
+  "633": [
+   "What'd",
+   "you say?!"
+  ],
+  "634": [
+   "What did you",
+   "just say...?!"
+  ],
+  "635": [
+   "What'd",
+   "you say?!"
+  ],
+  "636": [
+   "What, you",
+   "bragging?!"
+  ],
+  "637": [
+   "Such",
+   "intensity...!"
+  ],
+  "638": [
+   "Why bring",
+   "that up now?"
+  ],
+  "639": [
+   "What's the",
+   "big idea?"
+  ],
+  "640": [
+   "What's this",
+   "little act?"
+  ],
+  "641": [
+   "Uh, right..."
+  ],
+  "642": [
+   "*Sigh*..."
+  ],
+  "643": [
+   "*Siiigh*..."
+  ],
+  "644": [
+   "WHAAAAT?!"
+  ],
+  "645": [
+   "Haha! Trying",
+   "to threaten ME?"
+  ],
+  "646": [
+   "Whoo! So cool!"
+  ],
+  "647": [
+   "You joke around",
+   "too much."
+  ],
+  "648": [
+   "Keep joking",
+   "and I'll leave."
+  ],
+  "649": [
+   "Quit screwing",
+   "around!"
+  ],
+  "650": [
+   "Cut the crap!"
+  ],
+  "651": [
+   "Heh...",
+   "How retro."
+  ],
+  "652": [
+   "Huh..."
+  ],
+  "653": [
+   "Oh, so that's",
+   "how you feel."
+  ],
+  "654": [
+   "Hey, you know",
+   "your stuff."
+  ],
+  "655": [
+   "Oh, yeah...?"
+  ],
+  "656": [
+   "Huh? What",
+   "was that?"
+  ],
+  "657": [
+   "Maybe quit",
+   "while you're",
+   "ahead?"
+  ],
+  "658": [
+   "Stop. Threats",
+   "don't work",
+   "on me."
+  ],
+  "659": [
+   "Not bad at all!!"
+  ],
+  "660": [
+   "Good grief..."
+  ],
+  "661": [
+   "All right. You've",
+   "got a fight."
+  ],
+  "662": [
+   "If you know",
+   "better,",
+   "go home."
+  ],
+  "663": [
+   "Wow, you'd",
+   "really say that?"
+  ],
+  "664": [
+   "What was",
+   "that, punk?!"
+  ],
+  "665": [
+   "Like I give",
+   "a damn!"
+  ],
+  "666": [
+   "You moron!"
+  ],
+  "667": [
+   "Our family's",
+   "got more class",
+   "than that."
+  ],
+  "668": [
+   "Is that how",
+   "you feel?"
+  ],
+  "669": [
+   "You damn nerd!"
+  ],
+  "670": [
+   "Don't say",
+   "creepy stuff."
+  ],
+  "671": [
+   "Quit blabbing!"
+  ],
+  "672": [
+   "Yep, you're",
+   "small fry!"
+  ],
+  "673": [
+   "Don't think that",
+   "makes you cool!"
+  ],
+  "674": [
+   "Lame."
+  ],
+  "675": [
+   "What a damn",
+   "wimp!"
+  ],
+  "676": [
+   "Don't think",
+   "that makes",
+   "us square!"
+  ],
+  "677": [
+   "That's",
+   "playing dirty!"
+  ],
+  "678": [
+   "Wet yourself",
+   "and lose",
+   "your mind?"
+  ],
+  "679": [
+   "You're",
+   "serious, huh?"
+  ],
+  "680": [
+   "Quit acting",
+   "tough, punk!"
+  ],
+  "681": [
+   "Is that",
+   "supposed",
+   "to be a joke?!"
+  ],
+  "682": [
+   "Idiot!"
+  ],
+  "683": [
+   "What an idiot..."
+  ],
+  "684": [
+   "Are you stupid?"
+  ],
+  "685": [
+   "Are you",
+   "mocking me?"
+  ],
+  "686": [
+   "You making",
+   "fun of me?!"
+  ],
+  "687": [
+   "Don't be stupid!"
+  ],
+  "688": [
+   "Are you trying",
+   "to kill me?!"
+  ],
+  "689": [
+   "Holy crap!"
+  ],
+  "691": [
+   "Get your head",
+   "in the game!"
+  ],
+  "692": [
+   "What's gotten",
+   "into you?"
+  ],
+  "693": [
+   "What the hell",
+   "are you up to?"
+  ],
+  "694": [
+   "Who knows",
+   "what lies",
+   "ahead?"
+  ],
+  "695": [
+   "Even heaven",
+   "yields",
+   "to resolve."
+  ],
+  "696": [
+   "Out of the",
+   "frying pan,",
+   "into the fire."
+  ],
+  "697": [
+   "A sneak attack?",
+   "My weak spot."
+  ],
+  "702": [
+   "Stake it all on",
+   "one throw."
+  ],
+  "703": [
+   "Never open",
+   "your mouth",
+   "again!"
+  ],
+  "704": [
+   "Six of one,",
+   "half a dozen",
+   "of the other."
+  ],
+  "705": [
+   "Any land",
+   "can be your",
+   "resting place."
+  ],
+  "706": [
+   "We're in a",
+   "fight here!"
+  ],
+  "707": [
+   "What's that",
+   "got to do",
+   "with this?!"
+  ],
+  "708": [
+   "Try talking",
+   "to me here!"
+  ],
+  "709": [
+   "Can't even",
+   "talk to you."
+  ],
+  "710": [
+   "Is this some",
+   "kind of plan?"
+  ],
+  "711": [
+   "What's",
+   "your game?"
+  ],
+  "712": [
+   "What's",
+   "your point?"
+  ],
+  "713": [
+   "What's",
+   "your point?"
+  ],
+  "714": [
+   "Come again?"
+  ],
+  "715": [
+   "What's",
+   "that? Never",
+   "heard of it."
+  ],
+  "716": [
+   "What's the",
+   "big idea?"
+  ],
+  "717": [
+   "What're you",
+   "on about?!"
+  ],
+  "718": [
+   "What're you",
+   "on about?"
+  ],
+  "719": [
+   "What do you",
+   "want me to do?"
+  ],
+  "720": [
+   "Better give",
+   "it my all, too."
+  ],
+  "721": [
+   "I don't plan",
+   "to lose either!"
+  ],
+  "722": [
+   "Think you",
+   "can beat me?"
+  ],
+  "723": [
+   "Think you're a",
+   "model student?"
+  ],
+  "724": [
+   "This doesn't",
+   "bode well."
+  ],
+  "725": [
+   "That's taking",
+   "the joke too far."
+  ],
+  "726": [
+   "You're kidding,",
+   "right?!"
+  ],
+  "727": [
+   "You're joking,",
+   "right?"
+  ],
+  "728": [
+   "Enough joking",
+   "around."
+  ],
+  "729": [
+   "Study while",
+   "you can."
+  ],
+  "730": [
+   "Save the",
+   "studying",
+   "for later."
+  ],
+  "731": [
+   "Good at",
+   "school, too?",
+   "Impressive."
+  ],
+  "733": [
+   "Study? I get by",
+   "on my looks!"
+  ],
+  "734": [
+   "Work hard.",
+   "Live simply."
+  ],
+  "735": [
+   "Playing dirty...!"
+  ],
+  "736": [
+   "What a filthy",
+   "mouth!"
+  ],
+  "737": [
+   "A little white",
+   "lie never hurt."
+  ],
+  "738": [
+   "Nations fall.",
+   "Mountains and",
+   "rivers remain."
+  ],
+  "739": [
+   "One insult",
+   "deserves",
+   "another."
+  ],
+  "740": [
+   "You're a",
+   "weird one."
+  ],
+  "741": [
+   "Talk about",
+   "a personality",
+   "change!"
+  ],
+  "742": [
+   "Don't",
+   "disappoint me."
+  ],
+  "743": [
+   "Cut the",
+   "weird crap!"
+  ],
+  "744": [
+   "Go back",
+   "to school!"
+  ],
+  "745": [
+   "I've got",
+   "a girlfriend."
+  ],
+  "746": [
+   "Regret always",
+   "comes too late."
+  ],
+  "747": [
+   "Save the",
+   "speeches!"
+  ],
+  "748": [
+   "I'm not",
+   "scared of you!"
+  ],
+  "749": [
+   "More haste,",
+   "less speed."
+  ],
+  "754": [
+   "Wanna",
+   "embarrass",
+   "yourself?"
+  ],
+  "755": [
+   "That makes no",
+   "damn sense!"
+  ],
+  "756": [
+   "You're not",
+   "making sense!"
+  ],
+  "757": [
+   "Man, that",
+   "takes me back!"
+  ],
+  "758": [
+   "Quick hands,",
+   "quicker tongue."
+  ],
+  "759": [
+   "Rise again",
+   "after a fall."
+  ],
+  "760": [
+   "A fist opens",
+   "into a palm."
+  ],
+  "761": [
+   "Some new",
+   "kind of joke?"
+  ],
+  "762": [
+   "Got your wires",
+   "crossed?"
+  ],
+  "763": [
+   "Speak",
+   "Japanese!"
+  ],
+  "764": [
+   "What a letdown."
+  ],
+  "765": [
+   "I'm coming at",
+   "you full force!"
+  ],
+  "766": [
+   "Looks like",
+   "you'll be fun."
+  ],
+  "771": [
+   "Good things",
+   "come to those",
+   "who wait."
+  ],
+  "772": [
+   "You're fired",
+   "up, huh?"
+  ],
+  "773": [
+   "Put some damn",
+   "heart into it!"
+  ],
+  "774": [
+   "Two fight,",
+   "a third profits."
+  ],
+  "775": [
+   "Easy money."
+  ],
+  "776": [
+   "Easy. You're",
+   "not ready",
+   "for that yet."
+  ],
+  "777": [
+   "Running",
+   "a fever...?"
+  ],
+  "778": [
+   "Pearls before",
+   "swine."
+  ],
+  "779": [
+   "I don't get it..."
+  ],
+  "780": [
+   "You cocky",
+   "little punk!"
+  ],
+  "781": [
+   "Go get your",
+   "head checked!"
+  ],
+  "782": [
+   "Ignorance",
+   "is bliss."
+  ],
+  "783": [
+   "Who gives",
+   "a damn?!"
+  ],
+  "784": [
+   "Read the",
+   "damn room!"
+  ],
+  "785": [
+   "I'm hearing",
+   "things, right?"
+  ],
+  "786": [
+   "You're hurting",
+   "my ears."
+  ],
+  "787": [
+   "True friends",
+   "hide nothing."
+  ],
+  "788": [
+   "Threats won't",
+   "work on me!"
+  ],
+  "789": [
+   "You threatening",
+   "me?!"
+  ],
+  "790": [
+   "Sweep it under",
+   "the rug."
+  ],
+  "791": [
+   "Dumplings",
+   "over flowers."
+  ],
+  "792": [
+   "Wild and",
+   "dazzling."
+  ],
+  "801": [
+   "Listen",
+   "to you talk."
+  ],
+  "802": [
+   "Anybody",
+   "can talk big!"
+  ],
+  "803": [
+   "Big words."
+  ],
+  "804": [
+   "Some things are",
+   "best left unsaid."
+  ],
+  "805": [
+   "Makes no",
+   "sense..."
+  ],
+  "806": [
+   "This is going",
+   "nowhere."
+  ],
+  "807": [
+   "Can't let you",
+   "beat me!"
+  ],
+  "808": [
+   "Even a",
+   "galloping horse",
+   "needs a whip."
+  ],
+  "809": [
+   "Better safe",
+   "than sorry."
+  ],
+  "810": [
+   "What's that got",
+   "to do with it?"
+  ],
+  "811": [
+   "Quit using",
+   "big words!"
+  ],
+  "812": [
+   "Dripping",
+   "water wears",
+   "away stone."
+  ],
+  "813": [
+   "Aim high."
+  ],
+  "814": [
+   "Hit your head?"
+  ],
+  "815": [
+   "You're giving",
+   "me a headache!"
+  ],
+  "816": [
+   "In one ear and",
+   "out the other."
+  ],
+  "817": [
+   "Even demons",
+   "shed tears."
+  ],
+  "818": [
+   "One good",
+   "turn deserves",
+   "another."
+  ],
+  "819": [
+   "You're giving",
+   "me the creeps."
+  ],
+  "820": [
+   "A crane lives",
+   "1,000 years,",
+   "a turtle 10,000."
+  ]
+ }
+}

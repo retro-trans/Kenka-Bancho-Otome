@@ -1,0 +1,52 @@
+{
+  "name": "miss_1_04_0zako_03.ks",
+  "offset": 58551,
+  "head": 624,
+  "size": 11200,
+  "count": 310,
+  "tag": "0xcad3065d1250cca6",
+  "source_sha256": "001048d862716a3aa3632c4e91f2be0460566b462732c4a383e93acb4fbd053d",
+  "labels": {
+    "301": "Camellia A"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 301,
+      "slot": 285,
+      "en": "Found you, Hikaru Onigashima! I'm gonna be the last man standing in this battle royal!",
+      "flat": 286
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 301,
+      "slot": 283,
+      "en": "This is where you drop dead!"
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 239,
+      "slot": 284,
+      "en": "I'm going to win, no matter what!"
+    },
+    {
+      "id": "dummy15.001",
+      "speaker": 301,
+      "slot": 281,
+      "en": "Gah! Y-You're kidding me...!"
+    },
+    {
+      "id": "dummy15.002",
+      "speaker": 301,
+      "slot": 282,
+      "en": "Th-This is it... for me..."
+    },
+    {
+      "id": "dummy15.003",
+      "speaker": 239,
+      "slot": 308,
+      "en": "(I'm glad I won. I can't let my guard down.)",
+      "flat": 309
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "name": "3_06_08_02.ks",
+  "offset": 30114,
+  "head": 269,
+  "size": 4295,
+  "count": 133,
+  "tag": "0xf110ebda2d502688",
+  "source_sha256": "811e5599b1ed13d09a47ab6ec7d875569a953e3c59af1a99fb8366fcdebc2959",
+  "labels": {
+    "119": "Sakaguchi",
+    "126": "Hikaru"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 72,
+      "slot": 110,
+      "en": "Haaaaah... I'm exhausted..."
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 119,
+      "slot": 101,
+      "en": "You worked hard today, Young Miss! Would you like a massage?",
+      "flat": 102
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 72,
+      "slot": 94,
+      "en": "Oh, I'm okay. It's more of a mental exhaustion thing.",
+      "flat": 95
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 119,
+      "slot": 107,
+      "en": "Ah. I see."
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 126,
+      "slot": 104,
+      "en": "Hey... I heard you dressed up as a girl. That didn't blow your cover, did it?",
+      "flat": 105
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 72,
+      "slot": 100,
+      "en": "Huh? Oh, I think I'm probably fine."
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 126,
+      "slot": 114,
+      "en": "\"Probably\" isn't good enough! Do you even understand what's at stake?!",
+      "flat": 115
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 72,
+      "slot": 97,
+      "en": "Ugh, sorry... But all anyone said was how cute I looked, so I think I'm okay.",
+      "flat": 98
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 126,
+      "slot": 90,
+      "en": "...Well, I'll take your word for it this time. Be careful, though.",
+      "flat": 91
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 72,
+      "slot": 106,
+      "en": "Y-yes, sir. I'll take that to heart..."
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 72,
+      "slot": 129,
+      "en": "(With all the chaos over the outfits and the excitement of winning, I completely forgot. Kira-senpai never came to the sports festival.)",
+      "flat": 130
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 72,
+      "slot": 131,
+      "en": "(Which means I still haven't really taken over the second year...)",
+      "flat": 132
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 72,
+      "slot": 96,
+      "en": "Oh, what am I going to do...?"
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 126,
+      "slot": 92,
+      "en": "Oh, right. You took that huge risk dressing up as a girl to win, and you still didn't get to fight Kira, did you?",
+      "flat": 93
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 72,
+      "slot": 103,
+      "en": "That's right..."
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 126,
+      "slot": 108,
+      "en": "Sigh. Then technically you can't say you've taken over the second year. ...Do you have a plan to beat him?",
+      "flat": 109
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 72,
+      "slot": 113,
+      "en": "I haven't come up with anything yet..."
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 126,
+      "slot": 111,
+      "en": "Hmm? Well, if it stays that way, you'll have to move out. Just keep that in mind.",
+      "flat": 112
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 72,
+      "slot": 99,
+      "en": "Yeah..."
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 72,
+      "slot": 127,
+      "en": "(I'm definitely in trouble if this keeps up... But what can I do?)",
+      "flat": 128
+    }
+  ]
+}

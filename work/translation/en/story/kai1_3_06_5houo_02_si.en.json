@@ -1,0 +1,113 @@
+{
+  "name": "kai1_3_06_5houo_02_si.ks",
+  "offset": 25768,
+  "head": 223,
+  "size": 3638,
+  "count": 110,
+  "tag": "0x190717c5761b7d19",
+  "source_sha256": "c3788ab45b7bacf4a5a274add1c45d610fd8f26669240464fac49c7f43056ee2",
+  "labels": {
+    "109": "Houoh"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 63,
+      "slot": 99,
+      "en": "What do you think of this school, Big Bro?"
+    },
+    {
+      "id": "start.002",
+      "speaker": 109,
+      "slot": 96,
+      "en": "Plenty of hopeless troublemakers here."
+    },
+    {
+      "id": "start.003",
+      "speaker": 63,
+      "slot": 79,
+      "en": "Well... That's true."
+    },
+    {
+      "id": "start.004",
+      "speaker": 109,
+      "slot": 86,
+      "en": "But they're good guys at heart. Makes a guy like me feel right at home.",
+      "flat": 87
+    },
+    {
+      "id": "select01.001",
+      "speaker": 63,
+      "slot": 84,
+      "en": "I could do without the brawls, though. There's a lot to like about this place, but once a fight starts, it's so hard to stop...",
+      "flat": 85
+    },
+    {
+      "id": "select01.002",
+      "speaker": 63,
+      "slot": 95,
+      "en": "It still scares me a little."
+    },
+    {
+      "id": "dummy1.001",
+      "speaker": 109,
+      "slot": 91,
+      "en": "Haha, yeah? You always hated conflict.",
+      "flat": 92
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 109,
+      "slot": 82,
+      "en": "But even so, you've made friends here and you're having fun, right?",
+      "flat": 83
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 63,
+      "slot": 76,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 109,
+      "slot": 77,
+      "en": "It's written all over your face. That's a good look on you, Hikaru.",
+      "flat": 78
+    },
+    {
+      "id": "select02.001",
+      "speaker": 63,
+      "slot": 80,
+      "en": "You might be right. I've started seeing a lot of good in everyone lately, too.",
+      "flat": 81
+    },
+    {
+      "id": "select02.002",
+      "speaker": 109,
+      "slot": 93,
+      "en": "Haha, right? I see those guys and I just wanna lend 'em a hand. Can't leave 'em to fend for themselves.",
+      "flat": 94
+    },
+    {
+      "id": "select02.003",
+      "speaker": 109,
+      "slot": 88,
+      "en": "Anyway, I'm glad you're enjoying yourself. That's a relief.",
+      "flat": 89
+    },
+    {
+      "id": "select_end.001",
+      "speaker": 109,
+      "slot": 97,
+      "en": "The way you are now, you'll do just fine, even at Shishiku. Have a little faith in yourself.",
+      "flat": 98
+    },
+    {
+      "id": "select_end.002",
+      "speaker": 63,
+      "slot": 90,
+      "en": "I will. Thank you!"
+    }
+  ]
+}

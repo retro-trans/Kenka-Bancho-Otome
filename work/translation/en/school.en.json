@@ -1,0 +1,386 @@
+[
+  {
+    "name": "Faculty",
+    "no": 2,
+    "offset": 14053,
+    "head": 229,
+    "size": 5564,
+    "tag": "0xb628c7f4ad5f5f3d",
+    "count": 113,
+    "rows": [
+      {
+        "slot": 68,
+        "flat": 69,
+        "en": "Ah, it's cherry blossom season again. What a lovely spring breeze."
+      },
+      {
+        "slot": 73,
+        "flat": 74,
+        "en": "Indeed. Spring is a welcome relief after those icy winter winds."
+      },
+      {
+        "slot": 105,
+        "flat": 106,
+        "en": "No matter how often we replace the windows, the students keep smashing them..."
+      },
+      {
+        "slot": 103,
+        "flat": 104,
+        "en": "Even the custom-made, reinforced bulletproof glass didn't help..."
+      },
+      {
+        "slot": 92,
+        "flat": 93,
+        "en": "We even increased the budget to fix it. The board of education's going to give me another earful."
+      },
+      {
+        "slot": 95,
+        "flat": 96,
+        "en": "Don't worry, Principal. Even the board has given up on this school by now."
+      },
+      {
+        "slot": 97,
+        "flat": 98,
+        "en": "A school for delinquents even the board of education's given up on. That's our Shishiku Academy!"
+      },
+      {
+        "slot": 85,
+        "flat": 86,
+        "en": "Well... Who's in this year's lineup?"
+      },
+      {
+        "slot": 81,
+        "flat": 82,
+        "en": "Yes, sir. First up, Totomaru Minowa, 15. First-year Violet Class. 174 cm, 64 kg. From Samejima Middle School."
+      },
+      {
+        "slot": 101,
+        "flat": 102,
+        "en": "Next, Takayuki Konparu, 15. First-year Wisteria Class. 163 cm, 56 kg. From Hiyodori Middle School."
+      },
+      {
+        "slot": 94,
+        "en": "Both were the top dogs at their middle schools."
+      },
+      {
+        "slot": 72,
+        "en": "More of the usual crowd, then..."
+      },
+      {
+        "slot": 75,
+        "flat": 76,
+        "en": "And the one to watch above all is Hikaru Onigashima, age fifteen."
+      },
+      {
+        "slot": 78,
+        "flat": 79,
+        "en": "Yes, yes, I know. The younger Onigashima boy... Will the staff be all right?"
+      },
+      {
+        "slot": 89,
+        "flat": 90,
+        "en": "Five teachers quit the year before last. Six quit last year. I expect quite a few will resign this year as well."
+      },
+      {
+        "slot": 77,
+        "en": "Oh, dear..."
+      },
+      {
+        "slot": 66,
+        "flat": 67,
+        "en": "In any case, Principal, all we can do now is get through today's entrance ceremony!"
+      },
+      {
+        "slot": 91,
+        "en": "Get through it? None of the teachers are even going."
+      },
+      {
+        "slot": 83,
+        "flat": 84,
+        "en": "Yes. Last year, a teacher attended and wound up in the hospital. I've told the whole staff to stay away this year."
+      },
+      {
+        "slot": 70,
+        "flat": 71,
+        "en": "Now there's no danger of the faculty getting caught up in the chaos at the ceremony!"
+      },
+      {
+        "slot": 80,
+        "en": "An entrance ceremony without a single teacher in attendance..."
+      },
+      {
+        "slot": 107,
+        "flat": 108,
+        "en": "It can't be helped. It's practically a school tradition by now."
+      },
+      {
+        "slot": 99,
+        "flat": 100,
+        "en": "Things should settle down by tomorrow. Once they decide who's on top, order returns on its own. Happens every year."
+      },
+      {
+        "slot": 87,
+        "flat": 88,
+        "en": "Well, all we educators can do is \"watch over\" our students!"
+      },
+      {
+        "slot": 65,
+        "en": "...Sigh."
+      }
+    ],
+    "labels": {
+      "109": "Vice Principal",
+      "111": "Principal"
+    }
+  },
+  {
+    "name": "School gate",
+    "no": 3,
+    "offset": 31259,
+    "head": 363,
+    "size": 4670,
+    "tag": "0x753902cf5c68fcc6",
+    "count": 180,
+    "rows": [
+      {
+        "slot": 137,
+        "flat": 138,
+        "en": "So this is Shishiku Academy... I think he said I was in the first-year Violet Class."
+      },
+      {
+        "slot": 174,
+        "flat": 175,
+        "en": "(I thought I'd start high school as a girl today. Instead, here I am in a boy's uniform at an all-boys school...)"
+      },
+      {
+        "slot": 176,
+        "flat": 177,
+        "en": "(I was going to make lots of friends in high school, too... Oh well. I'll start tomorrow.)"
+      },
+      {
+        "slot": 166,
+        "en": "(Still...)"
+      },
+      {
+        "slot": 135,
+        "en": "Huh? What the hell are you staring at?!"
+      },
+      {
+        "slot": 140,
+        "flat": 141,
+        "en": "What?! Who's looking at you? You're not even on my radar!"
+      },
+      {
+        "slot": 142,
+        "en": "The hell did you just say?! You wanna go?!"
+      },
+      {
+        "slot": 143,
+        "flat": 144,
+        "en": "You're on! Come on, bring it!"
+      },
+      {
+        "slot": 134,
+        "en": "......"
+      },
+      {
+        "slot": 164,
+        "flat": 165,
+        "en": "(Is this what they call a school for delinquents...?)"
+      },
+      {
+        "slot": 172,
+        "flat": 173,
+        "en": "(Of all the schools to end up at... What if they find out who I really am?)"
+      },
+      {
+        "slot": 136,
+        "en": "I'm sure you'll be fine."
+      },
+      {
+        "slot": 169,
+        "flat": 170,
+        "en": "(Why did Hikaru say that?)"
+      },
+      {
+        "slot": 171,
+        "en": "(Could he have known...?)"
+      },
+      {
+        "slot": 162,
+        "flat": 163,
+        "en": "(No, that was the first time Hikaru and I had ever met.)"
+      },
+      {
+        "slot": 167,
+        "flat": 168,
+        "en": "(Anyway, for today I'm Hikaru Onigashima, a high school boy. I've got to get through this without anyone finding out!)"
+      },
+      {
+        "slot": 139,
+        "en": "Now, where am I supposed to go?"
+      }
+    ],
+    "labels": {
+      "161": "Hikaru",
+      "178": "1st Year A",
+      "179": "1st Year B"
+    }
+  },
+  {
+    "name": "Corridor",
+    "no": 5,
+    "offset": 15123,
+    "head": 237,
+    "size": 2488,
+    "tag": "0x4a07a7985f5b2da0",
+    "count": 117,
+    "rows": [
+      {
+        "slot": 87,
+        "en": "That guy... That's Totomaru Minowa."
+      },
+      {
+        "slot": 88,
+        "en": "The guy who ran the show at Samejima Middle School..."
+      },
+      {
+        "slot": 89,
+        "flat": 90,
+        "en": "Oh? What's up, guys? Is this an ambush? You've got guts, picking a fight with me!"
+      },
+      {
+        "slot": 94,
+        "en": "W-we're not looking for a fight right now..."
+      },
+      {
+        "slot": 86,
+        "en": "Yeah. When we fight, we'll do it by the book, in an official match."
+      },
+      {
+        "slot": 92,
+        "flat": 93,
+        "en": "What difference does it make where we fight? I'm taking the top spot either way."
+      },
+      {
+        "slot": 91,
+        "en": "Ghh..."
+      },
+      {
+        "slot": 112,
+        "flat": 113,
+        "en": "(Totomaru Minowa... Is he a first-year too? Come to think of it, is everyone here a delinquent?)"
+      }
+    ],
+    "labels": {
+      "108": "Minowa",
+      "114": "1st Year A",
+      "115": "1st Year C",
+      "116": "1st Year D"
+    }
+  },
+  {
+    "name": "Rooftop",
+    "no": 6,
+    "offset": 12447,
+    "head": 217,
+    "size": 2193,
+    "tag": "0x5f90f293a119ef72",
+    "count": 107,
+    "rows": [
+      {
+        "slot": 82,
+        "flat": 83,
+        "en": "The two to watch this year are definitely Totomaru Minowa and Takayuki Konparu."
+      },
+      {
+        "slot": 84,
+        "en": "Should be fun to see who comes out on top. Right, Kira?"
+      },
+      {
+        "slot": 77,
+        "en": "..."
+      },
+      {
+        "slot": 81,
+        "en": "Heh! Couldn't care less, huh? Same as always."
+      },
+      {
+        "slot": 80,
+        "en": "Still, it doesn't matter which of them wins."
+      },
+      {
+        "slot": 78,
+        "flat": 79,
+        "en": "Yeah. With Kira around, no first-year's gonna run this school. They're no match for us second-years."
+      },
+      {
+        "slot": 77,
+        "en": "..."
+      },
+      {
+        "slot": 103,
+        "flat": 104,
+        "en": "(Are they second-years? They're kind of scary...)"
+      }
+    ],
+    "labels": {
+      "89": "Kira",
+      "105": "2nd Year A",
+      "106": "2nd Year B"
+    }
+  },
+  {
+    "name": "School entrance",
+    "no": 4,
+    "offset": 14847,
+    "head": 243,
+    "size": 2654,
+    "tag": "0x37e495e5317c5e61",
+    "count": 120,
+    "rows": [
+      {
+        "slot": 87,
+        "flat": 88,
+        "en": "Hey, hold it. You're Takayuki Konparu from Hiyodori Middle School, right?"
+      },
+      {
+        "slot": 90,
+        "flat": 91,
+        "en": "Heh heh. Perfect timing. Taking you out here will save us a lot of trouble."
+      },
+      {
+        "slot": 92,
+        "flat": 93,
+        "en": "A fight? Ridiculous. I won't waste my energy."
+      },
+      {
+        "slot": 94,
+        "en": "You running away?!"
+      },
+      {
+        "slot": 95,
+        "flat": 96,
+        "en": "Run all you want. You'll have to fight sooner or later. You know that if you're aiming for the top!"
+      },
+      {
+        "slot": 89,
+        "en": "I have no interest in that."
+      },
+      {
+        "slot": 115,
+        "en": "(Are they first-years like me?)"
+      },
+      {
+        "slot": 116,
+        "flat": 117,
+        "en": "(For such a little guy, he sure had a big attitude.)"
+      }
+    ],
+    "labels": {
+      "112": "Konparu",
+      "118": "1st Year A",
+      "119": "1st Year B"
+    }
+  }
+]

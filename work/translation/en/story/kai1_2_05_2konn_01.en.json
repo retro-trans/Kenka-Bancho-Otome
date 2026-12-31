@@ -1,0 +1,55 @@
+{
+  "name": "kai1_2_05_2konn_01.ks",
+  "offset": 10442,
+  "head": 159,
+  "size": 1897,
+  "count": 78,
+  "tag": "0x4f824aceac141b9c",
+  "source_sha256": "cffaf9a0715943dcae6c9cbe95043b77691c5f691646bce6e82ea12edf3ba7b3",
+  "labels": {
+    "75": "Konparu"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 49,
+      "slot": 68,
+      "en": "Konparu-kun, you don't think I'm a nuisance anymore... do you?",
+      "flat": 69
+    },
+    {
+      "id": "start.002",
+      "speaker": 75,
+      "slot": 66,
+      "en": "I told you you'd earned my respect after that business with Snake, didn't I?",
+      "flat": 67
+    },
+    {
+      "id": "start.003",
+      "speaker": 49,
+      "slot": 62,
+      "en": "You did. I guess I'm still not very confident. I just wanted to hear you say it again.",
+      "flat": 63
+    },
+    {
+      "id": "start.004",
+      "speaker": 75,
+      "slot": 60,
+      "en": "...Well, you can stop worrying. Hold your head high.",
+      "flat": 61
+    },
+    {
+      "id": "start.005",
+      "speaker": 75,
+      "slot": 64,
+      "en": "Let people see you're the one in charge. That's how you'll get the first-years in line.",
+      "flat": 65
+    },
+    {
+      "id": "start.006",
+      "speaker": 49,
+      "slot": 70,
+      "en": "Oh! You're right... Thanks."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "name": "4_07_16_01be.ks",
+  "offset": 3979,
+  "head": 81,
+  "size": 1325,
+  "count": 39,
+  "tag": "0xf3aeb2dec5796f5",
+  "source_sha256": "466ef61817972b5fd926946176c8298289053da65201d32ef7b9b10c87c52735",
+  "labels": {},
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": null,
+      "slot": 28,
+      "en": "And so my first term came to an end. At first I had no idea how things would turn out, but looking back, it all flew by.",
+      "flat": 29
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": null,
+      "slot": 32,
+      "en": "Totomaru, Konparu-kun, Kira-senpai, Mirako-senpai, and my big brother Houoh...",
+      "flat": 33
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": null,
+      "slot": 35,
+      "en": "Surrounded by wonderful friends, I spent my days at Shishiku in peace.",
+      "flat": 36
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": null,
+      "slot": 30,
+      "en": "Three uneventful years went by before I knew it, and I graduated from Shishiku without a hitch as \"Hikaru Onigashima.\"",
+      "flat": 31
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": null,
+      "slot": 37,
+      "en": "The End"
+    }
+  ]
+}

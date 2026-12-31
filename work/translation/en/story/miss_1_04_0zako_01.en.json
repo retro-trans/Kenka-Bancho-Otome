@@ -1,0 +1,53 @@
+{
+  "name": "miss_1_04_0zako_01.ks",
+  "offset": 57772,
+  "head": 622,
+  "size": 11290,
+  "count": 309,
+  "tag": "0x8d799b94ac0be6ba",
+  "source_sha256": "32d0bcdf12bbbd22a3b21e2970166ca7f28f13c816eb1905d9866c862240d06d",
+  "labels": {
+    "302": "Plum Punk A"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 302,
+      "slot": 280,
+      "en": "So you're Hikaru Onigashima. Word is, whoever takes your head is as good as top dog.",
+      "flat": 281
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 302,
+      "slot": 283,
+      "en": "Sorry, but now that I've found you, that head's mine!",
+      "flat": 284
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 238,
+      "slot": 308,
+      "en": "(I have to fight...!)"
+    },
+    {
+      "id": "dummy15.001",
+      "speaker": 302,
+      "slot": 279,
+      "en": "Guh! Y-You're strong..."
+    },
+    {
+      "id": "dummy15.002",
+      "speaker": 302,
+      "slot": 285,
+      "en": "I'm sorry! I lost! Give me a break!",
+      "flat": 286
+    },
+    {
+      "id": "dummy15.003",
+      "speaker": 238,
+      "slot": 282,
+      "en": "Whew. I'm glad I won."
+    }
+  ]
+}

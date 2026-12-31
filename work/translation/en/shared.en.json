@@ -1,0 +1,113 @@
+{
+  "note": "Single in-game response where the original reuses a slot within one script. The story drafts keep the readings in context.",
+  "scripts": {
+    "5_08_01_03": {
+      "120": "Yeah."
+    },
+    "houo_01_09": {
+      "621": "Huh?!",
+      "815": "Y-Yes, sir.",
+      "830": "Yes."
+    },
+    "houo_01_10": {
+      "1332": "Mirako-senpai..."
+    },
+    "houo_01_12": {
+      "731": "Oh!",
+      "817": "Ngh...",
+      "1078": "What's up?",
+      "1081": "What is it?",
+      "1130": "Okay...",
+      "1143": "Yeah.",
+      "1190": "Hikaru..."
+    },
+    "houo_02_01": {
+      "458": "Yes."
+    },
+    "houo_02_02": {
+      "509": "U-Um...",
+      "571": "Huh...?",
+      "572": "What...?",
+      "575": "What?",
+      "685": "What's the matter?",
+      "698": "What?!"
+    },
+    "houo_02_03": {
+      "1081": "Huh?",
+      "1331": "Yes."
+    },
+    "kira_01_09": {
+      "495": "......",
+      "644": "Thank you.",
+      "932": "Yes."
+    },
+    "konp_01_09": {
+      "1007": "...!",
+      "1193": "Y-Yeah...",
+      "1249": "Huh?",
+      "1259": "What?!"
+    },
+    "konp_01_12_norm": {
+      "1124": "Understood."
+    },
+    "konp_02_03_fren": {
+      "992": "What...?!",
+      "1017": "Huh?"
+    },
+    "konp_02_03_love": {
+      "1033": "Yeah.",
+      "1111": "What...?!",
+      "1193": "Gaaah!!"
+    },
+    "mira_01_10": {
+      "1011": "O-Okay...!"
+    },
+    "mira_01_12_fren": {
+      "590": "Thanks for today...",
+      "762": "Right."
+    },
+    "mira_02_01_love": {
+      "265": "Yeah..."
+    },
+    "mira_02_03_love": {
+      "574": "...Yes."
+    },
+    "toto_01_09": {
+      "657": "Okay.",
+      "661": "Yeah!",
+      "700": "Huh?",
+      "728": "Yeah!",
+      "949": "What?!",
+      "1212": "Snake-kun..."
+    },
+    "toto_01_10": {
+      "892": "Huh?"
+    },
+    "toto_01_11_love_0": {
+      "787": "Huh?",
+      "830": "W-Well...",
+      "968": "Yes!"
+    },
+    "toto_01_11_love_1": {
+      "294": "What...?"
+    },
+    "toto_01_12_love": {
+      "1095": "Huh...?",
+      "1114": "Huh?",
+      "1292": "Oh no...",
+      "1296": "No!",
+      "1867": "Tatsuo-kun..."
+    },
+    "toto_01_12_yuu": {
+      "920": "Well...",
+      "981": "What's going on?"
+    },
+    "toto_02_01_love": {
+      "415": "W-Well...",
+      "432": "Yeah..."
+    },
+    "toto_02_01_yuu": {
+      "322": "Huh?"
+    }
+  }
+}

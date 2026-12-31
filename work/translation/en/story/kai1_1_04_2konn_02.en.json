@@ -1,0 +1,116 @@
+{
+  "name": "kai1_1_04_2konn_02.ks",
+  "offset": 26162,
+  "head": 223,
+  "size": 2854,
+  "count": 110,
+  "tag": "0xc89c7ea45eac483e",
+  "source_sha256": "44668160e6de9cc31966ab41d05596892d79c79e94334af3f7db43a3652e54fc",
+  "labels": {
+    "104": "Konparu"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 65,
+      "slot": 96,
+      "en": "Why did you choose Shishiku, Konparu-kun?"
+    },
+    {
+      "id": "start.002",
+      "speaker": 104,
+      "slot": 83,
+      "en": "It was closest to home."
+    },
+    {
+      "id": "start.003",
+      "speaker": 65,
+      "slot": 108,
+      "en": "(That's it?)"
+    },
+    {
+      "id": "start.004",
+      "speaker": 104,
+      "slot": 92,
+      "en": "I don't care about this school. You and the other first-years fighting over the top spot... It's stupid.",
+      "flat": 93
+    },
+    {
+      "id": "select01.001",
+      "speaker": 65,
+      "slot": 82,
+      "en": "It's not stupid at all."
+    },
+    {
+      "id": "select01.002",
+      "speaker": 104,
+      "slot": 91,
+      "en": "What?"
+    },
+    {
+      "id": "select01.003",
+      "speaker": 65,
+      "slot": 89,
+      "en": "The fight for the top spot means a lot to everyone. To me, too.",
+      "flat": 90
+    },
+    {
+      "id": "select01.004",
+      "speaker": 65,
+      "slot": 84,
+      "en": "There's nothing stupid about giving it everything you've got.",
+      "flat": 85
+    },
+    {
+      "id": "dummy1.001",
+      "speaker": 104,
+      "slot": 81,
+      "en": "You..."
+    },
+    {
+      "id": "select02.001",
+      "speaker": 65,
+      "slot": 87,
+      "en": "But... everyone's going all out. You're about the only one who thinks that way, Konparu-kun.",
+      "flat": 88
+    },
+    {
+      "id": "select02.002",
+      "speaker": 104,
+      "slot": 78,
+      "en": "..."
+    },
+    {
+      "id": "select02.003",
+      "speaker": 65,
+      "slot": 97,
+      "en": "Oh! S-Sorry..."
+    },
+    {
+      "id": "select02.004",
+      "speaker": 65,
+      "slot": 109,
+      "en": "(He glared at me and I apologized without thinking.)"
+    },
+    {
+      "id": "select_end.001",
+      "speaker": 104,
+      "slot": 86,
+      "en": "Either way, I have no reason to fight you."
+    },
+    {
+      "id": "select_end.002",
+      "speaker": 65,
+      "slot": 79,
+      "en": "Oh, wait! ...How'd he get so far away already?",
+      "flat": 80
+    },
+    {
+      "id": "select_end.003",
+      "speaker": 65,
+      "slot": 94,
+      "en": "Maybe getting closer to Konparu-kun won't be so easy...",
+      "flat": 95
+    }
+  ]
+}

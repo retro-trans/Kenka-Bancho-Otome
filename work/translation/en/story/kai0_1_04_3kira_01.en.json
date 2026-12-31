@@ -1,0 +1,54 @@
+{
+  "name": "kai0_1_04_3kira_01.ks",
+  "offset": 68814,
+  "head": 692,
+  "size": 12612,
+  "count": 344,
+  "tag": "0x9793717a60138752",
+  "source_sha256": "6bcd3783fbf73a504bd62e31ca9fa5abf4e16e90f1cde8087370346d85d3bbf1",
+  "labels": {
+    "324": "Kira"
+  },
+  "rows": [
+    {
+      "id": "repstart.001",
+      "speaker": 324,
+      "slot": 305,
+      "en": "..."
+    },
+    {
+      "id": "repstart.002",
+      "speaker": 262,
+      "slot": 342,
+      "en": "(Kira-senpai's looking at me again. What's he up to?)",
+      "flat": 343
+    },
+    {
+      "id": "repstart.003",
+      "speaker": 262,
+      "slot": 340,
+      "en": "(What should I do? Maybe I'll bring something up and see how he reacts.)",
+      "flat": 341
+    },
+    {
+      "id": "talk.001",
+      "speaker": 262,
+      "slot": 307,
+      "en": "Um, excuse me... Senpai? Could I ask you something?",
+      "flat": 308
+    },
+    {
+      "id": "talk.002",
+      "speaker": 324,
+      "slot": 306,
+      "en": "...What?"
+    },
+    {
+      "id": "talk.003",
+      "speaker": 262,
+      "slot": 338,
+      "en": "(Hmm. I've got his attention. Now what do I ask?)",
+      "flat": 339
+    }
+  ]
+}

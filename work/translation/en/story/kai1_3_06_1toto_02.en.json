@@ -1,0 +1,123 @@
+{
+  "name": "kai1_3_06_1toto_02.ks",
+  "offset": 26387,
+  "head": 225,
+  "size": 4049,
+  "count": 111,
+  "tag": "0x6fdcb4f92562e796",
+  "source_sha256": "14e060c3f5816b4f11395f30d8ffe236d9db1df5a44c47543ceb7ac85b31fc96",
+  "labels": {
+    "100": "Minowa"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 58,
+      "slot": 93,
+      "en": "What were you like in grade school and middle school, Totomaru?",
+      "flat": 94
+    },
+    {
+      "id": "start.002",
+      "speaker": 100,
+      "slot": 83,
+      "en": "Let's see... In grade school I was always running all over the place. Calmed down a bit in middle school, though.",
+      "flat": 84
+    },
+    {
+      "id": "start.003",
+      "speaker": 100,
+      "slot": 73,
+      "en": "...Used to hang out with my buddy and do all kinds of dumb stuff back then.",
+      "flat": 74
+    },
+    {
+      "id": "start.004",
+      "speaker": 58,
+      "slot": 104,
+      "en": "(Oh... Is he feeling down because I reminded him of Tatsuo-kun? Maybe I should lighten the mood.)",
+      "flat": 105
+    },
+    {
+      "id": "start.005",
+      "speaker": 58,
+      "slot": 78,
+      "en": "Um, friends do all sorts of things together, right? Like...",
+      "flat": 79
+    },
+    {
+      "id": "select01.001",
+      "speaker": 58,
+      "slot": 91,
+      "en": "Keeping a shared diary! I never did it, but I was so jealous of the kids who did...",
+      "flat": 92
+    },
+    {
+      "id": "dummy1.001",
+      "speaker": 100,
+      "slot": 87,
+      "en": "Hm? Isn't that a girl thing? You wanted to do that?",
+      "flat": 88
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 58,
+      "slot": 80,
+      "en": "Huh? Oh, yeah! Th-the boys at my middle school did it, too!",
+      "flat": 81
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 58,
+      "slot": 107,
+      "en": "(That was close... I forgot boys don't do that.)",
+      "flat": 108
+    },
+    {
+      "id": "select02.001",
+      "speaker": 58,
+      "slot": 89,
+      "en": "Lending each other manga! Everyone always got so excited about it. It looked like fun.",
+      "flat": 90
+    },
+    {
+      "id": "select02.002",
+      "speaker": 100,
+      "slot": 75,
+      "en": "Yeah, we used to do that. Half the thrill was sneaking it past the teacher in the middle of class.",
+      "flat": 76
+    },
+    {
+      "id": "select02.003",
+      "speaker": 58,
+      "slot": 82,
+      "en": "Y-yeah, totally."
+    },
+    {
+      "id": "select02.004",
+      "speaker": 58,
+      "slot": 106,
+      "en": "(Not that I ever did it.)"
+    },
+    {
+      "id": "select_end.001",
+      "speaker": 100,
+      "slot": 85,
+      "en": "Haha, talking about the good old days is getting me all pumped up! Let's ask Konparu next time.",
+      "flat": 86
+    },
+    {
+      "id": "select_end.002",
+      "speaker": 58,
+      "slot": 77,
+      "en": "Yeah, let's."
+    },
+    {
+      "id": "select_end.003",
+      "speaker": 58,
+      "slot": 109,
+      "en": "(I think Totomaru's cheered up. Thank goodness...)",
+      "flat": 110
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "kai0_3_06_2konn_01.ks",
+  "offset": 67181,
+  "head": 678,
+  "size": 12407,
+  "count": 337,
+  "tag": "0xbe7eb9e5d68a2798",
+  "source_sha256": "2359efa6acca4614dc510821214aa2467b23ab5a8b8ebbc218fbf9757da541a1",
+  "labels": {
+    "332": "Konparu"
+  },
+  "rows": [
+    {
+      "id": "repstart.001",
+      "speaker": 258,
+      "slot": 306,
+      "en": "What are you up to, Konparu-kun?"
+    },
+    {
+      "id": "repstart.002",
+      "speaker": 332,
+      "slot": 303,
+      "en": "On my way to train."
+    },
+    {
+      "id": "repstart.003",
+      "speaker": 332,
+      "slot": 304,
+      "en": "I'm drilling a new move today. Once I've got it down, spar with me.",
+      "flat": 305
+    },
+    {
+      "id": "repstart.004",
+      "speaker": 258,
+      "slot": 301,
+      "en": "Yeah, of course!"
+    },
+    {
+      "id": "repstart.005",
+      "speaker": 258,
+      "slot": 335,
+      "en": "(He asked me himself! It feels like we've gotten closer. I'm so happy. Maybe we can talk a bit longer.)",
+      "flat": 336
+    },
+    {
+      "id": "repstart.006",
+      "speaker": 258,
+      "slot": 302,
+      "en": "By the way, Konparu-kun..."
+    }
+  ]
+}

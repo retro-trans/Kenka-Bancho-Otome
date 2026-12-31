@@ -1,0 +1,607 @@
+{
+  "name": "kobe_4_07_7saka.ks",
+  "offset": 107697,
+  "head": 556,
+  "size": 15809,
+  "count": 276,
+  "tag": "0xf463ea3220d14754",
+  "source_sha256": "81ad17d520e763860ed879141cd95b50b6f0db369d9ef2e1ea883dd1adc93041",
+  "labels": {
+    "253": "Sakaguchi",
+    "261": "Hikaru"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 108,
+      "slot": 274,
+      "en": "(That was a nice change of pace. I should probably go home soon. I need to make time to study for exams.)",
+      "flat": 275
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 253,
+      "slot": 155,
+      "en": "Oh, Young Miss! What a coincidence, running into you here. Out for the day?",
+      "flat": 156
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 108,
+      "slot": 141,
+      "en": "Actually, I'm on my way home. What about you, Sakaguchi-san? Shopping?",
+      "flat": 142
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 253,
+      "slot": 195,
+      "en": "Yes, for tonight's dinner. I was just heading home, too.",
+      "flat": 196
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 108,
+      "slot": 171,
+      "en": "Then let's walk back together. ...Wow, that's a lot of bags.",
+      "flat": 172
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 253,
+      "slot": 149,
+      "en": "Well, yes. After all, I've got something special planned for tonight.",
+      "flat": 150
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 253,
+      "slot": 173,
+      "en": "That's right, tonight we'll be having... stew!"
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 108,
+      "slot": 152,
+      "en": "Huh? Stew?"
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 253,
+      "slot": 177,
+      "en": "That's right! Do you like stew, Young Miss?",
+      "flat": 178
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 108,
+      "slot": 136,
+      "en": "Oh, yes. I do."
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 253,
+      "slot": 214,
+      "en": "Wonderful! It's the young master's favorite, you know!"
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 108,
+      "slot": 213,
+      "en": "Oh, Hikaru-kun likes stew?"
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 108,
+      "slot": 266,
+      "en": "(That's a little unexpected.)"
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 253,
+      "slot": 242,
+      "en": "It's no exaggeration to say the young master grew up on my stew. It's what you'd call a taste of Mom's home cooking.",
+      "flat": 243
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 108,
+      "slot": 154,
+      "en": "M-Mom's?"
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 253,
+      "slot": 202,
+      "en": "Yes. I've looked after the young master since he was nine. I've watched him grow up with all the love of a mother.",
+      "flat": 203
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 108,
+      "slot": 272,
+      "en": "(Sakaguchi-san's grinning from ear to ear. He really does adore Hikaru-kun.)",
+      "flat": 273
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 253,
+      "slot": 250,
+      "en": "At nine, the young master was as fair and adorable as a little doll. He stole my heart at first sight.",
+      "flat": 251
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 108,
+      "slot": 146,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 253,
+      "slot": 181,
+      "en": "And yet so cool, so utterly unapproachable! To this day I can't forget the icy look in his eyes!",
+      "flat": 182
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 108,
+      "slot": 126,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 108,
+      "slot": 262,
+      "en": "(...Sakaguchi-san's always been Sakaguchi-san.)"
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 253,
+      "slot": 210,
+      "en": "Hehehe... Tonight's my chance to shine. I'll cut the carrots into stars and bunnies, of course!",
+      "flat": 211
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 108,
+      "slot": 215,
+      "en": "Bunnies? That's impressive."
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 253,
+      "slot": 197,
+      "en": "Yes, the young master loves them."
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 108,
+      "slot": 205,
+      "en": "Hikaru-kun does?"
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 253,
+      "slot": 200,
+      "en": "Yes. It's something of a treasured memory for the young master and me.",
+      "flat": 201
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 108,
+      "slot": 229,
+      "en": "A treasured memory?"
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 253,
+      "slot": 192,
+      "en": "Though perhaps I'm the only one who sees it that way.",
+      "flat": 193
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 253,
+      "slot": 226,
+      "en": "When we first met, the young master was a very quiet child. Even after I became his caretaker, he wouldn't say a word to me.",
+      "flat": 227
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 253,
+      "slot": 186,
+      "en": "Then one day I made stew. His eyes went wide at those bunny-shaped carrots. \"Wow!\" he said. He was delighted.",
+      "flat": 187
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 108,
+      "slot": 212,
+      "en": "Really? Our Hikaru-kun?"
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 253,
+      "slot": 180,
+      "en": "That was the first time I ever saw the young master smile."
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 253,
+      "slot": 222,
+      "en": "Even now, he rarely says anything, but I can tell he's happy.",
+      "flat": 223
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 108,
+      "slot": 208,
+      "en": "Hehe, really? I never noticed.",
+      "flat": 209
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 108,
+      "slot": 270,
+      "en": "(So Hikaru-kun has a regular kid's side to him, too. What a lovely story.)",
+      "flat": 271
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 108,
+      "slot": 188,
+      "en": "Then I'm sure that stew's special to Hikaru-kun, too. I hope he enjoys it tonight.",
+      "flat": 189
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 253,
+      "slot": 248,
+      "en": "Oh... Yes, thank you."
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 108,
+      "slot": 268,
+      "en": "(That makes me happy. I bet we're going to have a lovely dinner tonight.)",
+      "flat": 269
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 108,
+      "slot": 267,
+      "en": "(Or so I thought...)"
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 261,
+      "slot": 125,
+      "en": "......"
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 253,
+      "slot": 241,
+      "en": "The young master's sound asleep."
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 108,
+      "slot": 232,
+      "en": "His textbook and notebook are still open. He must've fallen asleep studying.",
+      "flat": 233
+    },
+    {
+      "id": "dummy1.044",
+      "speaker": 253,
+      "slot": 163,
+      "en": "Let's let him sleep. He seems to be a little short on sleep lately.",
+      "flat": 164
+    },
+    {
+      "id": "dummy1.045",
+      "speaker": 108,
+      "slot": 151,
+      "en": "Huh? Really?"
+    },
+    {
+      "id": "dummy1.046",
+      "speaker": 253,
+      "slot": 147,
+      "en": "Yes, it looks like he's been up late studying. I could see the light spilling out of his room.",
+      "flat": 148
+    },
+    {
+      "id": "dummy1.047",
+      "speaker": 261,
+      "slot": 125,
+      "en": "......"
+    },
+    {
+      "id": "dummy1.048",
+      "speaker": 253,
+      "slot": 220,
+      "en": "He doesn't like to let people see it, but the young master's quite a hard worker.",
+      "flat": 221
+    },
+    {
+      "id": "dummy1.049",
+      "speaker": 253,
+      "slot": 165,
+      "en": "He's always been near the top of his class. Had a reputation as a model student.",
+      "flat": 166
+    },
+    {
+      "id": "dummy1.050",
+      "speaker": 108,
+      "slot": 130,
+      "en": "...You really do pay close attention to Hikaru-kun, Sakaguchi-san.",
+      "flat": 131
+    },
+    {
+      "id": "dummy1.051",
+      "speaker": 253,
+      "slot": 230,
+      "en": "Of course! The young master's the reason I'm here.",
+      "flat": 231
+    },
+    {
+      "id": "dummy1.052",
+      "speaker": 108,
+      "slot": 134,
+      "en": "Oh, right. Even tonight's stew is mostly for Hikaru-kun, isn't it?",
+      "flat": 135
+    },
+    {
+      "id": "dummy1.053",
+      "speaker": 253,
+      "slot": 198,
+      "en": "Yes. Oh, but I care very much about you too, Young Miss. Tonight's stew is for both of you.",
+      "flat": 199
+    },
+    {
+      "id": "dummy1.054",
+      "speaker": 108,
+      "slot": 140,
+      "en": "Thank you."
+    },
+    {
+      "id": "dummy1.055",
+      "speaker": 108,
+      "slot": 206,
+      "en": "I'm happy I get to share a stew that means so much to you both.",
+      "flat": 207
+    },
+    {
+      "id": "dummy1.056",
+      "speaker": 253,
+      "slot": 162,
+      "en": "You're very kind, Young Miss."
+    },
+    {
+      "id": "dummy1.057",
+      "speaker": 108,
+      "slot": 153,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.058",
+      "speaker": 253,
+      "slot": 234,
+      "en": "After all the outrageous demands he's made and all he's put you through, you still care about the young master.",
+      "flat": 235
+    },
+    {
+      "id": "dummy1.059",
+      "speaker": 108,
+      "slot": 185,
+      "en": "Well..."
+    },
+    {
+      "id": "dummy1.060",
+      "speaker": 108,
+      "slot": 237,
+      "en": "Hikaru-kun's crazy requests do take me by surprise all the time, but still... He's family.",
+      "flat": 238
+    },
+    {
+      "id": "dummy1.061",
+      "speaker": 253,
+      "slot": 246,
+      "en": "I think the young master feels the same way about you.",
+      "flat": 247
+    },
+    {
+      "id": "dummy1.062",
+      "speaker": 108,
+      "slot": 174,
+      "en": "You think so...? I'm not so sure about that.",
+      "flat": 175
+    },
+    {
+      "id": "dummy1.063",
+      "speaker": 253,
+      "slot": 244,
+      "en": "He's not very good at saying how he feels. But he certainly lets himself lean on you.",
+      "flat": 245
+    },
+    {
+      "id": "dummy1.064",
+      "speaker": 108,
+      "slot": 236,
+      "en": "Lean on me?"
+    },
+    {
+      "id": "dummy1.065",
+      "speaker": 253,
+      "slot": 160,
+      "en": "The young master's the first family you've ever known, Young Miss. I think he feels much the same way about you.",
+      "flat": 161
+    },
+    {
+      "id": "dummy1.066",
+      "speaker": 108,
+      "slot": 144,
+      "en": "Huh? But Hikaru-kun has his parents, doesn't he?",
+      "flat": 145
+    },
+    {
+      "id": "dummy1.067",
+      "speaker": 253,
+      "slot": 216,
+      "en": "The boss... His father's a very strict man. He's hardly spent any time with the young master since he was little.",
+      "flat": 217
+    },
+    {
+      "id": "dummy1.068",
+      "speaker": 108,
+      "slot": 179,
+      "en": "Really?"
+    },
+    {
+      "id": "dummy1.069",
+      "speaker": 253,
+      "slot": 183,
+      "en": "And his mother was already gone by the time he was old enough to remember. He doesn't even know what she looked like.",
+      "flat": 184
+    },
+    {
+      "id": "dummy1.070",
+      "speaker": 108,
+      "slot": 249,
+      "en": "!"
+    },
+    {
+      "id": "dummy1.071",
+      "speaker": 108,
+      "slot": 127,
+      "en": "...So his mother's gone."
+    },
+    {
+      "id": "dummy1.072",
+      "speaker": 253,
+      "slot": 137,
+      "en": "Oh, I'm so sorry!"
+    },
+    {
+      "id": "dummy1.073",
+      "speaker": 108,
+      "slot": 132,
+      "en": "Oh, no, don't worry about it. I've lived my whole life assuming I didn't have a mother anyway...",
+      "flat": 133
+    },
+    {
+      "id": "dummy1.074",
+      "speaker": 253,
+      "slot": 157,
+      "en": "Young Miss..."
+    },
+    {
+      "id": "dummy1.075",
+      "speaker": 108,
+      "slot": 169,
+      "en": "Then was Hikaru-kun always alone as a little boy?",
+      "flat": 170
+    },
+    {
+      "id": "dummy1.076",
+      "speaker": 253,
+      "slot": 128,
+      "en": "...When I first met the young master, he wouldn't let anyone near him. Wouldn't speak to anyone.",
+      "flat": 129
+    },
+    {
+      "id": "dummy1.077",
+      "speaker": 108,
+      "slot": 143,
+      "en": "Oh..."
+    },
+    {
+      "id": "dummy1.078",
+      "speaker": 253,
+      "slot": 138,
+      "en": "To this day I can't forget the look in his eyes.",
+      "flat": 139
+    },
+    {
+      "id": "dummy1.079",
+      "speaker": 253,
+      "slot": 224,
+      "en": "What struck me was how cold they were. And yet he looked so lonely. It felt like a hand had closed around my heart.",
+      "flat": 225
+    },
+    {
+      "id": "dummy1.080",
+      "speaker": 253,
+      "slot": 218,
+      "en": "I couldn't leave him like that. Maybe it was presumptuous of me, but I felt I had to do something.",
+      "flat": 219
+    },
+    {
+      "id": "dummy1.081",
+      "speaker": 108,
+      "slot": 228,
+      "en": "Sakaguchi-san..."
+    },
+    {
+      "id": "dummy1.082",
+      "speaker": 253,
+      "slot": 167,
+      "en": "If he heard me now, he'd probably tell me off. \"Who do you think you are, Sakaguchi?\" or something like that...",
+      "flat": 168
+    },
+    {
+      "id": "dummy1.083",
+      "speaker": 108,
+      "slot": 264,
+      "en": "(Sakaguchi-san's been by Hikaru-kun's side ever since.)",
+      "flat": 265
+    },
+    {
+      "id": "dummy1.084",
+      "speaker": 253,
+      "slot": 190,
+      "en": "But these days, the young master seems so happy. His eyes are full of life. I think that's all thanks to you, Young Miss.",
+      "flat": 191
+    },
+    {
+      "id": "dummy1.085",
+      "speaker": 108,
+      "slot": 176,
+      "en": "You think so?"
+    },
+    {
+      "id": "dummy1.086",
+      "speaker": 108,
+      "slot": 263,
+      "en": "(I'd be happy if it was...)"
+    },
+    {
+      "id": "dummy1.087",
+      "speaker": 108,
+      "slot": 239,
+      "en": "Maybe it's because he's having the time of his life at an all-girls school.",
+      "flat": 240
+    },
+    {
+      "id": "dummy1.088",
+      "speaker": 253,
+      "slot": 204,
+      "en": "Haha, that might be part of it, too."
+    },
+    {
+      "id": "dummy1.089",
+      "speaker": 253,
+      "slot": 158,
+      "en": "Young Miss, I know the young master can be selfish and hard to please, but I hope you'll keep looking out for him.",
+      "flat": 159
+    },
+    {
+      "id": "dummy1.090",
+      "speaker": 108,
+      "slot": 194,
+      "en": "Of course. I will."
+    }
+  ]
+}

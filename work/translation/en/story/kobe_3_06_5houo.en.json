@@ -1,0 +1,521 @@
+{
+  "name": "kobe_3_06_5houo.ks",
+  "offset": 108808,
+  "head": 548,
+  "size": 10203,
+  "count": 272,
+  "tag": "0xc9c7accf900b12d6",
+  "source_sha256": "88d2b40a80b29546352ac21d179d5541c697e6f25908726b8ce7daf88ddc14c9",
+  "labels": {
+    "257": "Houoh"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 131,
+      "slot": 258,
+      "en": "(Hmm... The sports festival's almost here. How can I get Kira-senpai to take part?)",
+      "flat": 259
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 257,
+      "slot": 171,
+      "en": "Hey, Hikaru. Keep staring at the ground and you're gonna walk right into someone.",
+      "flat": 172
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 131,
+      "slot": 167,
+      "en": "Huh-- Oof!!"
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 257,
+      "slot": 216,
+      "en": "See? Told you."
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 131,
+      "slot": 185,
+      "en": "S-sorry... But, Big Bro, couldn't you have gotten out of the way if you'd wanted to?",
+      "flat": 186
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 257,
+      "slot": 153,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 131,
+      "slot": 211,
+      "en": "What's wrong?"
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 257,
+      "slot": 164,
+      "en": "Nothing. I just didn't expect to hear you call me \"Big Bro\" again today...",
+      "flat": 165
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 131,
+      "slot": 262,
+      "en": "(It means that much to him...?)"
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 257,
+      "slot": 202,
+      "en": "So what had you so lost in thought? If something's bothering you, I'm all ears.",
+      "flat": 203
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 131,
+      "slot": 263,
+      "en": "(That's right. He told me I could count on him. ...I'm running out of time. I'll ask his advice.)",
+      "flat": 264
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 131,
+      "slot": 160,
+      "en": "Um! Can I ask your advice about something?"
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 257,
+      "slot": 221,
+      "en": "Of course!"
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 257,
+      "slot": 237,
+      "en": "No point standing around to talk. Let's sit down and take our time.",
+      "flat": 238
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 131,
+      "slot": 184,
+      "en": "How about those stairs, then?"
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 257,
+      "slot": 174,
+      "en": "Sure."
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 131,
+      "slot": 198,
+      "en": "Wait, um..."
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 131,
+      "slot": 212,
+      "en": "Why are you sitting behind me?!"
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 257,
+      "slot": 195,
+      "en": "So you can't get away, of course."
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 131,
+      "slot": 169,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 257,
+      "slot": 166,
+      "en": "Gotcha!"
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 131,
+      "slot": 223,
+      "en": "Whoa!"
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 257,
+      "slot": 218,
+      "en": "Never thought you'd come to me for advice. I'm so happy I could be dreaming.",
+      "flat": 219
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 257,
+      "slot": 208,
+      "en": "But you've got a fickle streak, right? This way you can't run off if you change your mind.",
+      "flat": 209
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 131,
+      "slot": 180,
+      "en": "You don't have to do this! I won't run away!"
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 131,
+      "slot": 265,
+      "en": "(Did Hikaru-kun really run away from him that often?)"
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 257,
+      "slot": 241,
+      "en": "Man, your head's tiny. Bet you're barely half my size.",
+      "flat": 242
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 131,
+      "slot": 156,
+      "en": "U-um! Will you listen to me, please?!"
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 257,
+      "slot": 177,
+      "en": "Oops, got a little carried away there."
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 257,
+      "slot": 201,
+      "en": "So what's on your mind?"
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 131,
+      "slot": 193,
+      "en": "Well, I really need to fight Kira-senpai, the top second-year, at the sports festival.",
+      "flat": 194
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 131,
+      "slot": 206,
+      "en": "But he says he won't take part no matter what...",
+      "flat": 207
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 257,
+      "slot": 231,
+      "en": "Kira, huh? He's got no interest in that kind of thing.",
+      "flat": 232
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 131,
+      "slot": 192,
+      "en": "Exactly."
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 257,
+      "slot": 178,
+      "en": "Still, wouldn't be right for me to force him to compete.",
+      "flat": 179
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 131,
+      "slot": 210,
+      "en": "What should I do...?"
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 257,
+      "slot": 151,
+      "en": "......"
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 131,
+      "slot": 159,
+      "en": "Um... Is something wrong?"
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 257,
+      "slot": 187,
+      "en": "You finally come to me for advice and I can't do a thing for you. I'm powerless...",
+      "flat": 188
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 131,
+      "slot": 168,
+      "en": "Huh? Um..."
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 257,
+      "slot": 224,
+      "en": "I wanna be some help to you, and look at me... Pathetic!"
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 131,
+      "slot": 190,
+      "en": "Y-you don't have to take it that hard!"
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 257,
+      "slot": 181,
+      "en": "Forgive your useless brother. As things stand, there's only one thing I can do.",
+      "flat": 182
+    },
+    {
+      "id": "dummy1.044",
+      "speaker": 257,
+      "slot": 215,
+      "en": "Hikaru! Come at me!!"
+    },
+    {
+      "id": "dummy1.045",
+      "speaker": 131,
+      "slot": 170,
+      "en": "Huh? Um... What do you mean?"
+    },
+    {
+      "id": "dummy1.046",
+      "speaker": 257,
+      "slot": 162,
+      "en": "Thinking about it won't get us anywhere. Only thing to do at a time like this is get moving.",
+      "flat": 163
+    },
+    {
+      "id": "dummy1.047",
+      "speaker": 131,
+      "slot": 169,
+      "en": "Huh?"
+    },
+    {
+      "id": "select01.001",
+      "speaker": 131,
+      "slot": 189,
+      "en": "I-is it?"
+    },
+    {
+      "id": "select01.002",
+      "speaker": 257,
+      "slot": 191,
+      "en": "Isn't it?"
+    },
+    {
+      "id": "select01.003",
+      "speaker": 131,
+      "slot": 266,
+      "en": "(Getting moving is the only thing we can do? I'm not so sure about that...)",
+      "flat": 267
+    },
+    {
+      "id": "select01.004",
+      "speaker": 257,
+      "slot": 239,
+      "en": "Don't sweat the details. Think of it as training for the day you finally face Kira.",
+      "flat": 240
+    },
+    {
+      "id": "select01.005",
+      "speaker": 131,
+      "slot": 154,
+      "en": "...All right!"
+    },
+    {
+      "id": "select02.001",
+      "speaker": 131,
+      "slot": 157,
+      "en": "Oh, you mean now's the time to train! In that case, I'd love to!",
+      "flat": 158
+    },
+    {
+      "id": "dummy2.001",
+      "speaker": 257,
+      "slot": 176,
+      "en": "Good!"
+    },
+    {
+      "id": "select_end.001",
+      "speaker": 257,
+      "slot": 234,
+      "en": "Don't hold back. Come at me any way you like!",
+      "flat": 235
+    },
+    {
+      "id": "select_end.002",
+      "speaker": 131,
+      "slot": 268,
+      "en": "(He's so relaxed... He's not taking me seriously at all, is he?)",
+      "flat": 269
+    },
+    {
+      "id": "select_end.003",
+      "speaker": 131,
+      "slot": 183,
+      "en": "Here I go!"
+    },
+    {
+      "id": "select_end.004",
+      "speaker": 257,
+      "slot": 236,
+      "en": "Come on!"
+    },
+    {
+      "id": "select_end.005",
+      "speaker": 131,
+      "slot": 222,
+      "en": "Hah!"
+    },
+    {
+      "id": "select_end.006",
+      "speaker": 131,
+      "slot": 199,
+      "en": "!"
+    },
+    {
+      "id": "select_end.007",
+      "speaker": 131,
+      "slot": 260,
+      "en": "(He dodged it!)"
+    },
+    {
+      "id": "select_end.008",
+      "speaker": 257,
+      "slot": 152,
+      "en": "...Heh heh."
+    },
+    {
+      "id": "select_end.009",
+      "speaker": 131,
+      "slot": 200,
+      "en": "H-here comes the next one!!"
+    },
+    {
+      "id": "select_end.010",
+      "speaker": 131,
+      "slot": 270,
+      "en": "(I can't land a single hit!)"
+    },
+    {
+      "id": "select_end.011",
+      "speaker": 131,
+      "slot": 197,
+      "en": "Hyah!"
+    },
+    {
+      "id": "select_end.012",
+      "speaker": 131,
+      "slot": 271,
+      "en": "(He stopped it?!)"
+    },
+    {
+      "id": "select_end.013",
+      "speaker": 257,
+      "slot": 220,
+      "en": "Still leaving yourself wide open."
+    },
+    {
+      "id": "select_end.014",
+      "speaker": 131,
+      "slot": 217,
+      "en": "I-I'm not done yet!"
+    },
+    {
+      "id": "select_end.015",
+      "speaker": 257,
+      "slot": 175,
+      "en": "Good! Throw as many punches as you want!!"
+    },
+    {
+      "id": "select_end.016",
+      "speaker": 131,
+      "slot": 261,
+      "en": "(He makes it look so easy.)"
+    },
+    {
+      "id": "select_end.017",
+      "speaker": 131,
+      "slot": 213,
+      "en": "Hah... Hah... Big Bro, your stamina's... incredible...",
+      "flat": 214
+    },
+    {
+      "id": "select_end.018",
+      "speaker": 257,
+      "slot": 225,
+      "en": "You're pretty good yourself. You never slowed down once. Took everything I had to dodge you.",
+      "flat": 226
+    },
+    {
+      "id": "select_end.019",
+      "speaker": 131,
+      "slot": 233,
+      "en": "You're not even out of breath..."
+    },
+    {
+      "id": "select_end.020",
+      "speaker": 131,
+      "slot": 204,
+      "en": "Still, I'm glad I got to spar with the strongest guy in school.",
+      "flat": 205
+    },
+    {
+      "id": "select_end.021",
+      "speaker": 257,
+      "slot": 229,
+      "en": "I'll spar with you anytime. Want to go another round right now?",
+      "flat": 230
+    },
+    {
+      "id": "select_end.022",
+      "speaker": 131,
+      "slot": 161,
+      "en": "Really? Yes, please!"
+    },
+    {
+      "id": "select_end.023",
+      "speaker": 131,
+      "slot": 155,
+      "en": "Oh..."
+    },
+    {
+      "id": "select_end.024",
+      "speaker": 257,
+      "slot": 227,
+      "en": "Guess that's it for today. Would've liked to play with you a little longer.",
+      "flat": 228
+    },
+    {
+      "id": "select_end.025",
+      "speaker": 131,
+      "slot": 196,
+      "en": "Let's do it again when you have time, then."
+    },
+    {
+      "id": "select_end.026",
+      "speaker": 257,
+      "slot": 173,
+      "en": "Sure thing. See ya!"
+    }
+  ]
+}

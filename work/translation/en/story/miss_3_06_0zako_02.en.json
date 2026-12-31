@@ -1,0 +1,78 @@
+{
+  "name": "miss_3_06_0zako_02.ks",
+  "offset": 75690,
+  "head": 658,
+  "size": 11681,
+  "count": 327,
+  "tag": "0x8b7cf4102b67f986",
+  "source_sha256": "e016e57acae9ccffb75bc0cb78cd4e6cbf5a21e250b3c9b6708847b14194c5c5",
+  "labels": {
+    "325": "1st Year B",
+    "326": "2nd Year B"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 325,
+      "slot": 291,
+      "en": "Damn it! What's with this Death Parade crap? What a sick joke!",
+      "flat": 292
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 326,
+      "slot": 295,
+      "en": "Haha, it sure is. Merciless and unfair, too.",
+      "flat": 296
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 325,
+      "slot": 290,
+      "en": "Aaaah!"
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 326,
+      "slot": 294,
+      "en": "So be a good boy and take your beating!!"
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 247,
+      "slot": 298,
+      "en": "Stop!"
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 247,
+      "slot": 299,
+      "en": "I'll take you on!"
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 325,
+      "slot": 297,
+      "en": "H-Hikaru-kun..."
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 326,
+      "slot": 300,
+      "en": "Now this should be fun. Show me what you've got!!",
+      "flat": 301
+    },
+    {
+      "id": "dummy15.001",
+      "speaker": 326,
+      "slot": 293,
+      "en": "So this... is Hikaru Onigashima..."
+    },
+    {
+      "id": "dummy15.002",
+      "speaker": 247,
+      "slot": 324,
+      "en": "(I'm glad I could protect him.)"
+    }
+  ]
+}

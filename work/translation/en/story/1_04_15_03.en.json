@@ -1,0 +1,516 @@
+{
+  "name": "1_04_15_03.ks",
+  "offset": 88813,
+  "head": 516,
+  "size": 12458,
+  "count": 256,
+  "tag": "0x47d2ad07d1ec6540",
+  "source_sha256": "4c7a3df18cc937a3776e0af736eef441e176951ca4ea210473909542c6858e13",
+  "labels": {
+    "232": "Minoru",
+    "240": "Minoru Konparu",
+    "241": "Konparu",
+    "234": "Minowa"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": null,
+      "slot": 236,
+      "en": "Once Snake-kun and the others ran off, Konparu-kun's little brother Minoru was finally free.",
+      "flat": 237
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 232,
+      "slot": 211,
+      "en": "Big bro!",
+      "display": 240
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 241,
+      "slot": 219,
+      "en": "Minoru! I'm sorry you had to go through that."
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 232,
+      "slot": 216,
+      "en": "I'm fine! I'm your little brother, remember? That was nothing!",
+      "display": 240,
+      "flat": 217
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 241,
+      "slot": 158,
+      "en": "Good..."
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 110,
+      "slot": 246,
+      "en": "(Thank goodness Minoru-kun's okay.)"
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 241,
+      "slot": 220,
+      "en": "I'm sorry..."
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 110,
+      "slot": 140,
+      "en": "Huh...?"
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 241,
+      "slot": 214,
+      "en": "I'm the one who picked a fight without knowing the facts. I let Snake talk me into it. I fell for every word...",
+      "flat": 215
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 110,
+      "slot": 133,
+      "en": "No, it wasn't your fault, Konparu-kun."
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 110,
+      "slot": 152,
+      "en": "We kept trying to pick a fight with you. I can see why you believed him.",
+      "flat": 153
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 110,
+      "slot": 175,
+      "en": "So we're partly to blame too..."
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 110,
+      "slot": 244,
+      "en": "(And because of us, poor Minoru-kun got dragged into this when he had nothing to do with it...)",
+      "flat": 245
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 110,
+      "slot": 154,
+      "en": "I'm sorry we got you mixed up in all this.",
+      "flat": 155
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 232,
+      "slot": 131,
+      "en": "It's okay. Those guys who just ran off are the bad guys, right?",
+      "display": 240,
+      "flat": 132
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 110,
+      "slot": 163,
+      "en": "That's true, but I still got into a fight with your big brother... With Konparu-kun.",
+      "flat": 164
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 232,
+      "slot": 221,
+      "en": "Well, it did scare me when you started fighting out of nowhere...",
+      "display": 240,
+      "flat": 222
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 232,
+      "slot": 209,
+      "en": "But I knew you weren't a bad guy.",
+      "display": 240,
+      "flat": 210
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 110,
+      "slot": 143,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 232,
+      "slot": 212,
+      "en": "Remember when those scary guys surrounded me at the convenience store? You helped me.",
+      "display": 240,
+      "flat": 213
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 241,
+      "slot": 170,
+      "en": "That happened to you?"
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 232,
+      "slot": 136,
+      "en": "They tried to take my lunch money, but this guy helped me, so I got to keep it.",
+      "display": 240,
+      "flat": 137
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 232,
+      "slot": 173,
+      "en": "I wanted to say thanks the next time I saw you. Thank you!",
+      "display": 240,
+      "flat": 174
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 110,
+      "slot": 218,
+      "en": "Minoru-kun..."
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 241,
+      "slot": 159,
+      "en": "I see... Onigashima, you have my thanks too.",
+      "flat": 160
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 110,
+      "slot": 166,
+      "en": "Oh, I barely did anything. You don't have to be so formal.",
+      "flat": 167
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 241,
+      "slot": 134,
+      "en": "There are a lot of us kids, so my little brothers and sisters get caught up in trouble pretty often.",
+      "flat": 135
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 241,
+      "slot": 150,
+      "en": "But I can't always be there to keep an eye on them...",
+      "flat": 151
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 241,
+      "slot": 200,
+      "en": "Even this happened because I wasn't paying attention to what was going on around me.",
+      "flat": 201
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 110,
+      "slot": 183,
+      "en": "What do you mean?"
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 241,
+      "slot": 204,
+      "en": "I didn't keep Snake and his gang in line, so they ran wild.",
+      "flat": 205
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 241,
+      "slot": 206,
+      "en": "I didn't care about taking the top spot, so I ignored them. Looks like they needed someone in charge after all.",
+      "flat": 207
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 234,
+      "slot": 161,
+      "en": "Yeah. Shishiku's full of punks, but somebody's still gotta keep order around here.",
+      "flat": 162
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 234,
+      "slot": 165,
+      "en": "That's the top dog's job."
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 110,
+      "slot": 247,
+      "en": "(The top dog's job... Being good in a fight isn't enough. You have to be able to lead everyone too.)",
+      "flat": 248
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 241,
+      "slot": 147,
+      "en": "You might be able to do it."
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 110,
+      "slot": 143,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 241,
+      "slot": 148,
+      "en": "You're strong, but you're also kind to people weaker than you. You proved that when you helped my brother.",
+      "flat": 149
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 241,
+      "slot": 168,
+      "en": "I think someone like you could lead the first-years.",
+      "flat": 169
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 110,
+      "slot": 139,
+      "en": "Huh...? Does that mean...?"
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 234,
+      "slot": 187,
+      "en": "You're saying you accept Hikaru as the top first-year at Shishiku?!",
+      "flat": 188
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 241,
+      "slot": 127,
+      "en": "...That's right."
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 110,
+      "slot": 141,
+      "en": "Whaaat?!"
+    },
+    {
+      "id": "dummy1.044",
+      "speaker": 241,
+      "slot": 184,
+      "en": "Why are you so surprised? You did just beat me in a fight.",
+      "flat": 185
+    },
+    {
+      "id": "dummy1.045",
+      "speaker": 110,
+      "slot": 179,
+      "en": "B-But we weren't fighting over that...",
+      "flat": 180
+    },
+    {
+      "id": "dummy1.046",
+      "speaker": 241,
+      "slot": 156,
+      "en": "Doesn't matter. The outcome's the same. You beat me. Nothing changes that.",
+      "flat": 157
+    },
+    {
+      "id": "dummy1.047",
+      "speaker": 110,
+      "slot": 223,
+      "en": "Konparu-kun..."
+    },
+    {
+      "id": "dummy1.048",
+      "speaker": 241,
+      "slot": 181,
+      "en": "Anyway, as of today, you're in charge of Shishiku's first-years. I'll be backing you up from now on.",
+      "flat": 182
+    },
+    {
+      "id": "dummy1.049",
+      "speaker": 110,
+      "slot": 199,
+      "en": "Backing me up...?"
+    },
+    {
+      "id": "dummy1.050",
+      "speaker": 241,
+      "slot": 202,
+      "en": "I caused you a lot of trouble today. I owe you, and I intend to pay you back. So...",
+      "flat": 203
+    },
+    {
+      "id": "dummy1.051",
+      "speaker": 110,
+      "slot": 255,
+      "en": "(Hm? He's holding out his hand... Does he want to shake?)"
+    },
+    {
+      "id": "dummy1.052",
+      "speaker": 110,
+      "slot": 253,
+      "en": "(Konparu-kun's gone out of his way to say all that. I should accept his offer.)",
+      "flat": 254
+    },
+    {
+      "id": "dummy1.053",
+      "speaker": 110,
+      "slot": 128,
+      "en": "...Okay. I'll be counting on you, Konparu-kun.",
+      "flat": 129
+    },
+    {
+      "id": "dummy1.054",
+      "speaker": 241,
+      "slot": 130,
+      "en": "Likewise... Hikaru."
+    },
+    {
+      "id": "dummy1.055",
+      "speaker": 110,
+      "slot": 224,
+      "en": "!"
+    },
+    {
+      "id": "dummy1.056",
+      "speaker": 110,
+      "slot": 138,
+      "en": "Yeah!"
+    },
+    {
+      "id": "dummy1.057",
+      "speaker": 234,
+      "slot": 193,
+      "en": "All right! That's everything settled! Hikaru's top dog among the first-years, and Konparu's one of us now!",
+      "flat": 194
+    },
+    {
+      "id": "dummy1.058",
+      "speaker": 110,
+      "slot": 195,
+      "en": "Whoa!"
+    },
+    {
+      "id": "dummy1.059",
+      "speaker": 241,
+      "slot": 178,
+      "en": "Hey! What was that for?!"
+    },
+    {
+      "id": "dummy1.060",
+      "speaker": 234,
+      "slot": 176,
+      "en": "Oops. Sorry, sorry. Forgot you were hurt. We'd better get home and clean those cuts. Come on, let's go!",
+      "flat": 177
+    },
+    {
+      "id": "dummy1.061",
+      "speaker": 241,
+      "slot": 144,
+      "en": "Hey. Let go."
+    },
+    {
+      "id": "dummy1.062",
+      "speaker": 234,
+      "slot": 197,
+      "en": "Aw, don't be so uptight. Right, Hikaru?",
+      "flat": 198
+    },
+    {
+      "id": "dummy1.063",
+      "speaker": 110,
+      "slot": 142,
+      "en": "Huh? Oh, uh, yeah."
+    },
+    {
+      "id": "dummy1.064",
+      "speaker": 241,
+      "slot": 208,
+      "en": "I don't like it. You're heavy. Get off me."
+    },
+    {
+      "id": "dummy1.065",
+      "speaker": 234,
+      "slot": 191,
+      "en": "Ohhh, is poor little Konparu-kun worn out already?",
+      "flat": 192
+    },
+    {
+      "id": "dummy1.066",
+      "speaker": 241,
+      "slot": 171,
+      "en": "Of course not. If you're going to be like that, I'll sling you over my shoulder and carry you around the block.",
+      "flat": 172
+    },
+    {
+      "id": "dummy1.067",
+      "speaker": 241,
+      "slot": 145,
+      "en": "What's the matter with you? Can't you walk on your own? You barely lifted a finger.",
+      "flat": 146
+    },
+    {
+      "id": "dummy1.068",
+      "speaker": 234,
+      "slot": 196,
+      "en": "What'd you say?!"
+    },
+    {
+      "id": "dummy1.069",
+      "speaker": 110,
+      "slot": 190,
+      "en": "Pfft... Ahahaha!"
+    },
+    {
+      "id": "dummy1.070",
+      "speaker": 234,
+      "slot": 189,
+      "en": "Hikaru?"
+    },
+    {
+      "id": "dummy1.071",
+      "speaker": 241,
+      "slot": 225,
+      "en": "Why are you laughing?"
+    },
+    {
+      "id": "dummy1.072",
+      "speaker": 110,
+      "slot": 186,
+      "en": "Haha, it's nothing."
+    },
+    {
+      "id": "dummy1.073",
+      "speaker": 110,
+      "slot": 249,
+      "en": "(I've never had friends to just hang out with like this. It's fun...)",
+      "flat": 250
+    },
+    {
+      "id": "dummy1.074",
+      "speaker": 110,
+      "slot": 251,
+      "en": "(After everything that happened, I'm so glad Konparu-kun and I made up. And now he's one of us.)",
+      "flat": 252
+    },
+    {
+      "id": "dummy1.075",
+      "speaker": null,
+      "slot": 238,
+      "en": "I ached all over, but I was walking on air the whole way home. None of the pain seemed to matter.",
+      "flat": 239
+    }
+  ]
+}

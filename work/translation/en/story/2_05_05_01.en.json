@@ -1,0 +1,166 @@
+{
+  "name": "2_05_05_01.ks",
+  "offset": 28843,
+  "head": 281,
+  "size": 3867,
+  "count": 139,
+  "tag": "0xfb8105f71e84a7cb",
+  "source_sha256": "a216df442829ca58695dc5fc4b720bc7695b13b0198060980a0080f1c97e022e",
+  "labels": {
+    "124": "Mirako",
+    "138": "???",
+    "119": "Flirt"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 79,
+      "slot": 137,
+      "en": "(Yesterday's study session really took it out of me...)"
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 79,
+      "slot": 132,
+      "en": "(But it's only day two of Golden Week. Maybe a little shopping will take my mind off things.)",
+      "flat": 133
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 79,
+      "slot": 136,
+      "en": "(Whew, it's been ages since I hit this many stores.)"
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 79,
+      "slot": 130,
+      "en": "(Time to head home. I got everything, didn't I?)",
+      "flat": 131
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 124,
+      "slot": 95,
+      "en": "Oh, hey, you.",
+      "display": 138
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 79,
+      "slot": 103,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 124,
+      "slot": 104,
+      "en": "Haven't seen you around here before. You're a real cutie.",
+      "display": 138,
+      "flat": 105
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 124,
+      "slot": 116,
+      "en": "Wanna hang out with me for a bit?",
+      "display": 138
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 79,
+      "slot": 117,
+      "en": "?!"
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 79,
+      "slot": 129,
+      "en": "(Is he... Is he hitting on me?!)"
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 124,
+      "slot": 98,
+      "en": "Hello? You listening?",
+      "display": 119
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 79,
+      "slot": 96,
+      "en": "Um, no thanks! I really have to hurry home!",
+      "flat": 97
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 124,
+      "slot": 109,
+      "en": "Haha, easy there. Besides... you didn't look like you were in much of a hurry a minute ago.",
+      "display": 119,
+      "flat": 110
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 79,
+      "slot": 102,
+      "en": "Huh? Oh, no, I... um..."
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 124,
+      "slot": 99,
+      "en": "You're not used to guys, are you? Now I'm really curious about you.",
+      "display": 119,
+      "flat": 100
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 79,
+      "slot": 134,
+      "en": "(Oh no, I've got some weirdo after me. I've gotta get out of here!)",
+      "flat": 135
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 79,
+      "slot": 115,
+      "en": "Y-you flatter me! Excuse me!"
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 124,
+      "slot": 101,
+      "en": "Whoa... She's fast...",
+      "display": 119
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 124,
+      "slot": 113,
+      "en": "Heh. I was just saying hi, but she's a fun one.",
+      "display": 119,
+      "flat": 114
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 79,
+      "slot": 108,
+      "en": "Hah... Hah... Did he follow me?"
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 79,
+      "slot": 111,
+      "en": "What a shock. I can't believe I actually got hit on.",
+      "flat": 112
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 79,
+      "slot": 106,
+      "en": "But why would he hit on me when I'm dressed like a boy?",
+      "flat": 107
+    }
+  ]
+}

@@ -1,0 +1,427 @@
+{
+  "name": "4_07_12_01.ks",
+  "offset": 121600,
+  "head": 507,
+  "size": 9386,
+  "count": 252,
+  "tag": "0x73c3aca1937fa49a",
+  "source_sha256": "ad96f09e554d3020f65a1bb479c515085b5b73911bc7f1d2087ab071d7487ae9",
+  "labels": {
+    "249": "1st Year A",
+    "250": "1st Year B",
+    "251": "1st Year C",
+    "236": "Minowa",
+    "238": "Konparu",
+    "234": "Mirako"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 117,
+      "slot": 188,
+      "en": "Whew... Yesterday was scary. I had no idea being surrounded by girls could be so terrifying...",
+      "flat": 189
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 117,
+      "slot": 245,
+      "en": "(What was Mirako-senpai thinking, doing that in front of all his fans...?)",
+      "flat": 246
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 249,
+      "slot": 193,
+      "en": "Hikaru-kun!"
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 117,
+      "slot": 186,
+      "en": "What's up?"
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 249,
+      "slot": 163,
+      "en": "Staaare..."
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 117,
+      "slot": 187,
+      "en": "Wh-what? Why are you staring at me?"
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 249,
+      "slot": 192,
+      "en": "Hikaru-kun, are you a girl after all?"
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 117,
+      "slot": 155,
+      "en": "What?!"
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 250,
+      "slot": 153,
+      "en": "I mean, come on. No guy's that cute!"
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 251,
+      "slot": 172,
+      "en": "He is pretty small and skinny."
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 117,
+      "slot": 178,
+      "en": "W-wait a minute! What are you talking about...?",
+      "flat": 179
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 249,
+      "slot": 221,
+      "en": "Nothing manly about that face, either."
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 250,
+      "slot": 182,
+      "en": "And that cheerleader outfit at the sports festival! He looked so hot, right?!",
+      "flat": 183
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 251,
+      "slot": 146,
+      "en": "Yeah, he was seriously cute! Wait, are you seriously a GIRL?!",
+      "flat": 147
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 117,
+      "slot": 180,
+      "en": "Hold on! Th-there's no way I'm a girl!",
+      "flat": 181
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 249,
+      "slot": 157,
+      "en": "But that's the rumor going around."
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 117,
+      "slot": 203,
+      "en": "Rumor?"
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 250,
+      "slot": 209,
+      "en": "Those Mirako-senpai fangirls have been posting all kinds of stuff online.",
+      "flat": 210
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 250,
+      "slot": 141,
+      "en": "\"Hikaru Onigashima's a girl!\" It's everywhere, man.",
+      "flat": 142
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 117,
+      "slot": 154,
+      "en": "What?!"
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 251,
+      "slot": 175,
+      "en": "Yeah. Bet everyone at school's heard by now."
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 117,
+      "slot": 205,
+      "en": "The whole school?! Oh no..."
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 236,
+      "slot": 198,
+      "en": "Are you guys idiots?"
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 238,
+      "slot": 156,
+      "en": "Don't let some stupid rumor fool you."
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 117,
+      "slot": 207,
+      "en": "Totomaru, Konparu-kun..."
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 249,
+      "slot": 196,
+      "en": "Yeah, but come on. Have you ever seen a guy this cute?",
+      "flat": 197
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 236,
+      "slot": 168,
+      "en": "S-sure, Hikaru's cute! But you're gonna doubt him over that?",
+      "flat": 169
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 238,
+      "slot": 158,
+      "en": "You've seen him fight with your own eyes. No girl could be that strong.",
+      "flat": 159
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 117,
+      "slot": 242,
+      "en": "(I know they're sticking up for me, but that stings...)",
+      "flat": 243
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 250,
+      "slot": 184,
+      "en": "Yeah, but he sits out every single swimming class. Isn't that kinda suspicious?",
+      "flat": 185
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 117,
+      "slot": 241,
+      "en": "(Ugh...)"
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 251,
+      "slot": 176,
+      "en": "Right! Is that why you skip swimming, Hikaru-kun? 'Cause you're a girl?",
+      "flat": 177
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 117,
+      "slot": 164,
+      "en": "N-no, I..."
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 251,
+      "slot": 150,
+      "en": "Ow!"
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 236,
+      "slot": 161,
+      "en": "Give it a rest! He said he's not!",
+      "flat": 162
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 238,
+      "slot": 204,
+      "en": "Stop throwing around ridiculous accusations."
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 234,
+      "slot": 144,
+      "en": "Ahahaha! Looks like quite a mess you've got here.",
+      "flat": 145
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 117,
+      "slot": 211,
+      "en": "Mirako-senpai!"
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 234,
+      "slot": 170,
+      "en": "All this fuss over one little rumor online.",
+      "flat": 171
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 234,
+      "slot": 194,
+      "en": "Guess everyone had their doubts. Where there's smoke, there's fire, right?",
+      "flat": 195
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 238,
+      "slot": 199,
+      "en": "Ridiculous. He goes to Shishiku. How could he possibly be a girl?",
+      "flat": 200
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 236,
+      "slot": 165,
+      "en": "Yeah, what a load of crap."
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 234,
+      "slot": 166,
+      "en": "Right? I think it's ridiculous, too.",
+      "flat": 167
+    },
+    {
+      "id": "dummy1.044",
+      "speaker": 234,
+      "slot": 212,
+      "en": "Suspecting a student at an all-boys school of being a girl.",
+      "flat": 213
+    },
+    {
+      "id": "dummy1.045",
+      "speaker": 117,
+      "slot": 208,
+      "en": "Mirako-senpai...?"
+    },
+    {
+      "id": "dummy1.046",
+      "speaker": 234,
+      "slot": 173,
+      "en": "So why don't you put a stop to this silly rumor right now?",
+      "flat": 174
+    },
+    {
+      "id": "dummy1.047",
+      "speaker": 234,
+      "slot": 218,
+      "en": "It's easy. All you have to do is take part in one swimming class.",
+      "flat": 219
+    },
+    {
+      "id": "dummy1.048",
+      "speaker": 117,
+      "slot": 223,
+      "en": "!!"
+    },
+    {
+      "id": "dummy1.049",
+      "speaker": 234,
+      "slot": 148,
+      "en": "You're the top first-year, aren't you? All the more reason to clear this up quickly, don't you think?",
+      "flat": 149
+    },
+    {
+      "id": "dummy1.050",
+      "speaker": 234,
+      "slot": 224,
+      "en": "It's all the second-years are talking about, too."
+    },
+    {
+      "id": "dummy1.051",
+      "speaker": 117,
+      "slot": 140,
+      "en": "...!"
+    },
+    {
+      "id": "dummy1.052",
+      "speaker": 117,
+      "slot": 247,
+      "en": "(Did Mirako-senpai do all that just to cause this uproar?)",
+      "flat": 248
+    },
+    {
+      "id": "dummy1.053",
+      "speaker": 238,
+      "slot": 214,
+      "en": "He has a point. As the top first-year, you can't let this nonsense keep spreading.",
+      "flat": 215
+    },
+    {
+      "id": "dummy1.054",
+      "speaker": 117,
+      "slot": 220,
+      "en": "Konparu-kun..."
+    },
+    {
+      "id": "dummy1.055",
+      "speaker": 236,
+      "slot": 216,
+      "en": "Too late to stop the rumor from getting out. Now we've gotta shut it down fast.",
+      "flat": 217
+    },
+    {
+      "id": "dummy1.056",
+      "speaker": 117,
+      "slot": 206,
+      "en": "Totomaru..."
+    },
+    {
+      "id": "dummy1.057",
+      "speaker": 236,
+      "slot": 201,
+      "en": "If one swimming class'll do the trick like Mirako says, that's easy. Hey, it's Tuesday, right? Perfect timing.",
+      "flat": 202
+    },
+    {
+      "id": "dummy1.058",
+      "speaker": 117,
+      "slot": 222,
+      "en": "!"
+    },
+    {
+      "id": "dummy1.059",
+      "speaker": 238,
+      "slot": 190,
+      "en": "Hikaru, get in the pool and put this stupid rumor to rest.",
+      "flat": 191
+    },
+    {
+      "id": "dummy1.060",
+      "speaker": 117,
+      "slot": 143,
+      "en": "Oh..."
+    },
+    {
+      "id": "dummy1.061",
+      "speaker": 234,
+      "slot": 151,
+      "en": "Wow, I think this might be the first time I've ever been impatient for class to start.",
+      "flat": 152
+    },
+    {
+      "id": "dummy1.062",
+      "speaker": 234,
+      "slot": 160,
+      "en": "This should be fun."
+    },
+    {
+      "id": "dummy1.063",
+      "speaker": 117,
+      "slot": 244,
+      "en": "(What do I do...?)"
+    }
+  ]
+}

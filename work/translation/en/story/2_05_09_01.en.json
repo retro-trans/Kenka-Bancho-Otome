@@ -1,0 +1,85 @@
+{
+  "name": "2_05_09_01.ks",
+  "offset": 18345,
+  "head": 213,
+  "size": 2470,
+  "count": 105,
+  "tag": "0xffd42d66b5fc4cca",
+  "source_sha256": "435e352fc99587864657552831310ba542ac780de06b0033572543c520af2b60",
+  "labels": {
+    "99": "Minowa"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 65,
+      "slot": 89,
+      "en": "Sigh..."
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 65,
+      "slot": 103,
+      "en": "(I spent the whole weekend thinking about how to bring the first-years together. I still haven't come up with anything.)",
+      "flat": 104
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 99,
+      "slot": 80,
+      "en": "Hey, Hikaru!"
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 65,
+      "slot": 90,
+      "en": "Totomaru! What's up?"
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 99,
+      "slot": 83,
+      "en": "Just heard from a guy in class. Someone's hunting Shishiku kids for their school pins!",
+      "flat": 84
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 65,
+      "slot": 91,
+      "en": "Hunting us for our pins?"
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 99,
+      "slot": 85,
+      "en": "Yeah! Remember that arcade we hit on Friday? Some first-years were hanging out there when guys from another school jumped 'em.",
+      "flat": 86
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 65,
+      "slot": 92,
+      "en": "Wait! If they're taking our school pins, that means..."
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 99,
+      "slot": 81,
+      "en": "Yeah. They're flat-out picking a fight with us.",
+      "flat": 82
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 99,
+      "slot": 87,
+      "en": "Dunno what they're thinking, but they wanna take on Shishiku itself. This is bad...",
+      "flat": 88
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 65,
+      "slot": 93,
+      "en": "!"
+    }
+  ]
+}

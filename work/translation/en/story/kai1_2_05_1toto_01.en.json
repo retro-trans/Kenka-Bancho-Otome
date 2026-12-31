@@ -1,0 +1,110 @@
+{
+  "name": "kai1_2_05_1toto_01.ks",
+  "offset": 25824,
+  "head": 229,
+  "size": 3889,
+  "count": 113,
+  "tag": "0x517a213ea315473b",
+  "source_sha256": "890c0296dcf13502c4c4eccabb33d3cd1082a1fbb6b61021c17fbc4823dfe962",
+  "labels": {
+    "107": "Minowa"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 62,
+      "slot": 96,
+      "en": "Has your impression of me changed since we first met?",
+      "flat": 97
+    },
+    {
+      "id": "start.002",
+      "speaker": 107,
+      "slot": 80,
+      "en": "Nah, not much... is what I'd like to say, but you've really gone up in my book lately.",
+      "flat": 81
+    },
+    {
+      "id": "start.003",
+      "speaker": 62,
+      "slot": 100,
+      "en": "I have?"
+    },
+    {
+      "id": "start.004",
+      "speaker": 107,
+      "slot": 92,
+      "en": "You settled things with Konparu all on your own, right? That was seriously cool!",
+      "flat": 93
+    },
+    {
+      "id": "start.005",
+      "speaker": 107,
+      "slot": 98,
+      "en": "Hell, I fell for you all over again! You're gonna be the best damn leader ever!",
+      "flat": 99
+    },
+    {
+      "id": "select01.001",
+      "speaker": 62,
+      "slot": 90,
+      "en": "Hehe, you're so dramatic. You sound like one of those guys in the movies who falls for the way another man lives.",
+      "flat": 91
+    },
+    {
+      "id": "dummy1.001",
+      "speaker": 107,
+      "slot": 94,
+      "en": "So what? That's how I feel. It's a man falling for another man!",
+      "flat": 95
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 62,
+      "slot": 111,
+      "en": "(That's probably the highest compliment one guy can give another, right? I'll take it.)",
+      "flat": 112
+    },
+    {
+      "id": "select02.001",
+      "speaker": 62,
+      "slot": 84,
+      "en": "You really think that? I-it's kind of embarrassing.",
+      "flat": 85
+    },
+    {
+      "id": "select02.002",
+      "speaker": 107,
+      "slot": 86,
+      "en": "Cut it out! You react like that, I'm gonna get embarrassed, too.",
+      "flat": 87
+    },
+    {
+      "id": "select02.003",
+      "speaker": 62,
+      "slot": 82,
+      "en": "Sorry. I'm just happy to hear it. Thanks, Totomaru.",
+      "flat": 83
+    },
+    {
+      "id": "select02.004",
+      "speaker": 107,
+      "slot": 78,
+      "en": "...It's nothing. I'm the one who's glad I made such a good friend.",
+      "flat": 79
+    },
+    {
+      "id": "select_end.001",
+      "speaker": 107,
+      "slot": 88,
+      "en": "All right, now I'm fired up! I'm gonna go find Konparu.",
+      "flat": 89
+    },
+    {
+      "id": "select_end.002",
+      "speaker": 107,
+      "slot": 101,
+      "en": "Once we're all here, let's go somewhere together!"
+    }
+  ]
+}

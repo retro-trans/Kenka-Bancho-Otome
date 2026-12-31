@@ -1,0 +1,710 @@
+{
+  "name": "2_05_09_03.ks",
+  "offset": 273455,
+  "head": 1128,
+  "size": 22291,
+  "count": 562,
+  "tag": "0x1292c2a00e694c75",
+  "source_sha256": "ec0d188959505f96bf5f0fdee648bb932cc11dee25fc1297c840d874d6631b09",
+  "labels": {
+    "526": "Konparu",
+    "522": "Minowa",
+    "510": "Ushimata A",
+    "561": "???",
+    "511": "Ushimata B",
+    "512": "Ushimata C",
+    "513": "Ushimata D",
+    "514": "Ushimata E",
+    "530": "Houoh"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 329,
+      "slot": 437,
+      "en": "Whew... I guess it was too much to hope we'd find them right away.",
+      "flat": 438
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 526,
+      "slot": 479,
+      "en": "There aren't many Shishiku students out today, either. They must be on their guard against the pin hunters.",
+      "flat": 480
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 522,
+      "slot": 469,
+      "en": "Let's split up. We'll cover more ground that way."
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 329,
+      "slot": 418,
+      "en": "Good idea. I'll check out that arcade we went to the other day.",
+      "flat": 419
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 526,
+      "slot": 463,
+      "en": "I'll look around the station."
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 522,
+      "slot": 434,
+      "en": "Then I'll take the shrine. Soon as you find 'em, give us a call.",
+      "flat": 435
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 526,
+      "slot": 393,
+      "en": "Right. Got it."
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 329,
+      "slot": 445,
+      "en": "Be careful, you two!"
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 329,
+      "slot": 541,
+      "en": "(I don't see anyone who looks like trouble.)"
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 329,
+      "slot": 555,
+      "en": "(No Shishiku students, either. Everyone's on their guard. I've got to put a stop to this soon...)",
+      "flat": 556
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 510,
+      "slot": 401,
+      "en": "Hey, that's a Shishiku uniform.",
+      "display": 561
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 329,
+      "slot": 486,
+      "en": "!"
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 329,
+      "slot": 548,
+      "en": "(Could these be the guys from Ushimata...?)"
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 329,
+      "slot": 412,
+      "en": "Y-yes, it is..."
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 510,
+      "slot": 433,
+      "en": "Then you've heard of the latest craze, right? Hunting Shishiku kids."
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 511,
+      "slot": 408,
+      "en": "We got orders to clean up this part of town."
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 512,
+      "slot": 461,
+      "en": "Too bad you ran into us. Be a good little target and hold still...!",
+      "flat": 462
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 329,
+      "slot": 532,
+      "en": "(He just took a swing at me out of nowhere?!)"
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 512,
+      "slot": 424,
+      "en": "Tch! Quit dodging, damn it!"
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 329,
+      "slot": 536,
+      "en": "(I've got no choice. I have to fight!)"
+    },
+    {
+      "id": "dummy15.001",
+      "speaker": 512,
+      "slot": 407,
+      "en": "Gaaah!"
+    },
+    {
+      "id": "dummy15.002",
+      "speaker": 510,
+      "slot": 454,
+      "en": "Now you've done it, you little shit!"
+    },
+    {
+      "id": "dummy15.003",
+      "speaker": 329,
+      "slot": 554,
+      "en": "(I need to call Totomaru and Konparu-kun...!)"
+    },
+    {
+      "id": "dummy15.004",
+      "speaker": 511,
+      "slot": 406,
+      "en": "Yo! Over here!"
+    },
+    {
+      "id": "dummy15.005",
+      "speaker": 329,
+      "slot": 488,
+      "en": "?!"
+    },
+    {
+      "id": "dummy15.006",
+      "speaker": 513,
+      "slot": 481,
+      "en": "Heard you found a Shishiku kid?"
+    },
+    {
+      "id": "dummy15.007",
+      "speaker": 329,
+      "slot": 550,
+      "en": "(Backup?!)"
+    },
+    {
+      "id": "dummy15.008",
+      "speaker": 510,
+      "slot": 458,
+      "en": "Idiot! We called in the boys while you were busy fighting!",
+      "flat": 459
+    },
+    {
+      "id": "dummy15.009",
+      "speaker": 514,
+      "slot": 402,
+      "en": "Hey, is it true some Shishiku kid kicked your ass?",
+      "flat": 403
+    },
+    {
+      "id": "dummy15.010",
+      "speaker": 329,
+      "slot": 542,
+      "en": "(They just keep coming... There's no way I can take on this many.)",
+      "flat": 543
+    },
+    {
+      "id": "dummy15.011",
+      "speaker": 329,
+      "slot": 534,
+      "en": "(I've got to get out of here for now...!)"
+    },
+    {
+      "id": "dummy15.012",
+      "speaker": 510,
+      "slot": 404,
+      "en": "Hey, get back here!"
+    },
+    {
+      "id": "dummy15.013",
+      "speaker": 329,
+      "slot": 487,
+      "en": "!!"
+    },
+    {
+      "id": "dummy15.014",
+      "speaker": 514,
+      "slot": 466,
+      "en": "Think we're just gonna let you walk?"
+    },
+    {
+      "id": "dummy15.015",
+      "speaker": 329,
+      "slot": 551,
+      "en": "(They've got me surrounded!)"
+    },
+    {
+      "id": "dummy15.016",
+      "speaker": 513,
+      "slot": 455,
+      "en": "We're gonna beat you to a pulp right here. You ain't getting off with just losing your pin.",
+      "flat": 456
+    },
+    {
+      "id": "dummy15.017",
+      "speaker": 329,
+      "slot": 547,
+      "en": "(I'm in trouble...!)"
+    },
+    {
+      "id": "dummy15.018",
+      "speaker": 510,
+      "slot": 447,
+      "en": "Get him!!"
+    },
+    {
+      "id": "dummy15.019",
+      "speaker": 530,
+      "slot": 457,
+      "en": "Knock it off, you lot!",
+      "display": 561
+    },
+    {
+      "id": "dummy15.020",
+      "speaker": 329,
+      "slot": 400,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy15.021",
+      "speaker": 530,
+      "slot": 423,
+      "en": "What's the big idea, all of you ganging up on one kid?",
+      "display": 561
+    },
+    {
+      "id": "dummy15.022",
+      "speaker": 530,
+      "slot": 453,
+      "en": "You wanna fight, fine. But fight fair.",
+      "display": 561
+    },
+    {
+      "id": "dummy15.023",
+      "speaker": 329,
+      "slot": 540,
+      "en": "(Who is this guy...?)"
+    },
+    {
+      "id": "dummy15.024",
+      "speaker": 511,
+      "slot": 391,
+      "en": "Huh? Who the hell are you? This ain't your business, so butt out. We got business with this Shishiku punk.",
+      "flat": 392
+    },
+    {
+      "id": "dummy15.025",
+      "speaker": 530,
+      "slot": 477,
+      "en": "If you've got business with Shishiku, all the more reason for me to step in.",
+      "display": 561,
+      "flat": 478
+    },
+    {
+      "id": "dummy15.026",
+      "speaker": 511,
+      "slot": 390,
+      "en": "The hell? I said, who are you?!"
+    },
+    {
+      "id": "dummy15.027",
+      "speaker": 510,
+      "slot": 425,
+      "en": "H-hold up! Is that who I think it is...?",
+      "flat": 426
+    },
+    {
+      "id": "dummy15.028",
+      "speaker": 514,
+      "slot": 446,
+      "en": "Oh, shit!"
+    },
+    {
+      "id": "dummy15.029",
+      "speaker": 511,
+      "slot": 394,
+      "en": "Huh? What's wrong?"
+    },
+    {
+      "id": "dummy15.030",
+      "speaker": 513,
+      "slot": 395,
+      "en": "J-just move it! We gotta get back and tell Tatsuo!",
+      "flat": 396
+    },
+    {
+      "id": "dummy15.031",
+      "speaker": 329,
+      "slot": 559,
+      "en": "(They're gone...)"
+    },
+    {
+      "id": "dummy15.032",
+      "speaker": 329,
+      "slot": 538,
+      "en": "(It looked like they were scared of him. Who in the world is he?)",
+      "flat": 539
+    },
+    {
+      "id": "dummy15.033",
+      "speaker": 530,
+      "slot": 436,
+      "en": "What was that all about? Bunch of cowards.",
+      "display": 561
+    },
+    {
+      "id": "dummy15.034",
+      "speaker": 530,
+      "slot": 405,
+      "en": "Hey, kid. You hurt?",
+      "display": 561
+    },
+    {
+      "id": "dummy15.035",
+      "speaker": 329,
+      "slot": 388,
+      "en": "Oh, no, I'm fine. Thank you so much.",
+      "flat": 389
+    },
+    {
+      "id": "dummy15.036",
+      "speaker": 530,
+      "slot": 484,
+      "en": "Wait. Hikaru...?",
+      "display": 561,
+      "flat": 485
+    },
+    {
+      "id": "dummy15.037",
+      "speaker": 329,
+      "slot": 398,
+      "en": "Huh?!"
+    },
+    {
+      "id": "dummy15.038",
+      "speaker": 329,
+      "slot": 537,
+      "en": "(He knows Hikaru-kun?!)"
+    },
+    {
+      "id": "dummy15.039",
+      "speaker": 530,
+      "slot": 416,
+      "en": "So you did end up at Shishiku, too.",
+      "display": 561,
+      "flat": 417
+    },
+    {
+      "id": "dummy15.040",
+      "speaker": 329,
+      "slot": 384,
+      "en": "U-um..."
+    },
+    {
+      "id": "dummy15.041",
+      "speaker": 329,
+      "slot": 545,
+      "en": "(What do I do? If he knows Hikaru-kun, he could figure out I'm a fake...!)",
+      "flat": 546
+    },
+    {
+      "id": "dummy15.042",
+      "speaker": 530,
+      "slot": 451,
+      "en": "You always hated fights and punks. Thought you might steer clear of Shishiku.",
+      "display": 561,
+      "flat": 452
+    },
+    {
+      "id": "dummy15.043",
+      "speaker": 530,
+      "slot": 448,
+      "en": "Guess even you couldn't say no to the old man.",
+      "display": 561
+    },
+    {
+      "id": "dummy15.044",
+      "speaker": 329,
+      "slot": 531,
+      "en": "(The old man?)"
+    },
+    {
+      "id": "dummy15.045",
+      "speaker": 530,
+      "slot": 440,
+      "en": "Hikaru. Getting by at Shishiku's gonna be tougher than you think.",
+      "display": 561,
+      "flat": 441
+    },
+    {
+      "id": "dummy15.046",
+      "speaker": 530,
+      "slot": 460,
+      "en": "You run into any trouble, you come straight to me.",
+      "display": 561
+    },
+    {
+      "id": "dummy15.047",
+      "speaker": 530,
+      "slot": 464,
+      "en": "You can count on me. We're family, right?",
+      "display": 561
+    },
+    {
+      "id": "dummy15.048",
+      "speaker": 329,
+      "slot": 488,
+      "en": "?!"
+    },
+    {
+      "id": "dummy15.049",
+      "speaker": 329,
+      "slot": 535,
+      "en": "(F-family?!)"
+    },
+    {
+      "id": "dummy15.050",
+      "speaker": 329,
+      "slot": 385,
+      "en": "Um, I, uh..."
+    },
+    {
+      "id": "dummy15.051",
+      "speaker": 530,
+      "slot": 430,
+      "en": "What's wrong?",
+      "display": 561
+    },
+    {
+      "id": "dummy15.052",
+      "speaker": 329,
+      "slot": 409,
+      "en": "I-I'm sorry!"
+    },
+    {
+      "id": "dummy15.053",
+      "speaker": 530,
+      "slot": 442,
+      "en": "Hikaru! ...And he's gone.",
+      "display": 561,
+      "flat": 443
+    },
+    {
+      "id": "dummy15.054",
+      "speaker": 530,
+      "slot": 439,
+      "en": "Hahaha. Still hates my guts, huh?",
+      "display": 561
+    },
+    {
+      "id": "dummy15.055",
+      "speaker": 329,
+      "slot": 552,
+      "en": "(I just ran off without thinking. Did he say he was part of Hikaru-kun's family?)",
+      "flat": 553
+    },
+    {
+      "id": "dummy15.056",
+      "speaker": 329,
+      "slot": 544,
+      "en": "(Then does that mean he's my...?)"
+    },
+    {
+      "id": "dummy15.057",
+      "speaker": 329,
+      "slot": 533,
+      "en": "(I wonder what he's like...)"
+    },
+    {
+      "id": "dummy15.058",
+      "speaker": 526,
+      "slot": 444,
+      "en": "Hikaru!"
+    },
+    {
+      "id": "dummy15.059",
+      "speaker": 329,
+      "slot": 483,
+      "en": "Konparu-kun! Totomaru, too!"
+    },
+    {
+      "id": "dummy15.060",
+      "speaker": 526,
+      "slot": 427,
+      "en": "We just got into a fight with some guys from Ushimata. How'd it go on your end?",
+      "flat": 428
+    },
+    {
+      "id": "dummy15.061",
+      "speaker": 329,
+      "slot": 386,
+      "en": "Oh, yeah. Some Ushimata guys came after me, too, but I managed to get away.",
+      "flat": 387
+    },
+    {
+      "id": "dummy15.062",
+      "speaker": 526,
+      "slot": 415,
+      "en": "I see..."
+    },
+    {
+      "id": "dummy15.063",
+      "speaker": 522,
+      "slot": 382,
+      "en": "..."
+    },
+    {
+      "id": "dummy15.064",
+      "speaker": 329,
+      "slot": 471,
+      "en": "What's wrong, Totomaru? You look a little down.",
+      "flat": 472
+    },
+    {
+      "id": "dummy15.065",
+      "speaker": 526,
+      "slot": 397,
+      "en": "Well, it's..."
+    },
+    {
+      "id": "dummy15.066",
+      "speaker": 329,
+      "slot": 560,
+      "en": "(It's rare to see Konparu-kun hesitate like this.)"
+    },
+    {
+      "id": "dummy15.067",
+      "speaker": 522,
+      "slot": 473,
+      "en": "Don't go getting all considerate on me, Konparu. It's not your style.",
+      "flat": 474
+    },
+    {
+      "id": "dummy15.068",
+      "speaker": 329,
+      "slot": 429,
+      "en": "What do you mean? What happened?"
+    },
+    {
+      "id": "dummy15.069",
+      "speaker": 522,
+      "slot": 475,
+      "en": "We got those Ushimata guys to talk. Asked 'em why they were doing all this.",
+      "flat": 476
+    },
+    {
+      "id": "dummy15.070",
+      "speaker": 522,
+      "slot": 410,
+      "en": "They said it wasn't like they wanted to. They were following orders.",
+      "flat": 411
+    },
+    {
+      "id": "dummy15.071",
+      "speaker": 329,
+      "slot": 465,
+      "en": "Orders?"
+    },
+    {
+      "id": "dummy15.072",
+      "speaker": 526,
+      "slot": 381,
+      "en": "\"Hunt down Shishiku students.\""
+    },
+    {
+      "id": "dummy15.073",
+      "speaker": 522,
+      "slot": 420,
+      "en": "And the guy giving the orders... is a buddy of mine from middle school. Tatsuo.",
+      "flat": 421
+    },
+    {
+      "id": "dummy15.074",
+      "speaker": 329,
+      "slot": 399,
+      "en": "What?!"
+    },
+    {
+      "id": "dummy15.075",
+      "speaker": 526,
+      "slot": 382,
+      "en": "..."
+    },
+    {
+      "id": "dummy15.076",
+      "speaker": 329,
+      "slot": 413,
+      "en": "Come to think of it, the Ushimata guys I fought said they had to report back to Tatsuo...",
+      "flat": 414
+    },
+    {
+      "id": "dummy15.077",
+      "speaker": 329,
+      "slot": 422,
+      "en": "What's this Tatsuo like?"
+    },
+    {
+      "id": "dummy15.078",
+      "speaker": 522,
+      "slot": 383,
+      "en": "...He used to be my best friend."
+    },
+    {
+      "id": "dummy15.079",
+      "speaker": 329,
+      "slot": 482,
+      "en": "Your best friend?"
+    },
+    {
+      "id": "dummy15.080",
+      "speaker": 522,
+      "slot": 467,
+      "en": "Back then, Tatsuo was number two at Samejima Middle... We'd been together since grade school.",
+      "flat": 468
+    },
+    {
+      "id": "dummy15.081",
+      "speaker": 526,
+      "slot": 431,
+      "en": "Why would he hunt Shishiku students? If he was your best friend, why would he pick a fight with your school...?",
+      "flat": 432
+    },
+    {
+      "id": "dummy15.082",
+      "speaker": 522,
+      "slot": 449,
+      "en": "I dunno. Why the hell he's doing this... I've got no idea, either.",
+      "flat": 450
+    },
+    {
+      "id": "dummy15.083",
+      "speaker": 526,
+      "slot": 382,
+      "en": "..."
+    },
+    {
+      "id": "dummy15.084",
+      "speaker": 329,
+      "slot": 470,
+      "en": "Totomaru..."
+    },
+    {
+      "id": "dummy15.085",
+      "speaker": 329,
+      "slot": 557,
+      "en": "(Totomaru's best friend is the one who ordered the attacks on Shishiku...)",
+      "flat": 558
+    },
+    {
+      "id": "dummy15.086",
+      "speaker": 329,
+      "slot": 549,
+      "en": "(What's going on here...?)"
+    }
+  ]
+}

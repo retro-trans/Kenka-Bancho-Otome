@@ -1,0 +1,33 @@
+{
+ "name": "config010",
+ "offset": 656,
+ "head": 199,
+ "size": 10474,
+ "count": 98,
+ "tag": "0xa35920e06a333e40",
+ "source_sha256": "fc1e719d682d1ade7de283ddd5db74c4c7f33dd8d6defee6d4fa0e377fea852b",
+ "notes": "Latin name keys in 14 columns. The last column is the narrow box beside rows 3 to 5. '~' is an empty cell and '_' is the space key. Drawn full width so each letter is centered. The typed characters are half width, see KEYS in tools/name_script.py.",
+ "labels": {
+  "~": "",
+  "_": "SP",
+  " ": "SP",
+  "'": "’"
+ },
+ "layout": [
+  {
+   "keys": "ＡＢＣＤＥＦＧＨＩＪＫＬＭ~"
+  },
+  {
+   "keys": "ＮＯＰＱＲＳＴＵＶＷＸＹＺ~"
+  },
+  {
+   "keys": "ａｂｃｄｅｆｇｈｉｊｋｌｍ－"
+  },
+  {
+   "keys": "ｎｏｐｑｒｓｔｕｖｗｘｙｚ'"
+  },
+  {
+   "keys": "１２３４５６７８９０．！？_"
+  }
+ ]
+}

@@ -1,0 +1,642 @@
+{
+  "name": "5_08_01_02.ks",
+  "offset": 159270,
+  "head": 568,
+  "size": 15182,
+  "count": 282,
+  "tag": "0xbae8340bafc2b0cf",
+  "source_sha256": "408ebe2015b882c0cb77123d07b12870c272729932f5c0ed23111720f0132e79",
+  "labels": {
+    "264": "Konparu"
+  },
+  "rows": [
+    {
+      "id": "normal.001",
+      "speaker": 110,
+      "slot": 280,
+      "en": "(Maybe I'll ask Konparu-kun. It's a bit of a walk to the store. I could suggest we make it part of his training.)",
+      "flat": 281
+    },
+    {
+      "id": "normal.002",
+      "speaker": 110,
+      "slot": 201,
+      "en": "Hey, Konparu-kun, do you have time to come with me somewhere?",
+      "flat": 202
+    },
+    {
+      "id": "normal.003",
+      "speaker": 110,
+      "slot": 194,
+      "en": "I've been asked to pick up a few things and I could use some help.",
+      "flat": 195
+    },
+    {
+      "id": "normal.004",
+      "speaker": 110,
+      "slot": 175,
+      "en": "Um, how about running to the store? We could make it a workout.",
+      "flat": 176
+    },
+    {
+      "id": "normal.005",
+      "speaker": 264,
+      "slot": 230,
+      "en": "I'll help, but there's no need to run. We've got time. Let's enjoy the walk.",
+      "flat": 231
+    },
+    {
+      "id": "normal.006",
+      "speaker": 110,
+      "slot": 164,
+      "en": "Oh, really? Okay. Let's walk, then.",
+      "flat": 165
+    },
+    {
+      "id": "normal.007",
+      "speaker": 110,
+      "slot": 276,
+      "en": "(I'm a little surprised Konparu-kun suggested taking it easy.)",
+      "flat": 277
+    },
+    {
+      "id": "normal.008",
+      "speaker": 264,
+      "slot": 244,
+      "en": "We bought quite a bit. Not too heavy?"
+    },
+    {
+      "id": "normal.009",
+      "speaker": 110,
+      "slot": 147,
+      "en": "No, I'm fine. You're carrying more than I am. I should at least manage this much.",
+      "flat": 148
+    },
+    {
+      "id": "normal.010",
+      "speaker": 110,
+      "slot": 224,
+      "en": "Are you okay? You've got a lot there."
+    },
+    {
+      "id": "normal.011",
+      "speaker": 264,
+      "slot": 223,
+      "en": "No problem. This is a good workout."
+    },
+    {
+      "id": "normal.012",
+      "speaker": 110,
+      "slot": 249,
+      "en": "You're always thinking about training, aren't you?",
+      "flat": 250
+    },
+    {
+      "id": "normal.013",
+      "speaker": 264,
+      "slot": 233,
+      "en": "I don't want to waste time. If there's something I can do for my future, I give it my all.",
+      "flat": 234
+    },
+    {
+      "id": "normal.014",
+      "speaker": 110,
+      "slot": 166,
+      "en": "Right. You're aiming to be world champion, after all.",
+      "flat": 167
+    },
+    {
+      "id": "normal.015",
+      "speaker": 264,
+      "slot": 135,
+      "en": "Yeah. It'll take extraordinary effort. But if I keep training day after day, I'm sure I can get there.",
+      "flat": 136
+    },
+    {
+      "id": "normal.016",
+      "speaker": 110,
+      "slot": 213,
+      "en": "You're so cool, Konparu-kun. The way you can just come out and say you're going to be world champion.",
+      "flat": 214
+    },
+    {
+      "id": "normal.017",
+      "speaker": 264,
+      "slot": 161,
+      "en": "C-cool? You think so...? I wasn't trying to be...",
+      "flat": 162
+    },
+    {
+      "id": "normal.018",
+      "speaker": 264,
+      "slot": 188,
+      "en": "Still, I don't go telling everyone about it. You're the only one I've told.",
+      "flat": 189
+    },
+    {
+      "id": "normal.019",
+      "speaker": 110,
+      "slot": 155,
+      "en": "Huh? Really?"
+    },
+    {
+      "id": "normal.020",
+      "speaker": 264,
+      "slot": 134,
+      "en": "Yeah. I thought I could tell you."
+    },
+    {
+      "id": "normal.021",
+      "speaker": 110,
+      "slot": 246,
+      "en": "Konparu-kun..."
+    },
+    {
+      "id": "normal.022",
+      "speaker": 264,
+      "slot": 173,
+      "en": "Well... You do train with me sometimes.",
+      "flat": 174
+    },
+    {
+      "id": "normal.023",
+      "speaker": 110,
+      "slot": 225,
+      "en": "I'm glad you told me... Have you been chasing that dream since you were little?",
+      "flat": 226
+    },
+    {
+      "id": "normal.024",
+      "speaker": 264,
+      "slot": 236,
+      "en": "I started taking it seriously around the time I started middle school."
+    },
+    {
+      "id": "normal.025",
+      "speaker": 264,
+      "slot": 237,
+      "en": "When I lost my father, I felt like I was the only one who could protect my family.",
+      "flat": 238
+    },
+    {
+      "id": "normal.026",
+      "speaker": 110,
+      "slot": 252,
+      "en": "!"
+    },
+    {
+      "id": "normal.027",
+      "speaker": 110,
+      "slot": 160,
+      "en": "You lost your father...?"
+    },
+    {
+      "id": "normal.028",
+      "speaker": 264,
+      "slot": 215,
+      "en": "He died in a traffic accident three years ago. There are six of us now. Mom, my brothers and sisters, and me.",
+      "flat": 216
+    },
+    {
+      "id": "normal.029",
+      "speaker": 110,
+      "slot": 124,
+      "en": "..."
+    },
+    {
+      "id": "normal.030",
+      "speaker": 110,
+      "slot": 270,
+      "en": "(I had a feeling his dad wasn't around, but...)",
+      "flat": 271
+    },
+    {
+      "id": "normal.031",
+      "speaker": 264,
+      "slot": 239,
+      "en": "When my father died, I decided that as the eldest son, I'd devote my life to supporting my family.",
+      "flat": 240
+    },
+    {
+      "id": "normal.032",
+      "speaker": 110,
+      "slot": 178,
+      "en": "That's why you want to be world champion?"
+    },
+    {
+      "id": "normal.033",
+      "speaker": 264,
+      "slot": 137,
+      "en": "Yeah. I've been training since I was little, and my gym's turned out plenty of pro fighters.",
+      "flat": 138
+    },
+    {
+      "id": "normal.034",
+      "speaker": 264,
+      "slot": 182,
+      "en": "So I don't have time to spare. If I want to make my dream come true, I have to keep aiming higher.",
+      "flat": 183
+    },
+    {
+      "id": "normal.035",
+      "speaker": 110,
+      "slot": 170,
+      "en": "I see... Oh!"
+    },
+    {
+      "id": "normal.036",
+      "speaker": 264,
+      "slot": 200,
+      "en": "What is it?"
+    },
+    {
+      "id": "normal.037",
+      "speaker": 110,
+      "slot": 247,
+      "en": "Konparu-kun... Was it a pain for you to come on this trip?",
+      "flat": 248
+    },
+    {
+      "id": "normal.038",
+      "speaker": 264,
+      "slot": 205,
+      "en": "Huh?"
+    },
+    {
+      "id": "normal.039",
+      "speaker": 110,
+      "slot": 190,
+      "en": "You're always training, pushing yourself to get better... I thought maybe I was bothering you by inviting you out to play.",
+      "flat": 191
+    },
+    {
+      "id": "normal.040",
+      "speaker": 264,
+      "slot": 130,
+      "en": "...Oh, is that all? It's fine. Actually, I'm grateful.",
+      "flat": 131
+    },
+    {
+      "id": "normal.041",
+      "speaker": 110,
+      "slot": 156,
+      "en": "Huh? Grateful?"
+    },
+    {
+      "id": "normal.042",
+      "speaker": 264,
+      "slot": 219,
+      "en": "When I started high school, I'd already decided I wasn't going to have a normal high school life.",
+      "flat": 220
+    },
+    {
+      "id": "normal.043",
+      "speaker": 264,
+      "slot": 211,
+      "en": "I didn't need friends or time to spend with them. I wanted to use every spare minute to get even a little stronger.",
+      "flat": 212
+    },
+    {
+      "id": "normal.044",
+      "speaker": 264,
+      "slot": 184,
+      "en": "That's why I didn't care about being on top at Shishiku. And why I found you so irritating, always trying to pick a fight with me.",
+      "flat": 185
+    },
+    {
+      "id": "normal.045",
+      "speaker": 110,
+      "slot": 142,
+      "en": "Y-yeah..."
+    },
+    {
+      "id": "normal.046",
+      "speaker": 264,
+      "slot": 186,
+      "en": "But spending time with you and Totomaru changed my mind a little.",
+      "flat": 187
+    },
+    {
+      "id": "normal.047",
+      "speaker": 110,
+      "slot": 154,
+      "en": "Huh...?"
+    },
+    {
+      "id": "normal.048",
+      "speaker": 264,
+      "slot": 241,
+      "en": "Helping you take over Shishiku reminded me how satisfying it is to achieve something together. How much fun it is to be with friends...",
+      "flat": 242
+    },
+    {
+      "id": "normal.049",
+      "speaker": 264,
+      "slot": 140,
+      "en": "Maybe I still need a little of that high school life I was so sure I could do without.",
+      "flat": 141
+    },
+    {
+      "id": "normal.050",
+      "speaker": 110,
+      "slot": 246,
+      "en": "Konparu-kun..."
+    },
+    {
+      "id": "normal.051",
+      "speaker": 110,
+      "slot": 272,
+      "en": "(I had no idea Konparu-kun was thinking about all that. So that's how he feels...)",
+      "flat": 273
+    },
+    {
+      "id": "normal.052",
+      "speaker": 110,
+      "slot": 163,
+      "en": "Then I'm glad I invited you."
+    },
+    {
+      "id": "normal.053",
+      "speaker": 264,
+      "slot": 133,
+      "en": "Yeah. It's nice taking it easy with you like this."
+    },
+    {
+      "id": "normal.054",
+      "speaker": 110,
+      "slot": 268,
+      "en": "(Is that why he suggested we take our time walking to the store?)",
+      "flat": 269
+    },
+    {
+      "id": "normal.055",
+      "speaker": 110,
+      "slot": 274,
+      "en": "(I'm so happy he feels that way...)",
+      "flat": 275
+    },
+    {
+      "id": "normal.056",
+      "speaker": 264,
+      "slot": 235,
+      "en": "Sorry I was so cold to you at first."
+    },
+    {
+      "id": "normal.057",
+      "speaker": 110,
+      "slot": 143,
+      "en": "No, it's okay. As long as you're having fun with us now, that's enough for me.",
+      "flat": 144
+    },
+    {
+      "id": "normal.058",
+      "speaker": 264,
+      "slot": 126,
+      "en": "...Yeah?"
+    },
+    {
+      "id": "normal.059",
+      "speaker": 110,
+      "slot": 153,
+      "en": "Yeah."
+    },
+    {
+      "id": "normal.060",
+      "speaker": 110,
+      "slot": 278,
+      "en": "(Is it strange to be happy we got to have a serious talk...? I feel like we've gotten a little closer.)",
+      "flat": 279
+    },
+    {
+      "id": "normal.061",
+      "speaker": 264,
+      "slot": 158,
+      "en": "It's strange. When I'm with you, I end up saying more than I need to.",
+      "flat": 159
+    },
+    {
+      "id": "normal.062",
+      "speaker": 110,
+      "slot": 217,
+      "en": "You didn't say too much. I'm really, really happy I got to hear how you felt.",
+      "flat": 218
+    },
+    {
+      "id": "normal.063",
+      "speaker": 264,
+      "slot": 180,
+      "en": "That happy? Heh. You exaggerate."
+    },
+    {
+      "id": "normal.064",
+      "speaker": 264,
+      "slot": 128,
+      "en": "...But don't tell Totomaru what I said. I can already see it going to his head.",
+      "flat": 129
+    },
+    {
+      "id": "normal.065",
+      "speaker": 110,
+      "slot": 181,
+      "en": "Y-yeah, good point..."
+    },
+    {
+      "id": "normal.066",
+      "speaker": 110,
+      "slot": 196,
+      "en": "But now that you've told me about your dream, I want to help you make it come true.",
+      "flat": 197
+    },
+    {
+      "id": "normal.067",
+      "speaker": 264,
+      "slot": 232,
+      "en": "Help? You already do plenty."
+    },
+    {
+      "id": "normal.068",
+      "speaker": 110,
+      "slot": 209,
+      "en": "I mean besides being your sparring partner. Something else...",
+      "flat": 210
+    },
+    {
+      "id": "normal.069",
+      "speaker": 110,
+      "slot": 168,
+      "en": "I know! Next time something's on your mind, talk to me. I'll always listen.",
+      "flat": 169
+    },
+    {
+      "id": "normal.070",
+      "speaker": 264,
+      "slot": 243,
+      "en": "Talk to you?"
+    },
+    {
+      "id": "normal.071",
+      "speaker": 110,
+      "slot": 151,
+      "en": "Yeah. If you're okay with me, I'm here anytime. If things get hard or you're in trouble, you can tell me anything.",
+      "flat": 152
+    },
+    {
+      "id": "normal.072",
+      "speaker": 110,
+      "slot": 207,
+      "en": "You're the oldest, and you take your responsibilities so seriously. I thought maybe you can't really talk about that stuff at home.",
+      "flat": 208
+    },
+    {
+      "id": "normal.073",
+      "speaker": 264,
+      "slot": 123,
+      "en": "......"
+    },
+    {
+      "id": "normal.074",
+      "speaker": 110,
+      "slot": 251,
+      "en": "Konparu-kun?"
+    },
+    {
+      "id": "normal.075",
+      "speaker": 264,
+      "slot": 139,
+      "en": "Sorry. That surprised me a little."
+    },
+    {
+      "id": "normal.076",
+      "speaker": 110,
+      "slot": 157,
+      "en": "Huh?"
+    },
+    {
+      "id": "normal.077",
+      "speaker": 264,
+      "slot": 127,
+      "en": "...Nobody's ever said that to me before."
+    },
+    {
+      "id": "normal.078",
+      "speaker": 110,
+      "slot": 172,
+      "en": "Really?"
+    },
+    {
+      "id": "normal.079",
+      "speaker": 264,
+      "slot": 227,
+      "en": "I was taught never to show weakness.",
+      "flat": 228
+    },
+    {
+      "id": "normal.080",
+      "speaker": 110,
+      "slot": 203,
+      "en": "Haha, that's martial arts for you. Never give up. Never show weakness.",
+      "flat": 204
+    },
+    {
+      "id": "normal.081",
+      "speaker": 110,
+      "slot": 221,
+      "en": "That's what I was taught, too, but I'm hopeless at it. I'm always complaining and getting discouraged.",
+      "flat": 222
+    },
+    {
+      "id": "normal.082",
+      "speaker": 264,
+      "slot": 171,
+      "en": "You are?"
+    },
+    {
+      "id": "normal.083",
+      "speaker": 110,
+      "slot": 149,
+      "en": "Yeah. But isn't it hard when you can't admit you're struggling? If you want, I'll listen anytime.",
+      "flat": 150
+    },
+    {
+      "id": "normal.084",
+      "speaker": 110,
+      "slot": 192,
+      "en": "You said you always end up telling me more than you mean to, right?",
+      "flat": 193
+    },
+    {
+      "id": "normal.085",
+      "speaker": 264,
+      "slot": 206,
+      "en": "Hikaru..."
+    },
+    {
+      "id": "normal.086",
+      "speaker": 110,
+      "slot": 177,
+      "en": "Um, sorry if I'm overstepping."
+    },
+    {
+      "id": "normal.087",
+      "speaker": 264,
+      "slot": 179,
+      "en": "You're not. ...Thank you."
+    },
+    {
+      "id": "normal.088",
+      "speaker": 110,
+      "slot": 153,
+      "en": "Yeah."
+    },
+    {
+      "id": "normal.089",
+      "speaker": 110,
+      "slot": 198,
+      "en": "You really are serious about everything, Konparu-kun. So disciplined.",
+      "flat": 199
+    },
+    {
+      "id": "normal.090",
+      "speaker": 264,
+      "slot": 229,
+      "en": "Is that bad?"
+    },
+    {
+      "id": "normal.091",
+      "speaker": 110,
+      "slot": 145,
+      "en": "No. I mean I admire you for it. I think it's wonderful.",
+      "flat": 146
+    },
+    {
+      "id": "normal.092",
+      "speaker": 264,
+      "slot": 252,
+      "en": "!"
+    },
+    {
+      "id": "normal.093",
+      "speaker": 110,
+      "slot": 253,
+      "en": "Hm? What's wrong, Konparu-kun?"
+    },
+    {
+      "id": "normal.094",
+      "speaker": 264,
+      "slot": 125,
+      "en": "...Nothing."
+    },
+    {
+      "id": "normal.095",
+      "speaker": 264,
+      "slot": 245,
+      "en": "I've talked too much. Let's hurry back."
+    },
+    {
+      "id": "normal.096",
+      "speaker": 110,
+      "slot": 132,
+      "en": "Oh, wait for me, Konparu-kun!"
+    }
+  ]
+}

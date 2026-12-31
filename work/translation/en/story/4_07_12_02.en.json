@@ -1,0 +1,205 @@
+{
+  "name": "4_07_12_02.ks",
+  "offset": 35720,
+  "head": 333,
+  "size": 4819,
+  "count": 165,
+  "tag": "0x22ab2e2ea6de8bd5",
+  "source_sha256": "b948789514af71eb065d311e0c7028ee7ad7dfbd906a9047005f0d2800d9abc1",
+  "labels": {
+    "156": "1st Year A",
+    "157": "1st Year B",
+    "158": "1st Year C",
+    "147": "Minowa",
+    "149": "Konparu",
+    "162": "2nd Year A",
+    "163": "2nd Year B",
+    "164": "2nd Year C",
+    "159": "1st Year D",
+    "160": "1st Year E",
+    "161": "1st Year F"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 156,
+      "slot": 129,
+      "en": "Come on, Hikaru-kun..."
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 157,
+      "slot": 140,
+      "en": "Seriously...?"
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 158,
+      "slot": 121,
+      "en": "So it really is..."
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 89,
+      "slot": 105,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 89,
+      "slot": 154,
+      "en": "(I can feel everyone's eyes boring into me. Of course they're staring. After all, I...)",
+      "flat": 155
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 147,
+      "slot": 135,
+      "en": "Hikaru! Why are you sitting out again today?!"
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 149,
+      "slot": 120,
+      "en": "This won't put the rumors to rest."
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 89,
+      "slot": 123,
+      "en": "I-I know, but... I thought I'd sit out again today because I'm still not feeling well...",
+      "flat": 124
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 156,
+      "slot": 106,
+      "en": "...Gotta be a girl, right? After all that talk, wouldn't you get in the pool if it killed you?",
+      "flat": 107
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 157,
+      "slot": 127,
+      "en": "Yeah. That's three times in a row now. Something's gotta be up.",
+      "flat": 128
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 149,
+      "slot": 117,
+      "en": "You're still going on about this?"
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 158,
+      "slot": 125,
+      "en": "B-but it's suspicious as hell, right? Who'd sit out now?",
+      "flat": 126
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 89,
+      "slot": 105,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 147,
+      "slot": 133,
+      "en": "Hikaru, are you okay with leaving things like this?"
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 89,
+      "slot": 136,
+      "en": "N-no, I'm not. But..."
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 89,
+      "slot": 152,
+      "en": "(I can't undress here. There's nothing I can do right now...)",
+      "flat": 153
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 162,
+      "slot": 114,
+      "en": "Hey! Did you hear?!"
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 163,
+      "slot": 115,
+      "en": "Yeah, I heard! Little Hikaru-chan's actually a girl, right?",
+      "flat": 116
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 164,
+      "slot": 110,
+      "en": "Wait, I thought we didn't know for sure yet?",
+      "flat": 111
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 162,
+      "slot": 108,
+      "en": "Nah, definitely a girl. I heard he wouldn't undress for swimming class!",
+      "flat": 109
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 164,
+      "slot": 132,
+      "en": "Huh? Seriously?!"
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 163,
+      "slot": 122,
+      "en": "Then he really is a girl!"
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 159,
+      "slot": 130,
+      "en": "Hold up, a girl's running the show here? What kind of sick joke is that?",
+      "flat": 131
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 160,
+      "slot": 138,
+      "en": "No freaking way! We'll be a laughingstock at every other school!",
+      "flat": 139
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 159,
+      "slot": 118,
+      "en": "Better go ask Onigashima what the hell this is all about.",
+      "flat": 119
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 161,
+      "slot": 112,
+      "en": "Hey, where'd Onigashima go? Back to class?!",
+      "flat": 113
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 156,
+      "slot": 134,
+      "en": "Hikaru-kun's already gone home."
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 161,
+      "slot": 137,
+      "en": "Tch. Tomorrow, then..."
+    }
+  ]
+}

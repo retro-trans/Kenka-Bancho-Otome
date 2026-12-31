@@ -1,0 +1,136 @@
+{
+  "name": "kai1_4_07_4mira_04.ks",
+  "offset": 29503,
+  "head": 241,
+  "size": 4307,
+  "count": 119,
+  "tag": "0x398a650e16ba03c3",
+  "source_sha256": "225b7aa36fafd5787d2314fa6472493b83b878caeda9c8cf590171e196020e91",
+  "labels": {
+    "111": "Mirako"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 66,
+      "slot": 80,
+      "en": "...Do you have a type when it comes to girls?"
+    },
+    {
+      "id": "start.002",
+      "speaker": 111,
+      "slot": 89,
+      "en": "Huh?"
+    },
+    {
+      "id": "start.003",
+      "speaker": 66,
+      "slot": 115,
+      "en": "(Oh no! Talking to Mirako-senpai got me so flustered I asked him something weird!)",
+      "flat": 116
+    },
+    {
+      "id": "start.004",
+      "speaker": 111,
+      "slot": 83,
+      "en": "Ahaha, what are you gonna do once you know my type?",
+      "flat": 84
+    },
+    {
+      "id": "start.005",
+      "speaker": 111,
+      "slot": 102,
+      "en": "Thinking of asking me out? I'd love that if you were a girl, but didn't you say you were a guy?",
+      "flat": 103
+    },
+    {
+      "id": "start.006",
+      "speaker": 66,
+      "slot": 104,
+      "en": "Even if I were a girl, I'd stay away from you!"
+    },
+    {
+      "id": "start.007",
+      "speaker": 111,
+      "slot": 81,
+      "en": "Oh, yeah? Well, I like a girl I can trust. So if you want to ask me out, you'd better be ready to bare it all.",
+      "flat": 82
+    },
+    {
+      "id": "select01.001",
+      "speaker": 66,
+      "slot": 94,
+      "en": "Then your fans have it rough. I could never bare it all like that.",
+      "flat": 95
+    },
+    {
+      "id": "select01.002",
+      "speaker": 111,
+      "slot": 96,
+      "en": "Hehe, that's a shame. But I take good care of my fans, so there's no need to worry.",
+      "flat": 97
+    },
+    {
+      "id": "select01.003",
+      "speaker": 111,
+      "slot": 92,
+      "en": "Now, when are you going to show me who you really are?",
+      "flat": 93
+    },
+    {
+      "id": "select02.001",
+      "speaker": 66,
+      "slot": 90,
+      "en": "B-bare it all...? Please don't say things like that!",
+      "flat": 91
+    },
+    {
+      "id": "dummy1.001",
+      "speaker": 111,
+      "slot": 85,
+      "en": "Hm? Why so embarrassed? I thought we were having a perfectly normal conversation.",
+      "flat": 86
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 66,
+      "slot": 105,
+      "en": "!"
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 111,
+      "slot": 98,
+      "en": "Hehe, I love that reaction. You're just like a girl.",
+      "flat": 99
+    },
+    {
+      "id": "select_end.001",
+      "speaker": 66,
+      "slot": 117,
+      "en": "(This is bad! If I stick around, Mirako-senpai's going to figure me out!)",
+      "flat": 118
+    },
+    {
+      "id": "select_end.002",
+      "speaker": 66,
+      "slot": 100,
+      "en": "W-we're done talking now, right? Excuse me!",
+      "flat": 101
+    },
+    {
+      "id": "select_end.003",
+      "speaker": null,
+      "slot": 79,
+      "en": "",
+      "keep_blank": true
+    },
+    {
+      "id": "select_end.004",
+      "speaker": 111,
+      "slot": 87,
+      "en": "Aw, there goes that kid again. Sure is quick to run away.",
+      "flat": 88
+    }
+  ]
+}

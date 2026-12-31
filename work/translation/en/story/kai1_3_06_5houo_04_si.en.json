@@ -1,0 +1,109 @@
+{
+  "name": "kai1_3_06_5houo_04_si.ks",
+  "offset": 25339,
+  "head": 227,
+  "size": 4172,
+  "count": 112,
+  "tag": "0xa09980661b8f4ebd",
+  "source_sha256": "cff7c8bd98e493566c38db0531b2fbbeb3feb5ad306448e9a432d7b3ab89dfde",
+  "labels": {
+    "111": "Houoh"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 64,
+      "slot": 97,
+      "en": "You're a really strong fighter, Big Bro. Do you do anything special?",
+      "flat": 98
+    },
+    {
+      "id": "start.002",
+      "speaker": 111,
+      "slot": 99,
+      "en": "You want the secret to my strength? I could tell you, but we're built so differently I doubt it'd help much.",
+      "flat": 100
+    },
+    {
+      "id": "start.003",
+      "speaker": 111,
+      "slot": 87,
+      "en": "If I could give you one piece of advice on fighting, it'd be to always fight fair.",
+      "flat": 88
+    },
+    {
+      "id": "start.004",
+      "speaker": 64,
+      "slot": 101,
+      "en": "Fight fair?"
+    },
+    {
+      "id": "start.005",
+      "speaker": 111,
+      "slot": 79,
+      "en": "Yeah. When you fight, your pride's on the line. There's no excuse for playing dirty.",
+      "flat": 80
+    },
+    {
+      "id": "select01.001",
+      "speaker": 64,
+      "slot": 94,
+      "en": "I understand. I'll take that to heart."
+    },
+    {
+      "id": "select01.002",
+      "speaker": 111,
+      "slot": 77,
+      "en": "Good. Keep it up. You've made it to the top of your year. I'm sure you can go even higher.",
+      "flat": 78
+    },
+    {
+      "id": "select01.003",
+      "speaker": 111,
+      "slot": 83,
+      "en": "So take over Shishiku like a man. Got it?",
+      "flat": 84
+    },
+    {
+      "id": "select02.001",
+      "speaker": 64,
+      "slot": 95,
+      "en": "I agree. If you play dirty, you only cheapen yourself, even if you win.",
+      "flat": 96
+    },
+    {
+      "id": "dummy1.001",
+      "speaker": 111,
+      "slot": 81,
+      "en": "Yeah. You might only be a first-year, but I can see why you're on top. You get it.",
+      "flat": 82
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 111,
+      "slot": 85,
+      "en": "Keep that up and take over all of Shishiku, and you'll be a fine bancho.",
+      "flat": 86
+    },
+    {
+      "id": "select_end.001",
+      "speaker": 111,
+      "slot": 92,
+      "en": "Man... You've grown up a lot since I last saw you. Can't wait to see what the future holds.",
+      "flat": 93
+    },
+    {
+      "id": "select_end.002",
+      "speaker": 111,
+      "slot": 89,
+      "en": "But no matter how strong you get, you're still my little brother. If you need anything, come talk to me, okay?",
+      "flat": 90
+    },
+    {
+      "id": "select_end.003",
+      "speaker": 64,
+      "slot": 91,
+      "en": "I will. Thanks."
+    }
+  ]
+}

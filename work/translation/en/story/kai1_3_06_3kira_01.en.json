@@ -1,0 +1,79 @@
+{
+  "name": "kai1_3_06_3kira_01.ks",
+  "offset": 13897,
+  "head": 177,
+  "size": 2066,
+  "count": 87,
+  "tag": "0x104ecedbbdc8d03d",
+  "source_sha256": "c6a81f22dc06835d88eeb351d147bf975f37bc64f0de4ad21f739c0fed5d1921",
+  "labels": {
+    "83": "Kira"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 52,
+      "slot": 75,
+      "en": "What do you think of me now, Senpai?"
+    },
+    {
+      "id": "start.002",
+      "speaker": 83,
+      "slot": 65,
+      "en": "...I can't make sense of you. Why are you so fixated on this?",
+      "flat": 66
+    },
+    {
+      "id": "start.003",
+      "speaker": 52,
+      "slot": 73,
+      "en": "Because I have to beat you and take over the second year.",
+      "flat": 74
+    },
+    {
+      "id": "start.004",
+      "speaker": 83,
+      "slot": 70,
+      "en": "I know that. I'm asking what lies behind it.",
+      "flat": 71
+    },
+    {
+      "id": "start.005",
+      "speaker": 83,
+      "slot": 78,
+      "en": "Why do you have to take over the second year? I can't help thinking there's more to it.",
+      "flat": 79
+    },
+    {
+      "id": "start.006",
+      "speaker": 52,
+      "slot": 68,
+      "en": "Th-that's... It's a family rule."
+    },
+    {
+      "id": "start.007",
+      "speaker": 83,
+      "slot": 76,
+      "en": "Your family? The Onigashimas? ...Is that really all there is to it?",
+      "flat": 77
+    },
+    {
+      "id": "start.008",
+      "speaker": 52,
+      "slot": 72,
+      "en": "O-of course!"
+    },
+    {
+      "id": "start.009",
+      "speaker": 83,
+      "slot": 69,
+      "en": "I see..."
+    },
+    {
+      "id": "start.010",
+      "speaker": 52,
+      "slot": 67,
+      "en": "Oh, Kira-senpai!"
+    }
+  ]
+}

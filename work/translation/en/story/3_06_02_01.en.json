@@ -1,0 +1,279 @@
+{
+  "name": "3_06_02_01.ks",
+  "offset": 100775,
+  "head": 457,
+  "size": 6468,
+  "count": 227,
+  "tag": "0x7fbf10a720607c7c",
+  "source_sha256": "ca37bb901ed1aff0aaa62f692b54801e63e2e3bafc62d6a47653c2a8fdd85dfa",
+  "labels": {
+    "219": "1st Year A",
+    "220": "1st Year B",
+    "221": "1st Year C",
+    "222": "1st Year D",
+    "223": "1st Year E",
+    "205": "Minowa",
+    "226": "???",
+    "207": "Konparu",
+    "196": "Kudo",
+    "197": "Kudo",
+    "224": "2nd Year A",
+    "225": "2nd Year B"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 120,
+      "slot": 216,
+      "en": "(The Death Parade starts today...)"
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 120,
+      "slot": 214,
+      "en": "(I don't know what to expect, but what really worries me is...)",
+      "flat": 215
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 120,
+      "slot": 217,
+      "en": "(Kira-senpai... The time's finally coming for me to face him.)",
+      "flat": 218
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 120,
+      "slot": 212,
+      "en": "(First, though, I've got to get him to come to the sports festival.)",
+      "flat": 213
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 120,
+      "slot": 181,
+      "en": "Hm? What's all that noise...?"
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 219,
+      "slot": 154,
+      "en": "Ugh... Uhhh..."
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 220,
+      "slot": 150,
+      "en": "Hey, you okay?! Somebody get the first aid kit from the nurse's office!",
+      "flat": 151
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 221,
+      "slot": 148,
+      "en": "I-it hurts..."
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 222,
+      "slot": 153,
+      "en": "Damn it, there's another guy down over here!"
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 223,
+      "slot": 174,
+      "en": "How far are they gonna take this?!"
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 120,
+      "slot": 145,
+      "en": "...Wh-what's going on? Is this...?"
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 205,
+      "slot": 175,
+      "en": "Hikaru...!",
+      "display": 226
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 120,
+      "slot": 187,
+      "en": "Totomaru, Konparu-kun, what happened...?"
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 205,
+      "slot": 178,
+      "en": "Th-they got us..."
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 207,
+      "slot": 189,
+      "en": "The second-years attacked. It's the Death Parade!"
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 120,
+      "slot": 182,
+      "en": "This is... the Death Parade?!"
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 207,
+      "slot": 160,
+      "en": "Yeah. One of the guys they got told me it happened on his way to school this morning...",
+      "flat": 161
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 196,
+      "slot": 179,
+      "en": "Yo, how's it going, little first-year?",
+      "display": 197
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 219,
+      "slot": 188,
+      "en": "Oh! Are you guys... second-years?"
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 196,
+      "slot": 186,
+      "en": "Sorry, kid. It's nothing personal. Really.",
+      "display": 197
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 219,
+      "slot": 177,
+      "en": "Huh? Wh-what do you mean?"
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 196,
+      "slot": 164,
+      "en": "I'm apologizing, aren't I...? I said I'm sorry!",
+      "display": 197,
+      "flat": 165
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 224,
+      "slot": 152,
+      "en": "Take that!"
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 219,
+      "slot": 155,
+      "en": "Gah!"
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 225,
+      "slot": 176,
+      "en": "Hah! Hah!"
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 219,
+      "slot": 156,
+      "en": "Guh! Agh!"
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 196,
+      "slot": 146,
+      "en": "Man, the Death Parade really is merciless.",
+      "display": 197,
+      "flat": 147
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 120,
+      "slot": 159,
+      "en": "Th-that's awful..."
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 207,
+      "slot": 184,
+      "en": "They're planning to keep hunting first-years all week until the sports festival...",
+      "flat": 185
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 205,
+      "slot": 183,
+      "en": "I knew it was coming, but damn, this is bad."
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 120,
+      "slot": 180,
+      "en": "It's just so... unfair..."
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 207,
+      "slot": 170,
+      "en": "Still, there's no point in storming up to the second-years in a fit of rage.",
+      "flat": 171
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 205,
+      "slot": 166,
+      "en": "Yeah. They're probably testing us to see if we can get through all this, too. Now I get what they meant by a rite of passage...",
+      "flat": 167
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 205,
+      "slot": 172,
+      "en": "Anyway, Hikaru, at this rate we'll be wiped out before the festival. We've gotta do something.",
+      "flat": 173
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 207,
+      "slot": 157,
+      "en": "We'll have to fight if we want to keep anyone else from getting hurt.",
+      "flat": 158
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 120,
+      "slot": 162,
+      "en": "Right... If we see any first-years getting picked on, let's protect them.",
+      "flat": 163
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 120,
+      "slot": 210,
+      "en": "(And then there's Kira-senpai... I've got to figure something out with him while I'm protecting the first-years.)",
+      "flat": 211
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 205,
+      "slot": 168,
+      "en": "Man, this is getting complicated. Just gets me all the more fired up, though!",
+      "flat": 169
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 120,
+      "slot": 149,
+      "en": "Yeah, let's give it our best, everyone!"
+    }
+  ]
+}

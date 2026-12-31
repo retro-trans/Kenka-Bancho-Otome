@@ -1,0 +1,97 @@
+{
+  "scene": "scenario/1_04_04_01.ks.scn",
+  "capture": "apr04-original",
+  "rows": [
+    {
+      "id": "apr04.090",
+      "slot": 229,
+      "speaker": "Schoolboy",
+      "en": "My name's Hikaru Onigashima. Today, you'll spend the whole school day as Hikaru Onigashima.",
+      "frame": "raw-005368.png"
+    },
+    {
+      "id": "apr04.091",
+      "slot": 257,
+      "speaker": "Hinako",
+      "en": "Hikaru... Onigashima.",
+      "frame": "raw-005389.png"
+    },
+    {
+      "id": "apr04.092",
+      "slot": 301,
+      "speaker": "Hinako",
+      "en": "(What a name...)",
+      "frame": "raw-005410.png"
+    },
+    {
+      "id": "apr04.093",
+      "slot": 255,
+      "speaker": "Hikaru",
+      "en": "Like I said, it's Shishiku Academy. I'm in the first-year Violet Class. It's a bit of an odd school, but--",
+      "frame": "raw-005465.png"
+    },
+    {
+      "id": "apr04.094",
+      "slot": 171,
+      "speaker": "Hikaru",
+      "en": "I'm sure you'll be fine.",
+      "frame": "raw-005480.png"
+    },
+    {
+      "id": "apr04.095",
+      "slot": 163,
+      "speaker": "Hinako",
+      "en": "Huh...?",
+      "frame": "raw-005500.png"
+    },
+    {
+      "id": "apr04.096",
+      "slot": 308,
+      "speaker": "Hinako",
+      "en": "(I'll be fine? What's that supposed to mean?)",
+      "frame": "raw-005543.png"
+    },
+    {
+      "id": "apr04.097",
+      "slot": 210,
+      "speaker": "Hinako",
+      "en": "Wow...!",
+      "frame": "raw-005564.png"
+    },
+    {
+      "id": "apr04.098",
+      "slot": 263,
+      "speaker": null,
+      "en": "Just then, a gust of wind swept past.",
+      "frame": "raw-005584.png"
+    },
+    {
+      "id": "apr04.099",
+      "slot": 293,
+      "speaker": null,
+      "en": "I couldn't take my eyes off the petals swirling up into the air.",
+      "frame": "raw-005687.png"
+    },
+    {
+      "id": "apr04.100",
+      "slot": 272,
+      "speaker": null,
+      "en": "The cherry blossom petals looked just as beautiful as they had a moment ago.",
+      "frame": "raw-005729.png"
+    },
+    {
+      "id": "apr04.101",
+      "slot": 265,
+      "speaker": null,
+      "en": "So it never even crossed my mind...",
+      "frame": "raw-005772.png"
+    },
+    {
+      "id": "apr04.102",
+      "slot": 259,
+      "speaker": null,
+      "en": "that this one gust of wind was about to turn into a spring storm.",
+      "frame": "raw-005815.png"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "name": "1_04_15_be.ks",
+  "offset": 7269,
+  "head": 127,
+  "size": 1731,
+  "count": 62,
+  "tag": "0x9ce1c1e65ac16a10",
+  "source_sha256": "0949f055cac5906e8f8e4ef7b0992bb5116b4a2bcff9e417f74d7366b850f520",
+  "labels": {},
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": null,
+      "slot": 48,
+      "en": "The day of the deadline finally came."
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": null,
+      "slot": 56,
+      "en": "I never did get Konparu-kun to fight me. I'd failed to take the top spot among the first-years.",
+      "flat": 57
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": null,
+      "slot": 49,
+      "en": "True to his word, Hikaru-kun put an end to our living arrangement. I had to move out.",
+      "flat": 50
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 36,
+      "slot": 60,
+      "en": "(What am I going to do now...?)"
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": null,
+      "slot": 45,
+      "en": "I'd met family I never knew I had. And I'd made my first friend...",
+      "flat": 46
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": null,
+      "slot": 52,
+      "en": "Pretending to be a boy at an all-boys school had turned my life upside down. Now that it was over, all I felt was lonely.",
+      "flat": 53
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 36,
+      "slot": 61,
+      "en": "(First things first. I'll look for a job that comes with a place to live.)"
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": null,
+      "slot": 47,
+      "en": "And that was the end of my brief time in high school."
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": null,
+      "slot": 55,
+      "en": "The End"
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "name": "5_08_01_10.ks",
+  "offset": 51649,
+  "head": 347,
+  "size": 6913,
+  "count": 172,
+  "tag": "0x74c4604efa935e71",
+  "source_sha256": "0ca24d3eb6c76cf3a94528f8811ae740d6f26a95f6a5dca48b048d7db294ebba",
+  "labels": {
+    "155": "Hikaru"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": null,
+      "slot": 141,
+      "en": "We got back to the villa just as dinner was ready.",
+      "flat": 142
+    },
+    {
+      "id": "start.002",
+      "speaker": null,
+      "slot": 143,
+      "en": "After a delicious meal courtesy of Sakaguchi-san, we lit fireworks and stayed up late having fun.",
+      "flat": 144
+    },
+    {
+      "id": "start.003",
+      "speaker": 84,
+      "slot": 171,
+      "en": "(I had such a good time at the beach.)"
+    },
+    {
+      "id": "start.004",
+      "speaker": 84,
+      "slot": 164,
+      "en": "(I think this might be the most fun I've ever had on summer break.)",
+      "flat": 165
+    },
+    {
+      "id": "start.005",
+      "speaker": 84,
+      "slot": 166,
+      "en": "(It all started with Hikaru wanting his way, but I'm glad we all got to come.)",
+      "flat": 167
+    },
+    {
+      "id": "start.006",
+      "speaker": 84,
+      "slot": 162,
+      "en": "(I owe him a thank-you.)"
+    },
+    {
+      "id": "start.007",
+      "speaker": 155,
+      "slot": 132,
+      "en": "What are you doing? We're about to leave."
+    },
+    {
+      "id": "start.008",
+      "speaker": 84,
+      "slot": 100,
+      "en": "Oh, sorry."
+    },
+    {
+      "id": "start.009",
+      "speaker": 84,
+      "slot": 121,
+      "en": "Hey, Hikaru? Thanks."
+    },
+    {
+      "id": "start.010",
+      "speaker": 155,
+      "slot": 117,
+      "en": "What's gotten into you? You're scaring me, thanking me out of the blue like that.",
+      "flat": 118
+    },
+    {
+      "id": "start.011",
+      "speaker": 84,
+      "slot": 109,
+      "en": "Hey, I was just telling you how I felt...",
+      "flat": 110
+    },
+    {
+      "id": "start.012",
+      "speaker": 84,
+      "slot": 112,
+      "en": "I've never gone on an overnight trip with friends or family before.",
+      "flat": 113
+    },
+    {
+      "id": "start.013",
+      "speaker": 84,
+      "slot": 108,
+      "en": "And it was my first time at the beach, too."
+    },
+    {
+      "id": "start.014",
+      "speaker": 84,
+      "slot": 126,
+      "en": "I never thought I'd get to do any of this. And it's all thanks to you, Hikaru. I really mean it.",
+      "flat": 127
+    },
+    {
+      "id": "start.015",
+      "speaker": 155,
+      "slot": 122,
+      "en": "Huh. That's all it takes to make you happy? You're easy on the wallet.",
+      "flat": 123
+    },
+    {
+      "id": "start.016",
+      "speaker": 84,
+      "slot": 101,
+      "en": "Ugh... You sure have a way with words. But I really am grateful.",
+      "flat": 102
+    },
+    {
+      "id": "start.017",
+      "speaker": 84,
+      "slot": 128,
+      "en": "I'll keep giving it my all."
+    },
+    {
+      "id": "start.018",
+      "speaker": 84,
+      "slot": 133,
+      "en": "I'm going to take over Shishiku for you!"
+    },
+    {
+      "id": "start.019",
+      "speaker": 84,
+      "slot": 158,
+      "en": "(Which means I'll have to fight Houoh-san...)",
+      "flat": 159
+    },
+    {
+      "id": "start.020",
+      "speaker": 84,
+      "slot": 169,
+      "en": "(Honestly, he looks so strong I don't know if I can beat him, but I'll give it everything I've got.)",
+      "flat": 170
+    },
+    {
+      "id": "start.021",
+      "speaker": 84,
+      "slot": 137,
+      "en": "As soon as second term starts, I'll--"
+    },
+    {
+      "id": "start.022",
+      "speaker": 155,
+      "slot": 99,
+      "en": "Oh, about that. You can stop for now."
+    },
+    {
+      "id": "start.023",
+      "speaker": 84,
+      "slot": 103,
+      "en": "Huh?"
+    },
+    {
+      "id": "start.024",
+      "speaker": 155,
+      "slot": 114,
+      "en": "He's the only one left, right?"
+    },
+    {
+      "id": "start.025",
+      "speaker": 84,
+      "slot": 131,
+      "en": "You mean Houoh-san?"
+    },
+    {
+      "id": "start.026",
+      "speaker": 155,
+      "slot": 106,
+      "en": "Yeah. I don't want anything to do with him."
+    },
+    {
+      "id": "start.027",
+      "speaker": 84,
+      "slot": 135,
+      "en": "But I'm the one who's going to fight him, Hikaru.",
+      "flat": 136
+    },
+    {
+      "id": "start.028",
+      "speaker": 155,
+      "slot": 115,
+      "en": "Even so. I'd rather you didn't get mixed up with him either.",
+      "flat": 116
+    },
+    {
+      "id": "start.029",
+      "speaker": 84,
+      "slot": 111,
+      "en": "But..."
+    },
+    {
+      "id": "start.030",
+      "speaker": 155,
+      "slot": 119,
+      "en": "He'll graduate soon anyway. Just leave him alone. All the Onigashima tradition says is to take over Shishiku while you're a student there.",
+      "flat": 120
+    },
+    {
+      "id": "start.031",
+      "speaker": 155,
+      "slot": 129,
+      "en": "Once he's gone, you can take your time.",
+      "flat": 130
+    },
+    {
+      "id": "start.032",
+      "speaker": 84,
+      "slot": 107,
+      "en": "Really...?"
+    },
+    {
+      "id": "start.033",
+      "speaker": 155,
+      "slot": 104,
+      "en": "Now you can settle down and have a nice, quiet second term.",
+      "flat": 105
+    },
+    {
+      "id": "start.034",
+      "speaker": 84,
+      "slot": 134,
+      "en": "A quiet second term?"
+    },
+    {
+      "id": "start.035",
+      "speaker": 84,
+      "slot": 163,
+      "en": "(I can't even picture it...)"
+    },
+    {
+      "id": "start.036",
+      "speaker": 155,
+      "slot": 124,
+      "en": "Anyway, take it easy for a while. We'll pick up where we left off with Shishiku in your second year.",
+      "flat": 125
+    },
+    {
+      "id": "start.037",
+      "speaker": 84,
+      "slot": 168,
+      "en": "(Is he really okay with this?)"
+    },
+    {
+      "id": "start.038",
+      "speaker": 84,
+      "slot": 156,
+      "en": "(After all that nagging, now he's telling me to stop. He must really want to steer clear of Houoh-san...)",
+      "flat": 157
+    },
+    {
+      "id": "start.039",
+      "speaker": 84,
+      "slot": 160,
+      "en": "(But why go that far? Still, it's kind of a relief to know I won't have to fight Houoh-san.)",
+      "flat": 161
+    },
+    {
+      "id": "start.040",
+      "speaker": null,
+      "slot": 138,
+      "en": "And that was how my first summer break at Shishiku came to an end.",
+      "flat": 139
+    }
+  ]
+}

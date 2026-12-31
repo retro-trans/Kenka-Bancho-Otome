@@ -1,0 +1,234 @@
+{
+  "name": "3_06_10_01.ks",
+  "offset": 58071,
+  "head": 365,
+  "size": 4825,
+  "count": 181,
+  "tag": "0x2ff2eeed92b32af2",
+  "source_sha256": "d511eb4ff02b681953fec7a0ac9639834b775dea786a2333330ea9f2ced02f7d",
+  "labels": {
+    "171": "Hebikawa",
+    "179": "1st Year A",
+    "180": "1st Year B",
+    "172": "Konparu",
+    "169": "Minowa",
+    "168": "Student A",
+    "161": "Kira"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 171,
+      "slot": 135,
+      "en": "Man, that sports festival was intense."
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 179,
+      "slot": 143,
+      "en": "Well, it was a piece of cake for guys like us.",
+      "flat": 144
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 180,
+      "slot": 140,
+      "en": "Huh? Who ended up buried under a pile of second-years in the pole toppling event?",
+      "flat": 141
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 179,
+      "slot": 124,
+      "en": "I-I was a decoy! Brought the whole thing crashing down and took the enemy with me! Got at least ten of 'em that way!",
+      "flat": 125
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 180,
+      "slot": 155,
+      "en": "You hit your head and cried, though..."
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 171,
+      "slot": 136,
+      "en": "Anyway, the real MVPs had to be Hikaru and Konparu-kun.",
+      "flat": 137
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 179,
+      "slot": 126,
+      "en": "Yeah, nobody should be able to look that cute."
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 180,
+      "slot": 151,
+      "en": "A work of art that transcends gender! If they came to school dressed like that, I'd...",
+      "flat": 152
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 179,
+      "slot": 156,
+      "en": "Fall for 'em. One hundred percent..."
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 172,
+      "slot": 121,
+      "en": "...Shut your mouths. Now. Or I'll shut them for you.",
+      "flat": 122
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 179,
+      "slot": 145,
+      "en": "Whoa, easy! He's got that look in his eyes!"
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 171,
+      "slot": 146,
+      "en": "Okay, just Hikaru, then! I'll bring a sailor uniform next time. Will you wear it for me?",
+      "flat": 147
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 101,
+      "slot": 119,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 179,
+      "slot": 148,
+      "en": "Me too! I'll borrow my sister's uniform! Have mercy on us poor, frustrated souls!",
+      "flat": 149
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 101,
+      "slot": 119,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 169,
+      "slot": 120,
+      "en": "...Hikaru? You okay?"
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 101,
+      "slot": 132,
+      "en": "Huh? Oh, what? Did you say something?"
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 169,
+      "slot": 127,
+      "en": "Nah, we weren't talking about anything important."
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 171,
+      "slot": 128,
+      "en": "Whoa, whoa! That was extremely important!"
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 101,
+      "slot": 119,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 101,
+      "slot": 139,
+      "en": "Sigh... Maybe a part-time job..."
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 171,
+      "slot": 142,
+      "en": "Huh? A job?"
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 101,
+      "slot": 177,
+      "en": "(If I can't beat Kira-senpai, I might get kicked out.)",
+      "flat": 178
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 101,
+      "slot": 175,
+      "en": "(Then I'll have to make it on my own. I'll need to find a job or something...)",
+      "flat": 176
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 168,
+      "slot": 129,
+      "en": "Whoa!"
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 101,
+      "slot": 131,
+      "en": "Huh?!"
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 169,
+      "slot": 134,
+      "en": "K-Kira?!"
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 161,
+      "slot": 123,
+      "en": "...Hikaru Onigashima."
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 161,
+      "slot": 153,
+      "en": "I'll be waiting on the roof after school."
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 101,
+      "slot": 133,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 161,
+      "slot": 154,
+      "en": "We need to talk. ...Be there."
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 179,
+      "slot": 130,
+      "en": "Um, so..."
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 180,
+      "slot": 138,
+      "en": "What's going on here?"
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 101,
+      "slot": 150,
+      "en": "Kira-senpai..."
+    }
+  ]
+}

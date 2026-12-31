@@ -1,0 +1,1365 @@
+{
+  "name": "4_07_16_01.ks",
+  "offset": 545617,
+  "head": 1688,
+  "size": 36333,
+  "count": 842,
+  "tag": "0xd29e4572aef11075",
+  "source_sha256": "8e1ccdd41d7906dd4b1d17351bc69b9762a1829f26ae9058e8f51d5349505f55",
+  "labels": {
+    "817": "Minowa",
+    "820": "Konparu",
+    "810": "Mirako Fan A",
+    "775": "Fan A",
+    "811": "Mirako Fan B",
+    "776": "Fan B",
+    "808": "Mirako",
+    "773": "Reporter",
+    "812": "Mirako Fan C",
+    "777": "Fan C",
+    "781": "Punk A",
+    "782": "Punk B",
+    "783": "Punk C",
+    "793": "Kira",
+    "784": "Punk D",
+    "785": "Punk E",
+    "840": "1st Year A",
+    "841": "1st Year B"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 463,
+      "slot": 551,
+      "en": "Wow... Look at that. They've built a stage in the schoolyard.",
+      "flat": 552
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 817,
+      "slot": 533,
+      "en": "Yeah! It's the real deal!"
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 820,
+      "slot": 708,
+      "en": "Quite a crowd. Cameras, too."
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 463,
+      "slot": 529,
+      "en": "Oh, right, they're broadcasting this on TV, aren't they?"
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 817,
+      "slot": 595,
+      "en": "Yeah! It's his first solo show, so I hear it's getting a ton of attention.",
+      "flat": 596
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 463,
+      "slot": 832,
+      "en": "(I wonder what Mirako-senpai's like when he's being an idol.)",
+      "flat": 833
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 463,
+      "slot": 834,
+      "en": "(Is he like he was at the gate, surrounded by all those girls?)",
+      "flat": 835
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 817,
+      "slot": 530,
+      "en": "Hey, there he is!"
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 463,
+      "slot": 763,
+      "en": "!"
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 463,
+      "slot": 839,
+      "en": "(Wow! Even from way back here, he's got such a presence!)"
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 463,
+      "slot": 830,
+      "en": "(I can't take my eyes off him... Mirako-senpai really is an idol.)",
+      "flat": 831
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 810,
+      "slot": 568,
+      "en": "Eeeee! Yuta!",
+      "display": 775
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 811,
+      "slot": 706,
+      "en": "Yuta!",
+      "display": 776
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 808,
+      "slot": 676,
+      "en": "Everyone! Thanks for coming out to my solo show!",
+      "flat": 677
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 808,
+      "slot": 713,
+      "en": "We're gonna tear it up today, so you'd better keep up with me!",
+      "flat": 714
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 817,
+      "slot": 547,
+      "en": "Whoaaa! Now I'm pumped!"
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 820,
+      "slot": 557,
+      "en": "It's so... loud..."
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 773,
+      "slot": 731,
+      "en": "And we're off! Yuta Mirako's first solo concert! The crowd's going wild right out of the gate!",
+      "flat": 732
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 773,
+      "slot": 717,
+      "en": "Can you feel the energy here? He's got everyone in the audience under his spell!",
+      "flat": 718
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 463,
+      "slot": 828,
+      "en": "(Wow... He's nothing like his usual self. The way he sings, the way he moves... He's got the whole place buzzing!)",
+      "flat": 829
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 463,
+      "slot": 823,
+      "en": "(So this is Mirako-senpai the idol...!)"
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 808,
+      "slot": 673,
+      "en": "How's everybody doing out there? Having fun?"
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 810,
+      "slot": 569,
+      "en": "Eeeee! Yuta!!",
+      "display": 775
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 811,
+      "slot": 704,
+      "en": "Yuta, you're the best!! Ahhh! I can die happy now...!",
+      "display": 776,
+      "flat": 705
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 812,
+      "slot": 738,
+      "en": "Mirako-kun! Look over here, too!",
+      "display": 777
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 808,
+      "slot": 651,
+      "en": "Haha, I'm so happy to see you all having fun! Okay, I think it's time for that song.",
+      "flat": 652
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 808,
+      "slot": 709,
+      "en": "This next one's special to me. I poured my heart into it... I put it together just for today!",
+      "flat": 710
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 810,
+      "slot": 760,
+      "en": "Wait, is it a new solo song?!",
+      "display": 775
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 811,
+      "slot": 531,
+      "en": "Ahhh, we get to hear it live! This is the best!",
+      "display": 776
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 773,
+      "slot": 586,
+      "en": "And now for the highlight of the day! It looks like he's about to debut a new song!",
+      "flat": 587
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 773,
+      "slot": 725,
+      "en": "Every network's cameras are trained on him! To everyone watching across the country, get ready to see him shine!",
+      "flat": 726
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 808,
+      "slot": 604,
+      "en": "Here we go! This is--",
+      "flat": 605
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 781,
+      "slot": 620,
+      "en": "Hoooold it right there!"
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 782,
+      "slot": 686,
+      "en": "Let us in on the fun, too!"
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 808,
+      "slot": 644,
+      "en": "What?!"
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 810,
+      "slot": 570,
+      "en": "Aaaah!",
+      "display": 775
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 811,
+      "slot": 719,
+      "en": "What are those guys?! Some kind of gang?!",
+      "display": 776
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 781,
+      "slot": 544,
+      "en": "Yeah! Love the show!"
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 782,
+      "slot": 689,
+      "en": "This stage is the perfect place to go wild!"
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 817,
+      "slot": 638,
+      "en": "What the hell?! They just crashed the stage!"
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 820,
+      "slot": 761,
+      "en": "Are they trying to wreck the concert?!"
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 463,
+      "slot": 634,
+      "en": "Why would they do that?!"
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 773,
+      "slot": 632,
+      "en": "What's happening here?! A group of men has stormed the stage!",
+      "flat": 633
+    },
+    {
+      "id": "dummy1.044",
+      "speaker": 773,
+      "slot": 711,
+      "en": "This is a crucial show for Mr. Mirako, with the release of his solo CD riding on its success...",
+      "flat": 712
+    },
+    {
+      "id": "dummy1.045",
+      "speaker": 781,
+      "slot": 657,
+      "en": "Hahaha! Hey, Mirako-kun! Let us join your little show!",
+      "flat": 658
+    },
+    {
+      "id": "dummy1.046",
+      "speaker": 808,
+      "slot": 543,
+      "en": "What the hell do you think you're doing?"
+    },
+    {
+      "id": "dummy1.047",
+      "speaker": 782,
+      "slot": 646,
+      "en": "Huh? Isn't it obvious? We're here to wreck your fun little concert.",
+      "flat": 647
+    },
+    {
+      "id": "dummy1.048",
+      "speaker": 808,
+      "slot": 764,
+      "en": "!!"
+    },
+    {
+      "id": "dummy1.049",
+      "speaker": 782,
+      "slot": 702,
+      "en": "A delinquent playing pop idol? Makes me wanna puke!",
+      "flat": 703
+    },
+    {
+      "id": "dummy1.050",
+      "speaker": 783,
+      "slot": 663,
+      "en": "We're gonna crush you. Right in front of your fans!",
+      "flat": 664
+    },
+    {
+      "id": "dummy1.051",
+      "speaker": 808,
+      "slot": 661,
+      "en": "Like hell you will!"
+    },
+    {
+      "id": "dummy1.052",
+      "speaker": 781,
+      "slot": 629,
+      "en": "Anyway, chances like this don't come along often! Now that someone's made us the offer, we're gonna beat the shit out of you!",
+      "flat": 630
+    },
+    {
+      "id": "dummy1.053",
+      "speaker": 808,
+      "slot": 762,
+      "en": "Wait! What do you mean, someone made you an offer...?"
+    },
+    {
+      "id": "dummy1.054",
+      "speaker": 782,
+      "slot": 548,
+      "en": "Shut up! Get ready!"
+    },
+    {
+      "id": "dummy1.055",
+      "speaker": 808,
+      "slot": 624,
+      "en": "!"
+    },
+    {
+      "id": "dummy1.056",
+      "speaker": 782,
+      "slot": 692,
+      "en": "Tch! Quit dodging!"
+    },
+    {
+      "id": "dummy1.057",
+      "speaker": 781,
+      "slot": 666,
+      "en": "Heh, but you can't hit back, can you? You're a big fancy idol, after all.",
+      "flat": 667
+    },
+    {
+      "id": "dummy1.058",
+      "speaker": 781,
+      "slot": 584,
+      "en": "Can't go punching people in front of all these witnesses! Hahaha!",
+      "flat": 585
+    },
+    {
+      "id": "dummy1.059",
+      "speaker": 808,
+      "slot": 517,
+      "en": "...!"
+    },
+    {
+      "id": "dummy1.060",
+      "speaker": 782,
+      "slot": 682,
+      "en": "Let's get him!!"
+    },
+    {
+      "id": "dummy1.061",
+      "speaker": 793,
+      "slot": 737,
+      "en": "Mirako..."
+    },
+    {
+      "id": "dummy1.062",
+      "speaker": 793,
+      "slot": 576,
+      "en": "Is this what comes of trusting no one and going it alone?",
+      "flat": 577
+    },
+    {
+      "id": "dummy1.063",
+      "speaker": 793,
+      "slot": 759,
+      "en": "Wait! That's..."
+    },
+    {
+      "id": "dummy1.064",
+      "speaker": 808,
+      "slot": 645,
+      "en": "Hah... Hah..."
+    },
+    {
+      "id": "dummy1.065",
+      "speaker": 782,
+      "slot": 655,
+      "en": "Haha, getting winded?"
+    },
+    {
+      "id": "dummy1.066",
+      "speaker": 783,
+      "slot": 601,
+      "en": "Of course he is. What kinda idiot takes on this many guys alone?",
+      "flat": 602
+    },
+    {
+      "id": "dummy1.067",
+      "speaker": 781,
+      "slot": 625,
+      "en": "And what's this? Big star like you and nobody's gonna help you? Haha!",
+      "flat": 626
+    },
+    {
+      "id": "dummy1.068",
+      "speaker": 808,
+      "slot": 763,
+      "en": "!"
+    },
+    {
+      "id": "dummy1.069",
+      "speaker": 782,
+      "slot": 697,
+      "en": "All those fans and no friends?! Ahahaha! Lonely at the top, huh, superstar?!",
+      "flat": 698
+    },
+    {
+      "id": "dummy1.070",
+      "speaker": 808,
+      "slot": 571,
+      "en": "Cut the crap...!"
+    },
+    {
+      "id": "dummy1.071",
+      "speaker": 808,
+      "slot": 715,
+      "en": "Friends? What the hell do they have to do with this? I don't need 'em.",
+      "flat": 716
+    },
+    {
+      "id": "dummy1.072",
+      "speaker": 808,
+      "slot": 582,
+      "en": "This show's important to me. No way in hell am I letting you wreck it!",
+      "flat": 583
+    },
+    {
+      "id": "dummy1.073",
+      "speaker": 782,
+      "slot": 650,
+      "en": "Ha! Then how about you stop us?!"
+    },
+    {
+      "id": "dummy1.074",
+      "speaker": 808,
+      "slot": 573,
+      "en": "Gah!"
+    },
+    {
+      "id": "dummy1.075",
+      "speaker": 781,
+      "slot": 563,
+      "en": "What's the matter? Thought you weren't gonna let us wreck it!"
+    },
+    {
+      "id": "dummy1.076",
+      "speaker": 808,
+      "slot": 514,
+      "en": "...Damn it!"
+    },
+    {
+      "id": "dummy1.077",
+      "speaker": 782,
+      "slot": 562,
+      "en": "Take this! Drop dead!!"
+    },
+    {
+      "id": "dummy1.078",
+      "speaker": 808,
+      "slot": 764,
+      "en": "!!"
+    },
+    {
+      "id": "dummy1.079",
+      "speaker": 463,
+      "slot": 617,
+      "en": "Hold it right there!!"
+    },
+    {
+      "id": "dummy1.080",
+      "speaker": 817,
+      "slot": 695,
+      "en": "You assholes think you can do whatever you want at our school?!",
+      "flat": 696
+    },
+    {
+      "id": "dummy1.081",
+      "speaker": 820,
+      "slot": 561,
+      "en": "Haaah!!"
+    },
+    {
+      "id": "dummy1.082",
+      "speaker": 782,
+      "slot": 572,
+      "en": "Gaaah!"
+    },
+    {
+      "id": "dummy1.083",
+      "speaker": 808,
+      "slot": 763,
+      "en": "!"
+    },
+    {
+      "id": "dummy1.084",
+      "speaker": 783,
+      "slot": 643,
+      "en": "Wh-what the hell?!"
+    },
+    {
+      "id": "dummy1.085",
+      "speaker": 784,
+      "slot": 720,
+      "en": "Who are you guys?!"
+    },
+    {
+      "id": "dummy1.086",
+      "speaker": 463,
+      "slot": 730,
+      "en": "Are you okay, Senpai?!"
+    },
+    {
+      "id": "dummy1.087",
+      "speaker": 808,
+      "slot": 641,
+      "en": "Why...?"
+    },
+    {
+      "id": "dummy1.088",
+      "speaker": 817,
+      "slot": 693,
+      "en": "You think we're gonna stand by while someone invades our school?!",
+      "flat": 694
+    },
+    {
+      "id": "dummy1.089",
+      "speaker": 820,
+      "slot": 603,
+      "en": "It's a leader's job to defend it."
+    },
+    {
+      "id": "dummy1.090",
+      "speaker": 463,
+      "slot": 767,
+      "en": "Come on, you two! Let's go!"
+    },
+    {
+      "id": "dummy1.091",
+      "speaker": 817,
+      "slot": 559,
+      "en": "Yeah! Leave it to me!"
+    },
+    {
+      "id": "dummy1.092",
+      "speaker": 820,
+      "slot": 765,
+      "en": "Not one of them's getting away."
+    },
+    {
+      "id": "dummy15.001",
+      "speaker": 783,
+      "slot": 574,
+      "en": "Oof...!"
+    },
+    {
+      "id": "dummy15.002",
+      "speaker": 784,
+      "slot": 636,
+      "en": "Wh-who are these guys?! They're crazy strong!",
+      "flat": 637
+    },
+    {
+      "id": "dummy15.003",
+      "speaker": 785,
+      "slot": 659,
+      "en": "Don't wimp out! There's only three of 'em! We've got the numbers!",
+      "flat": 660
+    },
+    {
+      "id": "dummy15.004",
+      "speaker": 793,
+      "slot": 669,
+      "en": "You missed one."
+    },
+    {
+      "id": "dummy15.005",
+      "speaker": 784,
+      "slot": 567,
+      "en": "Gah!"
+    },
+    {
+      "id": "dummy15.006",
+      "speaker": 808,
+      "slot": 758,
+      "en": "Rintaro...!"
+    },
+    {
+      "id": "dummy15.007",
+      "speaker": 463,
+      "slot": 729,
+      "en": "Kira-senpai!"
+    },
+    {
+      "id": "dummy15.008",
+      "speaker": 793,
+      "slot": 515,
+      "en": "...Can't very well stay out of it now. I'll give you a hand.",
+      "flat": 516
+    },
+    {
+      "id": "dummy15.009",
+      "speaker": 463,
+      "slot": 648,
+      "en": "Yes, please!"
+    },
+    {
+      "id": "dummy15.010",
+      "speaker": 820,
+      "slot": 707,
+      "en": "Let's finish this in one go!"
+    },
+    {
+      "id": "dummy15.011",
+      "speaker": 817,
+      "slot": 560,
+      "en": "Yeah!!"
+    },
+    {
+      "id": "dummy15.012",
+      "speaker": 840,
+      "slot": 591,
+      "en": "H-holy crap, they're dropping 'em one after another!"
+    },
+    {
+      "id": "dummy15.013",
+      "speaker": 841,
+      "slot": 588,
+      "en": "That's Hikaru-kun and the guys for you."
+    },
+    {
+      "id": "dummy15.014",
+      "speaker": 463,
+      "slot": 581,
+      "en": "This ends now!!"
+    },
+    {
+      "id": "dummy15.015",
+      "speaker": 785,
+      "slot": 575,
+      "en": "Gaaaah!!"
+    },
+    {
+      "id": "dummy15.016",
+      "speaker": 463,
+      "slot": 518,
+      "en": "...Whew. Was that the last of them?"
+    },
+    {
+      "id": "dummy15.017",
+      "speaker": 820,
+      "slot": 532,
+      "en": "Yeah. Nobody got away."
+    },
+    {
+      "id": "dummy15.018",
+      "speaker": 817,
+      "slot": 745,
+      "en": "That was fun!"
+    },
+    {
+      "id": "dummy15.019",
+      "speaker": 793,
+      "slot": 746,
+      "en": "It wasn't supposed to be."
+    },
+    {
+      "id": "dummy15.020",
+      "speaker": 808,
+      "slot": 513,
+      "en": "..."
+    },
+    {
+      "id": "dummy15.021",
+      "speaker": 463,
+      "slot": 742,
+      "en": "Mirako-senpai."
+    },
+    {
+      "id": "dummy15.022",
+      "speaker": 808,
+      "slot": 523,
+      "en": "...What?"
+    },
+    {
+      "id": "dummy15.023",
+      "speaker": 463,
+      "slot": 734,
+      "en": "You'd better get up. Your audience is waiting.",
+      "flat": 735
+    },
+    {
+      "id": "dummy15.024",
+      "speaker": 808,
+      "slot": 642,
+      "en": "Why did you help me?"
+    },
+    {
+      "id": "dummy15.025",
+      "speaker": 463,
+      "slot": 754,
+      "en": "Of course we'd protect our own school."
+    },
+    {
+      "id": "dummy15.026",
+      "speaker": 463,
+      "slot": 606,
+      "en": "Besides, you said it yourself, Senpai."
+    },
+    {
+      "id": "dummy15.027",
+      "speaker": 463,
+      "slot": 580,
+      "en": "You couldn't afford to let this concert go wrong."
+    },
+    {
+      "id": "dummy15.028",
+      "speaker": 808,
+      "slot": 763,
+      "en": "!"
+    },
+    {
+      "id": "dummy15.029",
+      "speaker": 463,
+      "slot": 670,
+      "en": "The mic's still live. Please, sing for us again.",
+      "flat": 671
+    },
+    {
+      "id": "dummy15.030",
+      "speaker": 808,
+      "slot": 513,
+      "en": "..."
+    },
+    {
+      "id": "dummy15.031",
+      "speaker": 463,
+      "slot": 672,
+      "en": "Everyone's waiting for you, Mirako-senpai."
+    },
+    {
+      "id": "dummy15.032",
+      "speaker": null,
+      "slot": 769,
+      "en": "He took the mic I held out to him without a word. In that instant, he was an idol again.",
+      "flat": 770
+    },
+    {
+      "id": "dummy15.033",
+      "speaker": 808,
+      "slot": 674,
+      "en": "Everyone! Bet that gave you a scare, huh? It's all good now!",
+      "flat": 675
+    },
+    {
+      "id": "dummy15.034",
+      "speaker": 808,
+      "slot": 618,
+      "en": "Things got a little hectic there, but do me a favor and think of it as part of the show! Hope you enjoyed it!",
+      "flat": 619
+    },
+    {
+      "id": "dummy15.035",
+      "speaker": 808,
+      "slot": 565,
+      "en": "To make it up to you, I'm gonna give you the show of your lives, right down to the very last song!",
+      "flat": 566
+    },
+    {
+      "id": "dummy15.036",
+      "speaker": null,
+      "slot": 806,
+      "en": "At the sound of Mirako-senpai's voice, the crowd erupted again. And just like that, the concert was back on...",
+      "flat": 807
+    },
+    {
+      "id": "dummy16.001",
+      "speaker": 463,
+      "slot": 743,
+      "en": "Mirako-senpai's concert was amazing, wasn't it?"
+    },
+    {
+      "id": "dummy16.002",
+      "speaker": 817,
+      "slot": 749,
+      "en": "Man, hearing it live really blows you away."
+    },
+    {
+      "id": "dummy16.003",
+      "speaker": 820,
+      "slot": 534,
+      "en": "I don't listen to that kind of music much, but it wasn't bad.",
+      "flat": 535
+    },
+    {
+      "id": "dummy16.004",
+      "speaker": 808,
+      "slot": 616,
+      "en": "Hey, you guys."
+    },
+    {
+      "id": "dummy16.005",
+      "speaker": 463,
+      "slot": 744,
+      "en": "Mirako-senpai!"
+    },
+    {
+      "id": "dummy16.006",
+      "speaker": 808,
+      "slot": 589,
+      "en": "About earlier... I guess I owe you a thank-you.",
+      "flat": 590
+    },
+    {
+      "id": "dummy16.007",
+      "speaker": 817,
+      "slot": 549,
+      "en": "Whoa, Mirako's thanking us?! I just got goose bumps.",
+      "flat": 550
+    },
+    {
+      "id": "dummy16.008",
+      "speaker": 463,
+      "slot": 607,
+      "en": "Oh, you don't have to."
+    },
+    {
+      "id": "dummy16.009",
+      "speaker": 808,
+      "slot": 578,
+      "en": "I won't feel right till I've done it properly.",
+      "flat": 579
+    },
+    {
+      "id": "dummy16.010",
+      "speaker": 808,
+      "slot": 687,
+      "en": "I thought it didn't matter if I had anyone in my life. Trust someone and sooner or later they'll stab you in the back.",
+      "flat": 688
+    },
+    {
+      "id": "dummy16.011",
+      "speaker": 808,
+      "slot": 608,
+      "en": "So I figured I just had to be strong. Strong enough to get by on my own. Who needs friends, right? Look where that got me.",
+      "flat": 609
+    },
+    {
+      "id": "dummy16.012",
+      "speaker": 808,
+      "slot": 752,
+      "en": "I thought as long as I was stronger than anyone else, I'd be fine. Watching you out there today showed me how wrong I was.",
+      "flat": 753
+    },
+    {
+      "id": "dummy16.013",
+      "speaker": 463,
+      "slot": 739,
+      "en": "Mirako-senpai..."
+    },
+    {
+      "id": "dummy16.014",
+      "speaker": 808,
+      "slot": 541,
+      "en": "Even after the way I treated you, you helped me. Maybe you're just too nice for your own good. But maybe that's what draws people to you.",
+      "flat": 542
+    },
+    {
+      "id": "dummy16.015",
+      "speaker": 808,
+      "slot": 537,
+      "en": "You might actually have what it takes to be on top.",
+      "flat": 538
+    },
+    {
+      "id": "dummy16.016",
+      "speaker": 463,
+      "slot": 668,
+      "en": "R-really?"
+    },
+    {
+      "id": "dummy16.017",
+      "speaker": 808,
+      "slot": 527,
+      "en": "Oh, don't get the wrong idea. I'd never lose to you in a fight. I'm talking about what's inside.",
+      "flat": 528
+    },
+    {
+      "id": "dummy16.018",
+      "speaker": 808,
+      "slot": 539,
+      "en": "If I'm going to accept you as a leader, it's because of who you are.",
+      "flat": 540
+    },
+    {
+      "id": "dummy16.019",
+      "speaker": 463,
+      "slot": 621,
+      "en": "That still makes me happy. Knowing I've earned your respect, Mirako-senpai...",
+      "flat": 622
+    },
+    {
+      "id": "dummy16.020",
+      "speaker": 463,
+      "slot": 536,
+      "en": "Thank you, Senpai!"
+    },
+    {
+      "id": "dummy16.021",
+      "speaker": 808,
+      "slot": 763,
+      "en": "!"
+    },
+    {
+      "id": "dummy16.022",
+      "speaker": 808,
+      "slot": 524,
+      "en": "...I'm supposed to be the one thanking you here. What a weirdo...",
+      "flat": 525
+    },
+    {
+      "id": "dummy16.023",
+      "speaker": 808,
+      "slot": 627,
+      "en": "But you're the reason my show was a success. ...Thanks.",
+      "flat": 628
+    },
+    {
+      "id": "dummy16.024",
+      "speaker": 793,
+      "slot": 723,
+      "en": "That's the first time I've heard you thank anyone, Mirako."
+    },
+    {
+      "id": "dummy16.025",
+      "speaker": 808,
+      "slot": 623,
+      "en": "R-Rintaro?! You were listening?!"
+    },
+    {
+      "id": "dummy16.026",
+      "speaker": 793,
+      "slot": 733,
+      "en": "Of course. I was right here."
+    },
+    {
+      "id": "dummy16.027",
+      "speaker": 808,
+      "slot": 690,
+      "en": "Tch... Lurking around eavesdropping. Same gloomy bastard as ever.",
+      "flat": 691
+    },
+    {
+      "id": "dummy16.028",
+      "speaker": 793,
+      "slot": 610,
+      "en": "You're not actually angry, though, are you?"
+    },
+    {
+      "id": "dummy16.029",
+      "speaker": 808,
+      "slot": 662,
+      "en": "Hmph. Shut up."
+    },
+    {
+      "id": "dummy16.030",
+      "speaker": 793,
+      "slot": 631,
+      "en": "Anyway, that means you've taken over the second year too, Hikaru."
+    },
+    {
+      "id": "dummy16.031",
+      "speaker": 463,
+      "slot": 526,
+      "en": "Oh..."
+    },
+    {
+      "id": "dummy16.032",
+      "speaker": 463,
+      "slot": 824,
+      "en": "(That's right. They've both accepted me.)"
+    },
+    {
+      "id": "dummy16.033",
+      "speaker": 463,
+      "slot": 635,
+      "en": "Thank you so much!"
+    },
+    {
+      "id": "dummy16.034",
+      "speaker": 793,
+      "slot": 750,
+      "en": "No need to thank us. You had what it took.",
+      "flat": 751
+    },
+    {
+      "id": "dummy16.035",
+      "speaker": 808,
+      "slot": 592,
+      "en": "Try not to let us down, okay?",
+      "flat": 593
+    },
+    {
+      "id": "dummy16.036",
+      "speaker": 463,
+      "slot": 649,
+      "en": "I won't!"
+    },
+    {
+      "id": "dummy16.037",
+      "speaker": 817,
+      "slot": 680,
+      "en": "You did it, Hikaru. Can't believe you took over the second year before summer break!",
+      "flat": 681
+    },
+    {
+      "id": "dummy16.038",
+      "speaker": 820,
+      "slot": 599,
+      "en": "That's no small feat. You're quite something.",
+      "flat": 600
+    },
+    {
+      "id": "dummy16.039",
+      "speaker": 463,
+      "slot": 545,
+      "en": "No, I only did it because you two are always there for me. Thanks.",
+      "flat": 546
+    },
+    {
+      "id": "dummy16.040",
+      "speaker": 817,
+      "slot": 747,
+      "en": "Don't worry about it! We're friends, right? ...Oh, hey, Mirako, you hate this kinda thing, don't you?",
+      "flat": 748
+    },
+    {
+      "id": "dummy16.041",
+      "speaker": 808,
+      "slot": 685,
+      "en": "Hm?"
+    },
+    {
+      "id": "dummy16.042",
+      "speaker": 820,
+      "slot": 755,
+      "en": "He's got a lot of issues. Best not to provoke him, Totomaru.",
+      "flat": 756
+    },
+    {
+      "id": "dummy16.043",
+      "speaker": 808,
+      "slot": 558,
+      "en": "Hold on. Who's got issues?"
+    },
+    {
+      "id": "dummy16.044",
+      "speaker": 817,
+      "slot": 612,
+      "en": "Well, you didn't have any friends, so you were jealous of us, right?",
+      "flat": 613
+    },
+    {
+      "id": "dummy16.045",
+      "speaker": 463,
+      "slot": 615,
+      "en": "W-wait, Totomaru!"
+    },
+    {
+      "id": "dummy16.046",
+      "speaker": 808,
+      "slot": 519,
+      "en": "...Oh, really? I wonder who's been running his mouth to these kids.",
+      "flat": 520
+    },
+    {
+      "id": "dummy16.047",
+      "speaker": 793,
+      "slot": 513,
+      "en": "..."
+    },
+    {
+      "id": "dummy16.048",
+      "speaker": 820,
+      "slot": 727,
+      "en": "It's not Kira-senpai's fault. We asked him.",
+      "flat": 728
+    },
+    {
+      "id": "dummy16.049",
+      "speaker": 463,
+      "slot": 838,
+      "en": "(Konparu-kun just gave him away!)"
+    },
+    {
+      "id": "dummy16.050",
+      "speaker": 808,
+      "slot": 665,
+      "en": "Oh, really?"
+    },
+    {
+      "id": "dummy16.051",
+      "speaker": 793,
+      "slot": 512,
+      "en": "...Sorry."
+    },
+    {
+      "id": "dummy16.052",
+      "speaker": 817,
+      "slot": 639,
+      "en": "What? It's true, right? You should've just said so sooner.",
+      "flat": 640
+    },
+    {
+      "id": "dummy16.053",
+      "speaker": 817,
+      "slot": 611,
+      "en": "We can all hang out together, then."
+    },
+    {
+      "id": "dummy16.054",
+      "speaker": 463,
+      "slot": 556,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy16.055",
+      "speaker": 808,
+      "slot": 522,
+      "en": "...Me, hang out with you guys?"
+    },
+    {
+      "id": "dummy16.056",
+      "speaker": 817,
+      "slot": 701,
+      "en": "Yeah, and Kira, too."
+    },
+    {
+      "id": "dummy16.057",
+      "speaker": 793,
+      "slot": 721,
+      "en": "Me too?"
+    },
+    {
+      "id": "dummy16.058",
+      "speaker": 817,
+      "slot": 614,
+      "en": "It's more fun hanging out in a big group."
+    },
+    {
+      "id": "dummy16.059",
+      "speaker": 820,
+      "slot": 724,
+      "en": "It's efficient."
+    },
+    {
+      "id": "dummy16.060",
+      "speaker": 463,
+      "slot": 766,
+      "en": "You two..."
+    },
+    {
+      "id": "dummy16.061",
+      "speaker": 463,
+      "slot": 836,
+      "en": "(They really aren't scared of anything, are they...? Even the upperclassmen look stunned.)",
+      "flat": 837
+    },
+    {
+      "id": "dummy16.062",
+      "speaker": 463,
+      "slot": 825,
+      "en": "(But Totomaru's right. I'd love to make friends with them, too.)",
+      "flat": 826
+    },
+    {
+      "id": "dummy16.063",
+      "speaker": 463,
+      "slot": 598,
+      "en": "That's right, Senpai! Let's all hang out!"
+    },
+    {
+      "id": "dummy16.064",
+      "speaker": 463,
+      "slot": 740,
+      "en": "Mirako-senpai, I didn't have a single friend in middle school, either. Actually, I didn't have any in grade school, either.",
+      "flat": 741
+    },
+    {
+      "id": "dummy16.065",
+      "speaker": 808,
+      "slot": 554,
+      "en": "Wow, isn't that a little too tragic? I never had it THAT bad.",
+      "flat": 555
+    },
+    {
+      "id": "dummy16.066",
+      "speaker": 463,
+      "slot": 556,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy16.067",
+      "speaker": 820,
+      "slot": 564,
+      "en": "Really? You didn't?"
+    },
+    {
+      "id": "dummy16.068",
+      "speaker": 793,
+      "slot": 757,
+      "en": "You had it rough."
+    },
+    {
+      "id": "dummy16.069",
+      "speaker": 817,
+      "slot": 656,
+      "en": "Hikaruuu..."
+    },
+    {
+      "id": "dummy16.070",
+      "speaker": 463,
+      "slot": 827,
+      "en": "(They're all looking at me with such pity!)"
+    },
+    {
+      "id": "dummy16.071",
+      "speaker": 817,
+      "slot": 699,
+      "en": "Mirako, Kira! We're all hanging out for Hikaru's sake! Time to make up for the dark ages!",
+      "flat": 700
+    },
+    {
+      "id": "dummy16.072",
+      "speaker": 463,
+      "slot": 736,
+      "en": "The dark ages..."
+    },
+    {
+      "id": "dummy16.073",
+      "speaker": 808,
+      "slot": 653,
+      "en": "Haha, what the hell is going on here? Well, I guess hanging out with kids once in a while might be fun.",
+      "flat": 654
+    },
+    {
+      "id": "dummy16.074",
+      "speaker": 808,
+      "slot": 678,
+      "en": "You're coming too, Rintaro. You're the one who got me mixed up in this, right?",
+      "flat": 679
+    },
+    {
+      "id": "dummy16.075",
+      "speaker": 793,
+      "slot": 521,
+      "en": "...All right."
+    },
+    {
+      "id": "dummy16.076",
+      "speaker": 463,
+      "slot": 722,
+      "en": "Senpai!"
+    },
+    {
+      "id": "dummy16.077",
+      "speaker": 817,
+      "slot": 683,
+      "en": "All right! That makes Mirako and Kira part of the gang!",
+      "flat": 684
+    },
+    {
+      "id": "dummy16.078",
+      "speaker": 820,
+      "slot": 594,
+      "en": "Come to think of it, summer break's almost here."
+    },
+    {
+      "id": "dummy16.079",
+      "speaker": 817,
+      "slot": 597,
+      "en": "Yeah, Hikaru! Let's pack in as much fun as we can!"
+    },
+    {
+      "id": "dummy16.080",
+      "speaker": 463,
+      "slot": 553,
+      "en": "Yeah!"
+    }
+  ]
+}

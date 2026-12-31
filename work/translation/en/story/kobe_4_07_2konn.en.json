@@ -1,0 +1,371 @@
+{
+  "name": "kobe_4_07_2konn.ks",
+  "offset": 75190,
+  "head": 435,
+  "size": 8718,
+  "count": 216,
+  "tag": "0xc1f348dfa227d9b",
+  "source_sha256": "bfef21731aa56d65584d401d0cb6796e26e96f1ce10bdfcff9ad83611c62e6e2",
+  "labels": {
+    "205": "Konparu"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 100,
+      "slot": 122,
+      "en": "Oh... I was just wandering around and ended up at the station. Maybe I'll take a trip somewhere while I'm here.",
+      "flat": 123
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 100,
+      "slot": 134,
+      "en": "Huh? It's Konparu-kun. Hey, Konparu-kuuun!",
+      "flat": 135
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 205,
+      "slot": 126,
+      "en": "Oh, it's you."
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 100,
+      "slot": 146,
+      "en": "I didn't expect to see you here. Going somewhere?",
+      "flat": 147
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 205,
+      "slot": 181,
+      "en": "Going to watch a fight."
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 100,
+      "slot": 182,
+      "en": "A fight? Oh, you mean that martial arts tournament going on right now?",
+      "flat": 183
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 100,
+      "slot": 184,
+      "en": "Today's match decides the bantamweight champion, right?",
+      "flat": 185
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 205,
+      "slot": 129,
+      "en": "Yeah. I had to see the finals in person. Hey, if you've got time, want to come along?",
+      "flat": 130
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 100,
+      "slot": 136,
+      "en": "Can I? But I don't have a ticket..."
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 205,
+      "slot": 179,
+      "en": "They should have tickets at the door."
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 100,
+      "slot": 171,
+      "en": "Really? Then I'd love to go!"
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 205,
+      "slot": 165,
+      "en": "Good. That's settled. Let's go."
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 100,
+      "slot": 162,
+      "en": "Wow... That was amazing..."
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 205,
+      "slot": 124,
+      "en": "Yeah... What a battle..."
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 100,
+      "slot": 133,
+      "en": "That move in the third round was incredible."
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 100,
+      "slot": 186,
+      "en": "The second the champ turned away, the challenger took his back, locked in a body triangle and started throwing punches from behind.",
+      "flat": 187
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 205,
+      "slot": 151,
+      "en": "Then got the tap with a rear naked choke. A flawless sequence.",
+      "flat": 152
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 100,
+      "slot": 140,
+      "en": "Yeah. I got goose bumps. The fight before that was amazing, too.",
+      "flat": 141
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 100,
+      "slot": 168,
+      "en": "He dropped him with a straight left counter, then landed two punches on the ground. Over in twenty seconds!",
+      "flat": 169
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 205,
+      "slot": 128,
+      "en": "Yeah. That was time well spent."
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 100,
+      "slot": 214,
+      "en": "(Konparu-kun's so animated. His excitement's contagious. He really had a good time...)",
+      "flat": 215
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 205,
+      "slot": 178,
+      "en": "As soon as I get home, I'm going to run through those moves."
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 100,
+      "slot": 148,
+      "en": "You're amazing, Konparu-kun. You're always thinking about martial arts.",
+      "flat": 149
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 205,
+      "slot": 131,
+      "en": "Of course. My dream is to be a professional fighter.",
+      "flat": 132
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 100,
+      "slot": 142,
+      "en": "Huh?! Really?"
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 205,
+      "slot": 161,
+      "en": "What, I never told you?"
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 100,
+      "slot": 138,
+      "en": "No, this is the first I've heard of it. So, future world champion?",
+      "flat": 139
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 205,
+      "slot": 170,
+      "en": "If I'm going pro, I'm taking the title."
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 100,
+      "slot": 150,
+      "en": "Wow!"
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 100,
+      "slot": 209,
+      "en": "(Only Konparu-kun could say he's going to be world champion with that much confidence.)",
+      "flat": 210
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 205,
+      "slot": 154,
+      "en": "I want to support my family that way. Take some of the pressure off Mom.",
+      "flat": 155
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 100,
+      "slot": 188,
+      "en": "Pressure?"
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 205,
+      "slot": 137,
+      "en": "There are a lot of us kids."
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 100,
+      "slot": 211,
+      "en": "(So he's trying to go pro to support his family.)"
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 100,
+      "slot": 208,
+      "en": "(That's why he's always been so serious about it...)"
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 205,
+      "slot": 153,
+      "en": "First step toward that is winning next year's rookie tournament."
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 100,
+      "slot": 189,
+      "en": "Konparu-kun..."
+    },
+    {
+      "id": "select01.001",
+      "speaker": 100,
+      "slot": 174,
+      "en": "I'll be cheering you on!"
+    },
+    {
+      "id": "select01.002",
+      "speaker": 205,
+      "slot": 190,
+      "en": "Wh-what's gotten into you?! Don't just grab my hand and start shouting!",
+      "flat": 191
+    },
+    {
+      "id": "select01.003",
+      "speaker": 100,
+      "slot": 157,
+      "en": "But my friend's working so hard to make his dream come true.",
+      "flat": 158
+    },
+    {
+      "id": "select01.004",
+      "speaker": 100,
+      "slot": 175,
+      "en": "I want to cheer you on just as hard."
+    },
+    {
+      "id": "dummy2.001",
+      "speaker": 205,
+      "slot": 120,
+      "en": "...Pfft, what kind of logic is that? You really are a strange guy.",
+      "flat": 121
+    },
+    {
+      "id": "dummy2.002",
+      "speaker": 205,
+      "slot": 156,
+      "en": "But I'm glad to hear it."
+    },
+    {
+      "id": "select02.001",
+      "speaker": 100,
+      "slot": 118,
+      "en": "...That's a big dream. I'm jealous you have a dream like that.",
+      "flat": 119
+    },
+    {
+      "id": "select02.002",
+      "speaker": 205,
+      "slot": 172,
+      "en": "What are you talking about? If you set your sights on it, you could do it, too.",
+      "flat": 173
+    },
+    {
+      "id": "select02.003",
+      "speaker": 100,
+      "slot": 143,
+      "en": "Huh? Oh... Y-you think so?"
+    },
+    {
+      "id": "select02.004",
+      "speaker": 100,
+      "slot": 159,
+      "en": "Still, it's amazing. So that's why you're always training so hard.",
+      "flat": 160
+    },
+    {
+      "id": "select02.005",
+      "speaker": 100,
+      "slot": 144,
+      "en": "From now on, I'll do even more to support you.",
+      "flat": 145
+    },
+    {
+      "id": "select02.006",
+      "speaker": 205,
+      "slot": 125,
+      "en": "Yeah, thanks."
+    },
+    {
+      "id": "select_end.001",
+      "speaker": 205,
+      "slot": 176,
+      "en": "My family's support gives me strength, but encouragement from a friend isn't bad, either...",
+      "flat": 177
+    },
+    {
+      "id": "select_end.002",
+      "speaker": 100,
+      "slot": 180,
+      "en": "Really?"
+    },
+    {
+      "id": "select_end.003",
+      "speaker": 205,
+      "slot": 166,
+      "en": "Why would I lie? You're the one I ask to spar with me the most, you know.",
+      "flat": 167
+    },
+    {
+      "id": "select_end.004",
+      "speaker": 100,
+      "slot": 163,
+      "en": "Hehe, I see. Then I'll keep sparring with you.",
+      "flat": 164
+    },
+    {
+      "id": "select_end.005",
+      "speaker": 205,
+      "slot": 127,
+      "en": "Good. I'm counting on you."
+    },
+    {
+      "id": "select_end.006",
+      "speaker": 100,
+      "slot": 212,
+      "en": "(I hope I can help Konparu-kun make his dream come true, even a little...)",
+      "flat": 213
+    }
+  ]
+}

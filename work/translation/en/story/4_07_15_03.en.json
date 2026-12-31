@@ -1,0 +1,219 @@
+{
+  "name": "4_07_15_03.ks",
+  "offset": 46132,
+  "head": 369,
+  "size": 5799,
+  "count": 183,
+  "tag": "0x1039e7fb7444738",
+  "source_sha256": "aca1cdc0a9cac83f9f974d32a89893fe4d775ebed76b5b59703507f41151c8ed",
+  "labels": {
+    "164": "Mirako",
+    "175": "Konparu",
+    "180": "1st Year A",
+    "181": "1st Year B",
+    "173": "Minowa",
+    "182": "1st Year C",
+    "179": "First-Years",
+    "156": "Manager",
+    "170": "Junichi Makita",
+    "171": "Tatesato",
+    "172": "Kyoya Tatesato",
+    "157": "Sakaura",
+    "158": "Arata Sakaura",
+    "176": "Shizuki",
+    "177": "Yuzuru Shizuki",
+    "168": "Mutake",
+    "169": "Yuto Mutake"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 164,
+      "slot": 113,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 175,
+      "slot": 129,
+      "en": "Well, that clears up any doubt."
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 180,
+      "slot": 119,
+      "en": "Yeah... Can't argue with a chest like that. He's a guy all right.",
+      "flat": 120
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 181,
+      "slot": 143,
+      "en": "So he really was sick all those times he sat out swimming.",
+      "flat": 144
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 173,
+      "slot": 130,
+      "en": "Exactly! What the hell's wrong with you guys, doubting our leader like that?!",
+      "flat": 131
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 175,
+      "slot": 153,
+      "en": "You should be ashamed of yourselves."
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 180,
+      "slot": 139,
+      "en": "S-sorry, Hikaru-kun! Forgive us for doubting you!",
+      "flat": 140
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 181,
+      "slot": 126,
+      "en": "We'll always believe in you from now on!"
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 182,
+      "slot": 138,
+      "en": "Our leader really is a man's man!"
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 180,
+      "slot": 122,
+      "en": "YEAHHHH!",
+      "display": 179
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 164,
+      "slot": 134,
+      "en": "Damn it, how come they're all having so much fun?!",
+      "flat": 135
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 164,
+      "slot": 145,
+      "en": "Friends are a joke... I was gonna show him that even if you're on top, they'll ditch you the moment you slip up.",
+      "flat": 146
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 164,
+      "slot": 127,
+      "en": "And it had the exact opposite effect! Ah, damn it...!",
+      "flat": 128
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 156,
+      "slot": 116,
+      "en": "Oh, wow. You're pretty worked up today, Mirako-kun.",
+      "display": 170,
+      "flat": 117
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 171,
+      "slot": 114,
+      "en": "...You gonna be okay for tomorrow's show?",
+      "display": 172
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 164,
+      "slot": 123,
+      "en": "Shut up. What's it to you guys?"
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 157,
+      "slot": 136,
+      "en": "Huh? We're worried about you and that's the attitude we get?",
+      "display": 158,
+      "flat": 137
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 164,
+      "slot": 149,
+      "en": "I didn't ask you to worry. Why don't you figure out what you're going to do after I leave?",
+      "flat": 150
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 176,
+      "slot": 154,
+      "en": "What?! Why do you have to go that far?!",
+      "display": 177,
+      "flat": 155
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 164,
+      "slot": 147,
+      "en": "It's the truth, isn't it? Once I'm gone, this group's finished.",
+      "flat": 148
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 164,
+      "slot": 141,
+      "en": "If you still don't get it, I'll make it painfully clear at tomorrow's concert.",
+      "flat": 142
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 156,
+      "slot": 118,
+      "en": "Oh, wait! Mirako-kun!",
+      "display": 170
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 157,
+      "slot": 124,
+      "en": "Damn it! He just says whatever he wants and walks out!",
+      "display": 158,
+      "flat": 125
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 171,
+      "slot": 151,
+      "en": "Mirako's gone too far this time. No way I'm keeping quiet after that.",
+      "display": 172,
+      "flat": 152
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 171,
+      "slot": 121,
+      "en": "I'll teach that bastard a lesson.",
+      "display": 172
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 168,
+      "slot": 115,
+      "en": "...Tatesato?",
+      "display": 169
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 171,
+      "slot": 132,
+      "en": "If that show's so precious to him, I'll hit him where it hurts...!",
+      "display": 172,
+      "flat": 133
+    }
+  ]
+}

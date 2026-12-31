@@ -1,0 +1,8298 @@
+{
+ "game": "PCSG00829",
+ "notes": "Coordinates are relative to each sprite. A clear ground is for a standalone glyph. Inset boxes retain the remainder of a button or page. No original art or dialogue is embedded.",
+ "panels": {
+  "kenka_action_serifu": {
+   "0000": [
+    {
+     "key": "brawl.smash",
+     "text": "I'll flatten you!",
+     "box": [
+      0,
+      0,
+      211,
+      64
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "white"
+    }
+   ],
+   "0001": [
+    {
+     "key": "brawl.smash",
+     "text": "I'll flatten you!",
+     "box": [
+      0,
+      0,
+      211,
+      64
+     ],
+     "color": "rose",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "white"
+    }
+   ],
+   "0002": [
+    {
+     "key": "brawl.punk",
+     "text": "You punk!!",
+     "box": [
+      0,
+      0,
+      158,
+      96
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "white"
+    }
+   ],
+   "0003": [
+    {
+     "key": "brawl.punk",
+     "text": "You punk!!",
+     "box": [
+      0,
+      0,
+      158,
+      96
+     ],
+     "color": "rose",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "white"
+    }
+   ],
+   "0004": [
+    {
+     "key": "brawl.hit",
+     "text": "Take that!!",
+     "box": [
+      0,
+      0,
+      270,
+      112
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "white"
+    }
+   ],
+   "0005": [
+    {
+     "key": "brawl.hit",
+     "text": "Take that!!",
+     "box": [
+      0,
+      0,
+      270,
+      112
+     ],
+     "color": "rose",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "white"
+    }
+   ],
+   "0006": [
+    {
+     "key": "brawl.nerve",
+     "text": "Don't chicken\nout on me!",
+     "box": [
+      0,
+      0,
+      308,
+      134
+     ],
+     "color": "rose",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "white"
+    }
+   ],
+   "0007": [
+    {
+     "key": "brawl.nerve",
+     "text": "Don't chicken\nout on me!",
+     "box": [
+      0,
+      0,
+      307,
+      134
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "white"
+    }
+   ]
+  },
+  "autoskip": {
+   "0000": [
+    {
+     "key": "story.auto",
+     "text": "> AUTO",
+     "box": [
+      0,
+      0,
+      171,
+      37
+     ],
+     "color": "yellow",
+     "ground": "black",
+     "angle": -3,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "none"
+    }
+   ],
+   "0001": [
+    {
+     "key": "story.read",
+     "text": ">> SKIP READ",
+     "box": [
+      0,
+      0,
+      171,
+      37
+     ],
+     "color": "yellow",
+     "ground": "black",
+     "angle": -3,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "none"
+    }
+   ],
+   "0002": [
+    {
+     "key": "story.all",
+     "text": ">> SKIP ALL",
+     "box": [
+      0,
+      0,
+      171,
+      37
+     ],
+     "color": "yellow",
+     "ground": "black",
+     "angle": -3,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "none"
+    }
+   ]
+  },
+  "date": {
+   "0025": [
+    {
+     "key": "date.evening",
+     "text": "Eve",
+     "box": [
+      0,
+      0,
+      44,
+      46
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "ink"
+    }
+   ],
+   "0026": [
+    {
+     "key": "date.night",
+     "text": "Night",
+     "box": [
+      0,
+      0,
+      45,
+      46
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "ink"
+    }
+   ],
+   "0027": [
+    {
+     "key": "date.day_suffix",
+     "text": "",
+     "box": [
+      0,
+      0,
+      35,
+      40
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "ink"
+    }
+   ],
+   "0028": [
+    {
+     "key": "date.noon",
+     "text": "Noon",
+     "box": [
+      0,
+      0,
+      45,
+      44
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "ink"
+    }
+   ],
+   "0029": [
+    {
+     "key": "date.separator",
+     "text": "/",
+     "box": [
+      0,
+      0,
+      35,
+      40
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "ink"
+    }
+   ],
+   "0030": [
+    {
+     "key": "date.morning",
+     "text": "AM",
+     "box": [
+      0,
+      0,
+      45,
+      46
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "ink"
+    }
+   ]
+  },
+  "gauge": {
+   "0003": [
+    {
+     "key": "glare.manly",
+     "text": "M",
+     "box": [
+      0,
+      0,
+      54,
+      57
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "blue"
+    }
+   ],
+   "0007": [
+    {
+     "key": "glare.feminine",
+     "text": "F",
+     "box": [
+      0,
+      0,
+      48,
+      51
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "rose"
+    }
+   ]
+  },
+  "battle_result_win_normal": {
+   "0002": [
+    {
+     "key": "glare.win_right",
+     "text": "WIN",
+     "box": [
+      0,
+      0,
+      303,
+      301
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "gold"
+    }
+   ],
+   "0003": [
+    {
+     "key": "glare.win_left",
+     "text": "YOU",
+     "box": [
+      0,
+      0,
+      298,
+      304
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "gold"
+    }
+   ]
+  },
+  "battle_result_lose_normal": {
+   "0001": [
+    {
+     "key": "glare.loss_right",
+     "text": "LOSE",
+     "box": [
+      0,
+      0,
+      299,
+      298
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "blue"
+    }
+   ],
+   "0002": [
+    {
+     "key": "glare.loss_left",
+     "text": "YOU",
+     "box": [
+      0,
+      0,
+      306,
+      300
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "blue"
+    }
+   ]
+  },
+  "menchi_select_ikari": {
+   "0000": [
+    {
+     "key": "glare.ikari",
+     "text": "",
+     "box": [
+      0,
+      0,
+      185,
+      174
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    },
+    {
+     "key": "glare.ikari",
+     "text": "Rage",
+     "box": [
+      45,
+      62,
+      94,
+      50
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "blue"
+    }
+   ],
+   "0001": [
+    {
+     "key": "glare.ikari",
+     "text": "",
+     "box": [
+      0,
+      0,
+      185,
+      174
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    },
+    {
+     "key": "glare.ikari",
+     "text": "Rage",
+     "box": [
+      45,
+      62,
+      94,
+      50
+     ],
+     "color": "black",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "blue"
+    }
+   ]
+  },
+  "menchi_select_koi": {
+   "0000": [
+    {
+     "key": "glare.koi",
+     "text": "",
+     "box": [
+      0,
+      0,
+      174,
+      168
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    },
+    {
+     "key": "glare.koi",
+     "text": "Love",
+     "box": [
+      40,
+      59,
+      94,
+      50
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "blue"
+    }
+   ],
+   "0001": [
+    {
+     "key": "glare.koi",
+     "text": "",
+     "box": [
+      0,
+      0,
+      174,
+      168
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    },
+    {
+     "key": "glare.koi",
+     "text": "Love",
+     "box": [
+      40,
+      59,
+      94,
+      50
+     ],
+     "color": "black",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "blue"
+    }
+   ]
+  },
+  "menchi_select_kaku": {
+   "0000": [
+    {
+     "key": "glare.kaku",
+     "text": "",
+     "box": [
+      0,
+      0,
+      185,
+      189
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    },
+    {
+     "key": "glare.kaku",
+     "text": "Resolve",
+     "box": [
+      45,
+      69,
+      94,
+      50
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "blue"
+    }
+   ],
+   "0001": [
+    {
+     "key": "glare.kaku",
+     "text": "",
+     "box": [
+      0,
+      0,
+      185,
+      189
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    },
+    {
+     "key": "glare.kaku",
+     "text": "Resolve",
+     "box": [
+      45,
+      69,
+      94,
+      50
+     ],
+     "color": "black",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "blue"
+    }
+   ]
+  },
+  "menchi_select_tyou": {
+   "0000": [
+    {
+     "key": "glare.tyou",
+     "text": "",
+     "box": [
+      0,
+      0,
+      174,
+      173
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    },
+    {
+     "key": "glare.tyou",
+     "text": "Mock",
+     "box": [
+      40,
+      61,
+      94,
+      50
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "blue"
+    }
+   ],
+   "0001": [
+    {
+     "key": "glare.tyou",
+     "text": "",
+     "box": [
+      0,
+      0,
+      174,
+      173
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    },
+    {
+     "key": "glare.tyou",
+     "text": "Mock",
+     "box": [
+      40,
+      61,
+      94,
+      50
+     ],
+     "color": "black",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "blue"
+    }
+   ]
+  },
+  "menchi_select_ki": {
+   "0000": [
+    {
+     "key": "glare.ki",
+     "text": "",
+     "box": [
+      0,
+      0,
+      188,
+      186
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    },
+    {
+     "key": "glare.ki",
+     "text": "Guts",
+     "box": [
+      47,
+      68,
+      94,
+      50
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "blue"
+    }
+   ],
+   "0001": [
+    {
+     "key": "glare.ki",
+     "text": "",
+     "box": [
+      0,
+      0,
+      188,
+      186
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    },
+    {
+     "key": "glare.ki",
+     "text": "Guts",
+     "box": [
+      47,
+      68,
+      94,
+      50
+     ],
+     "color": "black",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "blue"
+    }
+   ]
+  },
+  "menchi_select_rei": {
+   "0000": [
+    {
+     "key": "glare.rei",
+     "text": "",
+     "box": [
+      0,
+      0,
+      178,
+      172
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    },
+    {
+     "key": "glare.rei",
+     "text": "Cool",
+     "box": [
+      42,
+      61,
+      94,
+      50
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "blue"
+    }
+   ],
+   "0001": [
+    {
+     "key": "glare.rei",
+     "text": "",
+     "box": [
+      0,
+      0,
+      178,
+      172
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    },
+    {
+     "key": "glare.rei",
+     "text": "Cool",
+     "box": [
+      42,
+      61,
+      94,
+      50
+     ],
+     "color": "black",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "blue"
+    }
+   ]
+  },
+  "orb": {
+   "0000": [
+    {
+     "key": "glare.otoko",
+     "text": "Might",
+     "box": [
+      0,
+      0,
+      93,
+      94
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ivory"
+    }
+   ],
+   "0004": [
+    {
+     "key": "glare.otoko",
+     "text": "",
+     "box": [
+      0,
+      0,
+      272,
+      272
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0005": [
+    {
+     "key": "glare.otoko",
+     "text": "Might",
+     "box": [
+      0,
+      0,
+      127,
+      130
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ivory"
+    }
+   ],
+   "0006": [
+    {
+     "key": "glare.kaku",
+     "text": "Resolve",
+     "box": [
+      0,
+      0,
+      93,
+      93
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ivory"
+    }
+   ],
+   "0007": [
+    {
+     "key": "glare.kaku",
+     "text": "Resolve",
+     "box": [
+      0,
+      0,
+      105,
+      106
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ivory"
+    }
+   ],
+   "0008": [
+    {
+     "key": "glare.kaku",
+     "text": "Resolve",
+     "box": [
+      0,
+      0,
+      120,
+      122
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ivory"
+    }
+   ],
+   "0009": [
+    {
+     "key": "glare.kaku",
+     "text": "Resolve",
+     "box": [
+      0,
+      0,
+      118,
+      120
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ivory"
+    }
+   ],
+   "0013": [
+    {
+     "key": "glare.ki",
+     "text": "Guts",
+     "box": [
+      0,
+      0,
+      103,
+      104
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ivory"
+    }
+   ],
+   "0014": [
+    {
+     "key": "glare.ki",
+     "text": "",
+     "box": [
+      0,
+      0,
+      272,
+      272
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0015": [
+    {
+     "key": "glare.ki",
+     "text": "",
+     "box": [
+      0,
+      0,
+      272,
+      272
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0016": [
+    {
+     "key": "glare.ki",
+     "text": "",
+     "box": [
+      0,
+      0,
+      198,
+      203
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0017": [
+    {
+     "key": "glare.ki",
+     "text": "Guts",
+     "box": [
+      0,
+      0,
+      103,
+      104
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ivory"
+    }
+   ],
+   "0018": [
+    {
+     "key": "glare.koi",
+     "text": "Love",
+     "box": [
+      0,
+      0,
+      92,
+      92
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ivory"
+    }
+   ],
+   "0019": [
+    {
+     "key": "glare.koi",
+     "text": "Love",
+     "box": [
+      0,
+      0,
+      112,
+      116
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ivory"
+    }
+   ],
+   "0020": [
+    {
+     "key": "glare.koi",
+     "text": "",
+     "box": [
+      0,
+      0,
+      232,
+      234
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0021": [
+    {
+     "key": "glare.koi",
+     "text": "",
+     "box": [
+      0,
+      0,
+      220,
+      223
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0023": [
+    {
+     "key": "glare.wara",
+     "text": "Grin",
+     "box": [
+      0,
+      0,
+      93,
+      94
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ivory"
+    }
+   ],
+   "0024": [
+    {
+     "key": "glare.wara",
+     "text": "Grin",
+     "box": [
+      0,
+      0,
+      103,
+      104
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ivory"
+    }
+   ],
+   "0027": [
+    {
+     "key": "glare.wara",
+     "text": "",
+     "box": [
+      0,
+      0,
+      208,
+      210
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0028": [
+    {
+     "key": "glare.wara",
+     "text": "",
+     "box": [
+      0,
+      0,
+      202,
+      205
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0029": [
+    {
+     "key": "glare.tyou",
+     "text": "Mock",
+     "box": [
+      0,
+      0,
+      89,
+      94
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ivory"
+    }
+   ],
+   "0030": [
+    {
+     "key": "glare.tyou",
+     "text": "Mock",
+     "box": [
+      0,
+      0,
+      102,
+      108
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ivory"
+    }
+   ],
+   "0031": [
+    {
+     "key": "glare.tyou",
+     "text": "Mock",
+     "box": [
+      0,
+      0,
+      104,
+      110
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ivory"
+    }
+   ],
+   "0034": [
+    {
+     "key": "glare.rei",
+     "text": "Cool",
+     "box": [
+      0,
+      0,
+      93,
+      95
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ivory"
+    }
+   ],
+   "0035": [
+    {
+     "key": "glare.rei",
+     "text": "Cool",
+     "box": [
+      0,
+      0,
+      109,
+      113
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ivory"
+    }
+   ],
+   "0036": [
+    {
+     "key": "glare.rei",
+     "text": "",
+     "box": [
+      0,
+      0,
+      272,
+      272
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0037": [
+    {
+     "key": "glare.rei",
+     "text": "",
+     "box": [
+      0,
+      0,
+      253,
+      216
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0039": [
+    {
+     "key": "glare.waza",
+     "text": "Skill",
+     "box": [
+      0,
+      0,
+      93,
+      95
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ivory"
+    }
+   ],
+   "0040": [
+    {
+     "key": "glare.waza",
+     "text": "Skill",
+     "box": [
+      0,
+      0,
+      102,
+      105
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ivory"
+    }
+   ],
+   "0043": [
+    {
+     "key": "glare.waza",
+     "text": "",
+     "box": [
+      0,
+      0,
+      193,
+      195
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0044": [
+    {
+     "key": "glare.waza",
+     "text": "",
+     "box": [
+      0,
+      0,
+      177,
+      179
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0046": [
+    {
+     "key": "glare.ikari",
+     "text": "",
+     "box": [
+      0,
+      0,
+      172,
+      145
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0049": [
+    {
+     "key": "glare.ikari",
+     "text": "Rage",
+     "box": [
+      0,
+      0,
+      95,
+      93
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ivory"
+    }
+   ],
+   "0050": [
+    {
+     "key": "glare.punch",
+     "text": "Punch",
+     "box": [
+      0,
+      0,
+      92,
+      93
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ivory"
+    }
+   ],
+   "0051": [
+    {
+     "key": "glare.punch",
+     "text": "Punch",
+     "box": [
+      0,
+      0,
+      120,
+      121
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ivory"
+    }
+   ],
+   "0052": [
+    {
+     "key": "glare.punch",
+     "text": "Punch",
+     "box": [
+      0,
+      0,
+      118,
+      120
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ivory"
+    }
+   ],
+   "0053": [
+    {
+     "key": "glare.punch",
+     "text": "",
+     "box": [
+      0,
+      0,
+      207,
+      208
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ]
+  },
+  "menchi_select": {
+   "0000": [
+    {
+     "key": "glare.controls",
+     "text": "D-pad  Select    ○  Confirm",
+     "box": [
+      12,
+      18,
+      193,
+      31
+     ],
+     "color": "sand",
+     "ground": "black",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0011": [
+    {
+     "key": "glare.letter_N",
+     "text": "",
+     "box": [
+      0,
+      0,
+      106,
+      97
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0012": [
+    {
+     "key": "glare.letter_C",
+     "text": "",
+     "box": [
+      0,
+      0,
+      92,
+      87
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0013": [
+    {
+     "key": "glare.letter_U",
+     "text": "",
+     "box": [
+      0,
+      0,
+      95,
+      117
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0014": [
+    {
+     "key": "glare.letter_H",
+     "text": "",
+     "box": [
+      0,
+      0,
+      125,
+      144
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0015": [
+    {
+     "key": "glare.letter_P",
+     "text": "",
+     "box": [
+      0,
+      0,
+      207,
+      191
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0020": [
+    {
+     "key": "glare.punch",
+     "text": "",
+     "box": [
+      210,
+      321,
+      550,
+      223
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0016": [
+    {
+     "key": "glare.punch",
+     "text": "Punch",
+     "box": [
+      352,
+      137,
+      255,
+      90
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ivory"
+    }
+   ]
+  },
+  "menchi_select_otoko": {
+   "0000": [
+    {
+     "key": "glare.otoko",
+     "text": "",
+     "box": [
+      0,
+      0,
+      185,
+      187
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    },
+    {
+     "key": "glare.otoko",
+     "text": "Might",
+     "box": [
+      45,
+      68,
+      94,
+      50
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "blue"
+    }
+   ],
+   "0001": [
+    {
+     "key": "glare.otoko",
+     "text": "",
+     "box": [
+      0,
+      0,
+      185,
+      187
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    },
+    {
+     "key": "glare.otoko",
+     "text": "Might",
+     "box": [
+      45,
+      68,
+      94,
+      50
+     ],
+     "color": "black",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "blue"
+    }
+   ]
+  },
+  "menchi_select_waza": {
+   "0000": [
+    {
+     "key": "glare.waza",
+     "text": "",
+     "box": [
+      0,
+      0,
+      182,
+      187
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    },
+    {
+     "key": "glare.waza",
+     "text": "Skill",
+     "box": [
+      44,
+      68,
+      94,
+      50
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "blue"
+    }
+   ],
+   "0001": [
+    {
+     "key": "glare.waza",
+     "text": "",
+     "box": [
+      0,
+      0,
+      182,
+      187
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    },
+    {
+     "key": "glare.waza",
+     "text": "Skill",
+     "box": [
+      44,
+      68,
+      94,
+      50
+     ],
+     "color": "black",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "blue"
+    }
+   ]
+  },
+  "menchi_select_wara": {
+   "0000": [
+    {
+     "key": "glare.wara",
+     "text": "",
+     "box": [
+      0,
+      0,
+      177,
+      180
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    },
+    {
+     "key": "glare.wara",
+     "text": "Grin",
+     "box": [
+      41,
+      65,
+      94,
+      50
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "blue"
+    }
+   ],
+   "0001": [
+    {
+     "key": "glare.wara",
+     "text": "",
+     "box": [
+      0,
+      0,
+      177,
+      180
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    },
+    {
+     "key": "glare.wara",
+     "text": "Grin",
+     "box": [
+      41,
+      65,
+      94,
+      50
+     ],
+     "color": "black",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "blue"
+    }
+   ]
+  },
+  "tanka_menchi": {
+   "0003": [
+    {
+     "key": "glare.timer",
+     "text": "Time left",
+     "box": [
+      32,
+      17,
+      73,
+      41
+     ],
+     "color": "bronze",
+     "ground": "sand",
+     "angle": 11,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    },
+    {
+     "key": "glare.timer",
+     "text": "sec",
+     "box": [
+      97,
+      96,
+      49,
+      46
+     ],
+     "color": "bronze",
+     "ground": "sand",
+     "angle": 11,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ]
+  },
+  "systemmenu": {
+   "0000": [
+    {
+     "key": "story.load",
+     "text": "Load",
+     "box": [
+      0,
+      0,
+      227,
+      25
+     ],
+     "color": "gold",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0001": [
+    {
+     "key": "story.load",
+     "text": "Load",
+     "box": [
+      48,
+      70,
+      219,
+      28
+     ],
+     "color": "black",
+     "ground": "yellow",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0002": [
+    {
+     "key": "story.save",
+     "text": "Save",
+     "box": [
+      0,
+      0,
+      227,
+      27
+     ],
+     "color": "gold",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0003": [
+    {
+     "key": "story.save",
+     "text": "Save",
+     "box": [
+      48,
+      70,
+      219,
+      28
+     ],
+     "color": "black",
+     "ground": "yellow",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0004": [
+    {
+     "key": "story.settings",
+     "text": "Settings",
+     "box": [
+      0,
+      0,
+      227,
+      24
+     ],
+     "color": "gold",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0005": [
+    {
+     "key": "story.settings",
+     "text": "Settings",
+     "box": [
+      48,
+      70,
+      219,
+      28
+     ],
+     "color": "black",
+     "ground": "yellow",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0006": [
+    {
+     "key": "story.replay",
+     "text": "Scene Replay",
+     "box": [
+      0,
+      0,
+      227,
+      24
+     ],
+     "color": "gold",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0007": [
+    {
+     "key": "story.replay",
+     "text": "Scene Replay",
+     "box": [
+      48,
+      70,
+      219,
+      28
+     ],
+     "color": "black",
+     "ground": "yellow",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0008": [
+    {
+     "key": "story.title",
+     "text": "Title Screen",
+     "box": [
+      0,
+      0,
+      227,
+      26
+     ],
+     "color": "gold",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0009": [
+    {
+     "key": "story.title",
+     "text": "Title Screen",
+     "box": [
+      48,
+      70,
+      219,
+      28
+     ],
+     "color": "black",
+     "ground": "yellow",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ]
+  },
+  "backlog": {
+   "0004": [
+    {
+     "key": "story.history",
+     "text": "D-pad  Select   ○  Voice   ×  Back",
+     "box": [
+      0,
+      0,
+      331,
+      23
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ]
+  },
+  "date_cutin": {
+   "0025": [
+    {
+     "key": "date.evening",
+     "text": "Eve",
+     "box": [
+      0,
+      0,
+      44,
+      46
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "ink"
+    }
+   ],
+   "0026": [
+    {
+     "key": "date.night",
+     "text": "Night",
+     "box": [
+      0,
+      0,
+      45,
+      46
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "ink"
+    }
+   ],
+   "0027": [
+    {
+     "key": "date.day_suffix",
+     "text": "",
+     "box": [
+      0,
+      0,
+      35,
+      40
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "ink"
+    }
+   ],
+   "0028": [
+    {
+     "key": "date.noon",
+     "text": "Noon",
+     "box": [
+      0,
+      0,
+      45,
+      44
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "ink"
+    }
+   ],
+   "0029": [
+    {
+     "key": "date.separator",
+     "text": "/",
+     "box": [
+      0,
+      0,
+      35,
+      40
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "ink"
+    }
+   ],
+   "0030": [
+    {
+     "key": "date.morning",
+     "text": "AM",
+     "box": [
+      0,
+      0,
+      45,
+      46
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "ink"
+    }
+   ]
+  },
+  "map": {
+   "0004": [
+    {
+     "key": "map.april",
+     "text": "4",
+     "box": [
+      0,
+      0,
+      85,
+      55
+     ],
+     "color": "bronze",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0005": [
+    {
+     "key": "map.may",
+     "text": "5",
+     "box": [
+      0,
+      0,
+      83,
+      57
+     ],
+     "color": "bronze",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0006": [
+    {
+     "key": "map.june",
+     "text": "6",
+     "box": [
+      0,
+      0,
+      84,
+      57
+     ],
+     "color": "bronze",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0007": [
+    {
+     "key": "map.july",
+     "text": "7",
+     "box": [
+      0,
+      0,
+      85,
+      57
+     ],
+     "color": "bronze",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0025": [
+    {
+     "key": "map.field",
+     "text": "Field",
+     "box": [
+      17,
+      8,
+      104,
+      27
+     ],
+     "color": "white",
+     "ground": "black",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0026": [
+    {
+     "key": "map.field",
+     "text": "Field",
+     "box": [
+      17,
+      10,
+      135,
+      33
+     ],
+     "color": "black",
+     "ground": "orange",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0028": [
+    {
+     "key": "map.gate",
+     "text": "Gate",
+     "box": [
+      17,
+      8,
+      104,
+      27
+     ],
+     "color": "white",
+     "ground": "black",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0029": [
+    {
+     "key": "map.gate",
+     "text": "Gate",
+     "box": [
+      17,
+      10,
+      135,
+      33
+     ],
+     "color": "black",
+     "ground": "orange",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0030": [
+    {
+     "key": "map.entrance",
+     "text": "Entrance",
+     "box": [
+      17,
+      8,
+      104,
+      27
+     ],
+     "color": "white",
+     "ground": "black",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0031": [
+    {
+     "key": "map.entrance",
+     "text": "Entrance",
+     "box": [
+      17,
+      10,
+      135,
+      33
+     ],
+     "color": "black",
+     "ground": "orange",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0032": [
+    {
+     "key": "map.class",
+     "text": "Classroom",
+     "box": [
+      17,
+      8,
+      104,
+      27
+     ],
+     "color": "white",
+     "ground": "black",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0033": [
+    {
+     "key": "map.class",
+     "text": "Classroom",
+     "box": [
+      17,
+      10,
+      135,
+      33
+     ],
+     "color": "black",
+     "ground": "orange",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0034": [
+    {
+     "key": "map.roof",
+     "text": "Rooftop",
+     "box": [
+      17,
+      8,
+      104,
+      27
+     ],
+     "color": "white",
+     "ground": "black",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0035": [
+    {
+     "key": "map.roof",
+     "text": "Rooftop",
+     "box": [
+      17,
+      10,
+      135,
+      33
+     ],
+     "color": "black",
+     "ground": "orange",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0036": [
+    {
+     "key": "map.hall",
+     "text": "Hallway",
+     "box": [
+      17,
+      8,
+      104,
+      27
+     ],
+     "color": "white",
+     "ground": "black",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0037": [
+    {
+     "key": "map.hall",
+     "text": "Hallway",
+     "box": [
+      17,
+      10,
+      135,
+      33
+     ],
+     "color": "black",
+     "ground": "orange",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0038": [
+    {
+     "key": "map.academy",
+     "text": "Shishiku Academy",
+     "box": [
+      66,
+      0,
+      217,
+      53
+     ],
+     "color": "bronze",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0039": [
+    {
+     "key": "map.gym",
+     "text": "Gym",
+     "box": [
+      17,
+      8,
+      104,
+      27
+     ],
+     "color": "white",
+     "ground": "black",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0040": [
+    {
+     "key": "map.gym",
+     "text": "Gym",
+     "box": [
+      17,
+      10,
+      135,
+      33
+     ],
+     "color": "black",
+     "ground": "orange",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0042": [
+    {
+     "key": "map.station",
+     "text": "Station",
+     "box": [
+      17,
+      8,
+      104,
+      27
+     ],
+     "color": "white",
+     "ground": "black",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0043": [
+    {
+     "key": "map.station",
+     "text": "Station",
+     "box": [
+      17,
+      10,
+      135,
+      33
+     ],
+     "color": "black",
+     "ground": "orange",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0044": [
+    {
+     "key": "map.school",
+     "text": "Shishiku",
+     "box": [
+      17,
+      8,
+      104,
+      27
+     ],
+     "color": "white",
+     "ground": "black",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0045": [
+    {
+     "key": "map.school",
+     "text": "Shishiku",
+     "box": [
+      17,
+      10,
+      135,
+      33
+     ],
+     "color": "black",
+     "ground": "orange",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0046": [
+    {
+     "key": "map.river",
+     "text": "Riverbank",
+     "box": [
+      17,
+      8,
+      104,
+      27
+     ],
+     "color": "white",
+     "ground": "black",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0047": [
+    {
+     "key": "map.river",
+     "text": "Riverbank",
+     "box": [
+      17,
+      10,
+      135,
+      33
+     ],
+     "color": "black",
+     "ground": "orange",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0048": [
+    {
+     "key": "map.store",
+     "text": "Store",
+     "box": [
+      17,
+      8,
+      104,
+      27
+     ],
+     "color": "white",
+     "ground": "black",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0049": [
+    {
+     "key": "map.store",
+     "text": "Store",
+     "box": [
+      17,
+      10,
+      135,
+      33
+     ],
+     "color": "black",
+     "ground": "orange",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0050": [
+    {
+     "key": "map.park",
+     "text": "Park",
+     "box": [
+      17,
+      8,
+      104,
+      27
+     ],
+     "color": "white",
+     "ground": "black",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0051": [
+    {
+     "key": "map.park",
+     "text": "Park",
+     "box": [
+      17,
+      10,
+      135,
+      33
+     ],
+     "color": "black",
+     "ground": "orange",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0052": [
+    {
+     "key": "map.main_street",
+     "text": "Main Street",
+     "box": [
+      17,
+      8,
+      104,
+      27
+     ],
+     "color": "white",
+     "ground": "black",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0053": [
+    {
+     "key": "map.main_street",
+     "text": "Main Street",
+     "box": [
+      17,
+      10,
+      135,
+      33
+     ],
+     "color": "black",
+     "ground": "orange",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0054": [
+    {
+     "key": "map.shopping",
+     "text": "Shops",
+     "box": [
+      17,
+      8,
+      104,
+      27
+     ],
+     "color": "white",
+     "ground": "black",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0055": [
+    {
+     "key": "map.shopping",
+     "text": "Shops",
+     "box": [
+      17,
+      10,
+      135,
+      33
+     ],
+     "color": "black",
+     "ground": "orange",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0056": [
+    {
+     "key": "map.city",
+     "text": "Ayanari City",
+     "box": [
+      66,
+      0,
+      194,
+      53
+     ],
+     "color": "bronze",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0057": [
+    {
+     "key": "map.shrine",
+     "text": "Shrine",
+     "box": [
+      17,
+      8,
+      104,
+      27
+     ],
+     "color": "white",
+     "ground": "black",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0058": [
+    {
+     "key": "map.shrine",
+     "text": "Shrine",
+     "box": [
+      17,
+      10,
+      135,
+      33
+     ],
+     "color": "black",
+     "ground": "orange",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0024": [
+    {
+     "key": "map.controls",
+     "text": "D-pad  Select     ○  Confirm",
+     "box": [
+      771,
+      512,
+      187,
+      31
+     ],
+     "color": "white",
+     "ground": "black",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0041": [
+    {
+     "key": "map.controls",
+     "text": "D-pad  Select     ○  Confirm",
+     "box": [
+      771,
+      512,
+      187,
+      31
+     ],
+     "color": "white",
+     "ground": "black",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ]
+  },
+  "dialog": {
+   "0001": [
+    {
+     "key": "prompt.no",
+     "text": "No",
+     "box": [
+      0,
+      0,
+      138,
+      29
+     ],
+     "color": "gold",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0002": [
+    {
+     "key": "prompt.no",
+     "text": "No",
+     "box": [
+      19,
+      17,
+      105,
+      35
+     ],
+     "color": "ink",
+     "ground": "ice",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0004": [
+    {
+     "key": "prompt.yes",
+     "text": "Yes",
+     "box": [
+      0,
+      0,
+      137,
+      28
+     ],
+     "color": "gold",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0005": [
+    {
+     "key": "prompt.yes",
+     "text": "Yes",
+     "box": [
+      19,
+      17,
+      105,
+      35
+     ],
+     "color": "ink",
+     "ground": "ice",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ]
+  },
+  "title": {
+   "0001": [
+    {
+     "key": "title.extras",
+     "text": "Extras",
+     "box": [
+      0,
+      0,
+      76,
+      19
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0002": [
+    {
+     "key": "title.extras",
+     "text": "Extras",
+     "box": [
+      46,
+      2,
+      177,
+      49
+     ],
+     "color": "white",
+     "ground": "black",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "none"
+    }
+   ],
+   "0003": [
+    {
+     "key": "title.new",
+     "text": "New Game",
+     "box": [
+      0,
+      0,
+      84,
+      23
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0004": [
+    {
+     "key": "title.new",
+     "text": "New Game",
+     "box": [
+      163,
+      4,
+      184,
+      55
+     ],
+     "color": "white",
+     "ground": "black",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "none"
+    }
+   ],
+   "0005": [
+    {
+     "key": "title.options",
+     "text": "Options",
+     "box": [
+      0,
+      0,
+      87,
+      20
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0006": [
+    {
+     "key": "title.options",
+     "text": "Options",
+     "box": [
+      1,
+      1,
+      166,
+      49
+     ],
+     "color": "white",
+     "ground": "black",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "none"
+    }
+   ],
+   "0007": [
+    {
+     "key": "title.continue",
+     "text": "Continue",
+     "box": [
+      0,
+      0,
+      85,
+      19
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0008": [
+    {
+     "key": "title.continue",
+     "text": "Continue",
+     "box": [
+      3,
+      1,
+      165,
+      50
+     ],
+     "color": "white",
+     "ground": "black",
+     "angle": 0,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "none"
+    }
+   ],
+   "0012": [
+    {
+     "key": "extras.movies",
+     "text": "Movies",
+     "box": [
+      40,
+      35,
+      163,
+      46
+     ],
+     "color": "gray",
+     "ground": "lime",
+     "angle": -11,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "none"
+    }
+   ],
+   "0013": [
+    {
+     "key": "extras.movies",
+     "text": "Movies",
+     "box": [
+      40,
+      35,
+      163,
+      46
+     ],
+     "color": "ink",
+     "ground": "lime",
+     "angle": -11,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "none"
+    }
+   ],
+   "0014": [
+    {
+     "key": "extras.gallery",
+     "text": "Gallery",
+     "box": [
+      36,
+      54,
+      163,
+      46
+     ],
+     "color": "gray",
+     "ground": "butter",
+     "angle": -24,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "none"
+    }
+   ],
+   "0015": [
+    {
+     "key": "extras.gallery",
+     "text": "Gallery",
+     "box": [
+      36,
+      54,
+      163,
+      46
+     ],
+     "color": "ink",
+     "ground": "butter",
+     "angle": -24,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "none"
+    }
+   ],
+   "0018": [
+    {
+     "key": "extras.music",
+     "text": "Music",
+     "box": [
+      35,
+      24,
+      163,
+      46
+     ],
+     "color": "gray",
+     "ground": "lilac",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "none"
+    }
+   ],
+   "0019": [
+    {
+     "key": "extras.music",
+     "text": "Music",
+     "box": [
+      35,
+      24,
+      163,
+      46
+     ],
+     "color": "ink",
+     "ground": "lilac",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "none"
+    }
+   ],
+   "0020": [
+    {
+     "key": "extras.replay",
+     "text": "Scene Replay",
+     "box": [
+      0,
+      9,
+      150,
+      62
+     ],
+     "color": "gray",
+     "ground": "mist",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0021": [
+    {
+     "key": "extras.replay",
+     "text": "Scene Replay",
+     "box": [
+      12,
+      9,
+      193,
+      61
+     ],
+     "color": "ink",
+     "ground": "mist",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0016": [
+    {
+     "key": "extras.academy",
+     "text": "Shishiku Academy",
+     "box": [
+      95,
+      241,
+      191,
+      47
+     ],
+     "color": "gold",
+     "ground": "navy",
+     "angle": -5,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ]
+  },
+  "music": {
+   "0012": [
+    {
+     "key": "extras.music",
+     "text": "Music",
+     "box": [
+      7,
+      39,
+      118,
+      38
+     ],
+     "color": "ink",
+     "ground": "lilac",
+     "angle": -45,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0000": [
+    {
+     "key": "extras.controls",
+     "text": "D-pad  Select     ○  Play/Pause     □  Mode     ×  Stop/Back",
+     "box": [
+      185,
+      493,
+      592,
+      36
+     ],
+     "color": "bronze",
+     "ground": "paper",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ]
+  },
+  "replaymode": {
+   "0001": [
+    {
+     "key": "extras.replay",
+     "text": "Scene Replay",
+     "box": [
+      7,
+      39,
+      118,
+      38
+     ],
+     "color": "ink",
+     "ground": "mist",
+     "angle": -45,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0015": [
+    {
+     "key": "extras.tab_minowa",
+     "text": "",
+     "box": [
+      4,
+      20,
+      104,
+      29
+     ],
+     "color": "ink",
+     "ground": "peach",
+     "angle": 7,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0016": [
+    {
+     "key": "extras.tab_minowa",
+     "text": "Minowa",
+     "box": [
+      4,
+      42,
+      108,
+      29
+     ],
+     "color": "ink",
+     "ground": "peach",
+     "angle": 7,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0009": [
+    {
+     "key": "extras.tab_konparu",
+     "text": "",
+     "box": [
+      4,
+      20,
+      103,
+      29
+     ],
+     "color": "ink",
+     "ground": "peach",
+     "angle": 7,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0010": [
+    {
+     "key": "extras.tab_konparu",
+     "text": "Konparu",
+     "box": [
+      4,
+      42,
+      107,
+      29
+     ],
+     "color": "ink",
+     "ground": "peach",
+     "angle": 7,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0007": [
+    {
+     "key": "extras.tab_kira",
+     "text": "",
+     "box": [
+      4,
+      20,
+      103,
+      29
+     ],
+     "color": "ink",
+     "ground": "peach",
+     "angle": 7,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0008": [
+    {
+     "key": "extras.tab_kira",
+     "text": "Kira",
+     "box": [
+      4,
+      42,
+      108,
+      29
+     ],
+     "color": "ink",
+     "ground": "peach",
+     "angle": 7,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0011": [
+    {
+     "key": "extras.tab_mirako",
+     "text": "",
+     "box": [
+      4,
+      20,
+      103,
+      29
+     ],
+     "color": "ink",
+     "ground": "peach",
+     "angle": 7,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0012": [
+    {
+     "key": "extras.tab_mirako",
+     "text": "Mirako",
+     "box": [
+      4,
+      42,
+      107,
+      29
+     ],
+     "color": "ink",
+     "ground": "peach",
+     "angle": 7,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0005": [
+    {
+     "key": "extras.tab_houoh",
+     "text": "",
+     "box": [
+      4,
+      20,
+      103,
+      29
+     ],
+     "color": "ink",
+     "ground": "peach",
+     "angle": 7,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0006": [
+    {
+     "key": "extras.tab_houoh",
+     "text": "Houoh",
+     "box": [
+      4,
+      42,
+      107,
+      29
+     ],
+     "color": "ink",
+     "ground": "peach",
+     "angle": 7,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0013": [
+    {
+     "key": "extras.tab_other",
+     "text": "",
+     "box": [
+      4,
+      20,
+      103,
+      29
+     ],
+     "color": "ink",
+     "ground": "peach",
+     "angle": 7,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0014": [
+    {
+     "key": "extras.tab_other",
+     "text": "Other",
+     "box": [
+      4,
+      42,
+      107,
+      29
+     ],
+     "color": "ink",
+     "ground": "peach",
+     "angle": 7,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0000": [
+    {
+     "key": "slots.controls",
+     "text": "D-pad  Select     ○  Confirm     ×  Back",
+     "box": [
+      318,
+      496,
+      336,
+      34
+     ],
+     "color": "bronze",
+     "ground": "paper",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ]
+  },
+  "cgmode": {
+   "0059": [
+    {
+     "key": "extras.gallery",
+     "text": "Gallery",
+     "box": [
+      7,
+      39,
+      118,
+      38
+     ],
+     "color": "ink",
+     "ground": "butter",
+     "angle": -45,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0060": [
+    {
+     "key": "extras.tab_minowa",
+     "text": "",
+     "box": [
+      4,
+      20,
+      104,
+      29
+     ],
+     "color": "ink",
+     "ground": "peach",
+     "angle": 7,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0061": [
+    {
+     "key": "extras.tab_minowa",
+     "text": "Minowa",
+     "box": [
+      4,
+      42,
+      108,
+      29
+     ],
+     "color": "ink",
+     "ground": "peach",
+     "angle": 7,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0062": [
+    {
+     "key": "extras.tab_konparu",
+     "text": "",
+     "box": [
+      4,
+      20,
+      103,
+      29
+     ],
+     "color": "ink",
+     "ground": "peach",
+     "angle": 7,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0063": [
+    {
+     "key": "extras.tab_konparu",
+     "text": "Konparu",
+     "box": [
+      4,
+      42,
+      107,
+      29
+     ],
+     "color": "ink",
+     "ground": "peach",
+     "angle": 7,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0064": [
+    {
+     "key": "extras.tab_kira",
+     "text": "",
+     "box": [
+      4,
+      20,
+      103,
+      29
+     ],
+     "color": "ink",
+     "ground": "peach",
+     "angle": 7,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0065": [
+    {
+     "key": "extras.tab_kira",
+     "text": "Kira",
+     "box": [
+      4,
+      42,
+      108,
+      29
+     ],
+     "color": "ink",
+     "ground": "peach",
+     "angle": 7,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0066": [
+    {
+     "key": "extras.tab_mirako",
+     "text": "",
+     "box": [
+      4,
+      20,
+      103,
+      29
+     ],
+     "color": "ink",
+     "ground": "peach",
+     "angle": 7,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0067": [
+    {
+     "key": "extras.tab_mirako",
+     "text": "Mirako",
+     "box": [
+      4,
+      42,
+      107,
+      29
+     ],
+     "color": "ink",
+     "ground": "peach",
+     "angle": 7,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0068": [
+    {
+     "key": "extras.tab_houoh",
+     "text": "",
+     "box": [
+      4,
+      20,
+      103,
+      29
+     ],
+     "color": "ink",
+     "ground": "peach",
+     "angle": 7,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0069": [
+    {
+     "key": "extras.tab_houoh",
+     "text": "Houoh",
+     "box": [
+      4,
+      42,
+      107,
+      29
+     ],
+     "color": "ink",
+     "ground": "peach",
+     "angle": 7,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0070": [
+    {
+     "key": "extras.tab_other",
+     "text": "",
+     "box": [
+      4,
+      20,
+      103,
+      29
+     ],
+     "color": "ink",
+     "ground": "peach",
+     "angle": 7,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0071": [
+    {
+     "key": "extras.tab_other",
+     "text": "Other",
+     "box": [
+      4,
+      42,
+      107,
+      29
+     ],
+     "color": "ink",
+     "ground": "peach",
+     "angle": 7,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0089": [
+    {
+     "key": "extras.minowa",
+     "text": "Totomaru Minowa",
+     "box": [
+      0,
+      0,
+      113,
+      24
+     ],
+     "color": "gold",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0090": [
+    {
+     "key": "extras.konparu",
+     "text": "Takayuki Konparu",
+     "box": [
+      0,
+      0,
+      114,
+      22
+     ],
+     "color": "gold",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0091": [
+    {
+     "key": "extras.kira",
+     "text": "Rintaro Kira",
+     "box": [
+      0,
+      0,
+      111,
+      23
+     ],
+     "color": "gold",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0092": [
+    {
+     "key": "extras.mirako",
+     "text": "Yuta Mirako",
+     "box": [
+      0,
+      0,
+      114,
+      23
+     ],
+     "color": "gold",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0093": [
+    {
+     "key": "extras.houoh",
+     "text": "Houoh Onigashima",
+     "box": [
+      0,
+      0,
+      114,
+      23
+     ],
+     "color": "gold",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0094": [
+    {
+     "key": "extras.other",
+     "text": "Other",
+     "box": [
+      0,
+      0,
+      116,
+      22
+     ],
+     "color": "gold",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0085": [
+    {
+     "key": "slots.controls",
+     "text": "D-pad  Select     ○  Confirm     ×  Back",
+     "box": [
+      318,
+      496,
+      336,
+      34
+     ],
+     "color": "bronze",
+     "ground": "paper",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ]
+  },
+  "moviemode": {
+   "0006": [
+    {
+     "key": "extras.movies",
+     "text": "Movies",
+     "box": [
+      7,
+      39,
+      118,
+      38
+     ],
+     "color": "ink",
+     "ground": "lime",
+     "angle": -45,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0001": [
+    {
+     "key": "slots.controls",
+     "text": "D-pad  Select     ○  Confirm     ×  Back",
+     "box": [
+      318,
+      496,
+      336,
+      34
+     ],
+     "color": "bronze",
+     "ground": "paper",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ]
+  },
+  "config": {
+   "0001": [
+    {
+     "key": "options.read",
+     "text": "Read",
+     "box": [
+      0,
+      0,
+      43,
+      21
+     ],
+     "color": "gold",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0002": [
+    {
+     "key": "options.read",
+     "text": "Read",
+     "box": [
+      1,
+      3,
+      57,
+      28
+     ],
+     "color": "ink",
+     "ground": "coral",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0003": [
+    {
+     "key": "options.all",
+     "text": "All",
+     "box": [
+      0,
+      0,
+      41,
+      21
+     ],
+     "color": "gold",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0004": [
+    {
+     "key": "options.all",
+     "text": "All",
+     "box": [
+      1,
+      3,
+      57,
+      28
+     ],
+     "color": "ink",
+     "ground": "coral",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0016": [
+    {
+     "key": "options.heading",
+     "text": "Settings",
+     "box": [
+      7,
+      39,
+      118,
+      38
+     ],
+     "color": "ink",
+     "ground": "ice",
+     "angle": -45,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0035": [
+    {
+     "key": "options.minowa",
+     "text": "Minowa",
+     "box": [
+      0,
+      0,
+      106,
+      21
+     ],
+     "color": "gold",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0036": [
+    {
+     "key": "options.minowa",
+     "text": "Minowa",
+     "box": [
+      0,
+      0,
+      106,
+      21
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0026": [
+    {
+     "key": "help.minowa",
+     "text": "Turn Totomaru Minowa's\nvoice on or off.",
+     "box": [
+      0,
+      0,
+      279,
+      42
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "left",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0037": [
+    {
+     "key": "options.konparu",
+     "text": "Konparu",
+     "box": [
+      0,
+      0,
+      85,
+      21
+     ],
+     "color": "gold",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0038": [
+    {
+     "key": "options.konparu",
+     "text": "Konparu",
+     "box": [
+      0,
+      0,
+      85,
+      21
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0027": [
+    {
+     "key": "help.konparu",
+     "text": "Turn Takayuki Konparu's\nvoice on or off.",
+     "box": [
+      0,
+      0,
+      278,
+      42
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "left",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0039": [
+    {
+     "key": "options.kira",
+     "text": "Kira",
+     "box": [
+      0,
+      0,
+      105,
+      21
+     ],
+     "color": "gold",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0040": [
+    {
+     "key": "options.kira",
+     "text": "Kira",
+     "box": [
+      0,
+      0,
+      105,
+      21
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0028": [
+    {
+     "key": "help.kira",
+     "text": "Turn Rintaro Kira's\nvoice on or off.",
+     "box": [
+      0,
+      0,
+      278,
+      42
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "left",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0041": [
+    {
+     "key": "options.mirako",
+     "text": "Mirako",
+     "box": [
+      0,
+      0,
+      106,
+      21
+     ],
+     "color": "gold",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0042": [
+    {
+     "key": "options.mirako",
+     "text": "Mirako",
+     "box": [
+      0,
+      0,
+      106,
+      21
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0029": [
+    {
+     "key": "help.mirako",
+     "text": "Turn Yuta Mirako's\nvoice on or off.",
+     "box": [
+      0,
+      0,
+      278,
+      42
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "left",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0043": [
+    {
+     "key": "options.houoh",
+     "text": "Houoh",
+     "box": [
+      0,
+      0,
+      105,
+      21
+     ],
+     "color": "gold",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0044": [
+    {
+     "key": "options.houoh",
+     "text": "Houoh",
+     "box": [
+      0,
+      0,
+      105,
+      21
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0030": [
+    {
+     "key": "help.houoh",
+     "text": "Turn Houoh Onigashima's\nvoice on or off.",
+     "box": [
+      0,
+      0,
+      278,
+      42
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "left",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0045": [
+    {
+     "key": "options.hikaru",
+     "text": "Hikaru",
+     "box": [
+      0,
+      0,
+      126,
+      21
+     ],
+     "color": "gold",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0046": [
+    {
+     "key": "options.hikaru",
+     "text": "Hikaru",
+     "box": [
+      0,
+      0,
+      126,
+      21
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0031": [
+    {
+     "key": "help.hikaru",
+     "text": "Turn Hikaru Onigashima's\nvoice on or off.",
+     "box": [
+      0,
+      0,
+      279,
+      42
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "left",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0047": [
+    {
+     "key": "options.sakaguchi",
+     "text": "Sakaguchi",
+     "box": [
+      0,
+      0,
+      85,
+      22
+     ],
+     "color": "gold",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0048": [
+    {
+     "key": "options.sakaguchi",
+     "text": "Sakaguchi",
+     "box": [
+      0,
+      0,
+      85,
+      22
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0032": [
+    {
+     "key": "help.sakaguchi",
+     "text": "Turn Haruo Sakaguchi's\nvoice on or off.",
+     "box": [
+      0,
+      0,
+      279,
+      42
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "left",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0049": [
+    {
+     "key": "options.others",
+     "text": "Others",
+     "box": [
+      0,
+      0,
+      63,
+      21
+     ],
+     "color": "gold",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0050": [
+    {
+     "key": "options.others",
+     "text": "Others",
+     "box": [
+      0,
+      0,
+      63,
+      21
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0033": [
+    {
+     "key": "help.others",
+     "text": "Turn all other\nvoices on or off.",
+     "box": [
+      0,
+      0,
+      277,
+      42
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "left",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0051": [
+    {
+     "key": "options.system",
+     "text": "System Voice",
+     "box": [
+      0,
+      0,
+      146,
+      22
+     ],
+     "color": "gold",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0052": [
+    {
+     "key": "options.system",
+     "text": "System Voice",
+     "box": [
+      0,
+      0,
+      146,
+      22
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0034": [
+    {
+     "key": "help.system",
+     "text": "Choose a voice for\nsystem messages.",
+     "box": [
+      0,
+      0,
+      277,
+      42
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "left",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0053": [
+    {
+     "key": "options.voice",
+     "text": "Voice",
+     "box": [
+      0,
+      0,
+      106,
+      22
+     ],
+     "color": "gold",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0054": [
+    {
+     "key": "options.voice",
+     "text": "Voice",
+     "box": [
+      0,
+      0,
+      106,
+      22
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0059": [
+    {
+     "key": "help.voice",
+     "text": "Set the voice volume.",
+     "box": [
+      0,
+      0,
+      238,
+      20
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "left",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0055": [
+    {
+     "key": "options.music",
+     "text": "Music",
+     "box": [
+      0,
+      0,
+      97,
+      20
+     ],
+     "color": "gold",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0056": [
+    {
+     "key": "options.music",
+     "text": "Music",
+     "box": [
+      0,
+      0,
+      97,
+      20
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0060": [
+    {
+     "key": "help.music",
+     "text": "Set the music volume.",
+     "box": [
+      0,
+      0,
+      226,
+      19
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "left",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0057": [
+    {
+     "key": "options.effects",
+     "text": "Effects",
+     "box": [
+      0,
+      0,
+      77,
+      20
+     ],
+     "color": "gold",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0058": [
+    {
+     "key": "options.effects",
+     "text": "Effects",
+     "box": [
+      0,
+      0,
+      77,
+      20
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0061": [
+    {
+     "key": "help.effects",
+     "text": "Set the SFX volume.",
+     "box": [
+      0,
+      0,
+      206,
+      19
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "left",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0062": [
+    {
+     "key": "options.speed",
+     "text": "Text Speed",
+     "box": [
+      0,
+      0,
+      189,
+      21
+     ],
+     "color": "gold",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0063": [
+    {
+     "key": "options.speed",
+     "text": "Text Speed",
+     "box": [
+      0,
+      0,
+      189,
+      21
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0072": [
+    {
+     "key": "help.speed",
+     "text": "Adjust how fast text appears.",
+     "box": [
+      0,
+      0,
+      277,
+      41
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "left",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0064": [
+    {
+     "key": "options.opacity",
+     "text": "Box Transparency",
+     "box": [
+      0,
+      0,
+      280,
+      21
+     ],
+     "color": "gold",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0065": [
+    {
+     "key": "options.opacity",
+     "text": "Box Transparency",
+     "box": [
+      0,
+      0,
+      280,
+      21
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0073": [
+    {
+     "key": "help.opacity",
+     "text": "Adjust the text\nbox transparency.",
+     "box": [
+      0,
+      0,
+      279,
+      41
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "left",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0066": [
+    {
+     "key": "options.auto",
+     "text": "Auto Speed",
+     "box": [
+      0,
+      0,
+      146,
+      21
+     ],
+     "color": "gold",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0067": [
+    {
+     "key": "options.auto",
+     "text": "Auto Speed",
+     "box": [
+      0,
+      0,
+      146,
+      21
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0074": [
+    {
+     "key": "help.auto",
+     "text": "Adjust how fast text\nadvances in Auto mode.",
+     "box": [
+      0,
+      0,
+      279,
+      41
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "left",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0068": [
+    {
+     "key": "options.skip",
+     "text": "Skip Mode",
+     "box": [
+      0,
+      0,
+      146,
+      22
+     ],
+     "color": "gold",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0069": [
+    {
+     "key": "options.skip",
+     "text": "Skip Mode",
+     "box": [
+      0,
+      0,
+      146,
+      22
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0075": [
+    {
+     "key": "help.skip",
+     "text": "Choose which text to skip.",
+     "box": [
+      0,
+      0,
+      258,
+      20
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "left",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0070": [
+    {
+     "key": "options.rate",
+     "text": "Skip Speed",
+     "box": [
+      0,
+      0,
+      168,
+      22
+     ],
+     "color": "gold",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0071": [
+    {
+     "key": "options.rate",
+     "text": "Skip Speed",
+     "box": [
+      0,
+      0,
+      168,
+      22
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0076": [
+    {
+     "key": "help.rate",
+     "text": "Set the speed of skipped text.",
+     "box": [
+      0,
+      0,
+      279,
+      42
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "left",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0000": [
+    {
+     "key": "options.controls",
+     "text": "D-pad  Select     ○  Confirm     △  Reset     ×  Back",
+     "box": [
+      508,
+      470,
+      398,
+      37
+     ],
+     "color": "bronze",
+     "ground": "paper",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ]
+  },
+  "manual": {
+   "0000": [
+    {
+     "key": "controls.title",
+     "text": "Basic Controls",
+     "box": [
+      26,
+      10,
+      190,
+      50
+     ],
+     "color": "ivory",
+     "ground": "black",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    },
+    {
+     "key": "controls.lr",
+     "text": "L / R",
+     "box": [
+      775,
+      56,
+      144,
+      17
+     ],
+     "color": "white",
+     "ground": "blue",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    },
+    {
+     "key": "controls.directions",
+     "text": "D-pad",
+     "box": [
+      775,
+      143,
+      144,
+      17
+     ],
+     "color": "white",
+     "ground": "blue",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    },
+    {
+     "key": "controls.face",
+     "text": "Face Buttons",
+     "box": [
+      775,
+      232,
+      144,
+      17
+     ],
+     "color": "white",
+     "ground": "blue",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    },
+    {
+     "key": "controls.start",
+     "text": "START / SELECT",
+     "box": [
+      775,
+      375,
+      144,
+      17
+     ],
+     "color": "white",
+     "ground": "blue",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    },
+    {
+     "key": "controls.l",
+     "text": "Quick Save",
+     "box": [
+      572,
+      83,
+      340,
+      23
+     ],
+     "color": "ink",
+     "ground": "amber",
+     "angle": 0,
+     "align": "left",
+     "weight": "bold",
+     "outline": "none"
+    },
+    {
+     "key": "controls.r",
+     "text": "Quick Load",
+     "box": [
+      572,
+      108,
+      340,
+      23
+     ],
+     "color": "ink",
+     "ground": "amber",
+     "angle": 0,
+     "align": "left",
+     "weight": "bold",
+     "outline": "none"
+    },
+    {
+     "key": "controls.horizontal",
+     "text": "Move the cursor or select an item",
+     "box": [
+      572,
+      171,
+      340,
+      23
+     ],
+     "color": "ink",
+     "ground": "amber",
+     "angle": 0,
+     "align": "left",
+     "weight": "bold",
+     "outline": "none"
+    },
+    {
+     "key": "controls.vertical",
+     "text": "Show dialogue history",
+     "box": [
+      572,
+      195,
+      340,
+      23
+     ],
+     "color": "ink",
+     "ground": "amber",
+     "angle": 0,
+     "align": "left",
+     "weight": "bold",
+     "outline": "none"
+    },
+    {
+     "key": "controls.triangle",
+     "text": "Open the menu",
+     "box": [
+      572,
+      260,
+      340,
+      23
+     ],
+     "color": "ink",
+     "ground": "amber",
+     "angle": 0,
+     "align": "left",
+     "weight": "bold",
+     "outline": "none"
+    },
+    {
+     "key": "controls.square",
+     "text": "Show basic controls",
+     "box": [
+      572,
+      284,
+      340,
+      23
+     ],
+     "color": "ink",
+     "ground": "amber",
+     "angle": 0,
+     "align": "left",
+     "weight": "bold",
+     "outline": "none"
+    },
+    {
+     "key": "controls.circle",
+     "text": "Advance text",
+     "box": [
+      572,
+      308,
+      340,
+      23
+     ],
+     "color": "ink",
+     "ground": "amber",
+     "angle": 0,
+     "align": "left",
+     "weight": "bold",
+     "outline": "none"
+    },
+    {
+     "key": "controls.cross",
+     "text": "Hide the text window",
+     "box": [
+      572,
+      332,
+      340,
+      23
+     ],
+     "color": "ink",
+     "ground": "amber",
+     "angle": 0,
+     "align": "left",
+     "weight": "bold",
+     "outline": "none"
+    },
+    {
+     "key": "controls.auto",
+     "text": "Turn Auto on or off",
+     "box": [
+      572,
+      400,
+      340,
+      23
+     ],
+     "color": "ink",
+     "ground": "amber",
+     "angle": 0,
+     "align": "left",
+     "weight": "bold",
+     "outline": "none"
+    },
+    {
+     "key": "controls.skip",
+     "text": "Start or stop skipping",
+     "box": [
+      572,
+      425,
+      340,
+      23
+     ],
+     "color": "ink",
+     "ground": "amber",
+     "angle": 0,
+     "align": "left",
+     "weight": "bold",
+     "outline": "none"
+    },
+    {
+     "key": "controls.back",
+     "text": "Back",
+     "box": [
+      878,
+      515,
+      46,
+      22
+     ],
+     "color": "white",
+     "ground": "black",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ]
+  },
+  "saveload": {
+   "0000": [
+    {
+     "key": "slots.load",
+     "text": "Load",
+     "box": [
+      11,
+      7,
+      108,
+      104
+     ],
+     "color": "ink",
+     "ground": "mist",
+     "angle": -45,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    },
+    {
+     "key": "slots.controls",
+     "text": "D-pad  Select     ○  Confirm     ×  Back",
+     "box": [
+      318,
+      496,
+      336,
+      34
+     ],
+     "color": "bronze",
+     "ground": "paper",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0001": [
+    {
+     "key": "slots.save",
+     "text": "Save",
+     "box": [
+      11,
+      7,
+      108,
+      104
+     ],
+     "color": "ink",
+     "ground": "sand",
+     "angle": -45,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    },
+    {
+     "key": "slots.controls",
+     "text": "D-pad  Select     ○  Confirm     ×  Back",
+     "box": [
+      318,
+      496,
+      336,
+      34
+     ],
+     "color": "bronze",
+     "ground": "paper",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ]
+  },
+  "name": {
+   "0000": [
+    {
+     "key": "entry.heading",
+     "text": "Name Entry",
+     "box": [
+      0,
+      0,
+      134,
+      114
+     ],
+     "color": "ink",
+     "ground": "coral",
+     "angle": -45,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    },
+    {
+     "key": "entry.form",
+     "text": "Application for Admission",
+     "box": [
+      254,
+      43,
+      330,
+      36
+     ],
+     "color": "bronze",
+     "ground": "around",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    },
+    {
+     "key": "entry.full",
+     "text": "Full Name",
+     "box": [
+      158,
+      72,
+      91,
+      20
+     ],
+     "color": "bronze",
+     "ground": "around",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    },
+    {
+     "key": "entry.family",
+     "text": "Family",
+     "box": [
+      160,
+      102,
+      52,
+      17
+     ],
+     "color": "bronze",
+     "ground": "around",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    },
+    {
+     "key": "entry.surname",
+     "text": "Nakayama",
+     "box": [
+      214,
+      106,
+      143,
+      50
+     ],
+     "color": "navy",
+     "ground": "around",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    },
+    {
+     "key": "entry.given",
+     "text": "Given",
+     "box": [
+      371,
+      102,
+      52,
+      17
+     ],
+     "color": "bronze",
+     "ground": "around",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    },
+    {
+     "key": "entry.seal",
+     "text": "KOTOBUKI\nGIRLS'\nHIGH",
+     "box": [
+      788,
+      233,
+      98,
+      95
+     ],
+     "color": "ivory",
+     "ground": "crimson",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    },
+    {
+     "key": "entry.controls",
+     "text": "D-pad  Select     ○  Confirm     △  Reset     ×  Back     START  Accept Name",
+     "box": [
+      150,
+      493,
+      658,
+      36
+     ],
+     "color": "bronze",
+     "ground": "around",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    },
+    {
+     "key": "entry.rule",
+     "text": "",
+     "box": [
+      385,
+      202,
+      11,
+      262
+     ],
+     "color": "bronze",
+     "ground": "across",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0003": [
+    {
+     "key": "entry.mark",
+     "text": "",
+     "box": [
+      0,
+      0,
+      42,
+      6
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ],
+   "0004": [
+    {
+     "key": "entry.mark",
+     "text": "",
+     "box": [
+      0,
+      0,
+      42,
+      6
+     ],
+     "color": "ink",
+     "ground": "clear",
+     "angle": 0,
+     "align": "center",
+     "weight": "bold",
+     "outline": "none"
+    }
+   ]
+  },
+  "tanka_serifu_otoko": {
+   "0007": [
+    {
+     "key": "taunt.0",
+     "text": "I'll teach you\nhow to use your fists!",
+     "box": [
+      0,
+      0,
+      676,
+      202
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0008": [
+    {
+     "key": "taunt.1",
+     "text": "You can't stop me!",
+     "box": [
+      0,
+      0,
+      671,
+      206
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0009": [
+    {
+     "key": "taunt.2",
+     "text": "I stake it all\non this fist!",
+     "box": [
+      0,
+      0,
+      591,
+      185
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0010": [
+    {
+     "key": "taunt.3",
+     "text": "I'll show you\nwhat a real fight is!",
+     "box": [
+      0,
+      0,
+      671,
+      216
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0011": [
+    {
+     "key": "taunt.4",
+     "text": "Spare me\nyour cheap taunts.",
+     "box": [
+      0,
+      0,
+      606,
+      202
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0012": [
+    {
+     "key": "taunt.5",
+     "text": "There's\nno going back now!",
+     "box": [
+      0,
+      0,
+      644,
+      210
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0013": [
+    {
+     "key": "taunt.6",
+     "text": "You'd better\nsteel yourself too.",
+     "box": [
+      0,
+      0,
+      711,
+      233
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0014": [
+    {
+     "key": "taunt.7",
+     "text": "You know how to\nmake it right.",
+     "box": [
+      0,
+      0,
+      741,
+      206
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0015": [
+    {
+     "key": "taunt.8",
+     "text": "Quit yapping and\ncome at me!",
+     "box": [
+      0,
+      0,
+      794,
+      219
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0016": [
+    {
+     "key": "taunt.9",
+     "text": "I'm here to win!",
+     "box": [
+      0,
+      0,
+      720,
+      213
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0017": [
+    {
+     "key": "taunt.10",
+     "text": "From here on,\nwe fight with fists.",
+     "box": [
+      0,
+      0,
+      739,
+      236
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0018": [
+    {
+     "key": "taunt.11",
+     "text": "Your opponent\nis me!",
+     "box": [
+      0,
+      0,
+      646,
+      199
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0019": [
+    {
+     "key": "taunt.12",
+     "text": "Let's settle this\nfor good!",
+     "box": [
+      0,
+      0,
+      646,
+      210
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0020": [
+    {
+     "key": "taunt.13",
+     "text": "How about\nyou let me through?",
+     "box": [
+      0,
+      0,
+      669,
+      213
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0021": [
+    {
+     "key": "taunt.14",
+     "text": "Well, it's time to\nfight.",
+     "box": [
+      0,
+      0,
+      580,
+      211
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0022": [
+    {
+     "key": "taunt.15",
+     "text": "You ready\nto throw down?",
+     "box": [
+      0,
+      0,
+      672,
+      207
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0023": [
+    {
+     "key": "taunt.16",
+     "text": "Time to\nlet our fists talk...!",
+     "box": [
+      0,
+      0,
+      646,
+      209
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ]
+  },
+  "tanka_serifu_kaku": {
+   "0007": [
+    {
+     "key": "taunt.0",
+     "text": "I break things.\nThat's all.",
+     "box": [
+      0,
+      0,
+      604,
+      201
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0008": [
+    {
+     "key": "taunt.1",
+     "text": "I can't\npromise you'll live.",
+     "box": [
+      0,
+      0,
+      600,
+      182
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0009": [
+    {
+     "key": "taunt.2",
+     "text": "Are you\nready to die?",
+     "box": [
+      0,
+      0,
+      676,
+      214
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0010": [
+    {
+     "key": "taunt.3",
+     "text": "Pay with your life.",
+     "box": [
+      0,
+      0,
+      515,
+      194
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0011": [
+    {
+     "key": "taunt.4",
+     "text": "Get out\nof my sight.",
+     "box": [
+      0,
+      0,
+      645,
+      225
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0012": [
+    {
+     "key": "taunt.5",
+     "text": "Don't expect to get home\nin one piece.",
+     "box": [
+      0,
+      0,
+      679,
+      215
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0013": [
+    {
+     "key": "taunt.6",
+     "text": "Sink to the ocean\nfloor!",
+     "box": [
+      0,
+      0,
+      557,
+      211
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0014": [
+    {
+     "key": "taunt.7",
+     "text": "The real terror\nstarts now.",
+     "box": [
+      0,
+      0,
+      605,
+      199
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0015": [
+    {
+     "key": "taunt.8",
+     "text": "I'll send you\nto hell.",
+     "box": [
+      0,
+      0,
+      662,
+      210
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0016": [
+    {
+     "key": "taunt.9",
+     "text": "Brace for a few\nbroken bones.",
+     "box": [
+      0,
+      0,
+      597,
+      171
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0017": [
+    {
+     "key": "taunt.10",
+     "text": "Your fists? I'll\nsmash 'em.",
+     "box": [
+      0,
+      0,
+      591,
+      165
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0018": [
+    {
+     "key": "taunt.11",
+     "text": "You're no match\nfor me.",
+     "box": [
+      0,
+      0,
+      675,
+      201
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0019": [
+    {
+     "key": "taunt.12",
+     "text": "I take you down.\nThat's all.",
+     "box": [
+      0,
+      0,
+      532,
+      177
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0020": [
+    {
+     "key": "taunt.13",
+     "text": "Want me to beat you\nthat badly?",
+     "box": [
+      0,
+      0,
+      669,
+      223
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0021": [
+    {
+     "key": "taunt.14",
+     "text": "I won't let you\nescape.",
+     "box": [
+      0,
+      0,
+      600,
+      187
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0022": [
+    {
+     "key": "taunt.15",
+     "text": "Time to see\nyour life flash by.",
+     "box": [
+      0,
+      0,
+      743,
+      233
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0023": [
+    {
+     "key": "taunt.16",
+     "text": "You're as good as\nfinished.",
+     "box": [
+      0,
+      0,
+      600,
+      175
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ]
+  },
+  "tanka_serifu_ki": {
+   "0007": [
+    {
+     "key": "taunt.0",
+     "text": "I stake it all\non this fist!",
+     "box": [
+      0,
+      0,
+      591,
+      185
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0008": [
+    {
+     "key": "taunt.1",
+     "text": "I'll protect\neveryone!",
+     "box": [
+      0,
+      0,
+      572,
+      170
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0009": [
+    {
+     "key": "taunt.2",
+     "text": "One punch\nand you're out cold!",
+     "box": [
+      0,
+      0,
+      575,
+      197
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0010": [
+    {
+     "key": "taunt.3",
+     "text": "Try taking\nthis punch!",
+     "box": [
+      0,
+      0,
+      571,
+      185
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0011": [
+    {
+     "key": "taunt.4",
+     "text": "Now THIS\nis a real fist!",
+     "box": [
+      0,
+      0,
+      620,
+      223
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0012": [
+    {
+     "key": "taunt.5",
+     "text": "I'll take that fight\nat full power!",
+     "box": [
+      0,
+      0,
+      646,
+      194
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0013": [
+    {
+     "key": "taunt.6",
+     "text": "I'll put a stop\nto this!",
+     "box": [
+      0,
+      0,
+      642,
+      219
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0014": [
+    {
+     "key": "taunt.7",
+     "text": "A fair fight?\nYou're on!",
+     "box": [
+      0,
+      0,
+      653,
+      221
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0015": [
+    {
+     "key": "taunt.8",
+     "text": "They're counting on me.\nI can't lose!",
+     "box": [
+      0,
+      0,
+      786,
+      223
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0016": [
+    {
+     "key": "taunt.9",
+     "text": "Your fight is\nwith me!",
+     "box": [
+      0,
+      0,
+      575,
+      209
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0017": [
+    {
+     "key": "taunt.10",
+     "text": "Sorry, but I'm\ntaking the win!",
+     "box": [
+      0,
+      0,
+      726,
+      213
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0018": [
+    {
+     "key": "taunt.11",
+     "text": "Leave this match\nto me.",
+     "box": [
+      0,
+      0,
+      730,
+      215
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0019": [
+    {
+     "key": "taunt.12",
+     "text": "I won't let\na single one get hurt!",
+     "box": [
+      0,
+      0,
+      725,
+      204
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0020": [
+    {
+     "key": "taunt.13",
+     "text": "I'll win! I swear it\nas bancho!",
+     "box": [
+      0,
+      0,
+      724,
+      233
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0021": [
+    {
+     "key": "taunt.14",
+     "text": "Time for me\nto get serious too.",
+     "box": [
+      0,
+      0,
+      667,
+      201
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0022": [
+    {
+     "key": "taunt.15",
+     "text": "Think you\ncan win? Try me!",
+     "box": [
+      0,
+      0,
+      724,
+      204
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0023": [
+    {
+     "key": "taunt.16",
+     "text": "I never pick a fight\nI can't win.",
+     "box": [
+      0,
+      0,
+      606,
+      221
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ]
+  },
+  "tanka_serifu_wara": {
+   "0007": [
+    {
+     "key": "taunt.0",
+     "text": "You really\nthink you can win?",
+     "box": [
+      0,
+      0,
+      728,
+      233
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0008": [
+    {
+     "key": "taunt.1",
+     "text": "Care to\ntry dying once?",
+     "box": [
+      0,
+      0,
+      580,
+      183
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0009": [
+    {
+     "key": "taunt.2",
+     "text": "I'd love\nto see you scared.",
+     "box": [
+      0,
+      0,
+      600,
+      200
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0010": [
+    {
+     "key": "taunt.3",
+     "text": "You're 100 years\nfrom beating me.",
+     "box": [
+      0,
+      0,
+      747,
+      217
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0011": [
+    {
+     "key": "taunt.4",
+     "text": "Hurry up\nand come at me.",
+     "box": [
+      0,
+      0,
+      651,
+      229
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0012": [
+    {
+     "key": "taunt.5",
+     "text": "Can you\nentertain me a little?",
+     "box": [
+      0,
+      0,
+      724,
+      233
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0013": [
+    {
+     "key": "taunt.6",
+     "text": "You okay? You're\nbacking away.",
+     "box": [
+      0,
+      0,
+      604,
+      204
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0014": [
+    {
+     "key": "taunt.7",
+     "text": "Don't come\ncrying to me later.",
+     "box": [
+      0,
+      0,
+      606,
+      203
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0015": [
+    {
+     "key": "taunt.8",
+     "text": "I'll end it in\none hit.",
+     "box": [
+      0,
+      0,
+      666,
+      214
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0016": [
+    {
+     "key": "taunt.9",
+     "text": "Fine, I'll take\nyou on.",
+     "box": [
+      0,
+      0,
+      675,
+      239
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0017": [
+    {
+     "key": "taunt.10",
+     "text": "You've got\nsome nerve.",
+     "box": [
+      0,
+      0,
+      581,
+      206
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0018": [
+    {
+     "key": "taunt.11",
+     "text": "Guess you won't learn\ntill you die.",
+     "box": [
+      0,
+      0,
+      826,
+      247
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0019": [
+    {
+     "key": "taunt.12",
+     "text": "Don't do\nanything stupid.",
+     "box": [
+      0,
+      0,
+      609,
+      204
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0020": [
+    {
+     "key": "taunt.13",
+     "text": "Take me lightly and\nyou'll be sorry.",
+     "box": [
+      0,
+      0,
+      732,
+      222
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0021": [
+    {
+     "key": "taunt.14",
+     "text": "I'll beat that attitude\nout of you.",
+     "box": [
+      0,
+      0,
+      743,
+      228
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0022": [
+    {
+     "key": "taunt.15",
+     "text": "Looks like\nyou need training.",
+     "box": [
+      0,
+      0,
+      601,
+      216
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0023": [
+    {
+     "key": "taunt.16",
+     "text": "Are you ready for\nthis yet?",
+     "box": [
+      0,
+      0,
+      651,
+      216
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ]
+  },
+  "tanka_serifu_ikari": {
+   "0007": [
+    {
+     "key": "taunt.0",
+     "text": "Quit acting tough!",
+     "box": [
+      0,
+      0,
+      737,
+      198
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0008": [
+    {
+     "key": "taunt.1",
+     "text": "You wanna\nget hurt that bad?",
+     "box": [
+      0,
+      0,
+      741,
+      203
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0009": [
+    {
+     "key": "taunt.2",
+     "text": "I'll end this quick!",
+     "box": [
+      0,
+      0,
+      720,
+      229
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0010": [
+    {
+     "key": "taunt.3",
+     "text": "Never show your face\nhere again!",
+     "box": [
+      0,
+      0,
+      720,
+      246
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0011": [
+    {
+     "key": "taunt.4",
+     "text": "Hurry up\nand come at me!",
+     "box": [
+      0,
+      0,
+      567,
+      200
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0012": [
+    {
+     "key": "taunt.5",
+     "text": "I'll shut that mouth\nin a flash!",
+     "box": [
+      0,
+      0,
+      646,
+      213
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0013": [
+    {
+     "key": "taunt.6",
+     "text": "Save the\nsleep talk for bed!",
+     "box": [
+      0,
+      0,
+      803,
+      250
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0014": [
+    {
+     "key": "taunt.7",
+     "text": "I'll make you\nregret that in a second.",
+     "box": [
+      0,
+      0,
+      672,
+      196
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0015": [
+    {
+     "key": "taunt.8",
+     "text": "Don't you\nget smart with me!",
+     "box": [
+      0,
+      0,
+      798,
+      245
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0016": [
+    {
+     "key": "taunt.9",
+     "text": "Quit pulling that\ncrap.",
+     "box": [
+      0,
+      0,
+      664,
+      207
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0017": [
+    {
+     "key": "taunt.10",
+     "text": "Clench\nyour damn teeth!",
+     "box": [
+      0,
+      0,
+      723,
+      223
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0018": [
+    {
+     "key": "taunt.11",
+     "text": "Shut your damn\ntrap!",
+     "box": [
+      0,
+      0,
+      717,
+      233
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0019": [
+    {
+     "key": "taunt.12",
+     "text": "I'll flatten you in\na heartbeat.",
+     "box": [
+      0,
+      0,
+      740,
+      195
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0020": [
+    {
+     "key": "taunt.13",
+     "text": "Quit staring at me!",
+     "box": [
+      0,
+      0,
+      715,
+      233
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0021": [
+    {
+     "key": "taunt.14",
+     "text": "Do you know\nwho I am?",
+     "box": [
+      0,
+      0,
+      671,
+      219
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0022": [
+    {
+     "key": "taunt.15",
+     "text": "Stop messing\nwith me!",
+     "box": [
+      0,
+      0,
+      793,
+      253
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0023": [
+    {
+     "key": "taunt.16",
+     "text": "One punch\nand you're done.",
+     "box": [
+      0,
+      0,
+      674,
+      207
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ]
+  },
+  "tanka_serifu_rei": {
+   "0007": [
+    {
+     "key": "taunt.0",
+     "text": "I'll show you\nwhat real fear is.",
+     "box": [
+      0,
+      0,
+      671,
+      211
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0008": [
+    {
+     "key": "taunt.1",
+     "text": "Save that sleep talk\nfor bed.",
+     "box": [
+      0,
+      0,
+      679,
+      193
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0009": [
+    {
+     "key": "taunt.2",
+     "text": "Don't judge\nme by my looks.",
+     "box": [
+      0,
+      0,
+      654,
+      194
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0010": [
+    {
+     "key": "taunt.3",
+     "text": "You're not worth\nmy time.",
+     "box": [
+      0,
+      0,
+      677,
+      209
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0011": [
+    {
+     "key": "taunt.4",
+     "text": "Go on, struggle\nall you want.",
+     "box": [
+      0,
+      0,
+      819,
+      252
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0012": [
+    {
+     "key": "taunt.5",
+     "text": "Come on, I'll knock\nyou down.",
+     "box": [
+      0,
+      0,
+      676,
+      217
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0013": [
+    {
+     "key": "taunt.6",
+     "text": "Don't get so cocky.",
+     "box": [
+      0,
+      0,
+      745,
+      236
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0014": [
+    {
+     "key": "taunt.7",
+     "text": "How dare you say that\nto my face?",
+     "box": [
+      0,
+      0,
+      715,
+      208
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0015": [
+    {
+     "key": "taunt.8",
+     "text": "Don't make me\nmad, okay?",
+     "box": [
+      0,
+      0,
+      660,
+      191
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0016": [
+    {
+     "key": "taunt.9",
+     "text": "Even your stance\nlooks weak.",
+     "box": [
+      0,
+      0,
+      606,
+      186
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0017": [
+    {
+     "key": "taunt.10",
+     "text": "You're the one getting\npounded, right?",
+     "box": [
+      0,
+      0,
+      797,
+      244
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0018": [
+    {
+     "key": "taunt.11",
+     "text": "If you want to run,\nnow's the time.",
+     "box": [
+      0,
+      0,
+      659,
+      180
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0019": [
+    {
+     "key": "taunt.12",
+     "text": "You serious\nabout taking me on?",
+     "box": [
+      0,
+      0,
+      801,
+      249
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0020": [
+    {
+     "key": "taunt.13",
+     "text": "I'll prove\nhow strong I am.",
+     "box": [
+      0,
+      0,
+      673,
+      224
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0021": [
+    {
+     "key": "taunt.14",
+     "text": "Don't regret\npicking this fight.",
+     "box": [
+      0,
+      0,
+      748,
+      204
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0022": [
+    {
+     "key": "taunt.15",
+     "text": "You really think you can\nwin like that?",
+     "box": [
+      0,
+      0,
+      743,
+      228
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0023": [
+    {
+     "key": "taunt.16",
+     "text": "Who do you think you're\nmouthing off to?",
+     "box": [
+      0,
+      0,
+      659,
+      201
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ]
+  },
+  "tanka_serifu_waza": {
+   "0007": [
+    {
+     "key": "taunt.0",
+     "text": "I'll see what\nyou've got.",
+     "box": [
+      0,
+      0,
+      591,
+      185
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0008": [
+    {
+     "key": "taunt.1",
+     "text": "I'll teach you\nthe basics of fighting.",
+     "box": [
+      0,
+      0,
+      663,
+      196
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0009": [
+    {
+     "key": "taunt.2",
+     "text": "Think you can win? Then\ncome at me!",
+     "box": [
+      0,
+      0,
+      749,
+      217
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0010": [
+    {
+     "key": "taunt.3",
+     "text": "I'll show you\nthe gap between us.",
+     "box": [
+      0,
+      0,
+      596,
+      204
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0011": [
+    {
+     "key": "taunt.4",
+     "text": "I'll beat that bad streak\nout of you.",
+     "box": [
+      0,
+      0,
+      671,
+      216
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0012": [
+    {
+     "key": "taunt.5",
+     "text": "You don't have nearly\nwhat it takes.",
+     "box": [
+      0,
+      0,
+      594,
+      190
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0013": [
+    {
+     "key": "taunt.6",
+     "text": "Struggling in vain\nis pathetic.",
+     "box": [
+      0,
+      0,
+      745,
+      220
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0014": [
+    {
+     "key": "taunt.7",
+     "text": "Show me\njust how strong you are.",
+     "box": [
+      0,
+      0,
+      664,
+      217
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0015": [
+    {
+     "key": "taunt.8",
+     "text": "Come at me\nfrom any angle.",
+     "box": [
+      0,
+      0,
+      664,
+      200
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0016": [
+    {
+     "key": "taunt.9",
+     "text": "Today you'll learn\nsome manners.",
+     "box": [
+      0,
+      0,
+      668,
+      202
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0017": [
+    {
+     "key": "taunt.10",
+     "text": "I can handle you\non my own.",
+     "box": [
+      0,
+      0,
+      673,
+      220
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0018": [
+    {
+     "key": "taunt.11",
+     "text": "Why don't you\ncool down a little?",
+     "box": [
+      0,
+      0,
+      673,
+      214
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0019": [
+    {
+     "key": "taunt.12",
+     "text": "Try a lower stance.",
+     "box": [
+      0,
+      0,
+      600,
+      195
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0020": [
+    {
+     "key": "taunt.13",
+     "text": "Let's see\nwhat you can do.",
+     "box": [
+      0,
+      0,
+      735,
+      233
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0021": [
+    {
+     "key": "taunt.14",
+     "text": "Hurry up\nand come at me.",
+     "box": [
+      0,
+      0,
+      652,
+      230
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0022": [
+    {
+     "key": "taunt.15",
+     "text": "Give it a shot\nif you dare.",
+     "box": [
+      0,
+      0,
+      675,
+      198
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0023": [
+    {
+     "key": "taunt.16",
+     "text": "You sure you've got\nthe nerve?",
+     "box": [
+      0,
+      0,
+      651,
+      187
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ]
+  },
+  "tanka_serifu_koi": {
+   "0007": [
+    {
+     "key": "taunt.0",
+     "text": "My heart won't stop\npounding.",
+     "box": [
+      0,
+      0,
+      677,
+      218
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0008": [
+    {
+     "key": "taunt.1",
+     "text": "Tell me what I'm\nfeeling.",
+     "box": [
+      0,
+      0,
+      667,
+      221
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0009": [
+    {
+     "key": "taunt.2",
+     "text": "You make me\nblush when you stare.",
+     "box": [
+      0,
+      0,
+      814,
+      261
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0010": [
+    {
+     "key": "taunt.3",
+     "text": "Somehow my heart\nfeels warm.",
+     "box": [
+      0,
+      0,
+      602,
+      195
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0011": [
+    {
+     "key": "taunt.4",
+     "text": "Just talking\nto you makes me happy.",
+     "box": [
+      0,
+      0,
+      537,
+      207
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0012": [
+    {
+     "key": "taunt.5",
+     "text": "Do you hate me?",
+     "box": [
+      0,
+      0,
+      728,
+      234
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0013": [
+    {
+     "key": "taunt.6",
+     "text": "It hurts too much\nto fight you.",
+     "box": [
+      0,
+      0,
+      671,
+      204
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0014": [
+    {
+     "key": "taunt.7",
+     "text": "Could this be my heart\nfluttering?!",
+     "box": [
+      0,
+      0,
+      790,
+      227
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0015": [
+    {
+     "key": "taunt.8",
+     "text": "I want to tell you\nhow I feel.",
+     "box": [
+      0,
+      0,
+      750,
+      195
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0016": [
+    {
+     "key": "taunt.9",
+     "text": "That glare\nof yours hurts.",
+     "box": [
+      0,
+      0,
+      755,
+      206
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0017": [
+    {
+     "key": "taunt.10",
+     "text": "We can't\nleave things like this!",
+     "box": [
+      0,
+      0,
+      785,
+      214
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0018": [
+    {
+     "key": "taunt.11",
+     "text": "I want to\nget closer to you!",
+     "box": [
+      0,
+      0,
+      638,
+      186
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0019": [
+    {
+     "key": "taunt.12",
+     "text": "I'll fight with all\nmy heart!",
+     "box": [
+      0,
+      0,
+      652,
+      175
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0020": [
+    {
+     "key": "taunt.13",
+     "text": "Do you really\nknow how I feel?",
+     "box": [
+      0,
+      0,
+      798,
+      246
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0021": [
+    {
+     "key": "taunt.14",
+     "text": "No joke. I mean\nevery word.",
+     "box": [
+      0,
+      0,
+      679,
+      198
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0022": [
+    {
+     "key": "taunt.15",
+     "text": "You're\nspecial to me!",
+     "box": [
+      0,
+      0,
+      558,
+      212
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0023": [
+    {
+     "key": "taunt.16",
+     "text": "I'm sure\nthis is fate.",
+     "box": [
+      0,
+      0,
+      678,
+      188
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ]
+  },
+  "tanka_serifu_tyou": {
+   "0007": [
+    {
+     "key": "taunt.0",
+     "text": "Get down\nin the dirt!",
+     "box": [
+      0,
+      0,
+      578,
+      190
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0008": [
+    {
+     "key": "taunt.1",
+     "text": "I'd love\nto see you cry.",
+     "box": [
+      0,
+      0,
+      600,
+      204
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0009": [
+    {
+     "key": "taunt.2",
+     "text": "How long can you last\nagainst me?",
+     "box": [
+      0,
+      0,
+      602,
+      204
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0010": [
+    {
+     "key": "taunt.3",
+     "text": "Get serious\nor you'll get hurt.",
+     "box": [
+      0,
+      0,
+      728,
+      203
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0011": [
+    {
+     "key": "taunt.4",
+     "text": "The weakest\ndogs bark the loudest.",
+     "box": [
+      0,
+      0,
+      689,
+      224
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0012": [
+    {
+     "key": "taunt.5",
+     "text": "Spare me\nthe lame taunts.",
+     "box": [
+      0,
+      0,
+      669,
+      205
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0013": [
+    {
+     "key": "taunt.6",
+     "text": "Quit running\nand come at me.",
+     "box": [
+      0,
+      0,
+      823,
+      242
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0014": [
+    {
+     "key": "taunt.7",
+     "text": "Lose that sorry\nlook.",
+     "box": [
+      0,
+      0,
+      668,
+      185
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0015": [
+    {
+     "key": "taunt.8",
+     "text": "Bow down\nat my feet.",
+     "box": [
+      0,
+      0,
+      674,
+      178
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0016": [
+    {
+     "key": "taunt.9",
+     "text": "You, beat me?\nGood one.",
+     "box": [
+      0,
+      0,
+      820,
+      227
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0017": [
+    {
+     "key": "taunt.10",
+     "text": "It's too late for tears\nto save you.",
+     "box": [
+      0,
+      0,
+      605,
+      186
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0018": [
+    {
+     "key": "taunt.11",
+     "text": "You might\nhelp me kill time.",
+     "box": [
+      0,
+      0,
+      754,
+      219
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0019": [
+    {
+     "key": "taunt.12",
+     "text": "Small fry,\nget out of my way.",
+     "box": [
+      0,
+      0,
+      748,
+      223
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0020": [
+    {
+     "key": "taunt.13",
+     "text": "It's obvious\nwho's stronger, right?",
+     "box": [
+      0,
+      0,
+      648,
+      224
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0021": [
+    {
+     "key": "taunt.14",
+     "text": "Apologize\nwith your life!",
+     "box": [
+      0,
+      0,
+      631,
+      232
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0022": [
+    {
+     "key": "taunt.15",
+     "text": "Are your legs\nshaking?",
+     "box": [
+      0,
+      0,
+      798,
+      252
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ],
+   "0023": [
+    {
+     "key": "taunt.16",
+     "text": "Scared? Wanna\ncall it off?",
+     "box": [
+      0,
+      0,
+      722,
+      202
+     ],
+     "color": "white",
+     "ground": "clear",
+     "angle": -5,
+     "align": "center",
+     "weight": "heavy",
+     "outline": "ink"
+    }
+   ]
+  }
+ }
+}

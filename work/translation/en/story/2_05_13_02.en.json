@@ -1,0 +1,117 @@
+{
+  "name": "2_05_13_02.ks",
+  "offset": 26224,
+  "head": 245,
+  "size": 2848,
+  "count": 121,
+  "tag": "0xae8ece30a9e8c375",
+  "source_sha256": "639e4121c3120262ebebb6f182710621aecd43af0444cc6eee9a893b4b01213d",
+  "labels": {
+    "118": "Konparu",
+    "116": "Minowa"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 74,
+      "slot": 103,
+      "en": "Whew! It's over!"
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 118,
+      "slot": 106,
+      "en": "Only the morning session."
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 74,
+      "slot": 94,
+      "en": "Ugh... Don't remind me. I was enjoying my freedom. Right, Totomaru?",
+      "flat": 95
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 116,
+      "slot": 91,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 74,
+      "slot": 92,
+      "en": "Um, Totomaru? Are you okay?"
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 116,
+      "slot": 100,
+      "en": "Huh?! What is it?"
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 74,
+      "slot": 93,
+      "en": "Oh, you just seemed a little out of it..."
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 74,
+      "slot": 107,
+      "en": "Are you still thinking about him? About Tatsuo-kun?",
+      "flat": 108
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 116,
+      "slot": 104,
+      "en": "D-don't be stupid! I'm great! I'm not worried about Tatsuo one bit.",
+      "flat": 105
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 74,
+      "slot": 91,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 116,
+      "slot": 101,
+      "en": "If anything, my only problem is I got no problems...",
+      "flat": 102
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 116,
+      "slot": 97,
+      "en": "Oh, wait! English this afternoon! Crap, there's a problem. I haven't studied at all!",
+      "flat": 98
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 116,
+      "slot": 99,
+      "en": "So, uh, sorry. I'm heading back to class."
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 74,
+      "slot": 91,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 118,
+      "slot": 109,
+      "en": "He's putting on a brave face. But knowing him, he'll bounce back soon. Don't worry.",
+      "flat": 110
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 74,
+      "slot": 96,
+      "en": "Yeah, you're right..."
+    }
+  ]
+}

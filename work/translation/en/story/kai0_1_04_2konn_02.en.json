@@ -1,0 +1,72 @@
+{
+  "name": "kai0_1_04_2konn_02.ks",
+  "offset": 71838,
+  "head": 704,
+  "size": 13028,
+  "count": 350,
+  "tag": "0xf22a502c8fe38f1",
+  "source_sha256": "d1c69009eb73433126934fc2874fa755ae7519889ad495155efbcb268f23c0c9",
+  "labels": {
+    "343": "Konparu"
+  },
+  "rows": [
+    {
+      "id": "repstart.001",
+      "speaker": 343,
+      "slot": 311,
+      "en": "What? Here to pick another fight?",
+      "flat": 312
+    },
+    {
+      "id": "repstart.002",
+      "speaker": 265,
+      "slot": 308,
+      "en": "Yeah. Is there really no way you'll say yes?"
+    },
+    {
+      "id": "repstart.003",
+      "speaker": 343,
+      "slot": 316,
+      "en": "Of course not."
+    },
+    {
+      "id": "repstart.004",
+      "speaker": 265,
+      "slot": 309,
+      "en": "Th-Then just one thing! Could you at least answer a question for me?",
+      "flat": 310
+    },
+    {
+      "id": "repstart.005",
+      "speaker": 265,
+      "slot": 346,
+      "en": "(I've got to get a little closer to Konparu-kun, at least.)"
+    },
+    {
+      "id": "repstart.006",
+      "speaker": 265,
+      "slot": 347,
+      "en": "(Maybe then I'll understand why he's so set against fighting me.)",
+      "flat": 348
+    },
+    {
+      "id": "repstart.007",
+      "speaker": 343,
+      "slot": 314,
+      "en": "Why should I have to answer... No, even this conversation is a waste of time.",
+      "flat": 315
+    },
+    {
+      "id": "repstart.008",
+      "speaker": 343,
+      "slot": 313,
+      "en": "Fine. Hurry up and ask. As soon as I answer, I'm leaving."
+    },
+    {
+      "id": "repstart.009",
+      "speaker": 265,
+      "slot": 349,
+      "en": "(What I want to ask Konparu-kun is...)"
+    }
+  ]
+}

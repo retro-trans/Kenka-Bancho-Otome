@@ -1,0 +1,94 @@
+{
+  "name": "kai1_3_06_2konn_03.ks",
+  "offset": 16425,
+  "head": 185,
+  "size": 2688,
+  "count": 91,
+  "tag": "0xee789134a44b5714",
+  "source_sha256": "39807367be0695c30ce9ef7c7b4861e54d79defb0d273bfcd33f12e5973428f4",
+  "labels": {
+    "87": "Konparu"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 53,
+      "slot": 75,
+      "en": "This just occurred to me, Konparu-kun. Do you have a type?",
+      "flat": 76
+    },
+    {
+      "id": "start.002",
+      "speaker": 87,
+      "slot": 65,
+      "en": "...Are you asking what kind of women I like?",
+      "flat": 66
+    },
+    {
+      "id": "start.003",
+      "speaker": 87,
+      "slot": 79,
+      "en": "How could I have a type when I can't stand girls?",
+      "flat": 80
+    },
+    {
+      "id": "start.004",
+      "speaker": 53,
+      "slot": 69,
+      "en": "Hmm, good point... Oh!"
+    },
+    {
+      "id": "start.005",
+      "speaker": 53,
+      "slot": 77,
+      "en": "If you don't like girls... D-do you like guys better?",
+      "flat": 78
+    },
+    {
+      "id": "start.006",
+      "speaker": 87,
+      "slot": 64,
+      "en": "...What?"
+    },
+    {
+      "id": "start.007",
+      "speaker": 53,
+      "slot": 81,
+      "en": "Oh! S-sorry! Don't get so mad!",
+      "flat": 82
+    },
+    {
+      "id": "start.008",
+      "speaker": 87,
+      "slot": 73,
+      "en": "Then don't ask ridiculous questions. Of course I don't.",
+      "flat": 74
+    },
+    {
+      "id": "start.009",
+      "speaker": 53,
+      "slot": 71,
+      "en": "I know, but we never talk about this stuff, so I was curious. ...You really don't have a type?",
+      "flat": 72
+    },
+    {
+      "id": "start.010",
+      "speaker": 87,
+      "slot": 67,
+      "en": "...If I had to choose, I'd want someone strong-willed who has her act together. Assuming there's a girl like that out there.",
+      "flat": 68
+    },
+    {
+      "id": "start.011",
+      "speaker": 53,
+      "slot": 90,
+      "en": "(Wow, that sounds like a high bar...)"
+    },
+    {
+      "id": "start.012",
+      "speaker": 87,
+      "slot": 70,
+      "en": "Satisfied? See you."
+    }
+  ]
+}

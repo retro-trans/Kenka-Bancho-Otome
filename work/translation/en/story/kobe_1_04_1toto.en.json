@@ -1,0 +1,388 @@
+{
+  "name": "kobe_1_04_1toto.ks",
+  "offset": 78598,
+  "head": 437,
+  "size": 9198,
+  "count": 217,
+  "tag": "0xc2a1616798e9dfbe",
+  "source_sha256": "648011d0dd991c4d835bb1dbf28a952873d288891dcbee15b7e4a596826701ae",
+  "labels": {
+    "201": "Minowa"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 201,
+      "slot": 179,
+      "en": "Mmm, finally! Homeroom took forever!",
+      "flat": 180
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 102,
+      "slot": 160,
+      "en": "Didn't you sleep through most of it, Totomaru?"
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 201,
+      "slot": 151,
+      "en": "Did I? Hey, Hikaru, on the way home, let's hit the arcade!",
+      "flat": 152
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 102,
+      "slot": 138,
+      "en": "What?!"
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 201,
+      "slot": 193,
+      "en": "What's with that face? You don't wanna go?"
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 102,
+      "slot": 147,
+      "en": "No, it's just... Did you say we should go to the arcade?",
+      "flat": 148
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 102,
+      "slot": 153,
+      "en": "And before that, did you say \"on the way home\"?"
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 201,
+      "slot": 169,
+      "en": "Huh? Yeah, I did..."
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 102,
+      "slot": 216,
+      "en": "(I knew I heard him right!)"
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 201,
+      "slot": 176,
+      "en": "Whoa! What is it?!"
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 102,
+      "slot": 187,
+      "en": "Totomaru, are you asking me to walk home with you?",
+      "flat": 188
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 102,
+      "slot": 149,
+      "en": "And you want us to stop somewhere together on our way home from school?",
+      "flat": 150
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 201,
+      "slot": 125,
+      "en": "Uh, yeah?"
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 102,
+      "slot": 190,
+      "en": "!"
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 102,
+      "slot": 211,
+      "en": "(I'm so happy... I get to walk home with someone!)"
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 102,
+      "slot": 212,
+      "en": "(I've never stopped anywhere with a friend after school before. And Totomaru's the one who asked me!)",
+      "flat": 213
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 102,
+      "slot": 129,
+      "en": "Thank you, Totomaru! I'll go! I'd love to go!",
+      "flat": 131
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 201,
+      "slot": 174,
+      "en": "Whoa! Okay, okay! Back up a little!",
+      "flat": 175
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 102,
+      "slot": 121,
+      "en": "Oh, sorry... I got carried away. I was just so happy we'd get to hang out after school.",
+      "flat": 122
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 201,
+      "slot": 190,
+      "en": "!"
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 102,
+      "slot": 192,
+      "en": "Hm? What's wrong, Totomaru?"
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 201,
+      "slot": 163,
+      "en": "N-Nothing! Don't go around with that goofy look on your face! You're gonna get picked on!",
+      "flat": 164
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 102,
+      "slot": 191,
+      "en": "Huh? Okay."
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 201,
+      "slot": 159,
+      "en": "Anyway, aren't you making kind of a big deal out of one little stop?"
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 102,
+      "slot": 154,
+      "en": "Well, I never had any friends, so I've never done this before. Actually, I've never been to an arcade either.",
+      "flat": 155
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 201,
+      "slot": 185,
+      "en": "Seriously?! You're the first person I've ever met who hasn't."
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 102,
+      "slot": 141,
+      "en": "Huh? Is it that weird?"
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 201,
+      "slot": 143,
+      "en": "Not weird, exactly... More like, I feel bad for you. You really were lonely, huh?",
+      "flat": 144
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 102,
+      "slot": 208,
+      "en": "(Ouch. Right through the heart...)"
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 201,
+      "slot": 161,
+      "en": "But it's okay, Hikaru! I'm sticking with you till you've had your fill. So get ready to play!",
+      "flat": 162
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 102,
+      "slot": 134,
+      "en": "O-Okay! I will!"
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 201,
+      "slot": 158,
+      "en": "Whew... We really went all out."
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 102,
+      "slot": 136,
+      "en": "Yeah! We couldn't play everything, but I think we got through about half the games.",
+      "flat": 137
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 201,
+      "slot": 181,
+      "en": "Man, you were so excited. It was hilarious watching you.",
+      "flat": 182
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 102,
+      "slot": 157,
+      "en": "Was it that bad? Ugh, how embarrassing..."
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 201,
+      "slot": 132,
+      "en": "Nothing wrong with that. You've got a knack for games, too. Get into it and you'll be good in no time.",
+      "flat": 133
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 102,
+      "slot": 183,
+      "en": "Really? That means a lot coming from you, Totomaru. You're so good at them.",
+      "flat": 184
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 102,
+      "slot": 206,
+      "en": "(Just how I pictured it. Maybe it'd be different at a girls' school, but walking home chatting with a friend is fun!)",
+      "flat": 207
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 201,
+      "slot": 123,
+      "en": "Oh, right. Hikaru, hold out your hand.",
+      "flat": 124
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 102,
+      "slot": 177,
+      "en": "Wow! Look at all that chocolate and candy! Where'd you...?",
+      "flat": 178
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 201,
+      "slot": 170,
+      "en": "Hehe. I scooped it all up in one go while you were getting change.",
+      "flat": 171
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 102,
+      "slot": 139,
+      "en": "Huh? You won it, Totomaru. Are you sure I can have it?",
+      "flat": 140
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 201,
+      "slot": 165,
+      "en": "What are you talking about? Who cares who won it? Come on, let's share.",
+      "flat": 166
+    },
+    {
+      "id": "dummy1.044",
+      "speaker": 102,
+      "slot": 186,
+      "en": "Totomaru..."
+    },
+    {
+      "id": "select01.001",
+      "speaker": 102,
+      "slot": 126,
+      "en": "Thanks... This is what being young is all about, isn't it?",
+      "flat": 127
+    },
+    {
+      "id": "select01.002",
+      "speaker": 201,
+      "slot": 189,
+      "en": "Being young?"
+    },
+    {
+      "id": "select01.003",
+      "speaker": 102,
+      "slot": 135,
+      "en": "Yeah. Sharing sweets with a friend and stuff like that."
+    },
+    {
+      "id": "select01.004",
+      "speaker": 201,
+      "slot": 145,
+      "en": "You think so? It's kinda embarrassing seeing you get that worked up over it... But I guess it does feel that way.",
+      "flat": 146
+    },
+    {
+      "id": "select01.005",
+      "speaker": 102,
+      "slot": 209,
+      "en": "(From now on, walking home together like this is going to be an everyday thing, isn't it?)",
+      "flat": 210
+    },
+    {
+      "id": "select01.006",
+      "speaker": 102,
+      "slot": 214,
+      "en": "(I'm still so nervous about taking over Shishiku, but I'd be really happy if we could do this every day.)",
+      "flat": 215
+    },
+    {
+      "id": "select02.001",
+      "speaker": 102,
+      "slot": 128,
+      "en": "Thanks, Totomaru. Next time I'll win some for you.",
+      "flat": 130
+    },
+    {
+      "id": "dummy3.001",
+      "speaker": 201,
+      "slot": 167,
+      "en": "Haha, already talking about next time? You're hooked on the arcade!",
+      "flat": 168
+    },
+    {
+      "id": "dummy3.002",
+      "speaker": 201,
+      "slot": 172,
+      "en": "Hanging out with a buddy like this really is the best. I'm so glad you had fun.",
+      "flat": 173
+    },
+    {
+      "id": "dummy3.003",
+      "speaker": 102,
+      "slot": 156,
+      "en": "That's my line! Let's come back together sometime."
+    },
+    {
+      "id": "dummy3.004",
+      "speaker": 201,
+      "slot": 142,
+      "en": "You bet!"
+    },
+    {
+      "id": "dummy3.005",
+      "speaker": 102,
+      "slot": 209,
+      "en": "(From now on, walking home together like this is going to be an everyday thing, isn't it?)",
+      "flat": 210
+    },
+    {
+      "id": "dummy3.006",
+      "speaker": 102,
+      "slot": 214,
+      "en": "(I'm still so nervous about taking over Shishiku, but I'd be really happy if we could do this every day.)",
+      "flat": 215
+    }
+  ]
+}

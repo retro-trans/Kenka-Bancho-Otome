@@ -1,0 +1,708 @@
+{
+  "name": "scenario149",
+  "offset": 15218,
+  "head": 389,
+  "size": 3285,
+  "count": 193,
+  "tag": "0xa902e9ae5c5bc980",
+  "source_sha256": "20ad3e8fdac4b80053117cfbb3216969276cf85c623291763c4dff7849ede1fd",
+  "notes": "Display aliases for the shared character list. Keep all character keys, voice lookups, the nameless marker and all three variable player identities in the source. Explicit scene labels take precedence.",
+  "rows": [
+    {
+      "slot": 18,
+      "en": "Announcer"
+    },
+    {
+      "slot": 19,
+      "en": "Owner"
+    },
+    {
+      "slot": 20,
+      "en": "Photographer"
+    },
+    {
+      "slot": 21,
+      "en": "Reporter"
+    },
+    {
+      "slot": 22,
+      "en": "Shark Gallows"
+    },
+    {
+      "slot": 23,
+      "en": "Staff"
+    },
+    {
+      "slot": 24,
+      "en": "Staff A"
+    },
+    {
+      "slot": 25,
+      "en": "Staff B"
+    },
+    {
+      "slot": 26,
+      "en": "Man in a Suit"
+    },
+    {
+      "slot": 27,
+      "en": "Thug A"
+    },
+    {
+      "slot": 28,
+      "en": "Thug B"
+    },
+    {
+      "slot": 29,
+      "en": "Thug C"
+    },
+    {
+      "slot": 30,
+      "en": "Producer"
+    },
+    {
+      "slot": 31,
+      "en": "Manager"
+    },
+    {
+      "slot": 32,
+      "en": "Yakuza A"
+    },
+    {
+      "slot": 33,
+      "en": "Yakuza B"
+    },
+    {
+      "slot": 34,
+      "en": "Punk A"
+    },
+    {
+      "slot": 35,
+      "en": "Punk B"
+    },
+    {
+      "slot": 36,
+      "en": "Punk C"
+    },
+    {
+      "slot": 37,
+      "en": "Punk D"
+    },
+    {
+      "slot": 38,
+      "en": "Punk E"
+    },
+    {
+      "slot": 39,
+      "en": "Doctor"
+    },
+    {
+      "slot": 40,
+      "en": "Agency Staff"
+    },
+    {
+      "slot": 41,
+      "en": "Staff A"
+    },
+    {
+      "slot": 42,
+      "en": "Staff B"
+    },
+    {
+      "slot": 43,
+      "en": "Rival Punk A"
+    },
+    {
+      "slot": 44,
+      "en": "Rival Punk B"
+    },
+    {
+      "slot": 45,
+      "en": "Rival Punk C"
+    },
+    {
+      "slot": 46,
+      "en": "Rival Punk D"
+    },
+    {
+      "slot": 47,
+      "en": "Rival Punk E"
+    },
+    {
+      "slot": 48,
+      "en": "Maekawa"
+    },
+    {
+      "slot": 49,
+      "en": "Doctor"
+    },
+    {
+      "slot": 50,
+      "en": "Tomoko"
+    },
+    {
+      "slot": 51,
+      "en": "Host"
+    },
+    {
+      "slot": 52,
+      "en": "Nozomi"
+    },
+    {
+      "slot": 53,
+      "en": "Nozomi"
+    },
+    {
+      "slot": 54,
+      "en": "Mr. Kira"
+    },
+    {
+      "slot": 55,
+      "en": "Kira"
+    },
+    {
+      "slot": 56,
+      "en": "Kira"
+    },
+    {
+      "slot": 57,
+      "en": "Mr. Kira"
+    },
+    {
+      "slot": 58,
+      "en": "Director"
+    },
+    {
+      "slot": 59,
+      "en": "Sakaguchi"
+    },
+    {
+      "slot": 60,
+      "en": "Sakaguchi"
+    },
+    {
+      "slot": 61,
+      "en": "Sakaura"
+    },
+    {
+      "slot": 62,
+      "en": "Schoolgirl"
+    },
+    {
+      "slot": 63,
+      "en": "Schoolgirl A"
+    },
+    {
+      "slot": 64,
+      "en": "Schoolgirl B"
+    },
+    {
+      "slot": 65,
+      "en": "Schoolgirl C"
+    },
+    {
+      "slot": 66,
+      "en": "Girl A"
+    },
+    {
+      "slot": 67,
+      "en": "Girl B"
+    },
+    {
+      "slot": 68,
+      "en": "Girl C"
+    },
+    {
+      "slot": 69,
+      "en": "Customer"
+    },
+    {
+      "slot": 70,
+      "en": "Customer A"
+    },
+    {
+      "slot": 71,
+      "en": "Customer B"
+    },
+    {
+      "slot": 72,
+      "en": "Customer C"
+    },
+    {
+      "slot": 73,
+      "en": "Woman A"
+    },
+    {
+      "slot": 74,
+      "en": "Young Kira"
+    },
+    {
+      "slot": 75,
+      "en": "Young Kira"
+    },
+    {
+      "slot": 76,
+      "en": "Grade Head"
+    },
+    {
+      "slot": 77,
+      "en": "Minoru"
+    },
+    {
+      "slot": 78,
+      "en": "Boy A"
+    },
+    {
+      "slot": 79,
+      "en": "Boy B"
+    },
+    {
+      "slot": 80,
+      "en": "Muscular Man"
+    },
+    {
+      "slot": 81,
+      "en": "Muscular Man A"
+    },
+    {
+      "slot": 82,
+      "en": "Muscular Man B"
+    },
+    {
+      "slot": 83,
+      "en": "Yamamoto"
+    },
+    {
+      "slot": 84,
+      "en": "Kudo"
+    },
+    {
+      "slot": 85,
+      "en": "Regular A"
+    },
+    {
+      "slot": 86,
+      "en": "Regular B"
+    },
+    {
+      "slot": 87,
+      "en": "Regular C"
+    },
+    {
+      "slot": 88,
+      "en": "Uramijima A"
+    },
+    {
+      "slot": 89,
+      "en": "Uramijima B"
+    },
+    {
+      "slot": 90,
+      "en": "Uramijima C"
+    },
+    {
+      "slot": 91,
+      "en": "Uramijima D"
+    },
+    {
+      "slot": 92,
+      "en": "Uramijima E"
+    },
+    {
+      "slot": 93,
+      "en": "Uramijima F"
+    },
+    {
+      "slot": 94,
+      "en": "Uramijima G"
+    },
+    {
+      "slot": 95,
+      "en": "Uramijima H"
+    },
+    {
+      "slot": 96,
+      "en": "Uramijima Boss"
+    },
+    {
+      "slot": 97,
+      "en": "Underboss"
+    },
+    {
+      "slot": 98,
+      "en": "Teacher"
+    },
+    {
+      "slot": 99,
+      "en": "Staff"
+    },
+    {
+      "slot": 100,
+      "en": "Dandan Noodles"
+    },
+    {
+      "slot": 101,
+      "en": "Shrine Clerk"
+    },
+    {
+      "slot": 102,
+      "en": "Teacher"
+    },
+    {
+      "slot": 103,
+      "en": "Vice Principal"
+    },
+    {
+      "slot": 104,
+      "en": "Minowa's Mom"
+    },
+    {
+      "slot": 105,
+      "en": "Minowa's Dad"
+    },
+    {
+      "slot": 106,
+      "en": "Mirako"
+    },
+    {
+      "slot": 107,
+      "en": "Mirako"
+    },
+    {
+      "slot": 108,
+      "en": "Mirako Fan A"
+    },
+    {
+      "slot": 109,
+      "en": "Mirako Fan B"
+    },
+    {
+      "slot": 110,
+      "en": "Mirako Fan C"
+    },
+    {
+      "slot": 111,
+      "en": "Principal"
+    },
+    {
+      "slot": 112,
+      "en": "Peach Punk A"
+    },
+    {
+      "slot": 113,
+      "en": "Sakuragi"
+    },
+    {
+      "slot": 114,
+      "en": "Plum Punk A"
+    },
+    {
+      "slot": 115,
+      "en": "Camellia A"
+    },
+    {
+      "slot": 116,
+      "en": "Tadashi"
+    },
+    {
+      "slot": 117,
+      "en": "Mutake"
+    },
+    {
+      "slot": 118,
+      "en": "Ushimata A"
+    },
+    {
+      "slot": 119,
+      "en": "Ushimata B"
+    },
+    {
+      "slot": 120,
+      "en": "Ushimata C"
+    },
+    {
+      "slot": 121,
+      "en": "Ushimata D"
+    },
+    {
+      "slot": 122,
+      "en": "Ushimata E"
+    },
+    {
+      "slot": 123,
+      "en": "Ushimata F"
+    },
+    {
+      "slot": 124,
+      "en": "Ushimata G"
+    },
+    {
+      "slot": 125,
+      "en": "Makita"
+    },
+    {
+      "slot": 126,
+      "en": "Shishiku A"
+    },
+    {
+      "slot": 127,
+      "en": "Shishiku B"
+    },
+    {
+      "slot": 128,
+      "en": "Student"
+    },
+    {
+      "slot": 129,
+      "en": "Shishiku A"
+    },
+    {
+      "slot": 130,
+      "en": "Shishiku B"
+    },
+    {
+      "slot": 131,
+      "en": "Student A"
+    },
+    {
+      "slot": 132,
+      "en": "Student B"
+    },
+    {
+      "slot": 133,
+      "en": "Yuka"
+    },
+    {
+      "slot": 134,
+      "en": "Man"
+    },
+    {
+      "slot": 135,
+      "en": "Man A"
+    },
+    {
+      "slot": 136,
+      "en": "Man B"
+    },
+    {
+      "slot": 137,
+      "en": "Tatesato"
+    },
+    {
+      "slot": 138,
+      "en": "Minowa"
+    },
+    {
+      "slot": 139,
+      "en": "Minowa"
+    },
+    {
+      "slot": 140,
+      "en": "Underlings"
+    },
+    {
+      "slot": 141,
+      "en": "Kikukawa"
+    },
+    {
+      "slot": 142,
+      "en": "Wisteria A"
+    },
+    {
+      "slot": 143,
+      "en": "Hebikawa"
+    },
+    {
+      "slot": 144,
+      "en": "Woman"
+    },
+    {
+      "slot": 145,
+      "en": "Spectator A"
+    },
+    {
+      "slot": 146,
+      "en": "Spectator B"
+    },
+    {
+      "slot": 147,
+      "en": "Spectator C"
+    },
+    {
+      "slot": 148,
+      "en": "Spectator D"
+    },
+    {
+      "slot": 149,
+      "en": "Spectator E"
+    },
+    {
+      "slot": 150,
+      "en": "Officer A"
+    },
+    {
+      "slot": 151,
+      "en": "Officer B"
+    },
+    {
+      "slot": 152,
+      "en": "Henchman"
+    },
+    {
+      "slot": 153,
+      "en": "Henchman A"
+    },
+    {
+      "slot": 154,
+      "en": "Henchman B"
+    },
+    {
+      "slot": 155,
+      "en": "Konparu's Mom"
+    },
+    {
+      "slot": 156,
+      "en": "Konparu"
+    },
+    {
+      "slot": 157,
+      "en": "Konparu"
+    },
+    {
+      "slot": 158,
+      "en": "Shizuki"
+    },
+    {
+      "slot": 159,
+      "en": "Hikaru"
+    },
+    {
+      "slot": 161,
+      "en": "Hikaru"
+    },
+    {
+      "slot": 162,
+      "en": "Kenji"
+    },
+    {
+      "slot": 163,
+      "en": "Mr. Onigashima"
+    },
+    {
+      "slot": 164,
+      "en": "Onigashima A"
+    },
+    {
+      "slot": 165,
+      "en": "Onigashima B"
+    },
+    {
+      "slot": 166,
+      "en": "Onigashima C"
+    },
+    {
+      "slot": 167,
+      "en": "Onigashima D"
+    },
+    {
+      "slot": 168,
+      "en": "Onigashima E"
+    },
+    {
+      "slot": 169,
+      "en": "Onigashima F"
+    },
+    {
+      "slot": 170,
+      "en": "Houoh"
+    },
+    {
+      "slot": 171,
+      "en": "Houoh"
+    },
+    {
+      "slot": 172,
+      "en": "Man in Black"
+    },
+    {
+      "slot": 173,
+      "en": "Man in Black A"
+    },
+    {
+      "slot": 174,
+      "en": "Man in Black B"
+    },
+    {
+      "slot": 175,
+      "en": "First-Year"
+    },
+    {
+      "slot": 176,
+      "en": "1st Year A"
+    },
+    {
+      "slot": 177,
+      "en": "1st Year B"
+    },
+    {
+      "slot": 178,
+      "en": "1st Year C"
+    },
+    {
+      "slot": 179,
+      "en": "1st Year D"
+    },
+    {
+      "slot": 180,
+      "en": "1st Year E"
+    },
+    {
+      "slot": 181,
+      "en": "1st Year F"
+    },
+    {
+      "slot": 182,
+      "en": "1st Year G"
+    },
+    {
+      "slot": 183,
+      "en": "Number 104"
+    },
+    {
+      "slot": 184,
+      "en": "Number 105"
+    },
+    {
+      "slot": 185,
+      "en": "2nd Year A"
+    },
+    {
+      "slot": 186,
+      "en": "2nd Year B"
+    },
+    {
+      "slot": 187,
+      "en": "2nd Year C"
+    },
+    {
+      "slot": 188,
+      "en": "2nd Year D"
+    },
+    {
+      "slot": 189,
+      "en": "2nd Year E"
+    },
+    {
+      "slot": 190,
+      "en": "2nd Year F"
+    },
+    {
+      "slot": 191,
+      "en": "3rd Year A"
+    },
+    {
+      "slot": 192,
+      "en": "3rd Year B"
+    }
+  ]
+}

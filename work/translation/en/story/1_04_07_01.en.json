@@ -1,0 +1,273 @@
+{
+  "name": "1_04_07_01.ks",
+  "offset": 53971,
+  "head": 349,
+  "size": 6606,
+  "count": 173,
+  "tag": "0xf1b6a27df5f69ad7",
+  "source_sha256": "5eaa71bea8f9a516c2a72ab248e3a9cfa3dfd16dccc8c8d1aa52cbf464122d0a",
+  "labels": {
+    "156": "Minowa"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 85,
+      "slot": 170,
+      "en": "(That guy Snake said there'd be a battle royal. Last one standing gets to lead the first-years...)",
+      "flat": 171
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 85,
+      "slot": 164,
+      "en": "(I wonder what's going to happen now.)"
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 85,
+      "slot": 161,
+      "en": "(Still...)"
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 85,
+      "slot": 145,
+      "en": "Buddies?"
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 85,
+      "slot": 106,
+      "en": "...Do you mean we're friends?"
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 85,
+      "slot": 132,
+      "en": "Y-You want to be friends? Um... With me?",
+      "flat": 133
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 156,
+      "slot": 112,
+      "en": "Huh? What do you mean, want to be? I thought we were buddies already.",
+      "flat": 113
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 85,
+      "slot": 150,
+      "en": "!!"
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 85,
+      "slot": 165,
+      "en": "(A friend, huh...)"
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 85,
+      "slot": 105,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 85,
+      "slot": 160,
+      "en": "(Oh no! I can't stop grinning!)"
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 85,
+      "slot": 166,
+      "en": "(How many years has it been since I made a friend at school? I'm so happy.)",
+      "flat": 167
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 85,
+      "slot": 168,
+      "en": "(I was supposed to be making friends at a girls' school, but...)",
+      "flat": 169
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 85,
+      "slot": 162,
+      "en": "(A friend's a friend! And Totomaru means a lot to me.)",
+      "flat": 163
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 156,
+      "slot": 118,
+      "en": "Hey, Hikaru! Morning!"
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 85,
+      "slot": 134,
+      "en": "T-Totomaru?!"
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 85,
+      "slot": 136,
+      "en": "What are you doing here?"
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 156,
+      "slot": 110,
+      "en": "You said those guys from another school hassled you here yesterday, right? I figured I'd keep watch, just in case.",
+      "flat": 111
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 85,
+      "slot": 116,
+      "en": "What?!"
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 85,
+      "slot": 139,
+      "en": "You mean you're here to make sure I don't get into trouble again?",
+      "flat": 140
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 156,
+      "slot": 108,
+      "en": "Yeah, well, I woke up a little early anyway. I was in the neighborhood, that's all.",
+      "flat": 109
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 156,
+      "slot": 119,
+      "en": "I don't see any of those guys around today, though. Maybe I was worried over nothing.",
+      "flat": 120
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 85,
+      "slot": 125,
+      "en": "Oh, I see. I'm sorry I put you to so much trouble...",
+      "flat": 126
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 156,
+      "slot": 146,
+      "en": "Forget it! We're buddies, right?"
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 85,
+      "slot": 149,
+      "en": "!"
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 85,
+      "slot": 107,
+      "en": "Th-Thanks..."
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 156,
+      "slot": 115,
+      "en": "Huh... Y-Yeah..."
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 156,
+      "slot": 123,
+      "en": "Oh, r-right! More importantly, there's something I need to tell you.",
+      "flat": 124
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 85,
+      "slot": 117,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 156,
+      "slot": 121,
+      "en": "We've got ten days to take down the leaders of the other classes, right?",
+      "flat": 122
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 156,
+      "slot": 128,
+      "en": "We wanna pick a fight with Konparu, but we can't spend all our time on him.",
+      "flat": 129
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 85,
+      "slot": 141,
+      "en": "Do I really have to fight Konparu-kun? Didn't that guy Snake say yesterday that he was the leader of Wisteria Class?",
+      "flat": 142
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 156,
+      "slot": 147,
+      "en": "Sure, you beat Snake, but Konparu's the real top dog. Nobody's gonna give you any credit till you beat him.",
+      "flat": 148
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 85,
+      "slot": 127,
+      "en": "I see..."
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 156,
+      "slot": 130,
+      "en": "So starting today, we've gotta fight the other class leaders while we figure out how to get Konparu to fight.",
+      "flat": 131
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 85,
+      "slot": 135,
+      "en": "Sounds like I've got some rough days ahead..."
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 156,
+      "slot": 137,
+      "en": "For now, we need to dig up some info. Find out what it'll take to get Konparu in the ring.",
+      "flat": 138
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 156,
+      "slot": 143,
+      "en": "I'll ask around. You try talking to Konparu when you get a chance.",
+      "flat": 144
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 85,
+      "slot": 172,
+      "en": "(Talk to Konparu-kun, huh?)"
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 85,
+      "slot": 114,
+      "en": "Okay, I will."
+    }
+  ]
+}

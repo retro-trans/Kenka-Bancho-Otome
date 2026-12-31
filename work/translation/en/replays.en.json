@@ -1,0 +1,1061 @@
+{
+  "name": "config012",
+  "offset": 4882,
+  "head": 1264,
+  "size": 17445,
+  "count": 630,
+  "tag": "0x1bb65402fd3f2b8a",
+  "source_sha256": "5ab24e7fa05632b5b2972d93eeb4378c72bc38d82c141ef4df41c03eeeeb543b",
+  "rows": [
+    {
+      "slot": 464,
+      "start": "toto_01_09.ks",
+      "en": "Minowa Sep"
+    },
+    {
+      "slot": 476,
+      "start": "toto_01_10.ks",
+      "en": "Minowa Oct"
+    },
+    {
+      "slot": 477,
+      "start": "toto_01_11_love_0.ks",
+      "en": "Minowa Nov"
+    },
+    {
+      "slot": 479,
+      "start": "toto_01_11_love_1.ks",
+      "en": "Minowa Nov Romance"
+    },
+    {
+      "slot": 481,
+      "start": "toto_01_12_love.ks",
+      "en": "Minowa Dec Romance"
+    },
+    {
+      "slot": 459,
+      "start": "toto_02_01_love.ks",
+      "en": "Minowa Jan Romance"
+    },
+    {
+      "slot": 461,
+      "start": "toto_02_02_love.ks",
+      "en": "Minowa Feb Romance"
+    },
+    {
+      "slot": 463,
+      "start": "toto_02_03_love.ks",
+      "en": "Minowa Mar Romance"
+    },
+    {
+      "slot": 478,
+      "start": "toto_01_11_yuu.ks",
+      "en": "Minowa Nov Friendship"
+    },
+    {
+      "slot": 480,
+      "start": "toto_01_12_yuu.ks",
+      "en": "Minowa Dec Friendship"
+    },
+    {
+      "slot": 458,
+      "start": "toto_02_01_yuu.ks",
+      "en": "Minowa Jan Friendship"
+    },
+    {
+      "slot": 460,
+      "start": "toto_02_02_yuu.ks",
+      "en": "Minowa Feb Friendship"
+    },
+    {
+      "slot": 462,
+      "start": "toto_02_03_yuu.ks",
+      "en": "Minowa Mar Friendship"
+    },
+    {
+      "slot": 465,
+      "start": "kai0_1_04_1toto_01.ks*repstart",
+      "en": "Minowa Apr Chat 1"
+    },
+    {
+      "slot": 466,
+      "start": "kai0_1_04_1toto_02.ks*repstart",
+      "en": "Minowa Apr Chat 2"
+    },
+    {
+      "slot": 467,
+      "start": "kai0_2_05_1toto_01.ks*repstart",
+      "en": "Minowa May Chat 1"
+    },
+    {
+      "slot": 468,
+      "start": "kai0_2_05_1toto_02.ks*repstart",
+      "en": "Minowa May Chat 2"
+    },
+    {
+      "slot": 469,
+      "start": "kai0_3_06_1toto_01.ks*repstart",
+      "en": "Minowa Jun Chat 1"
+    },
+    {
+      "slot": 470,
+      "start": "kai0_3_06_1toto_02.ks*repstart",
+      "en": "Minowa Jun Chat 2"
+    },
+    {
+      "slot": 472,
+      "start": "kai0_4_07_1toto_01.ks*repstart",
+      "en": "Minowa Jul (School Day)"
+    },
+    {
+      "slot": 471,
+      "start": "kai0_4_07_1toto_01_si.ks*repstart",
+      "en": "Minowa Jul (Day Off)"
+    },
+    {
+      "slot": 473,
+      "start": "kobe_1_04_1toto.ks",
+      "en": "Minowa - Side Story 1"
+    },
+    {
+      "slot": 474,
+      "start": "kobe_2_05_1toto.ks",
+      "en": "Minowa - Side Story 2"
+    },
+    {
+      "slot": 475,
+      "start": "kobe_3_06_1toto.ks",
+      "en": "Minowa - Side Story 3"
+    },
+    {
+      "slot": 508,
+      "start": "konp_01_09.ks",
+      "en": "Konparu Sep"
+    },
+    {
+      "slot": 519,
+      "start": "konp_01_10.ks",
+      "en": "Konparu Oct"
+    },
+    {
+      "slot": 520,
+      "start": "konp_01_11.ks",
+      "en": "Konparu Nov"
+    },
+    {
+      "slot": 521,
+      "start": "konp_01_12_norm.ks",
+      "en": "Konparu Dec"
+    },
+    {
+      "slot": 523,
+      "start": "konp_01_12_love.ks",
+      "en": "Konparu Dec Romance"
+    },
+    {
+      "slot": 503,
+      "start": "konp_02_01_love.ks",
+      "en": "Konparu Jan Romance"
+    },
+    {
+      "slot": 505,
+      "start": "konp_02_02_love.ks",
+      "en": "Konparu Feb Romance"
+    },
+    {
+      "slot": 507,
+      "start": "konp_02_03_love.ks",
+      "en": "Konparu Mar Romance"
+    },
+    {
+      "slot": 522,
+      "start": "konp_01_12_fren.ks",
+      "en": "Konparu Dec Friendship"
+    },
+    {
+      "slot": 502,
+      "start": "konp_02_01_fren.ks",
+      "en": "Konparu Jan Friendship"
+    },
+    {
+      "slot": 504,
+      "start": "konp_02_02_fren.ks",
+      "en": "Konparu Feb Friendship"
+    },
+    {
+      "slot": 506,
+      "start": "konp_02_03_fren.ks",
+      "en": "Konparu Mar Friendship"
+    },
+    {
+      "slot": 509,
+      "start": "kai0_1_04_2konn_01.ks*repstart",
+      "en": "Konparu Apr Chat 1"
+    },
+    {
+      "slot": 510,
+      "start": "kai0_1_04_2konn_02.ks*repstart",
+      "en": "Konparu Apr Chat 2"
+    },
+    {
+      "slot": 511,
+      "start": "kai0_2_05_2konn_01.ks*repstart",
+      "en": "Konparu May Chat 1"
+    },
+    {
+      "slot": 512,
+      "start": "kai0_2_05_2konn_02.ks*repstart",
+      "en": "Konparu May Chat 2"
+    },
+    {
+      "slot": 513,
+      "start": "kai0_3_06_2konn_01.ks*repstart",
+      "en": "Konparu Jun Chat 1"
+    },
+    {
+      "slot": 514,
+      "start": "kai0_3_06_2konn_02.ks*repstart",
+      "en": "Konparu Jun Chat 2"
+    },
+    {
+      "slot": 515,
+      "start": "kai0_4_07_2konn_01.ks*repstart",
+      "en": "Konparu Jul Chat"
+    },
+    {
+      "slot": 516,
+      "start": "kobe_2_05_2konn.ks",
+      "en": "Konparu - Side Story 1"
+    },
+    {
+      "slot": 517,
+      "start": "kobe_3_06_2konn.ks",
+      "en": "Konparu - Side Story 2"
+    },
+    {
+      "slot": 518,
+      "start": "kobe_4_07_2konn.ks",
+      "en": "Konparu - Side Story 3"
+    },
+    {
+      "slot": 434,
+      "start": "kira_01_09.ks",
+      "en": "Kira Sep"
+    },
+    {
+      "slot": 446,
+      "start": "kira_01_10.ks",
+      "en": "Kira Oct"
+    },
+    {
+      "slot": 447,
+      "start": "kira_01_11.ks",
+      "en": "Kira Nov"
+    },
+    {
+      "slot": 448,
+      "start": "kira_01_12_norm.ks",
+      "en": "Kira Dec"
+    },
+    {
+      "slot": 450,
+      "start": "kira_01_12_love.ks",
+      "en": "Kira Dec Romance"
+    },
+    {
+      "slot": 429,
+      "start": "kira_02_01_love.ks",
+      "en": "Kira Jan Romance"
+    },
+    {
+      "slot": 431,
+      "start": "kira_02_02_love.ks",
+      "en": "Kira Feb Romance"
+    },
+    {
+      "slot": 433,
+      "start": "kira_02_03_love.ks",
+      "en": "Kira Mar Romance"
+    },
+    {
+      "slot": 449,
+      "start": "kira_01_12_fren.ks",
+      "en": "Kira Dec Friendship"
+    },
+    {
+      "slot": 428,
+      "start": "kira_02_01_fren.ks",
+      "en": "Kira Jan Friendship"
+    },
+    {
+      "slot": 430,
+      "start": "kira_02_02_fren.ks",
+      "en": "Kira Feb Friendship"
+    },
+    {
+      "slot": 432,
+      "start": "kira_02_03_fren.ks",
+      "en": "Kira Mar Friendship"
+    },
+    {
+      "slot": 435,
+      "start": "kai0_1_04_3kira_01.ks*repstart",
+      "en": "Kira Apr Chat 1"
+    },
+    {
+      "slot": 436,
+      "start": "kai0_1_04_3kira_02.ks*repstart",
+      "en": "Kira Apr Chat 2"
+    },
+    {
+      "slot": 437,
+      "start": "kai0_2_05_3kira_01.ks*repstart",
+      "en": "Kira May Chat 1"
+    },
+    {
+      "slot": 438,
+      "start": "kai0_2_05_3kira_02.ks*repstart",
+      "en": "Kira May Chat 2"
+    },
+    {
+      "slot": 439,
+      "start": "kai0_3_06_3kira_01.ks*repstart",
+      "en": "Kira Jun Chat 1"
+    },
+    {
+      "slot": 440,
+      "start": "kai0_3_06_3kira_02.ks*repstart",
+      "en": "Kira Jun Chat 2"
+    },
+    {
+      "slot": 442,
+      "start": "kai0_4_07_3kira_01.ks*repstart",
+      "en": "Kira Jul (School Day)"
+    },
+    {
+      "slot": 441,
+      "start": "kai0_4_07_3kira_01_si.ks*repstart",
+      "en": "Kira Jul (Day Off)"
+    },
+    {
+      "slot": 443,
+      "start": "kobe_2_05_3kira.ks",
+      "en": "Kira - Side Story 1"
+    },
+    {
+      "slot": 444,
+      "start": "kobe_3_06_3kira.ks",
+      "en": "Kira - Side Story 2"
+    },
+    {
+      "slot": 445,
+      "start": "kobe_4_07_3kira.ks",
+      "en": "Kira - Side Story 3"
+    },
+    {
+      "slot": 488,
+      "start": "mira_01_09.ks",
+      "en": "Mirako Sep"
+    },
+    {
+      "slot": 496,
+      "start": "mira_01_10.ks",
+      "en": "Mirako Oct"
+    },
+    {
+      "slot": 497,
+      "start": "mira_01_11.ks",
+      "en": "Mirako Nov"
+    },
+    {
+      "slot": 499,
+      "start": "mira_01_11_love.ks",
+      "en": "Mirako Nov Romance"
+    },
+    {
+      "slot": 501,
+      "start": "mira_01_12_love.ks",
+      "en": "Mirako Dec Romance"
+    },
+    {
+      "slot": 483,
+      "start": "mira_02_01_love.ks",
+      "en": "Mirako Jan Romance"
+    },
+    {
+      "slot": 485,
+      "start": "mira_02_02_love.ks",
+      "en": "Mirako Feb Romance"
+    },
+    {
+      "slot": 487,
+      "start": "mira_02_03_love.ks",
+      "en": "Mirako Mar Romance"
+    },
+    {
+      "slot": 498,
+      "start": "mira_01_11_fren.ks",
+      "en": "Mirako Nov Friendship"
+    },
+    {
+      "slot": 500,
+      "start": "mira_01_12_fren.ks",
+      "en": "Mirako Dec Friendship"
+    },
+    {
+      "slot": 482,
+      "start": "mira_02_01_fren.ks",
+      "en": "Mirako Jan Friendship"
+    },
+    {
+      "slot": 484,
+      "start": "mira_02_02_fren.ks",
+      "en": "Mirako Feb Friendship"
+    },
+    {
+      "slot": 486,
+      "start": "mira_02_03_fren.ks",
+      "en": "Mirako Mar Friendship"
+    },
+    {
+      "slot": 489,
+      "start": "kai0_2_05_4mira_01.ks*repstart",
+      "en": "Mirako May Chat 1"
+    },
+    {
+      "slot": 490,
+      "start": "kai0_2_05_4mira_02.ks*repstart",
+      "en": "Mirako May Chat 2"
+    },
+    {
+      "slot": 491,
+      "start": "kai0_4_07_4mira_01.ks*repstart",
+      "en": "Mirako Jul Chat 1"
+    },
+    {
+      "slot": 492,
+      "start": "kai0_4_07_4mira_02.ks*repstart",
+      "en": "Mirako Jul Chat 2"
+    },
+    {
+      "slot": 493,
+      "start": "kobe_3_06_4mira.ks",
+      "en": "Mirako - Side Story 1"
+    },
+    {
+      "slot": 494,
+      "start": "kobe_4_07_4mira1.ks",
+      "en": "Mirako - Side Story 2"
+    },
+    {
+      "slot": 495,
+      "start": "kobe_4_07_4mira2.ks",
+      "en": "Mirako - Side Story 3"
+    },
+    {
+      "slot": 528,
+      "start": "houo_01_09.ks",
+      "en": "Houoh Sep"
+    },
+    {
+      "slot": 534,
+      "start": "houo_01_10.ks",
+      "en": "Houoh Oct"
+    },
+    {
+      "slot": 535,
+      "start": "houo_01_11.ks",
+      "en": "Houoh Nov"
+    },
+    {
+      "slot": 536,
+      "start": "houo_01_12.ks",
+      "en": "Houoh Dec"
+    },
+    {
+      "slot": 525,
+      "start": "houo_02_01.ks",
+      "en": "Houoh Jan"
+    },
+    {
+      "slot": 526,
+      "start": "houo_02_02.ks",
+      "en": "Houoh Feb"
+    },
+    {
+      "slot": 527,
+      "start": "houo_02_03.ks",
+      "en": "Houoh Mar"
+    },
+    {
+      "slot": 530,
+      "start": "kai0_3_06_5houo_01.ks*repstart",
+      "en": "Houoh Jun 1 (School)"
+    },
+    {
+      "slot": 529,
+      "start": "kai0_3_06_5houo_01_si.ks*repstart",
+      "en": "Houoh Jun 1 (Day Off)"
+    },
+    {
+      "slot": 531,
+      "start": "kai0_3_06_5houo_02.ks*repstart",
+      "en": "Houoh Jun Chat 2"
+    },
+    {
+      "slot": 532,
+      "start": "kobe_3_06_5houo.ks",
+      "en": "Houoh - Side Story 1"
+    },
+    {
+      "slot": 533,
+      "start": "kobe_4_07_5houo.ks",
+      "en": "Houoh - Side Story 2"
+    },
+    {
+      "slot": 524,
+      "start": "houo_02_01_fren.ks",
+      "en": "Houoh - Bad End"
+    },
+    {
+      "slot": 427,
+      "start": "1_04_04_01.ks",
+      "en": "Prologue"
+    },
+    {
+      "slot": 540,
+      "start": "1_04_04_02.ks",
+      "en": "April 4 Morning 1"
+    },
+    {
+      "slot": 541,
+      "start": "1_04_04_03.ks",
+      "en": "April 4 Morning 2"
+    },
+    {
+      "slot": 542,
+      "start": "1_04_04_04.ks",
+      "en": "April 4 Morning 3"
+    },
+    {
+      "slot": 543,
+      "start": "1_04_04_05.ks",
+      "en": "April 4 Morning 4"
+    },
+    {
+      "slot": 544,
+      "start": "1_04_04_06.ks",
+      "en": "April 4 Morning 5"
+    },
+    {
+      "slot": 545,
+      "start": "1_04_04_07.ks",
+      "en": "April 4 Morning 6"
+    },
+    {
+      "slot": 539,
+      "start": "1_04_04_08.ks",
+      "en": "April 4 Noon"
+    },
+    {
+      "slot": 538,
+      "start": "1_04_04_09.ks",
+      "en": "April 4 Evening"
+    },
+    {
+      "slot": 548,
+      "start": "1_04_05_01.ks",
+      "en": "April 5 Morning"
+    },
+    {
+      "slot": 547,
+      "start": "1_04_05_02.ks",
+      "en": "April 5 Noon"
+    },
+    {
+      "slot": 546,
+      "start": "1_04_05_03.ks",
+      "en": "April 5 Evening"
+    },
+    {
+      "slot": 550,
+      "start": "1_04_06_01.ks",
+      "en": "April 6 Morning"
+    },
+    {
+      "slot": 549,
+      "start": "1_04_06_02.ks",
+      "en": "April 6 Noon"
+    },
+    {
+      "slot": 551,
+      "start": "1_04_07_01.ks",
+      "en": "April 7 Morning"
+    },
+    {
+      "slot": 553,
+      "start": "1_04_08_01.ks",
+      "en": "April 8 Morning"
+    },
+    {
+      "slot": 552,
+      "start": "1_04_08_02.ks",
+      "en": "April 8 Evening"
+    },
+    {
+      "slot": 554,
+      "start": "1_04_09_01.ks",
+      "en": "April 9"
+    },
+    {
+      "slot": 556,
+      "start": "1_04_11_01.ks",
+      "en": "April 11 Morning"
+    },
+    {
+      "slot": 555,
+      "start": "1_04_11_02.ks",
+      "en": "April 11 Noon"
+    },
+    {
+      "slot": 558,
+      "start": "1_04_12_01.ks",
+      "en": "April 12 Morning"
+    },
+    {
+      "slot": 557,
+      "start": "1_04_12_02.ks",
+      "en": "April 12 Evening"
+    },
+    {
+      "slot": 559,
+      "start": "1_04_13_01.ks",
+      "en": "April 13 Morning"
+    },
+    {
+      "slot": 560,
+      "start": "1_04_14_01.ks",
+      "en": "April 14 Morning"
+    },
+    {
+      "slot": 563,
+      "start": "1_04_15_01.ks",
+      "en": "April 15 Morning"
+    },
+    {
+      "slot": 561,
+      "start": "1_04_15_02.ks",
+      "en": "April 15 Evening"
+    },
+    {
+      "slot": 562,
+      "start": "1_04_15_03.ks",
+      "en": "April 15 Night"
+    },
+    {
+      "slot": 564,
+      "start": "1_04_16_01.ks",
+      "en": "April 16"
+    },
+    {
+      "slot": 568,
+      "start": "2_05_02_01.ks",
+      "en": "May 2 Morning"
+    },
+    {
+      "slot": 567,
+      "start": "2_05_02_02.ks",
+      "en": "May 2 Noon"
+    },
+    {
+      "slot": 566,
+      "start": "2_05_02_03.ks",
+      "en": "May 2 Evening"
+    },
+    {
+      "slot": 569,
+      "start": "2_05_03_01.ks",
+      "en": "May 3"
+    },
+    {
+      "slot": 570,
+      "start": "2_05_05_01.ks",
+      "en": "May 4"
+    },
+    {
+      "slot": 571,
+      "start": "2_05_04_01.ks",
+      "en": "May 5 Morning"
+    },
+    {
+      "slot": 573,
+      "start": "2_05_06_01.ks",
+      "en": "May 6 Morning"
+    },
+    {
+      "slot": 572,
+      "start": "2_05_06_02.ks",
+      "en": "May 6 Evening"
+    },
+    {
+      "slot": 574,
+      "start": "2_05_07_01.ks",
+      "en": "May 7"
+    },
+    {
+      "slot": 577,
+      "start": "2_05_09_01.ks",
+      "en": "May 9 Morning"
+    },
+    {
+      "slot": 576,
+      "start": "2_05_09_02.ks",
+      "en": "May 9 Noon"
+    },
+    {
+      "slot": 575,
+      "start": "2_05_09_03.ks",
+      "en": "May 9 Evening"
+    },
+    {
+      "slot": 578,
+      "start": "2_05_10_01.ks",
+      "en": "May 10 Morning"
+    },
+    {
+      "slot": 579,
+      "start": "2_05_11_01.ks",
+      "en": "May 11 Morning"
+    },
+    {
+      "slot": 581,
+      "start": "2_05_12_01.ks",
+      "en": "May 12 Morning"
+    },
+    {
+      "slot": 580,
+      "start": "2_05_12_02.ks",
+      "en": "May 12 Evening"
+    },
+    {
+      "slot": 584,
+      "start": "2_05_13_01.ks",
+      "en": "May 13 Morning"
+    },
+    {
+      "slot": 583,
+      "start": "2_05_13_02.ks",
+      "en": "May 13 Noon"
+    },
+    {
+      "slot": 582,
+      "start": "2_05_13_03.ks",
+      "en": "May 13 Evening"
+    },
+    {
+      "slot": 585,
+      "start": "2_05_18_01.ks",
+      "en": "May 18"
+    },
+    {
+      "slot": 588,
+      "start": "3_06_01_01.ks",
+      "en": "June 1 Morning"
+    },
+    {
+      "slot": 587,
+      "start": "3_06_01_02.ks",
+      "en": "June 1 Noon"
+    },
+    {
+      "slot": 590,
+      "start": "3_06_02_01.ks",
+      "en": "June 2 Morning"
+    },
+    {
+      "slot": 589,
+      "start": "3_06_02_02.ks",
+      "en": "June 2 Night"
+    },
+    {
+      "slot": 591,
+      "start": "3_06_03_01.ks",
+      "en": "June 3 Morning"
+    },
+    {
+      "slot": 592,
+      "start": "3_06_04_01.ks",
+      "en": "June 4"
+    },
+    {
+      "slot": 593,
+      "start": "3_06_06_01.ks",
+      "en": "June 6 Morning"
+    },
+    {
+      "slot": 594,
+      "start": "3_06_07_01.ks",
+      "en": "June 7 Morning"
+    },
+    {
+      "slot": 596,
+      "start": "3_06_08_01.ks",
+      "en": "June 8 Morning"
+    },
+    {
+      "slot": 595,
+      "start": "3_06_08_02.ks",
+      "en": "June 8 Evening"
+    },
+    {
+      "slot": 597,
+      "start": "3_06_09_01.ks",
+      "en": "June 9"
+    },
+    {
+      "slot": 599,
+      "start": "3_06_10_01.ks",
+      "en": "June 10 Morning"
+    },
+    {
+      "slot": 598,
+      "start": "3_06_10_02.ks",
+      "en": "June 10 Evening"
+    },
+    {
+      "slot": 600,
+      "start": "3_06_11_01.ks",
+      "en": "June 11"
+    },
+    {
+      "slot": 604,
+      "start": "4_07_01_01.ks",
+      "en": "July 1 Morning"
+    },
+    {
+      "slot": 603,
+      "start": "4_07_01_02.ks",
+      "en": "July 1 Noon"
+    },
+    {
+      "slot": 605,
+      "start": "4_07_02_01.ks",
+      "en": "July 2"
+    },
+    {
+      "slot": 608,
+      "start": "4_07_04_01.ks",
+      "en": "July 4 Morning"
+    },
+    {
+      "slot": 607,
+      "start": "4_07_04_02.ks",
+      "en": "July 4 Noon"
+    },
+    {
+      "slot": 606,
+      "start": "4_07_04_03.ks",
+      "en": "July 4 Night"
+    },
+    {
+      "slot": 611,
+      "start": "4_07_05_01.ks",
+      "en": "July 5 Morning"
+    },
+    {
+      "slot": 610,
+      "start": "4_07_05_02.ks",
+      "en": "July 5 Noon"
+    },
+    {
+      "slot": 609,
+      "start": "4_07_05_03.ks",
+      "en": "July 5 Night"
+    },
+    {
+      "slot": 612,
+      "start": "4_07_06_01.ks",
+      "en": "July 6 Morning"
+    },
+    {
+      "slot": 614,
+      "start": "4_07_07_01.ks",
+      "en": "July 7 Morning"
+    },
+    {
+      "slot": 613,
+      "start": "4_07_07_02.ks",
+      "en": "July 7 Noon"
+    },
+    {
+      "slot": 615,
+      "start": "4_07_08_01.ks",
+      "en": "July 8 Morning"
+    },
+    {
+      "slot": 617,
+      "start": "4_07_09_00.ks",
+      "en": "July 9 Morning"
+    },
+    {
+      "slot": 616,
+      "start": "4_07_09_01.ks",
+      "en": "July 9 Evening"
+    },
+    {
+      "slot": 618,
+      "start": "4_07_11_01.ks",
+      "en": "July 11 Morning"
+    },
+    {
+      "slot": 621,
+      "start": "4_07_12_01.ks",
+      "en": "July 12 Morning"
+    },
+    {
+      "slot": 620,
+      "start": "4_07_12_02.ks",
+      "en": "July 12 Noon"
+    },
+    {
+      "slot": 619,
+      "start": "4_07_12_03.ks",
+      "en": "July 12 Evening"
+    },
+    {
+      "slot": 622,
+      "start": "4_07_13_01.ks",
+      "en": "July 13 Morning"
+    },
+    {
+      "slot": 625,
+      "start": "4_07_14_01.ks",
+      "en": "July 14 Morning"
+    },
+    {
+      "slot": 624,
+      "start": "4_07_14_02.ks",
+      "en": "July 14 Noon"
+    },
+    {
+      "slot": 623,
+      "start": "4_07_14_03.ks",
+      "en": "July 14 Evening"
+    },
+    {
+      "slot": 628,
+      "start": "4_07_15_01.ks",
+      "en": "July 15 Morning"
+    },
+    {
+      "slot": 627,
+      "start": "4_07_15_02.ks",
+      "en": "July 15 Noon"
+    },
+    {
+      "slot": 626,
+      "start": "4_07_15_03.ks",
+      "en": "July 15 Evening"
+    },
+    {
+      "slot": 629,
+      "start": "4_07_16_01.ks",
+      "en": "July 16"
+    },
+    {
+      "slot": 456,
+      "start": "5_08_01_00.ks",
+      "en": "Summer Break 1"
+    },
+    {
+      "slot": 453,
+      "start": "5_08_01_01.ks",
+      "en": "Summer Break - Minowa"
+    },
+    {
+      "slot": 455,
+      "start": "5_08_01_02.ks",
+      "en": "Summer Break - Konparu"
+    },
+    {
+      "slot": 452,
+      "start": "5_08_01_03.ks",
+      "en": "Summer Break - Kira"
+    },
+    {
+      "slot": 454,
+      "start": "5_08_01_04.ks",
+      "en": "Summer Break - Mirako"
+    },
+    {
+      "slot": 457,
+      "start": "5_08_01_10.ks",
+      "en": "Summer Break 2"
+    },
+    {
+      "slot": 420,
+      "start": "kai1_1_04_0mob_01.ks*repstart",
+      "en": "Other Apr Chat"
+    },
+    {
+      "slot": 421,
+      "start": "kai1_2_05_0mob_01.ks*repstart",
+      "en": "Other May Chat 1"
+    },
+    {
+      "slot": 422,
+      "start": "kai1_2_05_0mob_02.ks*repstart",
+      "en": "Other May Chat 2"
+    },
+    {
+      "slot": 423,
+      "start": "kai1_2_05_0mob_03.ks*repstart",
+      "en": "Other May Chat 3"
+    },
+    {
+      "slot": 424,
+      "start": "kai1_3_06_0mob_01.ks*repstart",
+      "en": "Other Jun Chat"
+    },
+    {
+      "slot": 425,
+      "start": "kobe_1_04_6hika.ks",
+      "en": "Hikaru - Side Story 1"
+    },
+    {
+      "slot": 426,
+      "start": "kobe_2_05_6hika.ks",
+      "en": "Hikaru - Side Story 2"
+    },
+    {
+      "slot": 451,
+      "start": "kobe_4_07_7saka.ks",
+      "en": "Sakaguchi - Side Story"
+    },
+    {
+      "slot": 537,
+      "start": "1_04_15_be.ks",
+      "en": "April Bad End"
+    },
+    {
+      "slot": 565,
+      "start": "2_05_12_01be.ks",
+      "en": "May Bad End"
+    },
+    {
+      "slot": 586,
+      "start": "3_06_07_01be.ks",
+      "en": "June Bad End"
+    },
+    {
+      "slot": 601,
+      "start": "4_07_13_01be.ks",
+      "en": "July Bad End 1"
+    },
+    {
+      "slot": 602,
+      "start": "4_07_16_01be.ks",
+      "en": "July Bad End 2"
+    }
+  ]
+}

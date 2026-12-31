@@ -1,0 +1,113 @@
+{
+  "name": "kai1_3_06_2konn_02.ks",
+  "offset": 25077,
+  "head": 217,
+  "size": 3370,
+  "count": 107,
+  "tag": "0xf578eeb948734299",
+  "source_sha256": "9db11395711f3050f7b14d9aa209fb0b40b344f2c94b348f142a4460f5712e79",
+  "labels": {
+    "104": "Konparu"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 62,
+      "slot": 96,
+      "en": "What kind of student were you in middle school, Konparu-kun?"
+    },
+    {
+      "id": "start.002",
+      "speaker": 104,
+      "slot": 90,
+      "en": "Pretty much the same as I am now."
+    },
+    {
+      "id": "start.003",
+      "speaker": 104,
+      "slot": 94,
+      "en": "Middle school's when I got serious about martial arts. I've been training nonstop ever since.",
+      "flat": 95
+    },
+    {
+      "id": "start.004",
+      "speaker": 104,
+      "slot": 77,
+      "en": "That's when I first made up my mind to protect my family with my own two hands...",
+      "flat": 78
+    },
+    {
+      "id": "start.005",
+      "speaker": 62,
+      "slot": 97,
+      "en": "Konparu-kun?"
+    },
+    {
+      "id": "select01.001",
+      "speaker": 62,
+      "slot": 88,
+      "en": "You made a decision like that back in middle school? That's amazing, Konparu-kun.",
+      "flat": 89
+    },
+    {
+      "id": "select01.002",
+      "speaker": 104,
+      "slot": 91,
+      "en": "It's nothing special. And it's meaningless without the strength to back it up.",
+      "flat": 92
+    },
+    {
+      "id": "select01.003",
+      "speaker": 62,
+      "slot": 79,
+      "en": "No, it's not. Just making that decision is amazing in itself.",
+      "flat": 80
+    },
+    {
+      "id": "select02.001",
+      "speaker": 62,
+      "slot": 93,
+      "en": "Protecting your family... You're a good big brother."
+    },
+    {
+      "id": "select02.002",
+      "speaker": 104,
+      "slot": 84,
+      "en": "Not really. It's what I actually manage to do for them that matters.",
+      "flat": 85
+    },
+    {
+      "id": "select02.003",
+      "speaker": 62,
+      "slot": 86,
+      "en": "Still, if I had a big brother like that, I'd be so happy knowing I could count on him.",
+      "flat": 87
+    },
+    {
+      "id": "dummy1.001",
+      "speaker": 104,
+      "slot": 74,
+      "en": "...You sound just like my little sister."
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 62,
+      "slot": 82,
+      "en": "Huh? Oh, right! I should be taking a page out of your book myself!",
+      "flat": 83
+    },
+    {
+      "id": "select_end.001",
+      "speaker": 104,
+      "slot": 75,
+      "en": "...Forget it. I'm going to train.",
+      "flat": 76
+    },
+    {
+      "id": "select_end.002",
+      "speaker": 62,
+      "slot": 81,
+      "en": "Okay, have fun!"
+    }
+  ]
+}

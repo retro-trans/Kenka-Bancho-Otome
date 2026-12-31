@@ -1,0 +1,87 @@
+{
+  "name": "1_04_13_01.ks",
+  "offset": 19633,
+  "head": 215,
+  "size": 2984,
+  "count": 106,
+  "tag": "0xa3a98a458fb78436",
+  "source_sha256": "da24f3e363d4486082f559d8a3aaebe2034e870e4039563b6f534467a588e2d5",
+  "labels": {
+    "101": "Minowa"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 101,
+      "slot": 88,
+      "en": "Kira, huh... I didn't expect a second-year to show up at this point. What did he want with you, anyway?",
+      "flat": 89
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 63,
+      "slot": 79,
+      "en": "Yeah..."
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 63,
+      "slot": 105,
+      "en": "(What's going through his head?)"
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 101,
+      "slot": 82,
+      "en": "Well, I'm curious about Kira too, but we've only got three days left to settle who's on top.",
+      "flat": 83
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 101,
+      "slot": 92,
+      "en": "Forget the second-years. Even the first-years won't accept you unless you beat Konparu. You've gotta do it, whatever it takes.",
+      "flat": 93
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 101,
+      "slot": 80,
+      "en": "Here's what I've dug up over the last few days. Apparently, Konparu's got a big family.",
+      "flat": 81
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 63,
+      "slot": 94,
+      "en": "A big family?"
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 101,
+      "slot": 90,
+      "en": "He's the oldest. Two little brothers and two little sisters. Five kids in all.",
+      "flat": 91
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 101,
+      "slot": 84,
+      "en": "Can't see how that'll help us get him to fight, though.",
+      "flat": 85
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 63,
+      "slot": 95,
+      "en": "Good point..."
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 101,
+      "slot": 86,
+      "en": "I'll see if I can dig up something better. You spend today keeping tabs on Konparu!",
+      "flat": 87
+    }
+  ]
+}

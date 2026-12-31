@@ -1,0 +1,310 @@
+{
+  "name": "kobe_4_07_4mira1.ks",
+  "offset": 73555,
+  "head": 427,
+  "size": 8906,
+  "count": 212,
+  "tag": "0x9323ccb7ca6b1750",
+  "source_sha256": "b9edfd7a0860504a31c86527e899ecfaa9de27d0e3db799e3aa7dd96026dcf23",
+  "labels": {
+    "200": "Mirako",
+    "211": "???"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 108,
+      "slot": 163,
+      "en": "Sigh... The sky's so blue..."
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 108,
+      "slot": 207,
+      "en": "(I feel completely drained... I bet it's because of Mirako-senpai.)",
+      "flat": 208
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 108,
+      "slot": 130,
+      "en": "Oh, what do I do? Unless I convince him I'm a guy, I can forget about taking over Shishi--",
+      "flat": 131
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 200,
+      "slot": 150,
+      "en": "Guess who!",
+      "display": 211
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 108,
+      "slot": 173,
+      "en": "Whoa!"
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 200,
+      "slot": 141,
+      "en": "Oh, you're quick."
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 200,
+      "slot": 156,
+      "en": "But you shouldn't be spacing out like that, should you? Someone could get the drop on you.",
+      "flat": 157
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 108,
+      "slot": 155,
+      "en": "Mirako-senpai..."
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 200,
+      "slot": 164,
+      "en": "Heh, why so wary? Relax. I don't bite.",
+      "flat": 165
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 200,
+      "slot": 171,
+      "en": "Though I still think you're a girl, you know.",
+      "flat": 172
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 108,
+      "slot": 209,
+      "en": "(Here we go again... I've got to change the subject.)",
+      "flat": 210
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 108,
+      "slot": 128,
+      "en": "Um! Don't you need to get ready for your concert?",
+      "flat": 129
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 200,
+      "slot": 174,
+      "en": "Hm? Oh, the concert? I'm on top of that, thanks.",
+      "flat": 175
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 200,
+      "slot": 168,
+      "en": "Here, look."
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 108,
+      "slot": 190,
+      "en": "Oh! Is that... sheet music?"
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 200,
+      "slot": 142,
+      "en": "Yeah. Not many people come up to the roof. Makes it easy to go over the music.",
+      "flat": 143
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 200,
+      "slot": 182,
+      "en": "Feels good to hum along outside, too. Best spot in school for it.",
+      "flat": 183
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 108,
+      "slot": 205,
+      "en": "(Wow, he's written notes all over it! There are so many pages. All this for the concert...)",
+      "flat": 206
+    },
+    {
+      "id": "select01.001",
+      "speaker": 108,
+      "slot": 184,
+      "en": "Getting ready for a concert looks like a lot of work."
+    },
+    {
+      "id": "select01.002",
+      "speaker": 200,
+      "slot": 148,
+      "en": "Of course it is. There's more to it than just singing in front of a crowd.",
+      "flat": 149
+    },
+    {
+      "id": "select01.003",
+      "speaker": 200,
+      "slot": 178,
+      "en": "Putting on a show's a lot harder than you think. That's why I'm making time to go over the music like this.",
+      "flat": 179
+    },
+    {
+      "id": "select02.001",
+      "speaker": 108,
+      "slot": 188,
+      "en": "You're really dedicated. All those notes...",
+      "flat": 189
+    },
+    {
+      "id": "select02.002",
+      "speaker": 200,
+      "slot": 180,
+      "en": "Not really. Isn't this normal? What, you think it's out of character for me?",
+      "flat": 181
+    },
+    {
+      "id": "select02.003",
+      "speaker": 108,
+      "slot": 140,
+      "en": "Huh? Um..."
+    },
+    {
+      "id": "dummy2.001",
+      "speaker": 200,
+      "slot": 166,
+      "en": "Pfft, your eyes are darting all over the place. You don't even have to say it.",
+      "flat": 167
+    },
+    {
+      "id": "dummy2.002",
+      "speaker": 200,
+      "slot": 144,
+      "en": "Can't blame you for thinking that, though. But I take my prep pretty seriously.",
+      "flat": 145
+    },
+    {
+      "id": "select_end.001",
+      "speaker": 200,
+      "slot": 151,
+      "en": "I owe it to my fans and the crew to make this a success. And it's a big step for me personally, too.",
+      "flat": 152
+    },
+    {
+      "id": "select_end.002",
+      "speaker": 200,
+      "slot": 185,
+      "en": "I don't want any regrets... No, I'm not going to have any.",
+      "flat": 186
+    },
+    {
+      "id": "select_end.003",
+      "speaker": 108,
+      "slot": 125,
+      "en": "..."
+    },
+    {
+      "id": "select_end.004",
+      "speaker": 200,
+      "slot": 160,
+      "en": "What's up? Your mouth's hanging open."
+    },
+    {
+      "id": "select_end.005",
+      "speaker": 108,
+      "slot": 146,
+      "en": "Um... You surprised me. I've never seen you talk so seriously before.",
+      "flat": 147
+    },
+    {
+      "id": "select_end.006",
+      "speaker": 200,
+      "slot": 161,
+      "en": "What's that supposed to mean? You make it sound like all I ever do is flirt and goof off.",
+      "flat": 162
+    },
+    {
+      "id": "select_end.007",
+      "speaker": 108,
+      "slot": 139,
+      "en": "Huh? Isn't it?"
+    },
+    {
+      "id": "select_end.008",
+      "speaker": 200,
+      "slot": 137,
+      "en": "Wow, you're pretty blunt yourself. Isn't that a little harsh to say to an upperclassman?",
+      "flat": 138
+    },
+    {
+      "id": "select_end.009",
+      "speaker": 200,
+      "slot": 169,
+      "en": "Anyway, it's my first solo show. Of course I'm giving it my all.",
+      "flat": 170
+    },
+    {
+      "id": "select_end.010",
+      "speaker": 200,
+      "slot": 134,
+      "en": "You've got something to look forward to, too. I'll turn on the charm for you at the concert.",
+      "flat": 135
+    },
+    {
+      "id": "select_end.011",
+      "speaker": 200,
+      "slot": 136,
+      "en": "Even you'll be hooked."
+    },
+    {
+      "id": "select_end.012",
+      "speaker": 108,
+      "slot": 191,
+      "en": "O-okay, I get it! Now please back up a little!",
+      "flat": 192
+    },
+    {
+      "id": "select_end.013",
+      "speaker": 200,
+      "slot": 132,
+      "en": "Ahaha, I love that look. You really are cute.",
+      "flat": 133
+    },
+    {
+      "id": "select_end.014",
+      "speaker": 108,
+      "slot": 153,
+      "en": "You won't get any work done for the concert if you keep bothering me!",
+      "flat": 154
+    },
+    {
+      "id": "select_end.015",
+      "speaker": 200,
+      "slot": 176,
+      "en": "Hm? Makita-san...? Jeez, what does he want now?",
+      "flat": 177
+    },
+    {
+      "id": "select_end.016",
+      "speaker": 200,
+      "slot": 187,
+      "en": "Too bad. We'll have to pick this up another time. See you."
+    },
+    {
+      "id": "select_end.017",
+      "speaker": 108,
+      "slot": 126,
+      "en": "...Whew, saved. I'd better get out of here before Mirako-senpai comes back.",
+      "flat": 127
+    },
+    {
+      "id": "select_end.018",
+      "speaker": 108,
+      "slot": 158,
+      "en": "Still, I didn't know he could talk so seriously about anything...",
+      "flat": 159
+    }
+  ]
+}

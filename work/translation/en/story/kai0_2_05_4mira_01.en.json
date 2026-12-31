@@ -1,0 +1,56 @@
+{
+  "name": "kai0_2_05_4mira_01.ks",
+  "offset": 68526,
+  "head": 694,
+  "size": 12729,
+  "count": 345,
+  "tag": "0xe2009a2ac63a057e",
+  "source_sha256": "7461dc39a5f11c91d31e821ef4464a265f22eaefeabc56efbcf4e2d8afacfc6e",
+  "labels": {
+    "334": "Mirako",
+    "317": "Flirt"
+  },
+  "rows": [
+    {
+      "id": "repstart.001",
+      "speaker": 263,
+      "slot": 306,
+      "en": "Oh! You're..."
+    },
+    {
+      "id": "repstart.002",
+      "speaker": 334,
+      "slot": 311,
+      "en": "Hey, we meet again. So, how about today we finally...",
+      "display": 317,
+      "flat": 312
+    },
+    {
+      "id": "repstart.003",
+      "speaker": 263,
+      "slot": 309,
+      "en": "Whatever it is, no thank you!"
+    },
+    {
+      "id": "repstart.004",
+      "speaker": 334,
+      "slot": 307,
+      "en": "Aw, come on. Just a little while. Give me five minutes of conversation. No, three. Bet you'll wanna hang out with me then.",
+      "display": 317,
+      "flat": 308
+    },
+    {
+      "id": "repstart.005",
+      "speaker": 263,
+      "slot": 343,
+      "en": "(...He's blocking my way out. Maybe it'd be easier to talk for a minute and then say goodbye.)",
+      "flat": 344
+    },
+    {
+      "id": "repstart.006",
+      "speaker": 263,
+      "slot": 310,
+      "en": "All right, then..."
+    }
+  ]
+}

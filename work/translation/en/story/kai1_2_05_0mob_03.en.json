@@ -1,0 +1,64 @@
+{
+  "name": "kai1_2_05_0mob_03.ks",
+  "offset": 60386,
+  "head": 636,
+  "size": 11818,
+  "count": 316,
+  "tag": "0x15f0ab519c46064e",
+  "source_sha256": "67c24a440ffcd0900f28db79753d82f378c966ee1138a7dee395bb26a050de50",
+  "labels": {
+    "293": "Punk A"
+  },
+  "rows": [
+    {
+      "id": "repstart.001",
+      "speaker": 239,
+      "slot": 315,
+      "en": "(Where could Tatsuo-kun be?)"
+    },
+    {
+      "id": "repstart.002",
+      "speaker": 239,
+      "slot": 311,
+      "en": "(Oh, there's someone from another school.)"
+    },
+    {
+      "id": "talk.001",
+      "speaker": 293,
+      "slot": 284,
+      "en": "Huh? What do you want?"
+    },
+    {
+      "id": "talk.002",
+      "speaker": 239,
+      "slot": 312,
+      "en": "(A blazer? Wrong school.)"
+    },
+    {
+      "id": "talk.003",
+      "speaker": 239,
+      "slot": 285,
+      "en": "Sorry. I thought you were someone else."
+    },
+    {
+      "id": "talk.004",
+      "speaker": 293,
+      "slot": 282,
+      "en": "Huh? Hey, you're from Shishiku, right? Heard Ushimata's been hunting you guys down.",
+      "flat": 283
+    },
+    {
+      "id": "talk.005",
+      "speaker": 293,
+      "slot": 286,
+      "en": "How the mighty Shishiku's fallen!"
+    },
+    {
+      "id": "talk.006",
+      "speaker": 239,
+      "slot": 313,
+      "en": "(Even kids at other schools know. I've got to do something soon...)",
+      "flat": 314
+    }
+  ]
+}

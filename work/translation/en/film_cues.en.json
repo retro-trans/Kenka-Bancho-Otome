@@ -1,0 +1,2349 @@
+{
+ "game": "PCSG00829",
+ "fps": [
+  30000,
+  1001
+ ],
+ "notes": "Presentation frames, end exclusive. English credits accompany the original roll. Timing and romanization provisional.",
+ "movies": {
+  "opening.mp4": [
+   {
+    "start": 262,
+    "end": 339,
+    "box": [
+     84,
+     10,
+     792,
+     42
+    ],
+    "lines": [
+     "Totomaru Minowa   /   KENN"
+    ]
+   },
+   {
+    "start": 382,
+    "end": 459,
+    "box": [
+     84,
+     10,
+     792,
+     42
+    ],
+    "lines": [
+     "Takayuki Konparu   /   Shota Aoi"
+    ]
+   },
+   {
+    "start": 502,
+    "end": 579,
+    "box": [
+     84,
+     10,
+     792,
+     42
+    ],
+    "lines": [
+     "Rintaro Kira   /   Yoshimasa Hosoya"
+    ]
+   },
+   {
+    "start": 682,
+    "end": 759,
+    "box": [
+     84,
+     10,
+     792,
+     42
+    ],
+    "lines": [
+     "Yuta Mirako   /   Tetsuya Kakihara"
+    ]
+   },
+   {
+    "start": 802,
+    "end": 879,
+    "box": [
+     84,
+     10,
+     792,
+     42
+    ],
+    "lines": [
+     "Houoh Onigashima   /   Tomoaki Maeno"
+    ]
+   },
+   {
+    "start": 1494,
+    "end": 1617,
+    "box": [
+     90,
+     408,
+     780,
+     112
+    ],
+    "lines": [
+     "\"A Tribute to Those I Love\"",
+     "Totomaru Minowa (KENN) and Takayuki Konparu (Shota Aoi)",
+     "Lyrics and music by Chiyomaru Shikura"
+    ]
+   },
+   {
+    "start": 1710,
+    "end": 1769,
+    "box": [
+     84,
+     10,
+     792,
+     42
+    ],
+    "lines": [
+     "Hikaru Onigashima   /   Tsubasa Yonaga"
+    ]
+   },
+   {
+    "start": 1770,
+    "end": 1829,
+    "box": [
+     84,
+     10,
+     792,
+     42
+    ],
+    "lines": [
+     "Haruo Sakaguchi   /   Takashi Kondo"
+    ]
+   },
+   {
+    "start": 2112,
+    "end": 2268,
+    "box": [
+     240,
+     426,
+     480,
+     58
+    ],
+    "lines": [
+     "Kenka Bancho Otome"
+    ]
+   }
+  ],
+  "ending.mp4": [
+   {
+    "start": 70,
+    "end": 217,
+    "box": [
+     430,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Cast",
+     "Totomaru Minowa / KENN",
+     "Takayuki Konparu / Shota Aoi",
+     "Rintaro Kira / Yoshimasa Hosoya"
+    ]
+   },
+   {
+    "start": 70,
+    "end": 217,
+    "box": [
+     430,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Yuta Mirako / Tetsuya Kakihara",
+     "Houoh Onigashima / Tomoaki Maeno",
+     "Hikaru Onigashima / Tsubasa Yonaga",
+     "Haruo Sakaguchi / Takashi Kondo"
+    ]
+   },
+   {
+    "start": 217,
+    "end": 363,
+    "box": [
+     430,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Nozomi Kira / Tasuku Hatanaka",
+     "Muneo Hebikawa / Shota Chonan",
+     "Tatsuo Yamamoto / Yuji Kameyama"
+    ]
+   },
+   {
+    "start": 217,
+    "end": 363,
+    "box": [
+     430,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Ryoji Sakuragi / Kenta Osaka",
+     "Noriaki Minowa / Jun Osuka",
+     "Minoru Konparu / Yuka Maruyama"
+    ]
+   },
+   {
+    "start": 363,
+    "end": 510,
+    "box": [
+     430,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Isamu Onigashima / Takahiro Fujiwara",
+     "Kenji Onigashima / Go Shinomiya",
+     "Mari Kiyohara",
+     "Miyuki Kobori"
+    ]
+   },
+   {
+    "start": 363,
+    "end": 510,
+    "box": [
+     430,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Akihiro Tajima",
+     "Junji Tachibana",
+     "Yori Hirai",
+     "Tomoya Yano"
+    ]
+   },
+   {
+    "start": 520,
+    "end": 614,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Staff",
+     "Planning and Direction",
+     "Ai Ito"
+    ]
+   },
+   {
+    "start": 520,
+    "end": 614,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Character Design and Original Art",
+     "Kinako Kuromitsu"
+    ]
+   },
+   {
+    "start": 614,
+    "end": 708,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Scenario",
+     "Ai Ito",
+     "Tomoyo Sakimoto",
+     "Kurumi Matsumoto"
+    ]
+   },
+   {
+    "start": 614,
+    "end": 708,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Muga Takeda (Story Riders)",
+     "Uta Amamiya",
+     "Tete Makiyo"
+    ]
+   },
+   {
+    "start": 708,
+    "end": 802,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Scenario Support",
+     "Taro Achi",
+     "Hiroe Aoki",
+     "Niichi Motozuki"
+    ]
+   },
+   {
+    "start": 708,
+    "end": 802,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Assistant Producers",
+     "Natsuki Toda",
+     "Shuji Matsubara"
+    ]
+   },
+   {
+    "start": 802,
+    "end": 896,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Assistant Development Director",
+     "Yumi Nakamaru",
+     "Scripting",
+     "Ai Ito"
+    ]
+   },
+   {
+    "start": 802,
+    "end": 896,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Tomoyo Sakimoto",
+     "Hiroe Aoki",
+     "Yumi Nakamaru",
+     "Hikaru Mizukami"
+    ]
+   },
+   {
+    "start": 896,
+    "end": 990,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Programming",
+     "Shoya Kai",
+     "Takanori Higashida (Starmine)"
+    ]
+   },
+   {
+    "start": 896,
+    "end": 990,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Yuki Ishii",
+     "Supporting Character Design",
+     "Daisuke Okubo"
+    ]
+   },
+   {
+    "start": 990,
+    "end": 1084,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Character Coloring",
+     "Daisuke Okubo",
+     "Chiptune",
+     "CREEP"
+    ]
+   },
+   {
+    "start": 990,
+    "end": 1084,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Apollosoft",
+     "KINSHA",
+     "Tokuri"
+    ]
+   },
+   {
+    "start": 1084,
+    "end": 1178,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Event Art Coloring",
+     "Kinako Kuromitsu",
+     "Daisuke Okubo",
+     "LANTERNROOMS"
+    ]
+   },
+   {
+    "start": 1084,
+    "end": 1178,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Aya Tanaka",
+     "Yukichi Yukimura",
+     "Yukari Shindo",
+     "Chiptune"
+    ]
+   },
+   {
+    "start": 1178,
+    "end": 1272,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "CREEP",
+     "Rokumendo",
+     "Q-Plant",
+     "Backgrounds"
+    ]
+   },
+   {
+    "start": 1178,
+    "end": 1272,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "CREEP",
+     "Q-Plant",
+     "Yuko Fukayama",
+     "J CREATION CO., LTD."
+    ]
+   },
+   {
+    "start": 1298,
+    "end": 1432,
+    "box": [
+     430,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Design Coordination",
+     "Taeko Takahashi",
+     "Development Coordination Assistant",
+     "Akira Ikahata",
+     "Logo Design"
+    ]
+   },
+   {
+    "start": 1298,
+    "end": 1432,
+    "box": [
+     430,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Yuki Sashida",
+     "UI Design",
+     "Yuki Sashida",
+     "Yuki Nishimori (Alaska)"
+    ]
+   },
+   {
+    "start": 1432,
+    "end": 1565,
+    "box": [
+     430,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Opening Movie Production",
+     "Shuhei Yasumura (Matenigas)",
+     "Opening Animation",
+     "Key Animation / Hideto Komori",
+     "Color Design / Mio Hanada"
+    ]
+   },
+   {
+    "start": 1432,
+    "end": 1565,
+    "box": [
+     430,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "In-Betweens and Finishing / Triple A",
+     "Compositing / Norio Matsuda",
+     "Ending Movie Production",
+     "Yamano"
+    ]
+   },
+   {
+    "start": 1565,
+    "end": 1699,
+    "box": [
+     430,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Sound Producer",
+     "Rei Takai (MAGES.)",
+     "Background Music",
+     "Nao Harada",
+     "Yocke"
+    ]
+   },
+   {
+    "start": 1565,
+    "end": 1699,
+    "box": [
+     430,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "RiZNC\u00c9",
+     "Sound Directors",
+     "Hiroto Morishita",
+     "Miyuki Hachiya"
+    ]
+   },
+   {
+    "start": 1699,
+    "end": 1833,
+    "box": [
+     430,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Casting",
+     "Takuto Kumagai",
+     "Audio Production",
+     "Yumi Furukawa"
+    ]
+   },
+   {
+    "start": 1699,
+    "end": 1833,
+    "box": [
+     430,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Satomi Suzuki",
+     "Recording Studios",
+     "Kanon Studio",
+     "Three S Studio"
+    ]
+   },
+   {
+    "start": 1833,
+    "end": 1966,
+    "box": [
+     430,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Recording Engineers",
+     "Shuji Imai",
+     "Noriko Kato",
+     "Ryuji Shibata",
+     "Kae Yuzawa"
+    ]
+   },
+   {
+    "start": 1833,
+    "end": 1966,
+    "box": [
+     430,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Akira Noguchi",
+     "Karei Hoshino",
+     "Keiko Hori",
+     "Masato Muto"
+    ]
+   },
+   {
+    "start": 1966,
+    "end": 2100,
+    "box": [
+     430,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Yuichi Morita",
+     "Naoki Takehana",
+     "Sound Effects",
+     "Katsuta Nakajima (Swara Pro)",
+     "Quality Assurance"
+    ]
+   },
+   {
+    "start": 1966,
+    "end": 2100,
+    "box": [
+     430,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Pole To Win",
+     "KINSHA",
+     "Dreams",
+     "Manual and Packaging",
+     "QBIST"
+    ]
+   },
+   {
+    "start": 2120,
+    "end": 2232,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Theme Song",
+     "\"A Tribute to Those I Love\"",
+     "Vocals / Totomaru Minowa (KENN)"
+    ]
+   },
+   {
+    "start": 2120,
+    "end": 2232,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Takayuki Konparu (Shota Aoi)",
+     "Lyrics and Music / Chiyomaru Shikura",
+     "Arrangement / Nao Harada"
+    ]
+   },
+   {
+    "start": 2232,
+    "end": 2345,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Ending Theme",
+     "\"Go Your Own Way\"",
+     "Vocals / Yocke",
+     "Lyrics, Music and Arrangement / Yocke",
+     "Manga Serialization"
+    ]
+   },
+   {
+    "start": 2232,
+    "end": 2345,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Kenka Bancho Otome: Love's Battle Royale",
+     "Hana to Yume / The Hana to Yume",
+     "Manga by",
+     "Chie Shimada"
+    ]
+   },
+   {
+    "start": 2345,
+    "end": 2457,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Editorial Assistance",
+     "Kosuke Suzuki (Hana to Yume)",
+     "Sayoko Ogura (Hana to Yume)",
+     "Marketing"
+    ]
+   },
+   {
+    "start": 2345,
+    "end": 2457,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Yoichiro Furusawa",
+     "Satoshi Koike",
+     "Shunsuke Kosaka",
+     "Takuro Uchida"
+    ]
+   },
+   {
+    "start": 2457,
+    "end": 2569,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Ryo Okawa",
+     "Mayo Kumada",
+     "Megumi Yamada"
+    ]
+   },
+   {
+    "start": 2457,
+    "end": 2569,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Tono Katsumata",
+     "Website",
+     "Naoya Takeuchi"
+    ]
+   },
+   {
+    "start": 2569,
+    "end": 2682,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Licensing Director",
+     "Sachiko Deguchi",
+     "Sales",
+     "Koji Yukita",
+     "Tomohiro Ishikawa"
+    ]
+   },
+   {
+    "start": 2569,
+    "end": 2682,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Shinichiro Takeuchi",
+     "Yuichiro Kishii",
+     "Kayo Ikeda",
+     "Maki Endo"
+    ]
+   },
+   {
+    "start": 2682,
+    "end": 2794,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Project Support",
+     "Naoshi Iwama",
+     "Ai Taguchi",
+     "Aya Hamano"
+    ]
+   },
+   {
+    "start": 2682,
+    "end": 2794,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Development Support",
+     "Ayumi Sugita",
+     "Junko Nakada",
+     "Mariko Takeuchi"
+    ]
+   },
+   {
+    "start": 2794,
+    "end": 2907,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Special Thanks",
+     "Daichi Kagawa (Story Riders)",
+     "Kenjiro Ishida"
+    ]
+   },
+   {
+    "start": 2794,
+    "end": 2907,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Maito",
+     "Hiroyuki Kaneko",
+     "Seiichiro Nagahata"
+    ]
+   },
+   {
+    "start": 2907,
+    "end": 3019,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Yoshinori Terasawa",
+     "Tomoyuki Matsumoto",
+     "Yuichiro Saito",
+     "Kazuhiko Nakanishi"
+    ]
+   },
+   {
+    "start": 2907,
+    "end": 3019,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Itsuki Mukoda",
+     "With the Cooperation of",
+     "Arts Vision",
+     "Amuleto"
+    ]
+   },
+   {
+    "start": 3019,
+    "end": 3131,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "S",
+     "Ken Production",
+     "ZAI OFFICE",
+     "Zynchro"
+    ]
+   },
+   {
+    "start": 3019,
+    "end": 3131,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Dream Weaver",
+     "Vi-Vo",
+     "WITH LINE",
+     "(Japanese alphabetical order)"
+    ]
+   },
+   {
+    "start": 3131,
+    "end": 3244,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Studio Zan",
+     "Cheerio Japan",
+     "Hakusensha (Hana to Yume / The Hana to Yume)"
+    ]
+   },
+   {
+    "start": 3131,
+    "end": 3244,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Kaleido ADV Workshop",
+     "Copyright (C) M2/WAMSOFT All Rights Reserved."
+    ]
+   },
+   {
+    "start": 3244,
+    "end": 3356,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Producer",
+     "Kazuhiro Watanabe",
+     "Executive Producers"
+    ]
+   },
+   {
+    "start": 3244,
+    "end": 3356,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Mitsutoshi Sakurai",
+     "Yasuteru Nagoshi"
+    ]
+   }
+  ],
+  "comped.mp4": [
+   {
+    "start": 70,
+    "end": 217,
+    "box": [
+     430,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Cast",
+     "Totomaru Minowa / KENN",
+     "Takayuki Konparu / Shota Aoi",
+     "Rintaro Kira / Yoshimasa Hosoya"
+    ]
+   },
+   {
+    "start": 70,
+    "end": 217,
+    "box": [
+     430,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Yuta Mirako / Tetsuya Kakihara",
+     "Houoh Onigashima / Tomoaki Maeno",
+     "Hikaru Onigashima / Tsubasa Yonaga",
+     "Haruo Sakaguchi / Takashi Kondo"
+    ]
+   },
+   {
+    "start": 217,
+    "end": 363,
+    "box": [
+     430,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Nozomi Kira / Tasuku Hatanaka",
+     "Muneo Hebikawa / Shota Chonan",
+     "Tatsuo Yamamoto / Yuji Kameyama"
+    ]
+   },
+   {
+    "start": 217,
+    "end": 363,
+    "box": [
+     430,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Ryoji Sakuragi / Kenta Osaka",
+     "Noriaki Minowa / Jun Osuka",
+     "Minoru Konparu / Yuka Maruyama"
+    ]
+   },
+   {
+    "start": 363,
+    "end": 510,
+    "box": [
+     430,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Isamu Onigashima / Takahiro Fujiwara",
+     "Kenji Onigashima / Go Shinomiya",
+     "Mari Kiyohara",
+     "Miyuki Kobori"
+    ]
+   },
+   {
+    "start": 363,
+    "end": 510,
+    "box": [
+     430,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Akihiro Tajima",
+     "Junji Tachibana",
+     "Yori Hirai",
+     "Tomoya Yano"
+    ]
+   },
+   {
+    "start": 520,
+    "end": 614,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Staff",
+     "Planning and Direction",
+     "Ai Ito"
+    ]
+   },
+   {
+    "start": 520,
+    "end": 614,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Character Design and Original Art",
+     "Kinako Kuromitsu"
+    ]
+   },
+   {
+    "start": 614,
+    "end": 708,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Scenario",
+     "Ai Ito",
+     "Tomoyo Sakimoto",
+     "Kurumi Matsumoto"
+    ]
+   },
+   {
+    "start": 614,
+    "end": 708,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Muga Takeda (Story Riders)",
+     "Uta Amamiya",
+     "Tete Makiyo"
+    ]
+   },
+   {
+    "start": 708,
+    "end": 802,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Scenario Support",
+     "Taro Achi",
+     "Hiroe Aoki",
+     "Niichi Motozuki"
+    ]
+   },
+   {
+    "start": 708,
+    "end": 802,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Assistant Producers",
+     "Natsuki Toda",
+     "Shuji Matsubara"
+    ]
+   },
+   {
+    "start": 802,
+    "end": 896,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Assistant Development Director",
+     "Yumi Nakamaru",
+     "Scripting",
+     "Ai Ito"
+    ]
+   },
+   {
+    "start": 802,
+    "end": 896,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Tomoyo Sakimoto",
+     "Hiroe Aoki",
+     "Yumi Nakamaru",
+     "Hikaru Mizukami"
+    ]
+   },
+   {
+    "start": 896,
+    "end": 990,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Programming",
+     "Shoya Kai",
+     "Takanori Higashida (Starmine)"
+    ]
+   },
+   {
+    "start": 896,
+    "end": 990,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Yuki Ishii",
+     "Supporting Character Design",
+     "Daisuke Okubo"
+    ]
+   },
+   {
+    "start": 990,
+    "end": 1084,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Character Coloring",
+     "Daisuke Okubo",
+     "Chiptune",
+     "CREEP"
+    ]
+   },
+   {
+    "start": 990,
+    "end": 1084,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Apollosoft",
+     "KINSHA",
+     "Tokuri"
+    ]
+   },
+   {
+    "start": 1084,
+    "end": 1178,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Event Art Coloring",
+     "Kinako Kuromitsu",
+     "Daisuke Okubo",
+     "LANTERNROOMS"
+    ]
+   },
+   {
+    "start": 1084,
+    "end": 1178,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Aya Tanaka",
+     "Yukichi Yukimura",
+     "Yukari Shindo",
+     "Chiptune"
+    ]
+   },
+   {
+    "start": 1178,
+    "end": 1272,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "CREEP",
+     "Rokumendo",
+     "Q-Plant",
+     "Backgrounds"
+    ]
+   },
+   {
+    "start": 1178,
+    "end": 1272,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "CREEP",
+     "Q-Plant",
+     "Yuko Fukayama",
+     "J CREATION CO., LTD."
+    ]
+   },
+   {
+    "start": 1298,
+    "end": 1432,
+    "box": [
+     430,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Design Coordination",
+     "Taeko Takahashi",
+     "Development Coordination Assistant",
+     "Akira Ikahata",
+     "Logo Design"
+    ]
+   },
+   {
+    "start": 1298,
+    "end": 1432,
+    "box": [
+     430,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Yuki Sashida",
+     "UI Design",
+     "Yuki Sashida",
+     "Yuki Nishimori (Alaska)"
+    ]
+   },
+   {
+    "start": 1432,
+    "end": 1565,
+    "box": [
+     430,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Opening Movie Production",
+     "Shuhei Yasumura (Matenigas)",
+     "Opening Animation",
+     "Key Animation / Hideto Komori",
+     "Color Design / Mio Hanada"
+    ]
+   },
+   {
+    "start": 1432,
+    "end": 1565,
+    "box": [
+     430,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "In-Betweens and Finishing / Triple A",
+     "Compositing / Norio Matsuda",
+     "Ending Movie Production",
+     "Yamano"
+    ]
+   },
+   {
+    "start": 1565,
+    "end": 1699,
+    "box": [
+     430,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Sound Producer",
+     "Rei Takai (MAGES.)",
+     "Background Music",
+     "Nao Harada",
+     "Yocke"
+    ]
+   },
+   {
+    "start": 1565,
+    "end": 1699,
+    "box": [
+     430,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "RiZNC\u00c9",
+     "Sound Directors",
+     "Hiroto Morishita",
+     "Miyuki Hachiya"
+    ]
+   },
+   {
+    "start": 1699,
+    "end": 1833,
+    "box": [
+     430,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Casting",
+     "Takuto Kumagai",
+     "Audio Production",
+     "Yumi Furukawa"
+    ]
+   },
+   {
+    "start": 1699,
+    "end": 1833,
+    "box": [
+     430,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Satomi Suzuki",
+     "Recording Studios",
+     "Kanon Studio",
+     "Three S Studio"
+    ]
+   },
+   {
+    "start": 1833,
+    "end": 1966,
+    "box": [
+     430,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Recording Engineers",
+     "Shuji Imai",
+     "Noriko Kato",
+     "Ryuji Shibata",
+     "Kae Yuzawa"
+    ]
+   },
+   {
+    "start": 1833,
+    "end": 1966,
+    "box": [
+     430,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Akira Noguchi",
+     "Karei Hoshino",
+     "Keiko Hori",
+     "Masato Muto"
+    ]
+   },
+   {
+    "start": 1966,
+    "end": 2100,
+    "box": [
+     430,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Yuichi Morita",
+     "Naoki Takehana",
+     "Sound Effects",
+     "Katsuta Nakajima (Swara Pro)",
+     "Quality Assurance"
+    ]
+   },
+   {
+    "start": 1966,
+    "end": 2100,
+    "box": [
+     430,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Pole To Win",
+     "KINSHA",
+     "Dreams",
+     "Manual and Packaging",
+     "QBIST"
+    ]
+   },
+   {
+    "start": 2120,
+    "end": 2232,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Theme Song",
+     "\"A Tribute to Those I Love\"",
+     "Vocals / Totomaru Minowa (KENN)"
+    ]
+   },
+   {
+    "start": 2120,
+    "end": 2232,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Takayuki Konparu (Shota Aoi)",
+     "Lyrics and Music / Chiyomaru Shikura",
+     "Arrangement / Nao Harada"
+    ]
+   },
+   {
+    "start": 2232,
+    "end": 2345,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Ending Theme",
+     "\"Go Your Own Way\"",
+     "Vocals / Yocke",
+     "Lyrics, Music and Arrangement / Yocke",
+     "Manga Serialization"
+    ]
+   },
+   {
+    "start": 2232,
+    "end": 2345,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Kenka Bancho Otome: Love's Battle Royale",
+     "Hana to Yume / The Hana to Yume",
+     "Manga by",
+     "Chie Shimada"
+    ]
+   },
+   {
+    "start": 2345,
+    "end": 2457,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Editorial Assistance",
+     "Kosuke Suzuki (Hana to Yume)",
+     "Sayoko Ogura (Hana to Yume)",
+     "Marketing"
+    ]
+   },
+   {
+    "start": 2345,
+    "end": 2457,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Yoichiro Furusawa",
+     "Satoshi Koike",
+     "Shunsuke Kosaka",
+     "Takuro Uchida"
+    ]
+   },
+   {
+    "start": 2457,
+    "end": 2569,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Ryo Okawa",
+     "Mayo Kumada",
+     "Megumi Yamada"
+    ]
+   },
+   {
+    "start": 2457,
+    "end": 2569,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Tono Katsumata",
+     "Website",
+     "Naoya Takeuchi"
+    ]
+   },
+   {
+    "start": 2569,
+    "end": 2682,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Licensing Director",
+     "Sachiko Deguchi",
+     "Sales",
+     "Koji Yukita",
+     "Tomohiro Ishikawa"
+    ]
+   },
+   {
+    "start": 2569,
+    "end": 2682,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Shinichiro Takeuchi",
+     "Yuichiro Kishii",
+     "Kayo Ikeda",
+     "Maki Endo"
+    ]
+   },
+   {
+    "start": 2682,
+    "end": 2794,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Project Support",
+     "Naoshi Iwama",
+     "Ai Taguchi",
+     "Aya Hamano"
+    ]
+   },
+   {
+    "start": 2682,
+    "end": 2794,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Development Support",
+     "Ayumi Sugita",
+     "Junko Nakada",
+     "Mariko Takeuchi"
+    ]
+   },
+   {
+    "start": 2794,
+    "end": 2907,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Special Thanks",
+     "Daichi Kagawa (Story Riders)",
+     "Kenjiro Ishida"
+    ]
+   },
+   {
+    "start": 2794,
+    "end": 2907,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Maito",
+     "Hiroyuki Kaneko",
+     "Seiichiro Nagahata"
+    ]
+   },
+   {
+    "start": 2907,
+    "end": 3019,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Yoshinori Terasawa",
+     "Tomoyuki Matsumoto",
+     "Yuichiro Saito",
+     "Kazuhiko Nakanishi"
+    ]
+   },
+   {
+    "start": 2907,
+    "end": 3019,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Itsuki Mukoda",
+     "With the Cooperation of",
+     "Arts Vision",
+     "Amuleto"
+    ]
+   },
+   {
+    "start": 3019,
+    "end": 3131,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "S",
+     "Ken Production",
+     "ZAI OFFICE",
+     "Zynchro"
+    ]
+   },
+   {
+    "start": 3019,
+    "end": 3131,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Dream Weaver",
+     "Vi-Vo",
+     "WITH LINE",
+     "(Japanese alphabetical order)"
+    ]
+   },
+   {
+    "start": 3131,
+    "end": 3244,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Studio Zan",
+     "Cheerio Japan",
+     "Hakusensha (Hana to Yume / The Hana to Yume)"
+    ]
+   },
+   {
+    "start": 3131,
+    "end": 3244,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Kaleido ADV Workshop",
+     "Copyright (C) M2/WAMSOFT All Rights Reserved."
+    ]
+   },
+   {
+    "start": 3244,
+    "end": 3356,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Producer",
+     "Kazuhiro Watanabe",
+     "Executive Producers"
+    ]
+   },
+   {
+    "start": 3244,
+    "end": 3356,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Mitsutoshi Sakurai",
+     "Yasuteru Nagoshi"
+    ]
+   },
+   {
+    "start": 3600,
+    "end": 3749,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Featuring",
+     "Shishiku Academy",
+     "First Year / Violet Class",
+     "Taichi Asakura / Shingo Arakawa"
+    ]
+   },
+   {
+    "start": 3600,
+    "end": 3749,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Tomoki Isaka / Naoya Izumi",
+     "Hiroshi Udagawa / Mikio Eguchi",
+     "Kazuyoshi Enomoto / Goro Okamoto"
+    ]
+   },
+   {
+    "start": 3749,
+    "end": 3897,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Hikaru Onigashima / Yasuo Kato",
+     "Junta Karasuma / Susumu Kirisawa",
+     "Kento Kumada / Katsuya Kuwamoto",
+     "Huang Haoran / Yohei Sasazuka"
+    ]
+   },
+   {
+    "start": 3749,
+    "end": 3897,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Koji Shibata / Tsukasa Shimizu",
+     "Yo Sugiyama / Takuro Sonoi",
+     "Tsuneo Takeshita / Hideo Tange",
+     "Satoru Tsuda / Masashi Tsubokura"
+    ]
+   },
+   {
+    "start": 3897,
+    "end": 4046,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Toshi Terui / Yusuke Tominaga",
+     "Yoshimi Nagakubo / Masato Natsume",
+     "Sho Narusawa / Motoki Nanba",
+     "Seiji Ninomiya / Takeshi Hama"
+    ]
+   },
+   {
+    "start": 3897,
+    "end": 4046,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Yoshito Hiraguchi / Hajime Masuda",
+     "Totomaru Minowa / Kanzo Yasuda",
+     "Takuma Yuki / Taizo Yonekura",
+     "Tora Wakamoto"
+    ]
+   },
+   {
+    "start": 4046,
+    "end": 4195,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "First Year / Wisteria Class",
+     "Takayuki Konparu / Rui Sakuma",
+     "Kenta Hazuki / Muneo Hebikawa"
+    ]
+   },
+   {
+    "start": 4046,
+    "end": 4195,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Shinobu Makino / Osamu Miyakawa",
+     "Masayuki Muto / Shoya Meguro",
+     "Shuji Motoki"
+    ]
+   },
+   {
+    "start": 4195,
+    "end": 4344,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Second Year / Lily Class",
+     "Yuya Aida / Toshiaki Ota",
+     "Tomoya Kikukawa / Rintaro Kira",
+     "Naohiro Kudo / Kenichi Koizumi",
+     "Tsuyoshi Maekawa / Shuji Miyazaki"
+    ]
+   },
+   {
+    "start": 4195,
+    "end": 4344,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Second Year / Cherry Blossom Class",
+     "Yuto Igari / Takashi Kobayashi",
+     "Keisuke Hida / Yuta Mirako",
+     "Shuzo Mochizuki"
+    ]
+   },
+   {
+    "start": 4344,
+    "end": 4492,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Third Year / Paulownia Class",
+     "Houoh Onigashima / Yo Shibuya",
+     "Tomohiro Teshima",
+     "Principal"
+    ]
+   },
+   {
+    "start": 4344,
+    "end": 4492,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Barney J. Saito",
+     "Vice Principal",
+     "Kiyoshi Furukawa"
+    ]
+   },
+   {
+    "start": 4492,
+    "end": 4641,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Head of Student Affairs",
+     "Goro Kurumatani",
+     "Homeroom Teacher",
+     "Yukito Hachiya",
+     "Ushimata High"
+    ]
+   },
+   {
+    "start": 4492,
+    "end": 4641,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Ryoji Sakuragi / Kiichi Shibamura",
+     "Yuki Tsuchida / Yoshiki Tominaga",
+     "Jin Hashimoto / Tatsuo Yamamoto",
+     "Hiroki Yoshida"
+    ]
+   },
+   {
+    "start": 4641,
+    "end": 4790,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Ugami Association, Fourth Shunju Clan",
+     "Fifth Onigashima Family / Boss",
+     "Isamu Onigashima"
+    ]
+   },
+   {
+    "start": 4641,
+    "end": 4790,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Underboss",
+     "Haruo Sakaguchi"
+    ]
+   },
+   {
+    "start": 4790,
+    "end": 4938,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Members",
+     "Houoh Onigashima / Shinzo Kurachi",
+     "Naoya Shinkawa / Goichi Takida"
+    ]
+   },
+   {
+    "start": 4790,
+    "end": 4938,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Masayoshi Tezuka / Kazuki Fuji",
+     "Shinji Higa / Akira Yamaga",
+     "Masato Yokota"
+    ]
+   },
+   {
+    "start": 4938,
+    "end": 5087,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Our Families",
+     "Yoshinobu Kira / Nozomi Kira",
+     "Kayoko Konparu / Tadashi Konparu"
+    ]
+   },
+   {
+    "start": 4938,
+    "end": 5087,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Minoru Konparu / Yuka Konparu",
+     "Tomoko Konparu / Noriaki Minowa",
+     "Sachiko Minowa"
+    ]
+   },
+   {
+    "start": 5087,
+    "end": 5236,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Image Song",
+     "From blue To green",
+     "\"Ultimate Love Formation\""
+    ]
+   },
+   {
+    "start": 5087,
+    "end": 5236,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Ogre Productions Ltd.",
+     "Lyrics / Yuzuru Shizuki",
+     "Music and Arrangement / Yuto Mutake"
+    ]
+   },
+   {
+    "start": 5236,
+    "end": 5385,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Filming Locations",
+     "Shishiku Academy",
+     "Suzukaze Children's Home",
+     "Ushimata High",
+     "Kotobuki Girls' High"
+    ]
+   },
+   {
+    "start": 5236,
+    "end": 5385,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "LoveBuds Cross-Dressing Cafe",
+     "D-Fight Underground Arena",
+     "Kurogane Hospital",
+     "Ayanari City"
+    ]
+   },
+   {
+    "start": 5385,
+    "end": 5533,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Special Thanks",
+     "Kenji Onigashima",
+     "Shark Gallows",
+     "Kyoya Tatesato",
+     "Arata Sakaura"
+    ]
+   },
+   {
+    "start": 5385,
+    "end": 5533,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Everyone at Shishiku Academy",
+     "Everyone at Suzukaze Children's Home",
+     "Everyone at Ushimata High",
+     "Everyone in Ayanari Shopping District",
+     "Ugami Association, Second Mikasa Group, Uramijima Family"
+    ]
+   },
+   {
+    "start": 5533,
+    "end": 5682,
+    "box": [
+     22,
+     4,
+     504,
+     120
+    ],
+    "lines": [
+     "Sponsors",
+     "Ayanari Shopping District",
+     "Ayanari TV"
+    ]
+   },
+   {
+    "start": 5533,
+    "end": 5682,
+    "box": [
+     22,
+     420,
+     504,
+     120
+    ],
+    "lines": [
+     "Shiroku Mart",
+     "Shishiku Bancho Production Committee"
+    ]
+   },
+   {
+    "start": 6350,
+    "end": 6530,
+    "box": [
+     312,
+     436,
+     336,
+     48
+    ],
+    "lines": [
+     "The End"
+    ]
+   }
+  ]
+ }
+}

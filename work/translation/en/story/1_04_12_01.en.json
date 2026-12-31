@@ -1,0 +1,68 @@
+{
+  "name": "1_04_12_01.ks",
+  "offset": 15266,
+  "head": 209,
+  "size": 1981,
+  "count": 103,
+  "tag": "0x1c285fc5045a5706",
+  "source_sha256": "1cc1d1e35055a93f61b5fd4850b87144017aace50917905677334442fcb10051",
+  "labels": {
+    "94": "Konparu",
+    "102": "???"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 66,
+      "slot": 97,
+      "en": "(I woke up early, so I headed straight to school. Maybe I came a little too early.)",
+      "flat": 98
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 94,
+      "slot": 87,
+      "en": "Huff, huff, huff.",
+      "display": 102
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 66,
+      "slot": 101,
+      "en": "(Hm? Someone's running this way...)"
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 66,
+      "slot": 83,
+      "en": "K-Konparu-kun?!"
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 66,
+      "slot": 99,
+      "en": "(Wh-What do I do? I'll just hide behind this utility pole for now...)",
+      "flat": 100
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 94,
+      "slot": 86,
+      "en": "Huff, huff, huff..."
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 66,
+      "slot": 81,
+      "en": "...I don't think he saw me. So Konparu-kun trains in the morning.",
+      "flat": 82
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 66,
+      "slot": 84,
+      "en": "Wait... Why am I hiding...?",
+      "flat": 85
+    }
+  ]
+}

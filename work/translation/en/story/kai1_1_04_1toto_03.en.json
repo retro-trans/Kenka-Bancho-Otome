@@ -1,0 +1,113 @@
+{
+  "name": "kai1_1_04_1toto_03.ks",
+  "offset": 26719,
+  "head": 221,
+  "size": 3774,
+  "count": 109,
+  "tag": "0x6f82cad153021759",
+  "source_sha256": "571f7887e6dc6e3c5bb27c58dc2d3a94e147485f0597e687d8c0fe56678148b3",
+  "labels": {
+    "105": "Minowa"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 62,
+      "slot": 99,
+      "en": "What do you do for fun, Totomaru?"
+    },
+    {
+      "id": "start.002",
+      "speaker": 105,
+      "slot": 86,
+      "en": "B3, hands down!"
+    },
+    {
+      "id": "start.003",
+      "speaker": 62,
+      "slot": 89,
+      "en": "Bee three?"
+    },
+    {
+      "id": "start.004",
+      "speaker": 105,
+      "slot": 87,
+      "en": "Yeah! Black Burst Breakers, the fighting game! B3 for short!",
+      "flat": 88
+    },
+    {
+      "id": "start.005",
+      "speaker": 105,
+      "slot": 93,
+      "en": "They've got it at the arcade. Let's go play together sometime!",
+      "flat": 94
+    },
+    {
+      "id": "start.006",
+      "speaker": 62,
+      "slot": 92,
+      "en": "The arcade, huh..."
+    },
+    {
+      "id": "select01.001",
+      "speaker": 62,
+      "slot": 97,
+      "en": "I'd like to try the claw machine too. They have all those cute stuffed animals, right?",
+      "flat": 98
+    },
+    {
+      "id": "dummy1.001",
+      "speaker": 105,
+      "slot": 79,
+      "en": "Huh? You want a stuffed animal?"
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 62,
+      "slot": 82,
+      "en": "What? Oh, that came out wrong! I don't want a stuffed animal. I meant it's fun working the controls till you get a prize!",
+      "flat": 83
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 105,
+      "slot": 76,
+      "en": "Oh, I get it. Okay, let's play that too when we go to the arcade.",
+      "flat": 77
+    },
+    {
+      "id": "select02.001",
+      "speaker": 62,
+      "slot": 78,
+      "en": "I'd like to try a racing game too."
+    },
+    {
+      "id": "select02.002",
+      "speaker": 105,
+      "slot": 84,
+      "en": "Oh, good call! Just watching people play makes me wanna get behind the wheel.",
+      "flat": 85
+    },
+    {
+      "id": "select02.003",
+      "speaker": 105,
+      "slot": 90,
+      "en": "Some of those regulars are incredible. All right, it's settled! B3 and a racing game next time we go!",
+      "flat": 91
+    },
+    {
+      "id": "select_end.001",
+      "speaker": 62,
+      "slot": 80,
+      "en": "Sounds good. You'll have to teach me all about B3 when we go.",
+      "flat": 81
+    },
+    {
+      "id": "select_end.002",
+      "speaker": 105,
+      "slot": 95,
+      "en": "Leave it to me! Man, now I wanna play just from talking about it. Hit me up if you wanna know more!",
+      "flat": 96
+    }
+  ]
+}

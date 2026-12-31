@@ -1,0 +1,732 @@
+{
+  "name": "1_04_08_02.ks",
+  "offset": 188228,
+  "head": 748,
+  "size": 17529,
+  "count": 372,
+  "tag": "0xd714331d8b0bd6dd",
+  "source_sha256": "6c7d35396724b41c7d27d8a22ac7b162193f0c9eeca97f130764b56f80b8c9c0",
+  "labels": {
+    "337": "Minowa",
+    "342": "Man in Black",
+    "341": "Hikaru",
+    "332": "Sakaguchi"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 337,
+      "slot": 249,
+      "en": "So, did you dig up anything good today?",
+      "flat": 250
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 162,
+      "slot": 297,
+      "en": "Not a thing..."
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 162,
+      "slot": 251,
+      "en": "Still, we've got to find something that'll make Konparu-kun want to fight.",
+      "flat": 252
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 162,
+      "slot": 347,
+      "en": "(But how am I supposed to fight Konparu-kun when he doesn't even want to fight...?)",
+      "flat": 348
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 337,
+      "slot": 214,
+      "en": "Whoa, check out that shiny black car. Looks expensive!"
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 162,
+      "slot": 228,
+      "en": "It's got some pretty flashy trim. I don't think that's an ordinary car...",
+      "flat": 229
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 337,
+      "slot": 295,
+      "en": "Oh, shit. Guy behind the wheel's in a black suit and shades. He might be one of those guys.",
+      "flat": 296
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 162,
+      "slot": 224,
+      "en": "Those guys? You mean the yakuza...?",
+      "flat": 225
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 337,
+      "slot": 198,
+      "en": "Don't stare. We don't want any trouble."
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 162,
+      "slot": 211,
+      "en": "Huh? It's coming toward us..."
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 162,
+      "slot": 367,
+      "en": "(The man in the black suit got out!)"
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 162,
+      "slot": 322,
+      "en": "?!"
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 162,
+      "slot": 206,
+      "en": "Whoa?!"
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 162,
+      "slot": 370,
+      "en": "(Everything just went dark! Did he put something over my head?!)",
+      "flat": 371
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 337,
+      "slot": 246,
+      "en": "Hey! What the hell are you doing?!"
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 162,
+      "slot": 217,
+      "en": "Eek...!"
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 162,
+      "slot": 362,
+      "en": "(He picked me up?!)"
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 337,
+      "slot": 306,
+      "en": "Wait! Where are you taking him-- Gah?!",
+      "flat": 307
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 162,
+      "slot": 255,
+      "en": "T-Totomaru?!"
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 337,
+      "slot": 218,
+      "en": "Damn it...! Hey, get back here!",
+      "flat": 219
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 342,
+      "slot": 285,
+      "en": "Hello... Yes, the pickup went smoothly. Yes... We'll be right over.",
+      "flat": 286
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 162,
+      "slot": 289,
+      "en": "Mmph! Mmph..."
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 162,
+      "slot": 345,
+      "en": "(I-I can't breathe... What's happening...? What is this...?)",
+      "flat": 346
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 162,
+      "slot": 349,
+      "en": "(I-I have to get out of here, fast... H-Huh? Why am I so sleepy...?)",
+      "flat": 350
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 162,
+      "slot": 368,
+      "en": "(Wait! This bag over my head... Did they soak it in some kind of sleeping drug...?)",
+      "flat": 369
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 162,
+      "slot": 356,
+      "en": "(Oh no... I can't... stay awake...)"
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 162,
+      "slot": 344,
+      "en": "(...)"
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 162,
+      "slot": 343,
+      "en": "(......)"
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 162,
+      "slot": 204,
+      "en": "M-Mm... Where am I...?"
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 162,
+      "slot": 265,
+      "en": "H-Hikaru-kun?!"
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 341,
+      "slot": 212,
+      "en": "Oh, finally awake? You were out like a light.",
+      "flat": 213
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 162,
+      "slot": 258,
+      "en": "Wh-What's going on...? Hikaru-kun, why are you...?",
+      "flat": 259
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 341,
+      "slot": 317,
+      "en": "Surprised? Well, of course you are. You did just get dragged off to a strange place against your will. Hehe.",
+      "flat": 318
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 341,
+      "slot": 235,
+      "en": "Anyway, take a look around! As of today, this is your new home!",
+      "flat": 236
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 162,
+      "slot": 185,
+      "en": "...Huh?"
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 341,
+      "slot": 191,
+      "en": "Oh, still trying to take it all in? To put it simply, I've decided you're moving in here today.",
+      "flat": 192
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 162,
+      "slot": 240,
+      "en": "You can't just decide that...! You can't spring this on me out of nowhere!",
+      "flat": 241
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 341,
+      "slot": 301,
+      "en": "Well, it's a bit late to object. I've already taken care of everything.",
+      "flat": 302
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 162,
+      "slot": 210,
+      "en": "What...?"
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 341,
+      "slot": 277,
+      "en": "Look at these papers. Once I proved we were family, the director agreed to let you move out.",
+      "flat": 278
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 341,
+      "slot": 299,
+      "en": "\"I can't stand in the way of you living with your only relative. What matters most is your happiness.\" So said the director.",
+      "flat": 300
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 162,
+      "slot": 321,
+      "en": "W-Wait, Hikaru-kun... You didn't tell Suzukaze to...?"
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 341,
+      "slot": 269,
+      "en": "Hehe. That's right. You've already left the home. Which means this is the only home you've got now.",
+      "flat": 270
+    },
+    {
+      "id": "dummy1.044",
+      "speaker": 162,
+      "slot": 239,
+      "en": "No...!"
+    },
+    {
+      "id": "dummy1.045",
+      "speaker": 162,
+      "slot": 262,
+      "en": "How could you make such a huge decision for me without even asking?!",
+      "flat": 263
+    },
+    {
+      "id": "dummy1.046",
+      "speaker": 162,
+      "slot": 268,
+      "en": "That's awful! You can't just push me around like this...!"
+    },
+    {
+      "id": "dummy1.047",
+      "speaker": 341,
+      "slot": 260,
+      "en": "Wh-What are you... Stop it!"
+    },
+    {
+      "id": "dummy1.048",
+      "speaker": 162,
+      "slot": 313,
+      "en": "I won't stand for it! I'm not putting up with this anymore!",
+      "flat": 314
+    },
+    {
+      "id": "dummy1.049",
+      "speaker": 341,
+      "slot": 199,
+      "en": "Ow! Stop! Fighting's the one thing I'm really no good at... Aah!",
+      "flat": 200
+    },
+    {
+      "id": "dummy1.050",
+      "speaker": 332,
+      "slot": 312,
+      "en": "Young Master! Young Miss!"
+    },
+    {
+      "id": "dummy1.051",
+      "speaker": 162,
+      "slot": 304,
+      "en": "Sakaguchi-san...!"
+    },
+    {
+      "id": "dummy1.052",
+      "speaker": 332,
+      "slot": 195,
+      "en": "Oh, thank goodness. You made it here safely, Young Miss.",
+      "flat": 196
+    },
+    {
+      "id": "dummy1.053",
+      "speaker": 162,
+      "slot": 203,
+      "en": "I don't think \"safely\" is the issue here..."
+    },
+    {
+      "id": "dummy1.054",
+      "speaker": 341,
+      "slot": 303,
+      "en": "Sakaguchi, did you bring what I asked for?"
+    },
+    {
+      "id": "dummy1.055",
+      "speaker": 332,
+      "slot": 264,
+      "en": "Yes, sir. Is this the one?"
+    },
+    {
+      "id": "dummy1.056",
+      "speaker": 341,
+      "slot": 197,
+      "en": "Yep. That's it."
+    },
+    {
+      "id": "dummy1.057",
+      "speaker": 162,
+      "slot": 319,
+      "en": "Wait, that's... Is that the stuffed animal from my room?!",
+      "flat": 320
+    },
+    {
+      "id": "dummy1.058",
+      "speaker": 341,
+      "slot": 281,
+      "en": "Well, even I feel a little bad about kidnapping you and making you live here.",
+      "flat": 282
+    },
+    {
+      "id": "dummy1.059",
+      "speaker": 341,
+      "slot": 222,
+      "en": "So, to help you feel at home...",
+      "flat": 223
+    },
+    {
+      "id": "dummy1.060",
+      "speaker": 162,
+      "slot": 209,
+      "en": "Huh...? My room...?"
+    },
+    {
+      "id": "dummy1.061",
+      "speaker": 341,
+      "slot": 310,
+      "en": "I thought a sudden change of scenery might be hard on you. So I did my best to recreate your room at the home.",
+      "flat": 311
+    },
+    {
+      "id": "dummy1.062",
+      "speaker": 162,
+      "slot": 361,
+      "en": "(Wow... Even the tiniest details are the same...)"
+    },
+    {
+      "id": "dummy1.063",
+      "speaker": 341,
+      "slot": 244,
+      "en": "Oh, and my room's over there. I thought we could share this living room.",
+      "flat": 245
+    },
+    {
+      "id": "dummy1.064",
+      "speaker": 341,
+      "slot": 226,
+      "en": "I know you've spent your life in a children's home. I like to think I understand a little of how you feel.",
+      "flat": 227
+    },
+    {
+      "id": "dummy1.065",
+      "speaker": 341,
+      "slot": 242,
+      "en": "So I thought it'd be nice to eat together here whenever we can. You know, spend time together, just the two of us.",
+      "flat": 243
+    },
+    {
+      "id": "dummy1.066",
+      "speaker": 341,
+      "slot": 275,
+      "en": "Look, we even have a game console! Um... Maybe we could play together sometimes... Since we're brother and sister.",
+      "flat": 276
+    },
+    {
+      "id": "dummy1.067",
+      "speaker": 162,
+      "slot": 267,
+      "en": "Hikaru-kun..."
+    },
+    {
+      "id": "dummy1.068",
+      "speaker": 341,
+      "slot": 283,
+      "en": "O-Of course, I know you can't just accept we're family the moment I tell you.",
+      "flat": 284
+    },
+    {
+      "id": "dummy1.069",
+      "speaker": 341,
+      "slot": 220,
+      "en": "But like I said, we're brother and sister. All we've got is each other. So I thought we could live here together...",
+      "flat": 221
+    },
+    {
+      "id": "dummy1.070",
+      "speaker": 162,
+      "slot": 354,
+      "en": "(Did Hikaru-kun go to all the trouble of recreating my room for my sake?)",
+      "flat": 355
+    },
+    {
+      "id": "dummy1.071",
+      "speaker": 162,
+      "slot": 365,
+      "en": "(Does he really care about me as family...?)",
+      "flat": 366
+    },
+    {
+      "id": "dummy1.072",
+      "speaker": 341,
+      "slot": 292,
+      "en": "Hm? Who's that?"
+    },
+    {
+      "id": "dummy1.073",
+      "speaker": 337,
+      "slot": 266,
+      "en": "Hikaru! You okay?!"
+    },
+    {
+      "id": "dummy1.074",
+      "speaker": 162,
+      "slot": 253,
+      "en": "T-Totomaru?! Oh, I've got to get the door!",
+      "flat": 254
+    },
+    {
+      "id": "dummy1.075",
+      "speaker": 337,
+      "slot": 305,
+      "en": "You all right, Hikaru?!"
+    },
+    {
+      "id": "dummy1.076",
+      "speaker": 162,
+      "slot": 261,
+      "en": "What are you doing here?"
+    },
+    {
+      "id": "dummy1.077",
+      "speaker": 337,
+      "slot": 298,
+      "en": "I came to rescue you! What else?!"
+    },
+    {
+      "id": "dummy1.078",
+      "speaker": 337,
+      "slot": 247,
+      "en": "Where's the guy who took you?! I'm gonna knock his lights out...",
+      "flat": 248
+    },
+    {
+      "id": "dummy1.079",
+      "speaker": 162,
+      "slot": 279,
+      "en": "W-Wait! It was someone in my family who had me brought here... My big brother.",
+      "flat": 280
+    },
+    {
+      "id": "dummy1.080",
+      "speaker": 337,
+      "slot": 215,
+      "en": "Your big brother? But what I saw back there looked like...",
+      "flat": 216
+    },
+    {
+      "id": "dummy1.081",
+      "speaker": 162,
+      "slot": 231,
+      "en": "Y-Yeah, I know. It's just... He doesn't know any other way to do things...",
+      "flat": 232
+    },
+    {
+      "id": "dummy1.082",
+      "speaker": 162,
+      "slot": 256,
+      "en": "Anyway, it was my family, so I'm fine!",
+      "flat": 257
+    },
+    {
+      "id": "dummy1.083",
+      "speaker": 337,
+      "slot": 233,
+      "en": "Oh. Well, if you say so... That guy in the black suit just grabbed you and drove off. Scared the hell out of me.",
+      "flat": 234
+    },
+    {
+      "id": "dummy1.084",
+      "speaker": 162,
+      "slot": 308,
+      "en": "Sorry I worried you."
+    },
+    {
+      "id": "dummy1.085",
+      "speaker": 337,
+      "slot": 290,
+      "en": "Forget it! You're safe. That's what matters.",
+      "flat": 291
+    },
+    {
+      "id": "dummy1.086",
+      "speaker": 162,
+      "slot": 309,
+      "en": "Totomaru..."
+    },
+    {
+      "id": "dummy1.087",
+      "speaker": 337,
+      "slot": 237,
+      "en": "All right, I'm heading home. See ya, Hikaru!",
+      "flat": 238
+    },
+    {
+      "id": "dummy1.088",
+      "speaker": 162,
+      "slot": 207,
+      "en": "Yeah, see you."
+    },
+    {
+      "id": "dummy1.089",
+      "speaker": 162,
+      "slot": 357,
+      "en": "(I never thought Totomaru would come to rescue me.)",
+      "flat": 358
+    },
+    {
+      "id": "dummy1.090",
+      "speaker": 162,
+      "slot": 359,
+      "en": "(He even went out of his way to wait for me in the morning in case those delinquents came after me again.)",
+      "flat": 360
+    },
+    {
+      "id": "dummy1.091",
+      "speaker": 162,
+      "slot": 363,
+      "en": "(I'm so glad I made a friend like Totomaru...)",
+      "flat": 364
+    },
+    {
+      "id": "dummy1.092",
+      "speaker": 341,
+      "slot": 187,
+      "en": "...What was that about? He came all this way just to rescue you?",
+      "flat": 188
+    },
+    {
+      "id": "dummy1.093",
+      "speaker": 162,
+      "slot": 193,
+      "en": "Oh, Hikaru-kun! Where did you go?",
+      "flat": 194
+    },
+    {
+      "id": "dummy1.094",
+      "speaker": 341,
+      "slot": 315,
+      "en": "I was hiding in my room. I thought he might take a swing at me if I stayed out here. So, is he in your class?",
+      "flat": 316
+    },
+    {
+      "id": "dummy1.095",
+      "speaker": 162,
+      "slot": 230,
+      "en": "Y-Yeah, he is..."
+    },
+    {
+      "id": "dummy1.096",
+      "speaker": 341,
+      "slot": 271,
+      "en": "Oh, really?"
+    },
+    {
+      "id": "dummy1.097",
+      "speaker": 341,
+      "slot": 293,
+      "en": "You're pretty quick off the mark. After all that whining about going to Shishiku, you've already made yourself a friend.",
+      "flat": 294
+    },
+    {
+      "id": "dummy1.098",
+      "speaker": 162,
+      "slot": 273,
+      "en": "Th-That's up to me, isn't it?! It's none of your business, Hikaru-kun!",
+      "flat": 274
+    },
+    {
+      "id": "dummy1.099",
+      "speaker": 341,
+      "slot": 272,
+      "en": "Is that so...?"
+    },
+    {
+      "id": "dummy1.100",
+      "speaker": 162,
+      "slot": 351,
+      "en": "(Wh-What's with him? He looks really put out.)",
+      "flat": 352
+    },
+    {
+      "id": "dummy1.101",
+      "speaker": 341,
+      "slot": 186,
+      "en": "...Still, that wasn't half bad."
+    },
+    {
+      "id": "dummy1.102",
+      "speaker": 162,
+      "slot": 323,
+      "en": "Hm?"
+    },
+    {
+      "id": "dummy1.103",
+      "speaker": 341,
+      "slot": 201,
+      "en": "I mean, hearing you call me your \"big brother.\" I liked it more than I thought I would.",
+      "flat": 202
+    },
+    {
+      "id": "dummy1.104",
+      "speaker": 162,
+      "slot": 208,
+      "en": "Oh..."
+    },
+    {
+      "id": "dummy1.105",
+      "speaker": 341,
+      "slot": 189,
+      "en": "Ah... Never mind. A-Anyway, this is your home now.",
+      "flat": 190
+    },
+    {
+      "id": "dummy1.106",
+      "speaker": 341,
+      "slot": 287,
+      "en": "There's no getting away now, so you'd better make your peace with it!",
+      "flat": 288
+    },
+    {
+      "id": "dummy1.107",
+      "speaker": 162,
+      "slot": 205,
+      "en": "Ugh..."
+    },
+    {
+      "id": "dummy1.108",
+      "speaker": 162,
+      "slot": 353,
+      "en": "(Sigh... How did this happen...?)"
+    },
+    {
+      "id": "dummy1.109",
+      "speaker": null,
+      "slot": 324,
+      "en": "And that was how I came to live with Hikaru-kun.",
+      "flat": 325
+    }
+  ]
+}

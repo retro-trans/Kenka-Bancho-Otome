@@ -1,0 +1,156 @@
+{
+  "name": "4_07_14_03.ks",
+  "offset": 36012,
+  "head": 291,
+  "size": 5116,
+  "count": 144,
+  "tag": "0xa79701d7ce4900de",
+  "source_sha256": "de1055a1dcf23c403bff95bb34044437569532d7d4772b64a27aafaf0cb4d434",
+  "labels": {
+    "130": "Sakaguchi",
+    "140": "Hikaru"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 79,
+      "slot": 121,
+      "en": "Thanks for everything today, Hikaru! You too, Sakaguchi-san!",
+      "flat": 122
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 130,
+      "slot": 105,
+      "en": "Oh, no! You two did all the hard work! All I did was get Houoh-san out of the way.",
+      "flat": 106
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 140,
+      "slot": 119,
+      "en": "Well, I got to meet Mirako-kun and I had fun, so I guess it's all good.",
+      "flat": 120
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 130,
+      "slot": 99,
+      "en": "Ah... If only I'd seen the young master in action with my own eyes. You must have looked magnificent.",
+      "flat": 100
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 140,
+      "slot": 117,
+      "en": "Hehe, no need for praise. All I did was take off my tracksuit.",
+      "flat": 118
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 130,
+      "slot": 103,
+      "en": "Aaaah! I wanted to see the young master in his swimsuit! And the young miss dressed as a girl!!",
+      "flat": 104
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 79,
+      "slot": 126,
+      "en": "Sakaguchi-san, you're saying the quiet part out loud."
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 130,
+      "slot": 107,
+      "en": "Oops. My apologies."
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 79,
+      "slot": 108,
+      "en": "Still, Hikaru, I wish you'd taken it off a little sooner.",
+      "flat": 109
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 140,
+      "slot": 110,
+      "en": "Oh, give me a break! Mirako-kun was way closer than I expected, okay?",
+      "flat": 111
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 79,
+      "slot": 141,
+      "en": "(\"Okay?\" he says...)"
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 140,
+      "slot": 101,
+      "en": "Ahhh... He was so gorgeous... I'm definitely going to his concert in two days!",
+      "flat": 102
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 79,
+      "slot": 97,
+      "en": "Oh... I'd forgotten with all the fuss, but his solo show's the day after tomorrow already.",
+      "flat": 98
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 140,
+      "slot": 124,
+      "en": "How can you be so laid-back? Once the show's over, you might not see Mirako-kun again for a while.",
+      "flat": 125
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 79,
+      "slot": 123,
+      "en": "Why's that a problem?"
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 140,
+      "slot": 115,
+      "en": "Sigh... You really are an idiot. You still haven't actually won Mirako-kun over.",
+      "flat": 116
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 140,
+      "slot": 95,
+      "en": "He said he'd never accept it. That means you haven't taken over the second year yet.",
+      "flat": 96
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 79,
+      "slot": 127,
+      "en": "Mirako-senpai..."
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 140,
+      "slot": 112,
+      "en": "So treat the day of the concert like it's your last chance. Give it everything you've got.",
+      "flat": 113
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 79,
+      "slot": 114,
+      "en": "O-okay..."
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 79,
+      "slot": 142,
+      "en": "(Easier said than done. How am I supposed to deal with Mirako-senpai?)",
+      "flat": 143
+    }
+  ]
+}

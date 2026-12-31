@@ -1,0 +1,113 @@
+{
+  "name": "1_04_15_01.ks",
+  "offset": 25280,
+  "head": 257,
+  "size": 3441,
+  "count": 127,
+  "tag": "0xbc04231c34f6d884",
+  "source_sha256": "b6fddbded8db92a2eec0a11bb6e4d408d57dfa0a0b49bb9d9f2e6ed40144812f",
+  "labels": {
+    "116": "Minowa"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 77,
+      "slot": 124,
+      "en": "(Today's the deadline...)"
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 77,
+      "slot": 122,
+      "en": "(At this rate, Hikaru-kun's going to throw me out.)",
+      "flat": 123
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 77,
+      "slot": 125,
+      "en": "(I couldn't get Konparu-kun to fight yesterday either. What am I going to do...?)",
+      "flat": 126
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 116,
+      "slot": 94,
+      "en": "Hikaru! What took you so long?! You finally did it!",
+      "flat": 95
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 77,
+      "slot": 98,
+      "en": "Huh? Did what?"
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 116,
+      "slot": 105,
+      "en": "Don't play dumb! Konparu! Here, take a look at this.",
+      "flat": 106
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 77,
+      "slot": 109,
+      "en": "A written challenge?! Is it from Konparu-kun?",
+      "flat": 110
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 116,
+      "slot": 99,
+      "en": "Yeah. It was on my desk when I got to class. Says to come to the warehouse behind the Katakura apartments right now.",
+      "flat": 100
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 77,
+      "slot": 97,
+      "en": "N-No way...!"
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 116,
+      "slot": 101,
+      "en": "You're amazing! How'd you pull it off?",
+      "flat": 102
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 77,
+      "slot": 96,
+      "en": "I didn't pull anything off. I didn't even..."
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 116,
+      "slot": 107,
+      "en": "What are you talking about? We've got his challenge right here! That proves he's ready to fight!",
+      "flat": 108
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 77,
+      "slot": 120,
+      "en": "(Konparu-kun was so dead set against fighting. Why the sudden change of heart...?)",
+      "flat": 121
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 116,
+      "slot": 104,
+      "en": "Come on, let's go! Hurry up!"
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 77,
+      "slot": 103,
+      "en": "W-Wait, Totomaru...!"
+    }
+  ]
+}

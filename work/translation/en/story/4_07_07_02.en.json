@@ -1,0 +1,432 @@
+{
+  "name": "4_07_07_02.ks",
+  "offset": 107205,
+  "head": 509,
+  "size": 9025,
+  "count": 253,
+  "tag": "0xe8b14cb1a484adf1",
+  "source_sha256": "2fad06754073ee3e4a37a0c1f3ce64147a971be9a1abc4e38ac30ab8ff9bb1bc",
+  "labels": {
+    "234": "Minowa",
+    "236": "Konparu",
+    "229": "Mirako",
+    "252": "???"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 234,
+      "slot": 197,
+      "en": "Konparu! Let's see who can stay underwater the longest!",
+      "flat": 198
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 236,
+      "slot": 185,
+      "en": "All right."
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 124,
+      "slot": 250,
+      "en": "(It's rare for Konparu-kun to take Totomaru up on a challenge.)",
+      "flat": 251
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 234,
+      "slot": 170,
+      "en": "All right! Hikaru, you be the judge!"
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 124,
+      "slot": 155,
+      "en": "Okay. Ready, set, go!",
+      "flat": 156
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 236,
+      "slot": 175,
+      "en": "Hikaru, are you feeling sick again today?"
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 124,
+      "slot": 239,
+      "en": "(Oh, he's not going under...)"
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 236,
+      "slot": 201,
+      "en": "You were in the nurse's office last time. Not as bad today?",
+      "flat": 202
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 124,
+      "slot": 159,
+      "en": "Yeah. My stomach just hurts a little, that's all.",
+      "flat": 160
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 236,
+      "slot": 166,
+      "en": "I see. That's good."
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 124,
+      "slot": 205,
+      "en": "Thanks for worrying about me."
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 124,
+      "slot": 242,
+      "en": "(I feel awful faking it...)"
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 234,
+      "slot": 178,
+      "en": "Pwah! Hey, looks like I lasted longer!",
+      "flat": 179
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 236,
+      "slot": 147,
+      "en": "Yeah, you win."
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 234,
+      "slot": 184,
+      "en": "All right!"
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 124,
+      "slot": 246,
+      "en": "(Totomaru didn't notice... Does he keep his eyes shut the whole time he's underwater?)",
+      "flat": 247
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 234,
+      "slot": 210,
+      "en": "Join us next time, Hikaru. Wait, that's two classes in a row you've sat out, right? You're not gonna sit out the next one, too, are you?",
+      "flat": 211
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 124,
+      "slot": 161,
+      "en": "Huh?! Oh, uh, right."
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 236,
+      "slot": 174,
+      "en": "What is it? You sound unsure."
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 234,
+      "slot": 171,
+      "en": "Wait! Don't tell me you're...!"
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 124,
+      "slot": 162,
+      "en": "Huh?!"
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 234,
+      "slot": 143,
+      "en": "...skipping class 'cause you can't swim?"
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 124,
+      "slot": 163,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 236,
+      "slot": 191,
+      "en": "Hm?"
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 234,
+      "slot": 151,
+      "en": "Oh, am I wrong? It's just that you only ever sit out swimming.",
+      "flat": 152
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 124,
+      "slot": 146,
+      "en": "Ah, ahaha..."
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 124,
+      "slot": 245,
+      "en": "(Thank goodness Totomaru's so oblivious!)"
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 234,
+      "slot": 164,
+      "en": "Oh, they're calling us over. Keep your eyes on me, Hikaru! Watch me glide through the water!",
+      "flat": 165
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 236,
+      "slot": 212,
+      "en": "I'm off, too. Take it easy."
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 124,
+      "slot": 157,
+      "en": "Okay. Thanks, you two. Have fun!",
+      "flat": 158
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 124,
+      "slot": 243,
+      "en": "(Did I manage to get away with it?)"
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 124,
+      "slot": 248,
+      "en": "(If only Mirako-senpai were as easy to convince as those two...)",
+      "flat": 249
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 229,
+      "slot": 148,
+      "en": "Well, well. Playing hooky?",
+      "display": 252
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 124,
+      "slot": 208,
+      "en": "Mirako-senpai?! What are you doing here...?",
+      "flat": 209
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 229,
+      "slot": 213,
+      "en": "I said I'd come watch, didn't I? Sitting in on a first-year class is easy enough.",
+      "flat": 214
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 124,
+      "slot": 240,
+      "en": "(No, it isn't! Who does that?!)"
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 229,
+      "slot": 167,
+      "en": "More importantly, is it true what I just heard? You skip swimming every time?",
+      "flat": 168
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 124,
+      "slot": 215,
+      "en": "Oh! Th-that's..."
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 229,
+      "slot": 149,
+      "en": "Hm? Cat got your tongue? You're making yourself look even more suspicious.",
+      "flat": 150
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 229,
+      "slot": 182,
+      "en": "Almost like there's a reason you can't take your clothes off... right?",
+      "flat": 183
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 124,
+      "slot": 217,
+      "en": "!"
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 229,
+      "slot": 180,
+      "en": "Come on, say something. How about \"I'm actually a girl\"?",
+      "flat": 181
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 124,
+      "slot": 169,
+      "en": "I-I'm not!"
+    },
+    {
+      "id": "dummy1.044",
+      "speaker": 229,
+      "slot": 144,
+      "en": "...Then take your clothes off right here, right now. Even if you're not getting in the pool, you can do that much, can't you?",
+      "flat": 145
+    },
+    {
+      "id": "dummy1.045",
+      "speaker": 229,
+      "slot": 203,
+      "en": "Everyone else has, so there's no reason to be embarrassed.",
+      "flat": 204
+    },
+    {
+      "id": "dummy1.046",
+      "speaker": 124,
+      "slot": 216,
+      "en": "P-please sto--"
+    },
+    {
+      "id": "dummy1.047",
+      "speaker": 234,
+      "slot": 192,
+      "en": "Hey! What the hell are you doing?!"
+    },
+    {
+      "id": "dummy1.048",
+      "speaker": 236,
+      "slot": 218,
+      "en": "What are you thinking, showing up at a first-year class?",
+      "flat": 219
+    },
+    {
+      "id": "dummy1.049",
+      "speaker": 124,
+      "slot": 206,
+      "en": "Totomaru! Konparu-kun!"
+    },
+    {
+      "id": "dummy1.050",
+      "speaker": 229,
+      "slot": 189,
+      "en": "Hm? ...Oh, it's your buddies. Aren't you in class? Why don't you get back in the pool?",
+      "flat": 190
+    },
+    {
+      "id": "dummy1.051",
+      "speaker": 234,
+      "slot": 187,
+      "en": "Like hell we will. You're bothering Hikaru.",
+      "flat": 188
+    },
+    {
+      "id": "dummy1.052",
+      "speaker": 229,
+      "slot": 193,
+      "en": "I was just asking why he's skipping class.",
+      "flat": 194
+    },
+    {
+      "id": "dummy1.053",
+      "speaker": 236,
+      "slot": 199,
+      "en": "He's not skipping. He's just feeling under the weather.",
+      "flat": 200
+    },
+    {
+      "id": "dummy1.054",
+      "speaker": 229,
+      "slot": 176,
+      "en": "Hmm, you buy that? He could be lying.",
+      "flat": 177
+    },
+    {
+      "id": "dummy1.055",
+      "speaker": 236,
+      "slot": 220,
+      "en": "I don't follow. Why would he lie?",
+      "flat": 221
+    },
+    {
+      "id": "dummy1.056",
+      "speaker": 234,
+      "slot": 195,
+      "en": "Hikaru's not the kind of guy who'd lie to his friends.",
+      "flat": 196
+    },
+    {
+      "id": "dummy1.057",
+      "speaker": 229,
+      "slot": 217,
+      "en": "!"
+    },
+    {
+      "id": "dummy1.058",
+      "speaker": 124,
+      "slot": 244,
+      "en": "(Ouch... That hurts.)"
+    },
+    {
+      "id": "dummy1.059",
+      "speaker": 229,
+      "slot": 186,
+      "en": "What's with you guys... playing best friends?"
+    },
+    {
+      "id": "dummy1.060",
+      "speaker": 124,
+      "slot": 163,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.061",
+      "speaker": 229,
+      "slot": 153,
+      "en": "Ah, well. Way to spoil the mood. I'm heading home for the day.",
+      "flat": 154
+    },
+    {
+      "id": "dummy1.062",
+      "speaker": 124,
+      "slot": 241,
+      "en": "(Thank goodness.)"
+    },
+    {
+      "id": "dummy1.063",
+      "speaker": 229,
+      "slot": 172,
+      "en": "But I still have my doubts about you. Remember that, Hikaru-chan.",
+      "flat": 173
+    },
+    {
+      "id": "dummy1.064",
+      "speaker": 124,
+      "slot": 207,
+      "en": "Mirako-senpai..."
+    }
+  ]
+}

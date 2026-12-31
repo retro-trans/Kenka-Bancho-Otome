@@ -1,0 +1,951 @@
+{
+  "name": "3_06_10_02.ks",
+  "offset": 298914,
+  "head": 1274,
+  "size": 26579,
+  "count": 635,
+  "tag": "0x5c9f8964b8edf8a5",
+  "source_sha256": "64f060198f3c61bdd124909576167306dd711cef40c1763bb911c847bc63d14a",
+  "labels": {
+    "587": "Kira",
+    "598": "Minowa",
+    "601": "Konparu",
+    "590": "Young Kira",
+    "634": "???"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 587,
+      "slot": 432,
+      "en": "...I wasn't expecting all three of you."
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 598,
+      "slot": 558,
+      "en": "Of course we're here. Our leader's meeting the top second-year.",
+      "flat": 559
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 601,
+      "slot": 564,
+      "en": "Depending on how this goes, you two might end up fighting one-on-one. If you do, we'll be here to witness it.",
+      "flat": 565
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 587,
+      "slot": 538,
+      "en": "I didn't call him up here to fight.",
+      "flat": 539
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 377,
+      "slot": 483,
+      "en": "Then why did you call me here?"
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 587,
+      "slot": 430,
+      "en": "...I picked this spot because I thought we should talk in private. No matter.",
+      "flat": 431
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 587,
+      "slot": 548,
+      "en": "I'll get straight to the point."
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 587,
+      "slot": 467,
+      "en": "How much longer do you plan to keep up this charade?"
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 377,
+      "slot": 460,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy2.001",
+      "speaker": 587,
+      "slot": 476,
+      "en": "Stop pretending to be someone you're not... Hinako.",
+      "flat": 478
+    },
+    {
+      "id": "name01_01.001",
+      "speaker": 587,
+      "slot": 475,
+      "en": "Stop pretending to be someone you're not... $myname2();.",
+      "flat": 477,
+      "flat_en": "Stop pretending to be someone you're not... ${myname2()}."
+    },
+    {
+      "id": "name01_02.001",
+      "speaker": 377,
+      "slot": 573,
+      "en": "!!"
+    },
+    {
+      "id": "name01_02.002",
+      "speaker": 377,
+      "slot": 620,
+      "en": "(How does he know my real name?!)"
+    },
+    {
+      "id": "dummy3.001",
+      "speaker": 598,
+      "slot": 511,
+      "en": "Huh? Hinako?"
+    },
+    {
+      "id": "name02_01.001",
+      "speaker": 598,
+      "slot": 509,
+      "en": "Huh? $myname2();?",
+      "flat": 510,
+      "flat_en": "Huh? ${myname2()}?"
+    },
+    {
+      "id": "name02_02.001",
+      "speaker": 601,
+      "slot": 563,
+      "en": "Pretending? What are you talking about?"
+    },
+    {
+      "id": "name02_02.002",
+      "speaker": 377,
+      "slot": 610,
+      "en": "(Just how much does he know?!)"
+    },
+    {
+      "id": "name02_02.003",
+      "speaker": 377,
+      "slot": 424,
+      "en": "..."
+    },
+    {
+      "id": "name02_02.004",
+      "speaker": 587,
+      "slot": 534,
+      "en": "Why so quiet? Are you going to make me spell it out for you?",
+      "flat": 535
+    },
+    {
+      "id": "name02_02.005",
+      "speaker": 587,
+      "slot": 486,
+      "en": "Fine by me."
+    },
+    {
+      "id": "name02_02.006",
+      "speaker": 377,
+      "slot": 551,
+      "en": "Kira-senpai..."
+    },
+    {
+      "id": "name02_02.007",
+      "speaker": 587,
+      "slot": 466,
+      "en": "You're not... Hikaru Onigashima."
+    },
+    {
+      "id": "name02_02.008",
+      "speaker": 377,
+      "slot": 572,
+      "en": "!"
+    },
+    {
+      "id": "name02_02.009",
+      "speaker": 598,
+      "slot": 512,
+      "en": "Huh? What the hell are you talking about?"
+    },
+    {
+      "id": "name02_02.010",
+      "speaker": 601,
+      "slot": 515,
+      "en": "What do you mean he's not Hikaru?"
+    },
+    {
+      "id": "name02_02.011",
+      "speaker": 377,
+      "slot": 608,
+      "en": "(What's he about to say? What does he know?!)",
+      "flat": 609
+    },
+    {
+      "id": "name02_02.012",
+      "speaker": 587,
+      "slot": 469,
+      "en": "You're the one from Suzukaze..."
+    },
+    {
+      "id": "name02_02.013",
+      "speaker": 377,
+      "slot": 502,
+      "en": "!"
+    },
+    {
+      "id": "name02_02.014",
+      "speaker": 377,
+      "slot": 536,
+      "en": "What are you talking about?!"
+    },
+    {
+      "id": "name02_02.015",
+      "speaker": 587,
+      "slot": 424,
+      "en": "..."
+    },
+    {
+      "id": "name02_02.016",
+      "speaker": 377,
+      "slot": 424,
+      "en": "..."
+    },
+    {
+      "id": "name02_02.017",
+      "speaker": 598,
+      "slot": 517,
+      "en": "Hikaru?"
+    },
+    {
+      "id": "name02_02.018",
+      "speaker": 377,
+      "slot": 481,
+      "en": "What have you been talking about all this time? I'm not Hikaru Onigashima? What could possibly make you think...",
+      "flat": 482
+    },
+    {
+      "id": "name02_02.019",
+      "speaker": 587,
+      "slot": 526,
+      "en": "Enough lies. You can't fool me."
+    },
+    {
+      "id": "name02_02.020",
+      "speaker": 377,
+      "slot": 470,
+      "en": "K-Kira-senpai...?!"
+    },
+    {
+      "id": "name02_02.021",
+      "speaker": 377,
+      "slot": 604,
+      "en": "(...He said \"Suzukaze.\")"
+    },
+    {
+      "id": "name02_02.022",
+      "speaker": 377,
+      "slot": 629,
+      "en": "(Kira-senpai knows. He knows all about me, where I came from...)",
+      "flat": 630
+    },
+    {
+      "id": "name02_02.023",
+      "speaker": 377,
+      "slot": 625,
+      "en": "(Then he's... He's probably...)"
+    },
+    {
+      "id": "name02_02.024",
+      "speaker": 587,
+      "slot": 544,
+      "en": "Something felt off the first time I saw you. Then we met face-to-face. The more we talked, the stronger my suspicions grew.",
+      "flat": 545
+    },
+    {
+      "id": "name02_02.025",
+      "speaker": 601,
+      "slot": 566,
+      "en": "Suspicions?"
+    },
+    {
+      "id": "name02_02.026",
+      "speaker": 587,
+      "slot": 567,
+      "en": "What convinced me was the sports festival... Seeing you dressed as a girl that day.",
+      "flat": 568
+    },
+    {
+      "id": "name02_02.027",
+      "speaker": 377,
+      "slot": 572,
+      "en": "!"
+    },
+    {
+      "id": "dummy4.001",
+      "speaker": 587,
+      "slot": 571,
+      "en": "I could see traces of her in you. That little girl... Hinako."
+    },
+    {
+      "id": "name03_01.001",
+      "speaker": 587,
+      "slot": 569,
+      "en": "I could see traces of her in you. That little girl... $myname2();.",
+      "flat": 570,
+      "flat_en": "I could see traces of her in you. That little girl... ${myname2()}."
+    },
+    {
+      "id": "name03_02.001",
+      "speaker": 377,
+      "slot": 429,
+      "en": "...!"
+    },
+    {
+      "id": "dummy5.001",
+      "speaker": 590,
+      "slot": 557,
+      "en": "You all right, Hinako?",
+      "display": 634
+    },
+    {
+      "id": "name04_01.001",
+      "speaker": 590,
+      "slot": 555,
+      "en": "You all right, $myname2();?",
+      "display": 634,
+      "flat": 556,
+      "flat_en": "You all right, ${myname2()}?"
+    },
+    {
+      "id": "name04_02.001",
+      "speaker": 377,
+      "slot": 453,
+      "en": "Y-yeah..."
+    },
+    {
+      "id": "name04_02.002",
+      "speaker": 590,
+      "slot": 442,
+      "en": "Don't listen to those guys. Whatever happens, I'll always protect you.",
+      "display": 634,
+      "flat": 443
+    },
+    {
+      "id": "name04_02.003",
+      "speaker": 377,
+      "slot": 464,
+      "en": "Big Brother...!"
+    },
+    {
+      "id": "dummy6.001",
+      "speaker": 590,
+      "slot": 518,
+      "en": "Hinako, you're my little sister.",
+      "display": 634
+    },
+    {
+      "id": "name05_01.001",
+      "speaker": 590,
+      "slot": 421,
+      "en": "$myname2();, you're my little sister.",
+      "display": 634,
+      "flat": 422,
+      "flat_en": "${myname2()}, you're my little sister."
+    },
+    {
+      "id": "name05_02.001",
+      "speaker": 377,
+      "slot": 458,
+      "en": "Yeah. Thank you."
+    },
+    {
+      "id": "name05_02.002",
+      "speaker": 377,
+      "slot": 626,
+      "en": "(It was no coincidence that Kira-senpai reminded me of Big Brother.)",
+      "flat": 627
+    },
+    {
+      "id": "name05_02.003",
+      "speaker": 377,
+      "slot": 628,
+      "en": "(Kira-senpai is... Big Brother.)"
+    },
+    {
+      "id": "name05_02.004",
+      "speaker": 377,
+      "slot": 607,
+      "en": "(It's really him...)"
+    },
+    {
+      "id": "name05_02.005",
+      "speaker": 598,
+      "slot": 462,
+      "en": "Hey, what the hell are you going on about? He's not Hikaru? You see traces of some girl?!",
+      "flat": 463
+    },
+    {
+      "id": "name05_02.006",
+      "speaker": 601,
+      "slot": 472,
+      "en": "He's Hikaru, plain and simple!"
+    },
+    {
+      "id": "name05_02.007",
+      "speaker": 377,
+      "slot": 574,
+      "en": "You guys..."
+    },
+    {
+      "id": "name05_02.008",
+      "speaker": 587,
+      "slot": 520,
+      "en": "You still won't admit it?"
+    },
+    {
+      "id": "name05_02.009",
+      "speaker": 377,
+      "slot": 551,
+      "en": "Kira-senpai..."
+    },
+    {
+      "id": "name05_02.010",
+      "speaker": 377,
+      "slot": 622,
+      "en": "(It's strange. I couldn't remember Big Brother's face at all. Now I can see it so clearly.)",
+      "flat": 623
+    },
+    {
+      "id": "name05_02.011",
+      "speaker": 377,
+      "slot": 624,
+      "en": "(He looks just the same.)"
+    },
+    {
+      "id": "name05_02.012",
+      "speaker": 377,
+      "slot": 617,
+      "en": "(But...)"
+    },
+    {
+      "id": "name05_02.013",
+      "speaker": 377,
+      "slot": 428,
+      "en": "...You're wrong."
+    },
+    {
+      "id": "name05_02.014",
+      "speaker": 587,
+      "slot": 531,
+      "en": "What...?"
+    },
+    {
+      "id": "name05_02.015",
+      "speaker": 377,
+      "slot": 541,
+      "en": "I'm not the girl you're talking about."
+    },
+    {
+      "id": "name05_02.016",
+      "speaker": 377,
+      "slot": 540,
+      "en": "I'm... Hikaru Onigashima!"
+    },
+    {
+      "id": "name05_02.017",
+      "speaker": 587,
+      "slot": 572,
+      "en": "!"
+    },
+    {
+      "id": "name05_02.018",
+      "speaker": 598,
+      "slot": 516,
+      "en": "Hikaru!"
+    },
+    {
+      "id": "name05_02.019",
+      "speaker": 601,
+      "slot": 560,
+      "en": "Of course you are."
+    },
+    {
+      "id": "name05_02.020",
+      "speaker": 377,
+      "slot": 611,
+      "en": "(That's right. I can't admit I'm $myname2(); now!)",
+      "flat": 612,
+      "flat_en": "(That's right. I can't admit I'm ${myname2()} now!)"
+    },
+    {
+      "id": "name05_02.021",
+      "speaker": 377,
+      "slot": 621,
+      "en": "(Not when my friends have put their trust in me!)"
+    },
+    {
+      "id": "name05_02.022",
+      "speaker": 377,
+      "slot": 553,
+      "en": "Kira-senpai! If you're so sure, fight me one-on-one!",
+      "flat": 554
+    },
+    {
+      "id": "name05_02.023",
+      "speaker": 587,
+      "slot": 533,
+      "en": "What did you say?"
+    },
+    {
+      "id": "name05_02.024",
+      "speaker": 377,
+      "slot": 543,
+      "en": "No matter what you say, I'm a guy!"
+    },
+    {
+      "id": "name05_02.025",
+      "speaker": 377,
+      "slot": 549,
+      "en": "If words won't convince you, my fists will!",
+      "flat": 550
+    },
+    {
+      "id": "name05_02.026",
+      "speaker": 587,
+      "slot": 561,
+      "en": "You think you can beat me with your fists?"
+    },
+    {
+      "id": "name05_02.027",
+      "speaker": 377,
+      "slot": 507,
+      "en": "Yes! I'll beat you and make you admit I'm a guy!",
+      "flat": 508
+    },
+    {
+      "id": "name05_02.028",
+      "speaker": 601,
+      "slot": 465,
+      "en": "You..."
+    },
+    {
+      "id": "name05_02.029",
+      "speaker": 598,
+      "slot": 527,
+      "en": "You're dead serious about fighting him, huh?"
+    },
+    {
+      "id": "name05_02.030",
+      "speaker": 377,
+      "slot": 552,
+      "en": "Kira-senpai, do you accept?"
+    },
+    {
+      "id": "name05_02.031",
+      "speaker": 587,
+      "slot": 424,
+      "en": "..."
+    },
+    {
+      "id": "name05_02.032",
+      "speaker": 587,
+      "slot": 444,
+      "en": "All right. I accept your challenge."
+    },
+    {
+      "id": "name05_02.033",
+      "speaker": 377,
+      "slot": 631,
+      "en": "(I can feel the intensity coming off him... But I can't afford to lose!)",
+      "flat": 632
+    },
+    {
+      "id": "name05_02.034",
+      "speaker": 377,
+      "slot": 615,
+      "en": "(Even if he is Big Brother, I'm going to beat him!)",
+      "flat": 616
+    },
+    {
+      "id": "name05_02.035",
+      "speaker": 587,
+      "slot": 479,
+      "en": "Come on, then!"
+    },
+    {
+      "id": "name05_02.036",
+      "speaker": 377,
+      "slot": 506,
+      "en": "Right... Here I come!"
+    },
+    {
+      "id": "dummy20.001",
+      "speaker": 587,
+      "slot": 471,
+      "en": "Gah...!"
+    },
+    {
+      "id": "dummy20.002",
+      "speaker": 587,
+      "slot": 461,
+      "en": "Y-you..."
+    },
+    {
+      "id": "dummy20.003",
+      "speaker": 377,
+      "slot": 505,
+      "en": "Hah, hah, hah..."
+    },
+    {
+      "id": "dummy20.004",
+      "speaker": 601,
+      "slot": 513,
+      "en": "Hikaru... won..."
+    },
+    {
+      "id": "dummy20.005",
+      "speaker": 598,
+      "slot": 516,
+      "en": "Hikaru!"
+    },
+    {
+      "id": "dummy20.006",
+      "speaker": 587,
+      "slot": 491,
+      "en": "You didn't hesitate... Not a trace of doubt in those fists...",
+      "flat": 492
+    },
+    {
+      "id": "dummy20.007",
+      "speaker": 587,
+      "slot": 468,
+      "en": "You really are... Hikaru Onigashima."
+    },
+    {
+      "id": "dummy20.008",
+      "speaker": 377,
+      "slot": 525,
+      "en": "Do you believe me now?"
+    },
+    {
+      "id": "dummy20.009",
+      "speaker": 587,
+      "slot": 423,
+      "en": "...Yeah."
+    },
+    {
+      "id": "dummy20.010",
+      "speaker": 587,
+      "slot": 473,
+      "en": "After a show of strength like that, I have to admit you're a man.",
+      "flat": 474
+    },
+    {
+      "id": "dummy20.011",
+      "speaker": 587,
+      "slot": 537,
+      "en": "I lose..."
+    },
+    {
+      "id": "dummy20.012",
+      "speaker": 377,
+      "slot": 542,
+      "en": "Senpai...!"
+    },
+    {
+      "id": "dummy20.013",
+      "speaker": 598,
+      "slot": 498,
+      "en": "Wait a second! If Hikaru beat Kira, that means...",
+      "flat": 499
+    },
+    {
+      "id": "dummy20.014",
+      "speaker": 377,
+      "slot": 454,
+      "en": "No... I only fought him to prove I'm a guy. It wasn't a fight for the top spot...",
+      "flat": 455
+    },
+    {
+      "id": "dummy20.015",
+      "speaker": 587,
+      "slot": 449,
+      "en": "No, that's enough. I lost this fight... You're on top now.",
+      "flat": 450
+    },
+    {
+      "id": "dummy20.016",
+      "speaker": 377,
+      "slot": 551,
+      "en": "Kira-senpai..."
+    },
+    {
+      "id": "dummy20.017",
+      "speaker": 598,
+      "slot": 501,
+      "en": "So could this mean...?"
+    },
+    {
+      "id": "dummy20.018",
+      "speaker": 601,
+      "slot": 514,
+      "en": "Has Hikaru taken over the second year?"
+    },
+    {
+      "id": "dummy20.019",
+      "speaker": 377,
+      "slot": 459,
+      "en": "Huh...?"
+    },
+    {
+      "id": "dummy20.020",
+      "speaker": 598,
+      "slot": 480,
+      "en": "That's our Hikaru!"
+    },
+    {
+      "id": "dummy20.021",
+      "speaker": 377,
+      "slot": 633,
+      "en": "(I took over the second year...?)"
+    },
+    {
+      "id": "dummy20.022",
+      "speaker": 377,
+      "slot": 524,
+      "en": "Oh, thank goodness..."
+    },
+    {
+      "id": "dummy20.023",
+      "speaker": 587,
+      "slot": 451,
+      "en": "Hold on. Sorry to spoil the moment, but there's one other guy strong enough to be the top second-year.",
+      "flat": 452
+    },
+    {
+      "id": "dummy20.024",
+      "speaker": 377,
+      "slot": 521,
+      "en": "One other guy?"
+    },
+    {
+      "id": "dummy20.025",
+      "speaker": 598,
+      "slot": 528,
+      "en": "Seriously?!"
+    },
+    {
+      "id": "dummy20.026",
+      "speaker": 601,
+      "slot": 493,
+      "en": "I've never seen anyone who fits the bill.",
+      "flat": 494
+    },
+    {
+      "id": "dummy20.027",
+      "speaker": 587,
+      "slot": 434,
+      "en": "You wouldn't have. He... Yuta Mirako hasn't been to school once since the start of our second year.",
+      "flat": 435
+    },
+    {
+      "id": "dummy20.028",
+      "speaker": 587,
+      "slot": 495,
+      "en": "But he and I are almost evenly matched."
+    },
+    {
+      "id": "dummy20.029",
+      "speaker": 377,
+      "slot": 562,
+      "en": "Mirako... senpai..."
+    },
+    {
+      "id": "dummy20.030",
+      "speaker": 587,
+      "slot": 522,
+      "en": "Mind you, he doesn't see himself as the leader of the second-years. But plenty of guys worship the ground he walks on.",
+      "flat": 523
+    },
+    {
+      "id": "dummy20.031",
+      "speaker": 587,
+      "slot": 529,
+      "en": "Some of them won't accept you until you've beaten him, too.",
+      "flat": 530
+    },
+    {
+      "id": "dummy20.032",
+      "speaker": 601,
+      "slot": 485,
+      "en": "I see..."
+    },
+    {
+      "id": "dummy20.033",
+      "speaker": 587,
+      "slot": 503,
+      "en": "Still, word that you beat me will get around the second-years. A lot of them will accept you as their leader, Hikaru.",
+      "flat": 504
+    },
+    {
+      "id": "dummy20.034",
+      "speaker": 598,
+      "slot": 496,
+      "en": "Right... We won the sports festival, too. Of course they'll accept you!",
+      "flat": 497
+    },
+    {
+      "id": "dummy20.035",
+      "speaker": 601,
+      "slot": 436,
+      "en": "Yeah. You've done everything you need to take over the second year. You've earned the top spot.",
+      "flat": 437
+    },
+    {
+      "id": "dummy20.036",
+      "speaker": 598,
+      "slot": 456,
+      "en": "All right! We gotta tell the other first-years right away! Come on, Konparu!",
+      "flat": 457
+    },
+    {
+      "id": "dummy20.037",
+      "speaker": 601,
+      "slot": 500,
+      "en": "Hey! Don't drag me!"
+    },
+    {
+      "id": "dummy20.038",
+      "speaker": 598,
+      "slot": 519,
+      "en": "C'mon, Hikaru! You too!"
+    },
+    {
+      "id": "dummy20.039",
+      "speaker": 377,
+      "slot": 433,
+      "en": "Oh, right!"
+    },
+    {
+      "id": "dummy20.040",
+      "speaker": 587,
+      "slot": 424,
+      "en": "..."
+    },
+    {
+      "id": "dummy20.041",
+      "speaker": 377,
+      "slot": 427,
+      "en": "...Kira-senpai."
+    },
+    {
+      "id": "dummy20.042",
+      "speaker": 587,
+      "slot": 532,
+      "en": "What is it?"
+    },
+    {
+      "id": "dummy20.043",
+      "speaker": 377,
+      "slot": 440,
+      "en": "Um... I'm sorry about today. That we ended up fighting...",
+      "flat": 441
+    },
+    {
+      "id": "dummy20.044",
+      "speaker": 587,
+      "slot": 447,
+      "en": "It's fine. I practically picked the fight myself.",
+      "flat": 448
+    },
+    {
+      "id": "dummy21.001",
+      "speaker": 587,
+      "slot": 489,
+      "en": "It's just... I caught myself wishing you really were Hinako.",
+      "flat": 490
+    },
+    {
+      "id": "name07_01.001",
+      "speaker": 587,
+      "slot": 487,
+      "en": "It's just... I caught myself wishing you really were $myname2();.",
+      "flat": 488,
+      "flat_en": "It's just... I caught myself wishing you really were ${myname2()}."
+    },
+    {
+      "id": "name07_02.001",
+      "speaker": 377,
+      "slot": 460,
+      "en": "Huh?"
+    },
+    {
+      "id": "name07_02.002",
+      "speaker": 587,
+      "slot": 425,
+      "en": "...We only spent about six months together, but I've always worried about her.",
+      "flat": 426
+    },
+    {
+      "id": "name07_02.003",
+      "speaker": 587,
+      "slot": 445,
+      "en": "She was always alone. I wondered if things got hard for her again after I left.",
+      "flat": 446
+    },
+    {
+      "id": "name07_02.004",
+      "speaker": 377,
+      "slot": 484,
+      "en": "You've been worried about her all this time?"
+    },
+    {
+      "id": "name07_02.005",
+      "speaker": 587,
+      "slot": 438,
+      "en": "Yeah. But I never saw her again after I left the home...",
+      "flat": 439
+    },
+    {
+      "id": "name07_02.006",
+      "speaker": 587,
+      "slot": 546,
+      "en": "It's selfish of me, but I thought if you were her, I could be there for her again. Protect her again...",
+      "flat": 547
+    },
+    {
+      "id": "name07_02.007",
+      "speaker": 377,
+      "slot": 572,
+      "en": "!"
+    },
+    {
+      "id": "name07_02.008",
+      "speaker": 377,
+      "slot": 605,
+      "en": "(...I had no idea he'd been thinking about me all this time.)",
+      "flat": 606
+    },
+    {
+      "id": "name07_02.009",
+      "speaker": 377,
+      "slot": 613,
+      "en": "(Hearing him say that makes me want to tell him it's me.)",
+      "flat": 614
+    },
+    {
+      "id": "name07_02.010",
+      "speaker": 377,
+      "slot": 618,
+      "en": "(But I can't. As happy as it makes me, I have to keep it a secret...)",
+      "flat": 619
+    },
+    {
+      "id": "name07_02.011",
+      "speaker": 377,
+      "slot": 424,
+      "en": "..."
+    }
+  ]
+}

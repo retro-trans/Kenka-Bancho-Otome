@@ -1,0 +1,292 @@
+{
+  "name": "4_07_04_02.ks",
+  "offset": 75528,
+  "head": 407,
+  "size": 6544,
+  "count": 202,
+  "tag": "0x71924c42460876ad",
+  "source_sha256": "1b8c22ba8070470980479857d6de7da93e8aeacf18d3c7680ea3a45c6aa02a73",
+  "labels": {
+    "192": "Minowa",
+    "194": "Konparu",
+    "191": "Mirako"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 109,
+      "slot": 177,
+      "en": "Totomaru, you okay?"
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 192,
+      "slot": 166,
+      "en": "Mmm... Mornin', Hikaru..."
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 109,
+      "slot": 140,
+      "en": "Morning? It's lunchtime. Are you still half asleep?",
+      "flat": 141
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 109,
+      "slot": 198,
+      "en": "(He slept through every single class.)"
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 109,
+      "slot": 134,
+      "en": "Oh, Konparu-kun."
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 194,
+      "slot": 127,
+      "en": "...Morning, Hikaru."
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 109,
+      "slot": 201,
+      "en": "(He just woke up, too...)"
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 192,
+      "slot": 153,
+      "en": "Yaaawn... I stayed up watching TV last night. I barely got any sleep.",
+      "flat": 154
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 109,
+      "slot": 169,
+      "en": "TV?"
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 192,
+      "slot": 150,
+      "en": "Yeah! Mirako, man, Mirako! I caught him on TV last night. Apparently he's doing a solo concert.",
+      "flat": 151
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 109,
+      "slot": 156,
+      "en": "Oh, really?"
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 194,
+      "slot": 155,
+      "en": "Yaaawn..."
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 192,
+      "slot": 172,
+      "en": "That's it?! Mirako from FroBlue's a big deal right now! He's on TV all the time!",
+      "flat": 173
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 109,
+      "slot": 144,
+      "en": "Sorry, I don't keep up with that stuff."
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 194,
+      "slot": 167,
+      "en": "I don't watch much TV. I usually go to bed early.",
+      "flat": 168
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 109,
+      "slot": 132,
+      "en": "Oh, me too. Once I've done my strength training and had a bath, I'm so tired I'm asleep by ten.",
+      "flat": 133
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 194,
+      "slot": 174,
+      "en": "Same here."
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 192,
+      "slot": 175,
+      "en": "What are you, little kids?! Is that why neither of you ever texts me back after ten?!",
+      "flat": 176
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 191,
+      "slot": 161,
+      "en": "Seriously, since when is Shishiku a grade school?",
+      "flat": 162
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 109,
+      "slot": 178,
+      "en": "Mirako-senpai!"
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 191,
+      "slot": 152,
+      "en": "Or is it an all-girls school?"
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 109,
+      "slot": 182,
+      "en": "!"
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 192,
+      "slot": 159,
+      "en": "You're still on about that? Well, Hikaru IS cute, I'll give you that.",
+      "flat": 160
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 109,
+      "slot": 142,
+      "en": "C-cute?"
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 192,
+      "slot": 138,
+      "en": "I-I mean you've got a girly face for a guy! That kinda cute!",
+      "flat": 139
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 109,
+      "slot": 129,
+      "en": "Oh, right! That's what you meant!"
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 191,
+      "slot": 164,
+      "en": "Maybe grade school was right. I'm getting embarrassed just watching you.",
+      "flat": 165
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 194,
+      "slot": 146,
+      "en": "Then why don't you stop watching?",
+      "flat": 147
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 109,
+      "slot": 143,
+      "en": "K-Konparu-kun!"
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 109,
+      "slot": 199,
+      "en": "(He meant that as a genuine suggestion, didn't he? That's Konparu-kun for you...)",
+      "flat": 200
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 191,
+      "slot": 163,
+      "en": "Man, this year's first-years have no charm at all."
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 191,
+      "slot": 157,
+      "en": "Still, I doubt I'll get bored. I have to come to school for a while. Might be fun playing with you guys.",
+      "flat": 158
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 109,
+      "slot": 145,
+      "en": "You're going to be coming to school for a while?"
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 191,
+      "slot": 149,
+      "en": "Yep. Because of this."
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 109,
+      "slot": 197,
+      "en": "(Hm? There's something on the bulletin board.)"
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 192,
+      "slot": 135,
+      "en": "Oh! That's what they were talking about on TV yesterday!",
+      "flat": 136
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 194,
+      "slot": 128,
+      "en": "\"Yuta Mirako Solo Concert\"?"
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 191,
+      "slot": 148,
+      "en": "Yep. I'm doing it here at Shishiku."
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 109,
+      "slot": 137,
+      "en": "Whaaaat?!"
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 192,
+      "slot": 130,
+      "en": "A-an idol concert at a school?! And Shishiku, of all places?!",
+      "flat": 131
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 194,
+      "slot": 181,
+      "en": "That sounds insane..."
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 191,
+      "slot": 179,
+      "en": "I'm perfectly sane. And dead serious. This is the start of my solo career. I can't afford to screw it up.",
+      "flat": 180
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 191,
+      "slot": 170,
+      "en": "The concert's in two weeks, on July 16th. Let's have some fun till then, little first-year.",
+      "flat": 171
+    }
+  ]
+}

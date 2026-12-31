@@ -1,0 +1,270 @@
+{
+  "name": "2_05_02_01.ks",
+  "offset": 66904,
+  "head": 393,
+  "size": 8264,
+  "count": 195,
+  "tag": "0x49c69706cbb5b212",
+  "source_sha256": "d15859cefc37566e51b3da1625c67b9f1fdb31f5b358c4ce5496b4cb81713f9b",
+  "labels": {
+    "184": "Minowa",
+    "193": "1st Year A",
+    "194": "1st Year B",
+    "189": "Konparu"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": null,
+      "slot": 174,
+      "en": "It had been a month since I started at Shishiku Academy.",
+      "flat": 175
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": null,
+      "slot": 187,
+      "en": "By the end of April, everyone at school knew I'd beaten Konparu-kun and he'd accepted me as leader of the first-years.",
+      "flat": 188
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": null,
+      "slot": 170,
+      "en": "Totomaru said that meant nobody could challenge my place at the top.",
+      "flat": 171
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": null,
+      "slot": 172,
+      "en": "Unfortunately, things weren't quite as rosy as he thought--",
+      "flat": 173
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 99,
+      "slot": 131,
+      "en": "Morning, Totomaru."
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 184,
+      "slot": 129,
+      "en": "Morning, Hikaru! Ugh, Mondays are such a drag. Can't it be the end of the day already?",
+      "flat": 130
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 99,
+      "slot": 164,
+      "en": "It's Golden Week. Once we get through today, we've got three days off.",
+      "flat": 165
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 184,
+      "slot": 148,
+      "en": "That's right! Now I want the day to be over even more.",
+      "flat": 149
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 99,
+      "slot": 120,
+      "en": "Ahaha, me too."
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 99,
+      "slot": 159,
+      "en": "Whoa!"
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 193,
+      "slot": 127,
+      "en": "Well, well, if it isn't the top dog of the first-years, Onigashima-san himself!",
+      "flat": 128
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 184,
+      "slot": 160,
+      "en": "What's with that tone? You got a problem? And you bumped into him on purpose, didn't you? You want a fight, I'll give you one.",
+      "flat": 161
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 194,
+      "slot": 125,
+      "en": "What? No way! Go easy on us, please!",
+      "flat": 126
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 99,
+      "slot": 166,
+      "en": "Totomaru, wait..."
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 189,
+      "slot": 167,
+      "en": "You're loud for this time of morning."
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 99,
+      "slot": 119,
+      "en": "Oh, Konparu-kun."
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 193,
+      "slot": 134,
+      "en": "Well, look who's here! Konparu-san too! All the big shots in our year walking to school together like best buddies?",
+      "flat": 135
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 194,
+      "slot": 162,
+      "en": "Sooo cool. You can really tell who runs the first year! We couldn't hold a candle to you.",
+      "flat": 163
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 189,
+      "slot": 116,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 193,
+      "slot": 117,
+      "en": "Oh, I get it! You two are bodyguards, right? Making sure nobody jumps the boss?",
+      "flat": 118
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 194,
+      "slot": 154,
+      "en": "No way. This is the great Onigashima we're talking about. Best fighter around. He's in a whole different league from us.",
+      "flat": 155
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 184,
+      "slot": 116,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 193,
+      "slot": 121,
+      "en": "Huh? What's wrong? You're not mad, are you? Have mercy! We're just a couple of lowlifes. We wouldn't dream of crossing you.",
+      "flat": 122
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 194,
+      "slot": 157,
+      "en": "Honestly, if anything went down, I doubt we'd be much use in a fight.",
+      "flat": 158
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 194,
+      "slot": 151,
+      "en": "So if you go to war with the second-years, don't come looking for us, okay? We're just a couple of chickens. Later!",
+      "flat": 152
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 189,
+      "slot": 156,
+      "en": "What was that about?"
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 184,
+      "slot": 150,
+      "en": "Man, that's all we get lately."
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 99,
+      "slot": 138,
+      "en": "Yeah... Some guys even pick fights with me when I'm alone.",
+      "flat": 139
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 189,
+      "slot": 153,
+      "en": "What's going on?"
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 99,
+      "slot": 123,
+      "en": "Well... Apparently, some people still don't accept me as the leader of the first-years.",
+      "flat": 124
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 189,
+      "slot": 143,
+      "en": "That makes no sense. I acknowledged you. Everyone in school knows that.",
+      "flat": 144
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 184,
+      "slot": 140,
+      "en": "Yeah, but... Look, Hikaru doesn't look all that tough. And none of them actually saw your fight, right?",
+      "flat": 141
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 184,
+      "slot": 146,
+      "en": "So the word among the first-years is to suck up to him to his face. Deep down, they don't accept him at all.",
+      "flat": 147
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 189,
+      "slot": 132,
+      "en": "Pathetic. They're jealous, then. Still, you can't lead people like that.",
+      "flat": 133
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 184,
+      "slot": 136,
+      "en": "Exactly. The second anything happens, those guys'll stab you in the back.",
+      "flat": 137
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 99,
+      "slot": 142,
+      "en": "So that means..."
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 189,
+      "slot": 168,
+      "en": "You haven't really taken the top spot.",
+      "flat": 169
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 99,
+      "slot": 145,
+      "en": "But... What am I supposed to do...?"
+    }
+  ]
+}

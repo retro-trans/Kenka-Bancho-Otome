@@ -1,0 +1,22 @@
+{
+  "name": "config006",
+  "offset": 1161,
+  "head": 5,
+  "size": 22,
+  "count": 2,
+  "tag": "0xcefc89a65c71ec00",
+  "source_sha256": "bbfe732b1497a60b58fd72ebef1fa86d1fb965d668cfec0ae6ca1e03192ba717",
+  "notes": "Use as English display forms of the default name. Preserve the stored name and the voiced default flag. Keep player input and the assumed identity separate.",
+  "rows": [
+    {
+      "slot": 0,
+      "field": "name",
+      "en": "Hinako"
+    },
+    {
+      "slot": 1,
+      "field": "myouzi",
+      "en": "Nakayama"
+    }
+  ]
+}

@@ -1,0 +1,974 @@
+{
+  "set": 8,
+  "rows": [
+    {
+      "index": 0,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            1182,
+            852,
+            1051
+          ],
+          "parts": [
+            "You really",
+            "think you",
+            "can win?"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1174,
+            1556,
+            1044
+          ],
+          "parts": [
+            "I hope",
+            "they sell it",
+            "at a bookstore."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1668,
+            113,
+            42
+          ],
+          "parts": [
+            "Looks alone",
+            "might do",
+            "the trick."
+          ]
+        },
+        {
+          "score": 2,
+          "slots": [
+            718,
+            471,
+            1042
+          ],
+          "parts": [
+            "Life in ruins.",
+            "Onin War,",
+            "1467."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            58,
+            1235,
+            465
+          ],
+          "parts": [
+            "Care to",
+            "try dying",
+            "once?"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            337,
+            1187,
+            454
+          ],
+          "parts": [
+            "I wanna",
+            "reach the",
+            "top."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            57,
+            1309,
+            520
+          ],
+          "parts": [
+            "I'm gonna",
+            "live it",
+            "up!"
+          ]
+        },
+        {
+          "score": 2,
+          "slots": [
+            81,
+            1433,
+            231
+          ],
+          "parts": [
+            "Shall I",
+            "turn you to",
+            "wax, too?"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            75,
+            1667,
+            1458
+          ],
+          "parts": [
+            "I'd love",
+            "to see you",
+            "scared."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            285,
+            921,
+            1693
+          ],
+          "parts": [
+            "That tower",
+            "is so",
+            "tall."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1206,
+            1079,
+            987
+          ],
+          "parts": [
+            "Those fists",
+            "of yours are",
+            "tiny."
+          ]
+        },
+        {
+          "score": 2,
+          "slots": [
+            1372,
+            1647,
+            1362
+          ],
+          "parts": [
+            "Fortune",
+            "smiles on",
+            "a happy home."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            771,
+            853,
+            1328
+          ],
+          "parts": [
+            "You're",
+            "100 years",
+            "from beating me."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1294,
+            1547,
+            1382
+          ],
+          "parts": [
+            "You lost",
+            "in record",
+            "time."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            961,
+            1606,
+            556
+          ],
+          "parts": [
+            "You ran",
+            "pretty",
+            "fast."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            500,
+            1287,
+            1618
+          ],
+          "parts": [
+            "You took",
+            "forever",
+            "to blush."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            1136,
+            101,
+            141
+          ],
+          "parts": [
+            "Hurry up",
+            "and come",
+            "at me."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1619,
+            910,
+            173
+          ],
+          "parts": [
+            "Chew",
+            "slowly.",
+            "He won't come."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            530,
+            1090,
+            461
+          ],
+          "parts": [
+            "Try",
+            "holding it",
+            "gently."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            217,
+            108,
+            158
+          ],
+          "parts": [
+            "Take off",
+            "at a run",
+            "and trip."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            992,
+            1202,
+            155
+          ],
+          "parts": [
+            "Can you",
+            "entertain me",
+            "a little?"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            991,
+            1663,
+            154
+          ],
+          "parts": [
+            "He'll play",
+            "some music",
+            "for us."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            989,
+            1201,
+            148
+          ],
+          "parts": [
+            "You got",
+            "a teaspoon",
+            "the easy way."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            994,
+            1200,
+            1153
+          ],
+          "parts": [
+            "Let's live",
+            "happily",
+            "on less."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            935,
+            1410,
+            1011
+          ],
+          "parts": [
+            "You okay?",
+            "You're",
+            "backing away."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1710,
+            1412,
+            1092
+          ],
+          "parts": [
+            "Okay.",
+            "The maid's",
+            "pushing me."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            713,
+            1576,
+            1444
+          ],
+          "parts": [
+            "Got it!",
+            "Can't see",
+            "my feet!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            618,
+            1581,
+            1370
+          ],
+          "parts": [
+            "No good.",
+            "My legs",
+            "stand firm."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            1029,
+            1259,
+            1351
+          ],
+          "parts": [
+            "Don't come",
+            "crying to me",
+            "later."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            15,
+            1374,
+            1466
+          ],
+          "parts": [
+            "Go ahead",
+            "and laugh.",
+            "I won't look."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1330,
+            974,
+            1567
+          ],
+          "parts": [
+            "Close your",
+            "eyes and",
+            "sleep forever."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            348,
+            1525,
+            1402
+          ],
+          "parts": [
+            "Speak up.",
+            "I can't",
+            "hear you."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            687,
+            1384,
+            8
+          ],
+          "parts": [
+            "I'll end",
+            "it in",
+            "one hit."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            691,
+            945,
+            146
+          ],
+          "parts": [
+            "Please start",
+            "with",
+            "one line."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            685,
+            1228,
+            30
+          ],
+          "parts": [
+            "I took",
+            "exactly",
+            "one step."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            692,
+            5,
+            149
+          ],
+          "parts": [
+            "Go up",
+            "then down",
+            "one floor."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            732,
+            1335,
+            9
+          ],
+          "parts": [
+            "Fine,",
+            "I'll take",
+            "you on."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            62,
+            91,
+            443
+          ],
+          "parts": [
+            "No thanks.",
+            "We're even.",
+            "Step over it."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1474,
+            353,
+            700
+          ],
+          "parts": [
+            "I won't look.",
+            "Go ahead,",
+            "lower it."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            639,
+            406,
+            842
+          ],
+          "parts": [
+            "So fancy,",
+            "I'll help",
+            "you out."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            37,
+            1009,
+            232
+          ],
+          "parts": [
+            "You've got",
+            "some",
+            "nerve."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            67,
+            782,
+            395
+          ],
+          "parts": [
+            "What?!",
+            "You're",
+            "brothers?"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            71,
+            434,
+            529
+          ],
+          "parts": [
+            "Oh,",
+            "my old",
+            "hometown!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            2,
+            1280,
+            320
+          ],
+          "parts": [
+            "Ah,",
+            "life is",
+            "cruel."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            1233,
+            551,
+            455
+          ],
+          "parts": [
+            "Guess you",
+            "won't learn",
+            "till you die."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1475,
+            59,
+            1240
+          ],
+          "parts": [
+            "If I look",
+            "away, you're",
+            "gone."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1591,
+            1188,
+            313
+          ],
+          "parts": [
+            "You only",
+            "come when",
+            "I fall."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            60,
+            514,
+            1211
+          ],
+          "parts": [
+            "No one's",
+            "there, so",
+            "I won't."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            1688,
+            1343,
+            234
+          ],
+          "parts": [
+            "Don't do",
+            "anything",
+            "stupid."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            698,
+            672,
+            237
+          ],
+          "parts": [
+            "That wasn't",
+            "a great",
+            "impression."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1381,
+            1085,
+            235
+          ],
+          "parts": [
+            "No fancy",
+            "gestures",
+            "for me."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1391,
+            557,
+            63
+          ],
+          "parts": [
+            "Keep",
+            "your pretty",
+            "anemones."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            1418,
+            106,
+            1324
+          ],
+          "parts": [
+            "Take me",
+            "lightly and",
+            "you'll be sorry."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1677,
+            463,
+            301
+          ],
+          "parts": [
+            "Give it",
+            "a taste.",
+            "Doubles!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            910,
+            456,
+            1072
+          ],
+          "parts": [
+            "Try",
+            "a bite.",
+            "Not bad."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1685,
+            56,
+            616
+          ],
+          "parts": [
+            "One more",
+            "drink could",
+            "be trouble."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            279,
+            872,
+            9
+          ],
+          "parts": [
+            "I'll beat",
+            "that attitude",
+            "out of you."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            270,
+            875,
+            437
+          ],
+          "parts": [
+            "I wanted",
+            "you to yell",
+            "that line."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            275,
+            898,
+            501
+          ],
+          "parts": [
+            "Why not",
+            "call out",
+            "that name?"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            283,
+            880,
+            457
+          ],
+          "parts": [
+            "Want me",
+            "to grant",
+            "that wish?"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            222,
+            1037,
+            455
+          ],
+          "parts": [
+            "Looks like",
+            "you need",
+            "training."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            450,
+            703,
+            241
+          ],
+          "parts": [
+            "You can't",
+            "do without",
+            "eyelashes."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            223,
+            877,
+            125
+          ],
+          "parts": [
+            "You might",
+            "be too",
+            "persistent."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            451,
+            702,
+            410
+          ],
+          "parts": [
+            "Eyebrows",
+            "will become",
+            "impossible."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            297,
+            1489,
+            38
+          ],
+          "parts": [
+            "Are you",
+            "ready for",
+            "this yet?"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            495,
+            714,
+            28
+          ],
+          "parts": [
+            "There are",
+            "a few",
+            "reasons."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            260,
+            1659,
+            29
+          ],
+          "parts": [
+            "I bet",
+            "there's some",
+            "demand."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            286,
+            740,
+            1434
+          ],
+          "parts": [
+            "I never",
+            "wanted to",
+            "go to work."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,716 @@
+{
+  "name": "1_04_04_09.ks",
+  "offset": 134328,
+  "head": 670,
+  "size": 19330,
+  "count": 333,
+  "tag": "0xbc9f7e3f24fc0c63",
+  "source_sha256": "67ceb102abffa01883bb3cddf9e5d8f36155212a48199e8ff64069e5b1726f52",
+  "labels": {
+    "323": "Hikaru",
+    "332": "???",
+    "314": "Sakaguchi"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 135,
+      "slot": 330,
+      "en": "(It's over... This day is finally over...)",
+      "flat": 331
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": null,
+      "slot": 306,
+      "en": "After the fight, I ended up running out of school before the day was over.",
+      "flat": 307
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": null,
+      "slot": 309,
+      "en": "I did go to the entrance ceremony, but strictly speaking, I might not have kept my promise to Hikaru-kun.",
+      "flat": 310
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 135,
+      "slot": 325,
+      "en": "(What am I going to do...?)"
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 323,
+      "slot": 182,
+      "en": "Oh, you made it home safe and sound? Thank goodness!",
+      "display": 332
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 135,
+      "slot": 180,
+      "en": "Huh? Who's there...?"
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 323,
+      "slot": 275,
+      "en": "Oh, come on, it's me! Hikaru!"
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 135,
+      "slot": 243,
+      "en": "Hikaru-kun?! Why are you dressed like that?! And what about your broken bone?!",
+      "flat": 244
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 135,
+      "slot": 224,
+      "en": "Wait a second! Is that uniform...?",
+      "flat": 225
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 323,
+      "slot": 191,
+      "en": "Yep! It's yours! Well? Don't I look great in it?!",
+      "flat": 192
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 135,
+      "slot": 174,
+      "en": "Whaaat?! W-When did you even get it?! Give it back!",
+      "flat": 175
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 323,
+      "slot": 276,
+      "en": "No way! Not when it fits me this perfectly!",
+      "flat": 277
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 135,
+      "slot": 215,
+      "en": "What kind of reason is that?!"
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 323,
+      "slot": 238,
+      "en": "I look just like a high school girl, don't I? Nobody saw through me.",
+      "flat": 239
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 135,
+      "slot": 179,
+      "en": "Huh? Saw through you?"
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 323,
+      "slot": 286,
+      "en": "I spoke in falsetto today, and everyone thought I was a girl! I could keep going there with no trouble at all.",
+      "flat": 287
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 135,
+      "slot": 158,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 323,
+      "slot": 158,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 135,
+      "slot": 218,
+      "en": "Wait a minute... Keep going where? What do you mean? Hikaru-kun, you didn't...",
+      "flat": 219
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 323,
+      "slot": 280,
+      "en": "I went in your place. To the girls' school you were supposed to go to.",
+      "flat": 281
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 135,
+      "slot": 176,
+      "en": "You WHAT?!"
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 323,
+      "slot": 213,
+      "en": "Well, I made up the broken bone, so I didn't need to go to the hospital. And I had nothing else to do.",
+      "flat": 214
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 135,
+      "slot": 279,
+      "en": "You lied?! You didn't break anything?!"
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 323,
+      "slot": 265,
+      "en": "Well, that's a long story... Why stand around out here? Let me in.",
+      "flat": 266
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 135,
+      "slot": 303,
+      "en": "!"
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 323,
+      "slot": 249,
+      "en": "I mean, this is where you live, isn't it?",
+      "flat": 250
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 323,
+      "slot": 302,
+      "en": "Suzukaze Children's Home."
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 135,
+      "slot": 303,
+      "en": "!"
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 135,
+      "slot": 240,
+      "en": "How did you know I live here...?",
+      "flat": 241
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 323,
+      "slot": 203,
+      "en": "That's easy. I've already had you investigated. Very thoroughly, I might add.",
+      "flat": 204
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 135,
+      "slot": 299,
+      "en": "Investigated...?"
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 323,
+      "slot": 253,
+      "en": "Basically, I've been looking into whether you have what it takes to be me.",
+      "flat": 254
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 135,
+      "slot": 159,
+      "en": "...What do you mean?"
+    },
+    {
+      "id": "dummy2.001",
+      "speaker": 323,
+      "slot": 245,
+      "en": "Hinako, you were separated from your parents when you were little. You've been raised here ever since.",
+      "flat": 246
+    },
+    {
+      "id": "name01_01.001",
+      "speaker": 323,
+      "slot": 154,
+      "en": "$myname2();, you were separated from your parents when you were little. You've been raised here ever since.",
+      "flat": 155,
+      "flat_en": "${myname2()}, you were separated from your parents when you were little. You've been raised here ever since."
+    },
+    {
+      "id": "name01_02.001",
+      "speaker": 323,
+      "slot": 195,
+      "en": "It's this home's policy to prepare kids for bullies. That's why they had you learn all kinds of martial arts from an early age.",
+      "flat": 196
+    },
+    {
+      "id": "name01_02.002",
+      "speaker": 135,
+      "slot": 304,
+      "en": "You really did look into my life...!"
+    },
+    {
+      "id": "name01_02.003",
+      "speaker": 323,
+      "slot": 210,
+      "en": "That's what I said, isn't it?"
+    },
+    {
+      "id": "name01_02.004",
+      "speaker": 323,
+      "slot": 261,
+      "en": "Now, there's nothing all that unusual about taking up martial arts as a kid. Here's where you get impressive.",
+      "flat": 262
+    },
+    {
+      "id": "name01_02.005",
+      "speaker": 323,
+      "slot": 284,
+      "en": "You were shy. You never made a real friend in elementary or middle school, so you spent a lot of time alone.",
+      "flat": 285
+    },
+    {
+      "id": "name01_02.006",
+      "speaker": 323,
+      "slot": 199,
+      "en": "You spent that time training in your room, day in, day out. And you got strong enough to put the boys to shame.",
+      "flat": 200
+    },
+    {
+      "id": "name01_02.007",
+      "speaker": 323,
+      "slot": 230,
+      "en": "So for all nine years of elementary and middle school, you devoted yourself to getting stronger. Am I right?",
+      "flat": 231
+    },
+    {
+      "id": "name01_02.008",
+      "speaker": 135,
+      "slot": 189,
+      "en": "W-Well..."
+    },
+    {
+      "id": "name01_02.009",
+      "speaker": 323,
+      "slot": 228,
+      "en": "And that proves you've got what it takes to be me.",
+      "flat": 229
+    },
+    {
+      "id": "name01_02.010",
+      "speaker": 135,
+      "slot": 222,
+      "en": "Wait a minute...! I don't even know what you mean by \"what it takes to be me.\"",
+      "flat": 223
+    },
+    {
+      "id": "name01_02.011",
+      "speaker": 135,
+      "slot": 201,
+      "en": "Do you mean standing in for you at the entrance ceremony today? Is that why you investigated me?!",
+      "flat": 202
+    },
+    {
+      "id": "name01_02.012",
+      "speaker": 323,
+      "slot": 296,
+      "en": "How naive. You didn't think that was all, did you? I did my homework so I could send you to Shishiku.",
+      "flat": 297
+    },
+    {
+      "id": "name01_02.013",
+      "speaker": 135,
+      "slot": 232,
+      "en": "What do you mean? The entrance ceremony's over, isn't it?",
+      "flat": 233
+    },
+    {
+      "id": "name01_02.014",
+      "speaker": 323,
+      "slot": 290,
+      "en": "The ceremony is."
+    },
+    {
+      "id": "name01_02.015",
+      "speaker": 135,
+      "slot": 160,
+      "en": "...The ceremony?!"
+    },
+    {
+      "id": "name01_02.016",
+      "speaker": 135,
+      "slot": 269,
+      "en": "W-Wait, you want me to keep going there after today? To a boys' school? That school full of delinquents?!",
+      "flat": 270
+    },
+    {
+      "id": "name01_02.017",
+      "speaker": 323,
+      "slot": 211,
+      "en": "Like I said, you've got what it takes. As strong as you are, you'll do just fine at that school.",
+      "flat": 212
+    },
+    {
+      "id": "name01_02.018",
+      "speaker": 323,
+      "slot": 197,
+      "en": "And best of all, you're my twin sister, so you look just like me! Nobody will ever notice we've switched places!",
+      "flat": 198
+    },
+    {
+      "id": "name01_02.019",
+      "speaker": 135,
+      "slot": 158,
+      "en": "..."
+    },
+    {
+      "id": "name01_02.020",
+      "speaker": 323,
+      "slot": 158,
+      "en": "..."
+    },
+    {
+      "id": "name01_02.021",
+      "speaker": 135,
+      "slot": 181,
+      "en": "Huh?"
+    },
+    {
+      "id": "name01_02.022",
+      "speaker": 323,
+      "slot": 278,
+      "en": "Hm?"
+    },
+    {
+      "id": "name01_02.023",
+      "speaker": 135,
+      "slot": 217,
+      "en": "Hold it! What did you just say?"
+    },
+    {
+      "id": "name01_02.024",
+      "speaker": 323,
+      "slot": 289,
+      "en": "About what?"
+    },
+    {
+      "id": "name01_02.025",
+      "speaker": 135,
+      "slot": 156,
+      "en": "I thought I heard you say something about me being your twin sister...",
+      "flat": 157
+    },
+    {
+      "id": "name01_02.026",
+      "speaker": 323,
+      "slot": 166,
+      "en": "Oh, I did. I'm your twin brother. We're family. Flesh and blood. Why?",
+      "flat": 167
+    },
+    {
+      "id": "name01_02.027",
+      "speaker": 135,
+      "slot": 158,
+      "en": "..."
+    },
+    {
+      "id": "name01_02.028",
+      "speaker": 135,
+      "slot": 177,
+      "en": "WHAAAT?! Wh-What do you mean...?! No way... I grew up an orphan. I never had any family...",
+      "flat": 178
+    },
+    {
+      "id": "name01_02.029",
+      "speaker": 323,
+      "slot": 267,
+      "en": "Well, if you've believed that for fifteen years, of course you're surprised. But it's true. We're twins.",
+      "flat": 268
+    },
+    {
+      "id": "name01_02.030",
+      "speaker": 323,
+      "slot": 208,
+      "en": "That's why we look so much alike. We're as much a family as anyone.",
+      "flat": 209
+    },
+    {
+      "id": "name01_02.031",
+      "speaker": 135,
+      "slot": 295,
+      "en": "Family..."
+    },
+    {
+      "id": "name01_02.032",
+      "speaker": 135,
+      "slot": 328,
+      "en": "(I've lived in this home since I was born. I thought I didn't have a single blood relative in the world...)",
+      "flat": 329
+    },
+    {
+      "id": "name01_02.033",
+      "speaker": 135,
+      "slot": 326,
+      "en": "(Is it true? Did I really have a family all along...?)",
+      "flat": 327
+    },
+    {
+      "id": "name01_02.034",
+      "speaker": 135,
+      "slot": 324,
+      "en": "(...Even if my brother is standing here dressed as a girl in my uniform.)"
+    },
+    {
+      "id": "name01_02.035",
+      "speaker": 323,
+      "slot": 263,
+      "en": "Well, it's all pretty complicated. I'll tell you the details another time...",
+      "flat": 264
+    },
+    {
+      "id": "name01_02.036",
+      "speaker": 323,
+      "slot": 205,
+      "en": "For now, back to the matter at hand! I want you to keep going to Shishiku.",
+      "flat": 206
+    },
+    {
+      "id": "name01_02.037",
+      "speaker": 135,
+      "slot": 305,
+      "en": "?!"
+    },
+    {
+      "id": "name01_02.038",
+      "speaker": 323,
+      "slot": 291,
+      "en": "My reputation's taken on a life of its own. Just because Dad's in the yakuza, every punk thinks I'm tough and wants a piece of me.",
+      "flat": 292
+    },
+    {
+      "id": "name01_02.039",
+      "speaker": 135,
+      "slot": 187,
+      "en": "I-I know! You have no idea what I went through because of that!",
+      "flat": 188
+    },
+    {
+      "id": "name01_02.040",
+      "speaker": 323,
+      "slot": 183,
+      "en": "And yet here you are, safe and sound, after getting through all that.",
+      "flat": 184
+    },
+    {
+      "id": "name01_02.041",
+      "speaker": 323,
+      "slot": 226,
+      "en": "That means you're more than capable of staying at Shishiku, wouldn't you say?",
+      "flat": 227
+    },
+    {
+      "id": "name01_02.042",
+      "speaker": 323,
+      "slot": 282,
+      "en": "You keep going to Shishiku. I go to the girls' school. Problem solved!",
+      "flat": 283
+    },
+    {
+      "id": "name01_02.043",
+      "speaker": 135,
+      "slot": 236,
+      "en": "How?! What is this, the world's easiest game of spot the difference?!",
+      "flat": 237
+    },
+    {
+      "id": "name01_02.044",
+      "speaker": 314,
+      "slot": 298,
+      "en": "Young Master...",
+      "display": 332
+    },
+    {
+      "id": "name01_02.045",
+      "speaker": 135,
+      "slot": 161,
+      "en": "Y-You?!"
+    },
+    {
+      "id": "name01_02.046",
+      "speaker": 314,
+      "slot": 234,
+      "en": "A pleasure to meet you... No, I suppose I should start with an apology...",
+      "display": 332,
+      "flat": 235
+    },
+    {
+      "id": "name01_02.047",
+      "speaker": 135,
+      "slot": 271,
+      "en": "Were you in on this with Hikaru-kun too?!",
+      "flat": 272
+    },
+    {
+      "id": "name01_02.048",
+      "speaker": 323,
+      "slot": 164,
+      "en": "Oh, of course. His name's Haruo Sakaguchi. He looks after me. He's my personal attendant.",
+      "flat": 165
+    },
+    {
+      "id": "name01_02.049",
+      "speaker": 135,
+      "slot": 288,
+      "en": "Personal attendant?!"
+    },
+    {
+      "id": "name01_02.050",
+      "speaker": 135,
+      "slot": 220,
+      "en": "Wait a minute... A yakuza's son, a twin brother... What kind of family even has a personal attendant...?",
+      "flat": 221
+    },
+    {
+      "id": "name01_02.051",
+      "speaker": 135,
+      "slot": 185,
+      "en": "Th-This is too much information. I can't take it all in...",
+      "flat": 186
+    },
+    {
+      "id": "name01_02.052",
+      "speaker": 323,
+      "slot": 162,
+      "en": "Oh, sorry, sorry! I guess I confused you, springing all that on you at once.",
+      "flat": 163
+    },
+    {
+      "id": "name01_02.053",
+      "speaker": 135,
+      "slot": 293,
+      "en": "Sakaguchi-san, if you're supposed to look after him, please stop him!",
+      "flat": 294
+    },
+    {
+      "id": "name01_02.054",
+      "speaker": 314,
+      "slot": 169,
+      "en": "Believe me, I'd love to. But once the young master sets his mind on something, he won't listen...",
+      "flat": 170
+    },
+    {
+      "id": "name01_02.055",
+      "speaker": 323,
+      "slot": 247,
+      "en": "Hehe. You're wasting your breath. Sakaguchi's been looking after me since I was little. He does anything I tell him to.",
+      "flat": 248
+    },
+    {
+      "id": "name01_02.056",
+      "speaker": 323,
+      "slot": 255,
+      "en": "Think of us as a shogun and his senior councilor back in the Edo period. He won't listen to anyone but me.",
+      "flat": 256
+    },
+    {
+      "id": "name01_02.057",
+      "speaker": 135,
+      "slot": 207,
+      "en": "But..."
+    },
+    {
+      "id": "name01_02.058",
+      "speaker": 314,
+      "slot": 171,
+      "en": "Still, Young Master, I never imagined a sailor uniform would suit you so beautifully!",
+      "flat": 172
+    },
+    {
+      "id": "name01_02.059",
+      "speaker": 323,
+      "slot": 216,
+      "en": "Right, Sakaguchi? I knew you had good taste!"
+    },
+    {
+      "id": "name01_02.060",
+      "speaker": 314,
+      "slot": 242,
+      "en": "Yes! As splendid as ever, Young Master!"
+    },
+    {
+      "id": "name01_02.061",
+      "speaker": 135,
+      "slot": 168,
+      "en": "Oh, they're both hopeless!"
+    },
+    {
+      "id": "name01_02.062",
+      "speaker": 135,
+      "slot": 300,
+      "en": "No... There's no way someone like him could be my family...!",
+      "flat": 301
+    },
+    {
+      "id": "dummy3.001",
+      "speaker": 323,
+      "slot": 259,
+      "en": "Well, there you have it, Hinako. I'm counting on you again tomorrow and every day after that!",
+      "flat": 260
+    },
+    {
+      "id": "name02_01.001",
+      "speaker": 323,
+      "slot": 257,
+      "en": "Well, there you have it, $myname2();. I'm counting on you again tomorrow and every day after that!",
+      "flat": 258,
+      "flat_en": "Well, there you have it, ${myname2()}. I'm counting on you again tomorrow and every day after that!"
+    },
+    {
+      "id": "name02_02.001",
+      "speaker": 323,
+      "slot": 273,
+      "en": "If you won't go, I'll just tell everyone at your girls' school that I'm actually a boy.",
+      "flat": 274
+    },
+    {
+      "id": "name02_02.002",
+      "speaker": 135,
+      "slot": 173,
+      "en": "What...?"
+    },
+    {
+      "id": "name02_02.003",
+      "speaker": 323,
+      "slot": 193,
+      "en": "They'll expel you on the spot. And as for going back to the high school of your dreams...",
+      "flat": 194
+    },
+    {
+      "id": "name02_02.004",
+      "speaker": 135,
+      "slot": 158,
+      "en": "..."
+    },
+    {
+      "id": "name02_02.005",
+      "speaker": 323,
+      "slot": 251,
+      "en": "Well, you keep up your end and I'll keep up mine. Good luck tomorrow! Teehee!",
+      "flat": 252
+    },
+    {
+      "id": "name02_02.006",
+      "speaker": 135,
+      "slot": 190,
+      "en": "B-But you can't..."
+    }
+  ]
+}

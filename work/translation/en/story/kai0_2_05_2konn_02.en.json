@@ -1,0 +1,45 @@
+{
+  "name": "kai0_2_05_2konn_02.ks",
+  "offset": 67780,
+  "head": 684,
+  "size": 12370,
+  "count": 340,
+  "tag": "0x6ce4ea6bb7f2ed8",
+  "source_sha256": "dfea1ab4c2fc046feca43476d029dbfdbc5fba055ae97939571edabbe00c3443",
+  "labels": {
+    "337": "Konparu"
+  },
+  "rows": [
+    {
+      "id": "repstart.001",
+      "speaker": 337,
+      "slot": 309,
+      "en": "Oh, Hikaru. Seeing you like this, I half expect you to pick another fight with me.",
+      "flat": 310
+    },
+    {
+      "id": "repstart.002",
+      "speaker": 263,
+      "slot": 307,
+      "en": "Huh? I-I wouldn't do that!"
+    },
+    {
+      "id": "repstart.003",
+      "speaker": 337,
+      "slot": 306,
+      "en": "I know. I'm kidding."
+    },
+    {
+      "id": "repstart.004",
+      "speaker": 337,
+      "slot": 311,
+      "en": "I have time for a quick chat, if you want."
+    },
+    {
+      "id": "repstart.005",
+      "speaker": 263,
+      "slot": 308,
+      "en": "Really? In that case..."
+    }
+  ]
+}

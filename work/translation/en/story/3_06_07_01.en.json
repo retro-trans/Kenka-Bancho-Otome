@@ -1,0 +1,219 @@
+{
+  "name": "3_06_07_01.ks",
+  "offset": 44815,
+  "head": 303,
+  "size": 5632,
+  "count": 150,
+  "tag": "0xa4b7c6fd5024427a",
+  "source_sha256": "33ade9a11d87bfa4e3f6623f438606ec9ea85b3ca434c1cb96d91e1c5e6ea01d",
+  "labels": {
+    "143": "Konparu",
+    "141": "Minowa"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 75,
+      "slot": 121,
+      "en": "Wow, the sports festival's tomorrow already. I've been so busy surviving the Death Parade, I haven't even thought about the events.",
+      "flat": 122
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 143,
+      "slot": 93,
+      "en": "...A little late for that. Still, we should be fine. The events ought to be the same as any other sports festival.",
+      "flat": 94
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 75,
+      "slot": 132,
+      "en": "Like footraces?"
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 141,
+      "slot": 126,
+      "en": "Yeah, we've got those. But there's a bunch of ball games, too. Baseball, soccer, basketball...",
+      "flat": 127
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 75,
+      "slot": 146,
+      "en": "(Huuuh? That makes no sense...)"
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 143,
+      "slot": 125,
+      "en": "What are you good at, Hikaru?"
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 75,
+      "slot": 110,
+      "en": "Well... I've never played any of those, so I'm not sure.",
+      "flat": 111
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 141,
+      "slot": 123,
+      "en": "WHAAAT?! ...Y-you're kidding, right?!",
+      "flat": 124
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 143,
+      "slot": 118,
+      "en": "You've never played any of them? Not one?"
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 75,
+      "slot": 99,
+      "en": "N-no. I've played volleyball and badminton, though...",
+      "flat": 100
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 141,
+      "slot": 102,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 143,
+      "slot": 129,
+      "en": "Hm?"
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 75,
+      "slot": 95,
+      "en": "What? Is badminton no good? Isn't it one of the events?",
+      "flat": 96
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 141,
+      "slot": 97,
+      "en": "No... Nothing wrong with it. I play badminton sometimes, too. But isn't that what girls do in gym class?",
+      "flat": 98
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 75,
+      "slot": 101,
+      "en": "What?!"
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 143,
+      "slot": 105,
+      "en": "Yeah. I saw the girls at my middle school playing it, too.",
+      "flat": 106
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 75,
+      "slot": 149,
+      "en": "(No way! I walked right into that one!)"
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 75,
+      "slot": 103,
+      "en": "R-r-r-really?! Everyone played badminton at my middle school! More than we played baseball!",
+      "flat": 104
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 75,
+      "slot": 119,
+      "en": "Gee, I wonder if we were some kind of badminton powerhouse. Ahahahaha!",
+      "flat": 120
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 143,
+      "slot": 91,
+      "en": "...Well, whatever. But never having played soccer or basketball could be a problem.",
+      "flat": 92
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 141,
+      "slot": 112,
+      "en": "Yeah. Never seen such a rare specimen in my life.",
+      "flat": 113
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 75,
+      "slot": 147,
+      "en": "(Am I really that unusual...?)"
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 141,
+      "slot": 128,
+      "en": "Okay! Let's give it a shot!"
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 75,
+      "slot": 135,
+      "en": "Huh? Give what a shot?"
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 141,
+      "slot": 116,
+      "en": "We'll go over the rules and practice the basic moves!",
+      "flat": 117
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 143,
+      "slot": 133,
+      "en": "Best way to learn is to get a feel for it. You'll pick it up in no time.",
+      "flat": 134
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 75,
+      "slot": 108,
+      "en": "I see... Well, if you two insist, maybe you can teach me a little.",
+      "flat": 109
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 75,
+      "slot": 114,
+      "en": "But don't we need a bat and gloves for baseball?",
+      "flat": 115
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 141,
+      "slot": 130,
+      "en": "Don't worry. Someone's bound to have a bat.",
+      "flat": 131
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 143,
+      "slot": 107,
+      "en": "Yeah. We use them pretty often. Someone'll have one."
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 75,
+      "slot": 148,
+      "en": "(I think I'll keep my questions about why they have bats to myself...)"
+    }
+  ]
+}

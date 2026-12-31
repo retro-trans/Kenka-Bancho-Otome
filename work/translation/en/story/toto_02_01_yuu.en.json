@@ -1,0 +1,1323 @@
+{
+  "name": "toto_02_01_yuu.ks",
+  "offset": 379631,
+  "head": 1170,
+  "size": 29929,
+  "count": 583,
+  "tag": "0x6787cbfab9b9cad2",
+  "source_sha256": "0f4c41246683921f4bb652d98662076c829dc5e7c03f5bdd477da82105b4a434",
+  "labels": {
+    "530": "Sakaguchi",
+    "543": "Minowa",
+    "521": "Everyone",
+    "529": "Kira",
+    "539": "Mirako",
+    "546": "Konparu",
+    "545": "Hebikawa",
+    "579": "1st Year A",
+    "580": "1st Year B",
+    "535": "Teacher",
+    "581": "1st Year C",
+    "582": "1st Year D",
+    "536": "Minowa's Mom",
+    "542": "Mrs. Minowa"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 236,
+      "slot": 387,
+      "en": "Ahh... It's so warm under the kotatsu."
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 530,
+      "slot": 327,
+      "en": "Well, Young Miss. You look nice and relaxed."
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 236,
+      "slot": 391,
+      "en": "Yeah. Things were so hectic right up to the end of the year that I've sort of run out of steam.",
+      "flat": 392
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 530,
+      "slot": 395,
+      "en": "Ha ha, is that so? But you're not staying in all day in this lovely weather, are you?",
+      "flat": 396
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 236,
+      "slot": 460,
+      "en": "I'm going to the shrine with everyone for New Year's. Totomaru and the guys are coming to pick me up in a little while.",
+      "flat": 461
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 236,
+      "slot": 275,
+      "en": "Oh, speak of the devil! That's probably them now. I'm off!",
+      "flat": 276
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 530,
+      "slot": 390,
+      "en": "Yes, take care!"
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 543,
+      "slot": 355,
+      "en": "All right, all together now..."
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 521,
+      "slot": 277,
+      "en": "Happy New Year!"
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 236,
+      "slot": 429,
+      "en": "There's something so nice about saying that, isn't there?"
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 236,
+      "slot": 466,
+      "en": "You two came, too, Senpai!"
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 529,
+      "slot": 489,
+      "en": "Totomaru wouldn't let up. I'm more surprised Mirako came along on an all-guys shrine visit.",
+      "flat": 490
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 539,
+      "slot": 418,
+      "en": "Well, I have to be sociable sometimes. Besides, Totomaru looked ready to storm my house if I didn't come.",
+      "flat": 419
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 543,
+      "slot": 422,
+      "en": "You bet I was!"
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 546,
+      "slot": 471,
+      "en": "You're not even going to deny it?"
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 236,
+      "slot": 336,
+      "en": "That's our Totomaru. I'm glad everyone's here, though. Come on, let's go to the shrine!",
+      "flat": 337
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 543,
+      "slot": 434,
+      "en": "All right, Shishiku's in good hands now!"
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 529,
+      "slot": 504,
+      "en": "Shishiku?"
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 543,
+      "slot": 405,
+      "en": "I prayed that Hikaru would take over Shishiku!",
+      "flat": 406
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 236,
+      "slot": 318,
+      "en": "Huh? Oh, thanks."
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 539,
+      "slot": 332,
+      "en": "You're thinking about that even now? Surely you had something else to wish for.",
+      "flat": 333
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 543,
+      "slot": 424,
+      "en": "Hmph. What did you guys pray for, then?"
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 546,
+      "slot": 476,
+      "en": "Safety for my family."
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 539,
+      "slot": 472,
+      "en": "Good business."
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 529,
+      "slot": 502,
+      "en": "Good health."
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 236,
+      "slot": 473,
+      "en": "Peace at school..."
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 543,
+      "slot": 382,
+      "en": "Wh-What's with you guys?! Hikaru's the only one who wished for anything to do with Shishiku!",
+      "flat": 383
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 539,
+      "slot": 362,
+      "en": "What do you want me to say?"
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 529,
+      "slot": 469,
+      "en": "It's not that I don't care... I just get the feeling even divine intervention wouldn't work at Shishiku.",
+      "flat": 470
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 539,
+      "slot": 286,
+      "en": "Oh, you might have a point. The place is full of guys just asking to be struck by lightning.",
+      "flat": 287
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 546,
+      "slot": 425,
+      "en": "I'd say the gods steer clear of us."
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 543,
+      "slot": 309,
+      "en": "What, seriously...?"
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 236,
+      "slot": 559,
+      "en": "(The joys of going to a school full of delinquents...)"
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 543,
+      "slot": 435,
+      "en": "Then let's draw fortunes next. Try our luck and see if our wishes are gonna come true.",
+      "flat": 436
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 529,
+      "slot": 384,
+      "en": "I see. Not a bad idea."
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 539,
+      "slot": 410,
+      "en": "Hmm, and we'll find out which of us is the luckiest this year while we're at it. I like it.",
+      "flat": 411
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 543,
+      "slot": 369,
+      "en": "All right! It's a showdown!"
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 236,
+      "slot": 372,
+      "en": "Okay, let's all open our fortunes at the same time. Ready, set...!",
+      "flat": 373
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 543,
+      "slot": 323,
+      "en": "Oh, man...! I got Great Luck!"
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 529,
+      "slot": 268,
+      "en": "...Moderate Luck."
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 539,
+      "slot": 300,
+      "en": "Wow, mine's pretty iffy. Luck to Come."
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 546,
+      "slot": 462,
+      "en": "I got Luck to Come, too."
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 529,
+      "slot": 402,
+      "en": "How about you, Hikaru?"
+    },
+    {
+      "id": "dummy1.044",
+      "speaker": 236,
+      "slot": 314,
+      "en": "Um...... Bad Luck."
+    },
+    {
+      "id": "dummy1.045",
+      "speaker": 543,
+      "slot": 518,
+      "en": "What?! Seriously?"
+    },
+    {
+      "id": "dummy1.046",
+      "speaker": 539,
+      "slot": 454,
+      "en": "Really? I hear they hardly put any bad ones in these things.",
+      "flat": 455
+    },
+    {
+      "id": "dummy1.047",
+      "speaker": 236,
+      "slot": 298,
+      "en": "Ugh, I know. It's barely the new year and I'm already getting worried.",
+      "flat": 299
+    },
+    {
+      "id": "dummy1.048",
+      "speaker": 236,
+      "slot": 575,
+      "en": "(Under wishes it says... \"Work hard and it will come true.\" But almost everything else looks bad.)",
+      "flat": 576
+    },
+    {
+      "id": "dummy1.049",
+      "speaker": 543,
+      "slot": 262,
+      "en": "...Oh, I know! Hikaru, trade me for mine.",
+      "flat": 263
+    },
+    {
+      "id": "dummy1.050",
+      "speaker": 236,
+      "slot": 322,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.051",
+      "speaker": 543,
+      "slot": 447,
+      "en": "Trade it for my Great Luck, and they'll kinda balance each other out. Then we'll both be lucky!",
+      "flat": 448
+    },
+    {
+      "id": "dummy1.052",
+      "speaker": 236,
+      "slot": 482,
+      "en": "But Totomaru..."
+    },
+    {
+      "id": "dummy1.053",
+      "speaker": 546,
+      "slot": 459,
+      "en": "If you trade, you'll just be the one with Bad Luck."
+    },
+    {
+      "id": "dummy1.054",
+      "speaker": 539,
+      "slot": 350,
+      "en": "Doesn't that defeat the whole point of drawing them?"
+    },
+    {
+      "id": "dummy1.055",
+      "speaker": 543,
+      "slot": 501,
+      "en": "Quit raining on my parade!"
+    },
+    {
+      "id": "dummy1.056",
+      "speaker": 236,
+      "slot": 485,
+      "en": "Thanks, Totomaru. Just knowing you'd do that for me is enough. I can handle a little bad luck!",
+      "flat": 486
+    },
+    {
+      "id": "dummy1.057",
+      "speaker": 529,
+      "slot": 420,
+      "en": "Well, with Bad Luck, things can only get better. Some people even say it's better than Great Luck.",
+      "flat": 421
+    },
+    {
+      "id": "dummy1.058",
+      "speaker": 543,
+      "slot": 348,
+      "en": "Oh, right! Then Hikaru wins this round. And Mirako and Konparu tie for last with Luck to Come.",
+      "flat": 349
+    },
+    {
+      "id": "dummy1.059",
+      "speaker": 546,
+      "slot": 385,
+      "en": "What?"
+    },
+    {
+      "id": "dummy1.060",
+      "speaker": 539,
+      "slot": 393,
+      "en": "Sure, sure. Last place is fine with me. Now let's go look at some charms and see if we can boost our luck a little.",
+      "flat": 394
+    },
+    {
+      "id": "dummy1.061",
+      "speaker": 236,
+      "slot": 479,
+      "en": "What are you going to do about a charm, Totomaru?"
+    },
+    {
+      "id": "dummy1.062",
+      "speaker": 543,
+      "slot": 440,
+      "en": "Hm? Oh, I'm just gonna look."
+    },
+    {
+      "id": "dummy1.063",
+      "speaker": 236,
+      "slot": 319,
+      "en": "Huh? Knowing you, I thought for sure you'd pick one out...",
+      "flat": 320
+    },
+    {
+      "id": "dummy1.064",
+      "speaker": 543,
+      "slot": 414,
+      "en": "Heh heh, yeah. But I've already got this.",
+      "flat": 415
+    },
+    {
+      "id": "dummy1.065",
+      "speaker": 236,
+      "slot": 353,
+      "en": "That's... You still have the one that matches mine?",
+      "flat": 354
+    },
+    {
+      "id": "dummy1.066",
+      "speaker": 543,
+      "slot": 477,
+      "en": "Of course I do. Like I told you, you gave it to me and it saved my life. I wanna take good care of it.",
+      "flat": 478
+    },
+    {
+      "id": "dummy1.067",
+      "speaker": 236,
+      "slot": 374,
+      "en": "But... it's still torn.",
+      "flat": 375
+    },
+    {
+      "id": "dummy1.068",
+      "speaker": 543,
+      "slot": 269,
+      "en": "...Well, excuse me. I'm all thumbs. I can't fix it.",
+      "flat": 270
+    },
+    {
+      "id": "dummy1.069",
+      "speaker": 236,
+      "slot": 412,
+      "en": "Pfft, oh, I see. Then I'll fix it for you.",
+      "flat": 413
+    },
+    {
+      "id": "dummy1.070",
+      "speaker": 543,
+      "slot": 321,
+      "en": "Huh? You know how to sew?"
+    },
+    {
+      "id": "dummy1.071",
+      "speaker": 236,
+      "slot": 304,
+      "en": "Yeah, I like working with my hands."
+    },
+    {
+      "id": "dummy1.072",
+      "speaker": 543,
+      "slot": 347,
+      "en": "Yeah? ...Then I'm counting on you."
+    },
+    {
+      "id": "dummy1.073",
+      "speaker": 236,
+      "slot": 305,
+      "en": "Okay!"
+    },
+    {
+      "id": "dummy1.074",
+      "speaker": 539,
+      "slot": 430,
+      "en": "You really do have a girly streak, Hikaru. How many guys sew?",
+      "flat": 431
+    },
+    {
+      "id": "dummy1.075",
+      "speaker": 236,
+      "slot": 307,
+      "en": "Huh? D-Do I?"
+    },
+    {
+      "id": "dummy1.076",
+      "speaker": 529,
+      "slot": 513,
+      "en": "Anyone can do a little sewing. There's nothing odd about it.",
+      "flat": 514
+    },
+    {
+      "id": "dummy1.077",
+      "speaker": 539,
+      "slot": 351,
+      "en": "That's because you clean, do laundry, cook... You do all the housework, Rintaro. High school boys like you don't count.",
+      "flat": 352
+    },
+    {
+      "id": "dummy1.078",
+      "speaker": 236,
+      "slot": 308,
+      "en": "Wow, you do all that?"
+    },
+    {
+      "id": "dummy1.079",
+      "speaker": 546,
+      "slot": 458,
+      "en": "You're practically a housewife."
+    },
+    {
+      "id": "dummy1.080",
+      "speaker": 543,
+      "slot": 442,
+      "en": "More like a mom. Kira Mom. No, wait, Momma Kira?",
+      "flat": 443
+    },
+    {
+      "id": "dummy1.081",
+      "speaker": 529,
+      "slot": 346,
+      "en": "I didn't expect you to go that far..."
+    },
+    {
+      "id": "dummy1.082",
+      "speaker": 236,
+      "slot": 568,
+      "en": "(Kira-senpai's blushing...)"
+    },
+    {
+      "id": "dummy1.083",
+      "speaker": 543,
+      "slot": 397,
+      "en": "Ha ha! Man, it's fun getting out and doing stuff with you guys. We barely saw each other at the end of the year.",
+      "flat": 398
+    },
+    {
+      "id": "dummy1.084",
+      "speaker": 236,
+      "slot": 344,
+      "en": "Yeah. Were you busy over the holidays, Totomaru?",
+      "flat": 345
+    },
+    {
+      "id": "dummy1.085",
+      "speaker": 543,
+      "slot": 306,
+      "en": "Hmm, kinda..."
+    },
+    {
+      "id": "dummy1.086",
+      "speaker": 236,
+      "slot": 519,
+      "en": "Hm? Totomaru?"
+    },
+    {
+      "id": "dummy1.087",
+      "speaker": 545,
+      "slot": 433,
+      "en": "Yo! You guys here for New Year's, too?"
+    },
+    {
+      "id": "dummy1.088",
+      "speaker": 236,
+      "slot": 512,
+      "en": "Snake-kun! Happy New Year!"
+    },
+    {
+      "id": "dummy1.089",
+      "speaker": 545,
+      "slot": 325,
+      "en": "Same to you. We're warming up by the bonfire over there. Wanna join us? We've got hot amazake, too.",
+      "flat": 326
+    },
+    {
+      "id": "dummy1.090",
+      "speaker": 539,
+      "slot": 467,
+      "en": "It's getting chilly. I'd love to warm up."
+    },
+    {
+      "id": "dummy1.091",
+      "speaker": 529,
+      "slot": 340,
+      "en": "Let's head over, then."
+    },
+    {
+      "id": "dummy1.092",
+      "speaker": 546,
+      "slot": 480,
+      "en": "Totomaru, don't get all excited and start yelling just because there's a bonfire.",
+      "flat": 481
+    },
+    {
+      "id": "dummy1.093",
+      "speaker": 545,
+      "slot": 449,
+      "en": "Like this guy could ever be that quiet.",
+      "flat": 450
+    },
+    {
+      "id": "dummy1.094",
+      "speaker": 543,
+      "slot": 437,
+      "en": "I'm not a little kid! I'll probably be fine... I think...",
+      "flat": 438
+    },
+    {
+      "id": "dummy1.095",
+      "speaker": 236,
+      "slot": 282,
+      "en": "Ha ha, you don't sound very sure, Totomaru."
+    },
+    {
+      "id": "dummy1.096",
+      "speaker": 236,
+      "slot": 562,
+      "en": "(I know it's a little late to realize this, but... coming to Shishiku is how I ended up with so many friends. I'm so happy.)",
+      "flat": 563
+    },
+    {
+      "id": "dummy1.097",
+      "speaker": 236,
+      "slot": 577,
+      "en": "(I hope we can all keep having fun together like this in our second year.)",
+      "flat": 578
+    },
+    {
+      "id": "dummy1.098",
+      "speaker": 579,
+      "slot": 444,
+      "en": "Yo, Hikaru-kun! Happy New Year!"
+    },
+    {
+      "id": "dummy1.099",
+      "speaker": 580,
+      "slot": 468,
+      "en": "Haven't seen you since the shrine. Morning!"
+    },
+    {
+      "id": "dummy1.100",
+      "speaker": 236,
+      "slot": 301,
+      "en": "Yeah, morning! Here's to another great year."
+    },
+    {
+      "id": "dummy1.101",
+      "speaker": 236,
+      "slot": 560,
+      "en": "(It's the first day of the new term... Everyone in class seems as lively as ever.)",
+      "flat": 561
+    },
+    {
+      "id": "dummy1.102",
+      "speaker": 236,
+      "slot": 283,
+      "en": "Huh? But Totomaru's not here. He's usually here by now...",
+      "flat": 284
+    },
+    {
+      "id": "dummy1.103",
+      "speaker": 535,
+      "slot": 329,
+      "en": "All right, take your seats. Time for roll call."
+    },
+    {
+      "id": "dummy1.104",
+      "speaker": 581,
+      "slot": 285,
+      "en": "Huh? Totomaru's out today?"
+    },
+    {
+      "id": "dummy1.105",
+      "speaker": 582,
+      "slot": 453,
+      "en": "Hey, you're right. There's something you don't see every day."
+    },
+    {
+      "id": "dummy1.106",
+      "speaker": 579,
+      "slot": 515,
+      "en": "Maybe he ate too much mochi."
+    },
+    {
+      "id": "dummy1.107",
+      "speaker": 580,
+      "slot": 441,
+      "en": "Wouldn't put it past him."
+    },
+    {
+      "id": "dummy1.108",
+      "speaker": 236,
+      "slot": 566,
+      "en": "(He seemed fine at the shrine. I wonder what's wrong.)",
+      "flat": 567
+    },
+    {
+      "id": "dummy1.109",
+      "speaker": 546,
+      "slot": 357,
+      "en": "And he hasn't answered your texts either?"
+    },
+    {
+      "id": "dummy1.110",
+      "speaker": 236,
+      "slot": 302,
+      "en": "No. Our teacher gave me some handouts for him, so I texted him about that, too.",
+      "flat": 303
+    },
+    {
+      "id": "dummy1.111",
+      "speaker": 236,
+      "slot": 358,
+      "en": "Anyway, sorry for making you come with me to drop these off at Totomaru's place, Konparu-kun.",
+      "flat": 359
+    },
+    {
+      "id": "dummy1.112",
+      "speaker": 546,
+      "slot": 499,
+      "en": "Don't worry about it."
+    },
+    {
+      "id": "dummy1.113",
+      "speaker": 236,
+      "slot": 474,
+      "en": "I think his house is somewhere around here... Oh, is that it?",
+      "flat": 475
+    },
+    {
+      "id": "dummy1.114",
+      "speaker": 546,
+      "slot": 271,
+      "en": "...It's huge."
+    },
+    {
+      "id": "dummy1.115",
+      "speaker": 236,
+      "slot": 296,
+      "en": "Y-Yeah. Totomaru's house is so elegant...",
+      "flat": 297
+    },
+    {
+      "id": "dummy1.116",
+      "speaker": 236,
+      "slot": 556,
+      "en": "(I'm a little nervous.)"
+    },
+    {
+      "id": "dummy1.117",
+      "speaker": 536,
+      "slot": 487,
+      "en": "Thank you for always looking out for Totomaru. Is black tea all right for both of you?",
+      "display": 542,
+      "flat": 488
+    },
+    {
+      "id": "dummy1.118",
+      "speaker": 236,
+      "slot": 386,
+      "en": "Y-Yes, thank you very much."
+    },
+    {
+      "id": "dummy1.119",
+      "speaker": 546,
+      "slot": 293,
+      "en": "Thank you."
+    },
+    {
+      "id": "dummy1.120",
+      "speaker": 536,
+      "slot": 496,
+      "en": "Totomaru should be here any minute. Just wait a little longer, all right?",
+      "display": 542,
+      "flat": 497
+    },
+    {
+      "id": "dummy1.121",
+      "speaker": 236,
+      "slot": 570,
+      "en": "(Totomaru's mom seems so kind. When she smiles, she looks a little like him.)",
+      "flat": 571
+    },
+    {
+      "id": "dummy1.122",
+      "speaker": 536,
+      "slot": 315,
+      "en": "Let's see... You're Hikaru-kun and Konparu-kun, right? I'm so happy to finally meet you.",
+      "display": 542,
+      "flat": 316
+    },
+    {
+      "id": "dummy1.123",
+      "speaker": 236,
+      "slot": 463,
+      "en": "You know about us?"
+    },
+    {
+      "id": "dummy1.124",
+      "speaker": 536,
+      "slot": 427,
+      "en": "Of course. He tells me about school every day. He always looks so happy when he does.",
+      "display": 542,
+      "flat": 428
+    },
+    {
+      "id": "dummy1.125",
+      "speaker": 536,
+      "slot": 408,
+      "en": "He says you're both so strong and he really looks up to you. That's why he can't let you get ahead of him, he says.",
+      "display": 542,
+      "flat": 409
+    },
+    {
+      "id": "dummy1.126",
+      "speaker": 546,
+      "slot": 491,
+      "en": "Totomaru said that?"
+    },
+    {
+      "id": "dummy1.127",
+      "speaker": 236,
+      "slot": 265,
+      "en": "...That's a little embarrassing, huh?"
+    },
+    {
+      "id": "dummy1.128",
+      "speaker": 536,
+      "slot": 294,
+      "en": "I've been wanting to thank you both for some time. I'm so glad we got to meet.",
+      "display": 542,
+      "flat": 295
+    },
+    {
+      "id": "dummy1.129",
+      "speaker": 236,
+      "slot": 292,
+      "en": "Oh, you don't have to..."
+    },
+    {
+      "id": "dummy1.130",
+      "speaker": 236,
+      "slot": 573,
+      "en": "(She really does look happy. That's how much she cares about Totomaru.)",
+      "flat": 574
+    },
+    {
+      "id": "dummy1.131",
+      "speaker": 236,
+      "slot": 549,
+      "en": "(A mom, huh... I'm kind of jealous.)"
+    },
+    {
+      "id": "dummy1.132",
+      "speaker": 543,
+      "slot": 403,
+      "en": "Hikaru, Konparu! You came all this way for me? Sorry about that.",
+      "flat": 404
+    },
+    {
+      "id": "dummy1.133",
+      "speaker": 236,
+      "slot": 483,
+      "en": "I'm glad you look well, Totomaru. When you didn't answer my texts, I thought you were sick in bed.",
+      "flat": 484
+    },
+    {
+      "id": "dummy1.134",
+      "speaker": 543,
+      "slot": 456,
+      "en": "Texts? ...Oh, right. My phone died and I never got around to charging it. Sorry.",
+      "flat": 457
+    },
+    {
+      "id": "dummy1.135",
+      "speaker": 236,
+      "slot": 343,
+      "en": "Oh, that explains it."
+    },
+    {
+      "id": "dummy1.136",
+      "speaker": 546,
+      "slot": 506,
+      "en": "You're not sick? Then why'd you stay home?",
+      "flat": 507
+    },
+    {
+      "id": "dummy1.137",
+      "speaker": 543,
+      "slot": 439,
+      "en": "Hmm... Just wasn't in the mood for school."
+    },
+    {
+      "id": "dummy1.138",
+      "speaker": 546,
+      "slot": 401,
+      "en": "Huh? What does that mean?"
+    },
+    {
+      "id": "dummy1.139",
+      "speaker": 543,
+      "slot": 367,
+      "en": "I saaaiiid I didn't feel like going to school, so I skipped.",
+      "flat": 368
+    },
+    {
+      "id": "dummy1.140",
+      "speaker": 546,
+      "slot": 328,
+      "en": "You stayed home over that?"
+    },
+    {
+      "id": "dummy1.141",
+      "speaker": 236,
+      "slot": 508,
+      "en": "Well, my little sister skips school for that sort of thing a lot, too...",
+      "flat": 509
+    },
+    {
+      "id": "dummy1.142",
+      "speaker": 236,
+      "slot": 552,
+      "en": "(But that doesn't sound like Totomaru.)"
+    },
+    {
+      "id": "dummy1.143",
+      "speaker": 543,
+      "slot": 363,
+      "en": "Yeah, yeah, just like that. I was, like, sooo over it. You know, all full of ennui?",
+      "flat": 364
+    },
+    {
+      "id": "dummy1.144",
+      "speaker": 546,
+      "slot": 500,
+      "en": "Quit talking like that! It's creepy!"
+    },
+    {
+      "id": "dummy1.145",
+      "speaker": 236,
+      "slot": 558,
+      "en": "(Is he doing an impression of Hikaru...?)"
+    },
+    {
+      "id": "dummy1.146",
+      "speaker": 236,
+      "slot": 569,
+      "en": "(Something's off with Totomaru.)"
+    },
+    {
+      "id": "dummy1.147",
+      "speaker": 236,
+      "slot": 564,
+      "en": "(Is he dodging the question about why he stayed home? Maybe it's something that's hard to talk about.)",
+      "flat": 565
+    },
+    {
+      "id": "dummy1.148",
+      "speaker": 236,
+      "slot": 380,
+      "en": "Well, I'm glad he's not sick."
+    },
+    {
+      "id": "dummy1.149",
+      "speaker": 546,
+      "slot": 498,
+      "en": "He was acting strange, though."
+    },
+    {
+      "id": "dummy1.150",
+      "speaker": 236,
+      "slot": 432,
+      "en": "You thought so too, Konparu-kun?"
+    },
+    {
+      "id": "dummy1.151",
+      "speaker": 536,
+      "slot": 407,
+      "en": "Hikaru-kun! Konparu-kun!",
+      "display": 542
+    },
+    {
+      "id": "dummy1.152",
+      "speaker": 236,
+      "slot": 492,
+      "en": "Mrs. Minowa? What's wrong? You're in such a hurry...",
+      "flat": 493
+    },
+    {
+      "id": "dummy1.153",
+      "speaker": 536,
+      "slot": 388,
+      "en": "Whew... I'd meant to give you this to take home since you came all this way, and it completely slipped my mind.",
+      "display": 542,
+      "flat": 389
+    },
+    {
+      "id": "dummy1.154",
+      "speaker": 236,
+      "slot": 451,
+      "en": "Pound cake? Oh, you really didn't have to!",
+      "flat": 452
+    },
+    {
+      "id": "dummy1.155",
+      "speaker": 536,
+      "slot": 290,
+      "en": "It's no trouble at all. Besides... there's something else I wanted to talk to you about. It's about Totomaru.",
+      "display": 542,
+      "flat": 291
+    },
+    {
+      "id": "dummy1.156",
+      "speaker": 546,
+      "slot": 331,
+      "en": "What is it?"
+    },
+    {
+      "id": "dummy1.157",
+      "speaker": 536,
+      "slot": 310,
+      "en": "Well, the real reason he stayed home today is that he had a fight with his father.",
+      "display": 542,
+      "flat": 311
+    },
+    {
+      "id": "dummy1.158",
+      "speaker": 236,
+      "slot": 322,
+      "en": "What?"
+    },
+    {
+      "id": "dummy1.159",
+      "speaker": 536,
+      "slot": 516,
+      "en": "Ever since he started high school, he's been clashing with his father more and more...",
+      "display": 542,
+      "flat": 517
+    },
+    {
+      "id": "dummy1.160",
+      "speaker": 236,
+      "slot": 503,
+      "en": "You mean since he came to Shishiku?"
+    },
+    {
+      "id": "dummy1.161",
+      "speaker": 536,
+      "slot": 280,
+      "en": "He was supposed to go to a different high school, but then he ended up at his current one. That's when the two of them started fighting more often.",
+      "display": 542,
+      "flat": 281
+    },
+    {
+      "id": "dummy1.162",
+      "speaker": 236,
+      "slot": 356,
+      "en": "Is that because...?"
+    },
+    {
+      "id": "dummy1.163",
+      "speaker": 536,
+      "slot": 426,
+      "en": "Has Totomaru told you about it?",
+      "display": 542
+    },
+    {
+      "id": "dummy1.164",
+      "speaker": 236,
+      "slot": 273,
+      "en": "Oh, um... Yes. Totomaru-kun told us about it a while back.",
+      "flat": 274
+    },
+    {
+      "id": "dummy1.165",
+      "speaker": 536,
+      "slot": 341,
+      "en": "I see. Well, he's been so happy there in the end that I'm glad we let him go to Shishiku.",
+      "display": 542,
+      "flat": 342
+    },
+    {
+      "id": "dummy1.166",
+      "speaker": 536,
+      "slot": 376,
+      "en": "But his father doesn't feel that way... More and more often, whenever Totomaru came home injured, they'd get into an argument.",
+      "display": 542,
+      "flat": 377
+    },
+    {
+      "id": "dummy1.167",
+      "speaker": 536,
+      "slot": 338,
+      "en": "Then around the end of November, he spent night after night away from home... And when he finally came back, there was a huge slash in his uniform.",
+      "display": 542,
+      "flat": 339
+    },
+    {
+      "id": "dummy1.168",
+      "speaker": 536,
+      "slot": 360,
+      "en": "When his father saw that, he finally came out and said he was sending Totomaru abroad to study...",
+      "display": 542,
+      "flat": 361
+    },
+    {
+      "id": "dummy1.169",
+      "speaker": 236,
+      "slot": 505,
+      "en": "Study abroad?!"
+    },
+    {
+      "id": "dummy1.170",
+      "speaker": 546,
+      "slot": 423,
+      "en": "I had no idea that was even on the table..."
+    },
+    {
+      "id": "dummy1.171",
+      "speaker": 536,
+      "slot": 312,
+      "en": "Yes. They've been fighting about it ever since. His father told him to stop going to Shishiku and cut off all contact. He even took his phone away.",
+      "display": 542,
+      "flat": 313
+    },
+    {
+      "id": "dummy1.172",
+      "speaker": 236,
+      "slot": 551,
+      "en": "(So that's why he didn't answer...)"
+    },
+    {
+      "id": "dummy1.173",
+      "speaker": 536,
+      "slot": 278,
+      "en": "I understand why his father's worried... But I just can't see Shishiku as a bad place for my son.",
+      "display": 542,
+      "flat": 279
+    },
+    {
+      "id": "dummy1.174",
+      "speaker": 236,
+      "slot": 330,
+      "en": "Mrs. Minowa..."
+    },
+    {
+      "id": "dummy1.175",
+      "speaker": 536,
+      "slot": 365,
+      "en": "So please keep being Totomaru's friends. That's what I wanted to ask you.",
+      "display": 542,
+      "flat": 366
+    },
+    {
+      "id": "dummy1.176",
+      "speaker": 546,
+      "slot": 266,
+      "en": "...Of course. Thank you for telling us.",
+      "flat": 267
+    },
+    {
+      "id": "dummy1.177",
+      "speaker": 236,
+      "slot": 464,
+      "en": "We'll always be Totomaru-kun's friends. So please don't worry.",
+      "flat": 465
+    },
+    {
+      "id": "dummy1.178",
+      "speaker": 536,
+      "slot": 264,
+      "en": "...Thank you.",
+      "display": 542
+    },
+    {
+      "id": "dummy1.179",
+      "speaker": 543,
+      "slot": 399,
+      "en": "Morning, Hikaru! Konparu! Thanks for yesterday.",
+      "flat": 400
+    },
+    {
+      "id": "dummy1.180",
+      "speaker": 236,
+      "slot": 272,
+      "en": "Oh, morning, Totomaru."
+    },
+    {
+      "id": "dummy1.181",
+      "speaker": 236,
+      "slot": 572,
+      "en": "(I want to ask about what we heard yesterday, but it's hard to bring up.)"
+    },
+    {
+      "id": "dummy1.182",
+      "speaker": 236,
+      "slot": 554,
+      "en": "(But I can't stop thinking about him going abroad. What should I...?)",
+      "flat": 555
+    },
+    {
+      "id": "dummy1.183",
+      "speaker": 546,
+      "slot": 324,
+      "en": "Hey, what's this about studying abroad?"
+    },
+    {
+      "id": "dummy1.184",
+      "speaker": 236,
+      "slot": 317,
+      "en": "What?!"
+    },
+    {
+      "id": "dummy1.185",
+      "speaker": 543,
+      "slot": 445,
+      "en": "How do you know about that?! Did my mom tell you?",
+      "flat": 446
+    },
+    {
+      "id": "dummy1.186",
+      "speaker": 546,
+      "slot": 510,
+      "en": "She did. About studying abroad and how you're not getting along with your dad.",
+      "flat": 511
+    },
+    {
+      "id": "dummy1.187",
+      "speaker": 236,
+      "slot": 550,
+      "en": "(That's Konparu-kun for you...)"
+    },
+    {
+      "id": "dummy1.188",
+      "speaker": 236,
+      "slot": 553,
+      "en": "(But I want to hear about it, too. Let's talk this through.)"
+    },
+    {
+      "id": "dummy1.189",
+      "speaker": 236,
+      "slot": 334,
+      "en": "Sorry we listened to all that without asking you first. But I'm worried, too.",
+      "flat": 335
+    },
+    {
+      "id": "dummy1.190",
+      "speaker": 543,
+      "slot": 288,
+      "en": "It's fine. I'm sure Mom brought it up herself.",
+      "flat": 289
+    },
+    {
+      "id": "dummy1.191",
+      "speaker": 543,
+      "slot": 378,
+      "en": "But the old man's the only one making a fuss about studying abroad. I've got zero intention of going.",
+      "flat": 379
+    },
+    {
+      "id": "dummy1.192",
+      "speaker": 236,
+      "slot": 381,
+      "en": "But can you really settle it just by saying you won't go?"
+    },
+    {
+      "id": "dummy1.193",
+      "speaker": 543,
+      "slot": 370,
+      "en": "I mean, how's he gonna make me go if I refuse?",
+      "flat": 371
+    },
+    {
+      "id": "dummy1.194",
+      "speaker": 543,
+      "slot": 416,
+      "en": "Anyway, it's nothing you guys need to worry about. That's the end of that!",
+      "flat": 417
+    },
+    {
+      "id": "dummy1.195",
+      "speaker": 546,
+      "slot": 494,
+      "en": "Totomaru says that, but do you really think it'll be that easy to sort out?",
+      "flat": 495
+    },
+    {
+      "id": "dummy1.196",
+      "speaker": 236,
+      "slot": 261,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.197",
+      "speaker": 236,
+      "slot": 557,
+      "en": "(I've got a bad feeling about this...)"
+    }
+  ]
+}

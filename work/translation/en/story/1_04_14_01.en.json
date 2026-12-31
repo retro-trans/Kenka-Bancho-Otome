@@ -1,0 +1,176 @@
+{
+  "name": "1_04_14_01.ks",
+  "offset": 35045,
+  "head": 291,
+  "size": 5912,
+  "count": 144,
+  "tag": "0x629ef24eb79fe91",
+  "source_sha256": "1b7e7bd92c620c71406b365713ef043c804ac7134109df037b415785fb37b630",
+  "labels": {
+    "130": "Sakaguchi",
+    "137": "Hikaru"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 76,
+      "slot": 99,
+      "en": "Delicious! These scrambled eggs are amazing!",
+      "flat": 100
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 130,
+      "slot": 101,
+      "en": "I'm delighted you like them, Young Miss. Do try the escargot sauce too. The secret ingredient is Italian olives.",
+      "flat": 102
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 76,
+      "slot": 116,
+      "en": "Wow... This is delicious too! I can't believe I get to eat like this for breakfast. I'm in heaven...",
+      "flat": 117
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 137,
+      "slot": 118,
+      "en": "How can you sit there without a care in the world?"
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 76,
+      "slot": 98,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 137,
+      "slot": 103,
+      "en": "The only reason you get to eat like this and live in a place like this is that you agreed to take the top spot.",
+      "flat": 104
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 137,
+      "slot": 112,
+      "en": "Otherwise, none of this is guaranteed. You are making good progress, aren't you?",
+      "flat": 113
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 76,
+      "slot": 107,
+      "en": "W-Well..."
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 137,
+      "slot": 124,
+      "en": "From what I've heard, Konparu, the boy you need to beat, still won't give you the time of day.",
+      "flat": 125
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 76,
+      "slot": 96,
+      "en": "Ugh..."
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 76,
+      "slot": 138,
+      "en": "(When did Hikaru-kun find time to look into that...?)",
+      "flat": 139
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 137,
+      "slot": 114,
+      "en": "Are you even trying? At this rate you'll lose your shot at the top and end up on the street.",
+      "flat": 115
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 76,
+      "slot": 126,
+      "en": "On the street?"
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 137,
+      "slot": 105,
+      "en": "As I said, this living arrangement is conditional on you taking the top spot.",
+      "flat": 106
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 137,
+      "slot": 110,
+      "en": "If you can't do that, I'm going to have to ask you to move out.",
+      "flat": 111
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 76,
+      "slot": 97,
+      "en": "What?! Move out?"
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 137,
+      "slot": 92,
+      "en": "Yes. If you can't meet our terms, there's no reason to keep you here. We're under no obligation to support you.",
+      "flat": 93
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 76,
+      "slot": 121,
+      "en": "\"Meet our terms\"? What kind of family talks like we're doing business...?",
+      "flat": 122
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 137,
+      "slot": 119,
+      "en": "Family or not, I expect you to deliver results.",
+      "flat": 120
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 76,
+      "slot": 123,
+      "en": "Results..."
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 137,
+      "slot": 94,
+      "en": "Two days. If you can't show me some progress in two days, you can kiss this breakfast and your whole life here goodbye.",
+      "flat": 95
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 137,
+      "slot": 108,
+      "en": "Keep that firmly in mind and act accordingly.",
+      "flat": 109
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 76,
+      "slot": 142,
+      "en": "(I was a fool to think we could live together like a normal family...)",
+      "flat": 143
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 76,
+      "slot": 140,
+      "en": "(All I can do now is hurry up and take the top spot among the first-years... I've got to figure something out!)",
+      "flat": 141
+    }
+  ]
+}

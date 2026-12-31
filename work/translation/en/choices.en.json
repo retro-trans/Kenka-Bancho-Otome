@@ -1,0 +1,1428 @@
+{
+  "name": "Story index",
+  "offset": 537259,
+  "head": 2012,
+  "size": 21314,
+  "count": 1004,
+  "tag": "0xe47aa71e75edefba",
+  "source_sha256": "93ee1624caffd39fd9127cbdcecea6d20a35dcf920475fd9a9608708b83878cf",
+  "status": "Draft. Resolve speakers and referents against each branch before insertion. Internal result names are for reference.",
+  "rows": [
+    {
+      "slot": 768,
+      "uses": 1,
+      "kind": "choice",
+      "en": "...No, I haven't."
+    },
+    {
+      "slot": 769,
+      "uses": 1,
+      "kind": "choice",
+      "en": "...Huh? Is something wrong?"
+    },
+    {
+      "slot": 770,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Thanks."
+    },
+    {
+      "slot": 771,
+      "uses": 2,
+      "kind": "choice",
+      "en": "Thank you."
+    },
+    {
+      "slot": 772,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Yes, I have!"
+    },
+    {
+      "slot": 773,
+      "uses": 1,
+      "kind": "choice",
+      "en": "You're a good big brother."
+    },
+    {
+      "slot": 774,
+      "uses": 1,
+      "kind": "choice",
+      "en": "It's nice, isn't it?"
+    },
+    {
+      "slot": 775,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I might as well become a guy on the inside too."
+    },
+    {
+      "slot": 776,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Yeah, I'll do my best."
+    },
+    {
+      "slot": 777,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Welcome back, Konparu-kun."
+    },
+    {
+      "slot": 778,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I'm glad I get to celebrate with you."
+    },
+    {
+      "slot": 779,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I'll go buy some snacks."
+    },
+    {
+      "slot": 780,
+      "uses": 1,
+      "kind": "choice",
+      "en": "All we need is the money, right?"
+    },
+    {
+      "slot": 781,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Yes, please!"
+    },
+    {
+      "slot": 782,
+      "uses": 1,
+      "kind": "choice",
+      "en": "M-My hair's a mess now..."
+    },
+    {
+      "slot": 783,
+      "uses": 1,
+      "kind": "choice",
+      "en": "You looked so cool."
+    },
+    {
+      "slot": 784,
+      "uses": 1,
+      "kind": "choice",
+      "en": "It's who you are that makes you cool."
+    },
+    {
+      "slot": 785,
+      "uses": 1,
+      "kind": "choice",
+      "en": "It's not stupid at all."
+    },
+    {
+      "slot": 786,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Don't you like this sort of thing?"
+    },
+    {
+      "slot": 787,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Don't do anything reckless."
+    },
+    {
+      "slot": 788,
+      "uses": 1,
+      "kind": "choice",
+      "en": "This fight means something."
+    },
+    {
+      "slot": 789,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Is this who you wanted me to meet?"
+    },
+    {
+      "slot": 790,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I wish I could be that forward."
+    },
+    {
+      "slot": 791,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I'll keep working at it."
+    },
+    {
+      "slot": 792,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I couldn't back down on this one."
+    },
+    {
+      "slot": 793,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I just think of it as part of my training!"
+    },
+    {
+      "slot": 794,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I'm sorry."
+    },
+    {
+      "slot": 795,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Please show me how!"
+    },
+    {
+      "slot": 796,
+      "uses": 1,
+      "kind": "choice",
+      "en": "That's impressive for a middle schooler."
+    },
+    {
+      "slot": 797,
+      "uses": 1,
+      "kind": "choice",
+      "en": "You think so?"
+    },
+    {
+      "slot": 798,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I suppose so."
+    },
+    {
+      "slot": 799,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I think it's just you, Konparu-kun."
+    },
+    {
+      "slot": 800,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I'll have to work that much harder."
+    },
+    {
+      "slot": 801,
+      "uses": 1,
+      "kind": "choice",
+      "en": "That's a terrible way to put it."
+    },
+    {
+      "slot": 802,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I still think you should tell him."
+    },
+    {
+      "slot": 803,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I still won't give up."
+    },
+    {
+      "slot": 804,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Is that true?"
+    },
+    {
+      "slot": 805,
+      "uses": 1,
+      "kind": "choice",
+      "en": "That's not true."
+    },
+    {
+      "slot": 806,
+      "uses": 2,
+      "kind": "choice",
+      "en": "That's not true at all."
+    },
+    {
+      "slot": 807,
+      "uses": 1,
+      "kind": "choice",
+      "en": "They're not all like that."
+    },
+    {
+      "slot": 808,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I'll admit you look cool, but..."
+    },
+    {
+      "slot": 809,
+      "uses": 2,
+      "kind": "choice",
+      "en": "You might have a point."
+    },
+    {
+      "slot": 810,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Then please think about it."
+    },
+    {
+      "slot": 811,
+      "uses": 1,
+      "kind": "choice",
+      "en": "That's a bit of a surprise."
+    },
+    {
+      "slot": 812,
+      "uses": 1,
+      "kind": "choice",
+      "en": "But aren't they cute?"
+    },
+    {
+      "slot": 813,
+      "uses": 1,
+      "kind": "choice",
+      "en": "But you're bothering me."
+    },
+    {
+      "slot": 814,
+      "uses": 2,
+      "kind": "choice",
+      "en": "I'd rather skip the brawl, though."
+    },
+    {
+      "slot": 815,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Still, you really helped me out by coming."
+    },
+    {
+      "slot": 816,
+      "uses": 2,
+      "kind": "choice",
+      "en": "I still don't like fighting."
+    },
+    {
+      "slot": 817,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Could you step outside for now?"
+    },
+    {
+      "slot": 818,
+      "uses": 1,
+      "kind": "choice",
+      "en": "What should I do?"
+    },
+    {
+      "slot": 819,
+      "uses": 1,
+      "kind": "choice",
+      "en": "What's wrong?"
+    },
+    {
+      "slot": 820,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Why did you help me?"
+    },
+    {
+      "slot": 821,
+      "uses": 87,
+      "kind": "action",
+      "en": "Throw a punch"
+    },
+    {
+      "slot": 822,
+      "uses": 1,
+      "kind": "choice",
+      "en": "That makes me kind of happy."
+    },
+    {
+      "slot": 823,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Something seems fishy..."
+    },
+    {
+      "slot": 824,
+      "uses": 1,
+      "kind": "choice",
+      "en": "It's nothing."
+    },
+    {
+      "slot": 825,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I'll try to smooth things over."
+    },
+    {
+      "slot": 826,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Yes, I'm fine."
+    },
+    {
+      "slot": 827,
+      "uses": 2,
+      "kind": "choice",
+      "en": "Please tell me straight."
+    },
+    {
+      "slot": 828,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I need to tell Hikaru."
+    },
+    {
+      "slot": 829,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I'm worried about Hikaru and Houoh-san."
+    },
+    {
+      "slot": 830,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I-I'm fine!"
+    },
+    {
+      "slot": 831,
+      "uses": 1,
+      "kind": "choice",
+      "en": "See you tomorrow."
+    },
+    {
+      "slot": 832,
+      "uses": 1,
+      "kind": "choice",
+      "en": "That's a relief, huh, guys?"
+    },
+    {
+      "slot": 833,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Maybe we should've all matched."
+    },
+    {
+      "slot": 834,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I feel braver with everyone here."
+    },
+    {
+      "slot": 835,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I can't betray everyone."
+    },
+    {
+      "slot": 836,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I bet they're all adorable."
+    },
+    {
+      "slot": 837,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Of course I want to go."
+    },
+    {
+      "slot": 838,
+      "uses": 1,
+      "kind": "choice",
+      "en": "There must be another way."
+    },
+    {
+      "slot": 839,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I'm glad."
+    },
+    {
+      "slot": 840,
+      "uses": 2,
+      "kind": "choice",
+      "en": "I think I know how you feel."
+    },
+    {
+      "slot": 841,
+      "uses": 1,
+      "kind": "choice",
+      "en": "This wasn't meant for me to hear."
+    },
+    {
+      "slot": 842,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I want to try the claw machine too."
+    },
+    {
+      "slot": 843,
+      "uses": 39,
+      "kind": "map",
+      "en": "Athletic Field"
+    },
+    {
+      "slot": 844,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Please don't get hurt."
+    },
+    {
+      "slot": 845,
+      "uses": 6,
+      "kind": "choice",
+      "en": "Fighting"
+    },
+    {
+      "slot": 846,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Let's have some cake!"
+    },
+    {
+      "slot": 847,
+      "uses": 7,
+      "kind": "map",
+      "en": "Convenience Store"
+    },
+    {
+      "slot": 848,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I feel like we're buddies now."
+    },
+    {
+      "slot": 849,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Talk about the test"
+    },
+    {
+      "slot": 850,
+      "uses": 2,
+      "kind": "choice",
+      "en": "My training paid off."
+    },
+    {
+      "slot": 851,
+      "uses": 1,
+      "kind": "choice",
+      "en": "It did surprise me, though..."
+    },
+    {
+      "slot": 852,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Maybe he'd be happy to see a fan."
+    },
+    {
+      "slot": 853,
+      "uses": 1,
+      "kind": "choice",
+      "en": "A tomboy...?"
+    },
+    {
+      "slot": 854,
+      "uses": 2,
+      "kind": "choice",
+      "en": "We could lend each other manga."
+    },
+    {
+      "slot": 855,
+      "uses": 1,
+      "kind": "choice",
+      "en": "You don't have to tell me."
+    },
+    {
+      "slot": 856,
+      "uses": 35,
+      "kind": "action",
+      "en": "Stare Him Down"
+    },
+    {
+      "slot": 857,
+      "uses": 87,
+      "kind": "action",
+      "en": "Glare Up"
+    },
+    {
+      "slot": 858,
+      "uses": 87,
+      "kind": "action",
+      "en": "Glare Right"
+    },
+    {
+      "slot": 859,
+      "uses": 87,
+      "kind": "action",
+      "en": "Glare Left"
+    },
+    {
+      "slot": 860,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I want to try a racing game too."
+    },
+    {
+      "slot": 861,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Let's spend Christmas together!"
+    },
+    {
+      "slot": 862,
+      "uses": 1,
+      "kind": "choice",
+      "en": "When you want your underwear washed separately?"
+    },
+    {
+      "slot": 863,
+      "uses": 1,
+      "kind": "choice",
+      "en": "You should work on what's inside too."
+    },
+    {
+      "slot": 864,
+      "uses": 2,
+      "kind": "choice",
+      "en": "We could keep a shared diary."
+    },
+    {
+      "slot": 865,
+      "uses": 2,
+      "kind": "choice",
+      "en": "I don't know yet."
+    },
+    {
+      "slot": 866,
+      "uses": 1,
+      "kind": "choice",
+      "en": "There's nothing I can do for now."
+    },
+    {
+      "slot": 867,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I'll focus on the school festival for now."
+    },
+    {
+      "slot": 868,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I'd love to meet them sometime."
+    },
+    {
+      "slot": 869,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Leave it to me."
+    },
+    {
+      "slot": 870,
+      "uses": 1,
+      "kind": "choice",
+      "en": "What project are you talking about?!"
+    },
+    {
+      "slot": 871,
+      "uses": 35,
+      "kind": "action",
+      "en": "Talk"
+    },
+    {
+      "slot": 872,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I do think it suits you."
+    },
+    {
+      "slot": 873,
+      "uses": 39,
+      "kind": "map",
+      "en": "Gym"
+    },
+    {
+      "slot": 874,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I'll call if anything happens."
+    },
+    {
+      "slot": 875,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I'm kind of embarrassed."
+    },
+    {
+      "slot": 876,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I want to get to the bottom of this."
+    },
+    {
+      "slot": 877,
+      "uses": 30,
+      "kind": "choice",
+      "en": "About Me"
+    },
+    {
+      "slot": 878,
+      "uses": 1,
+      "kind": "choice",
+      "en": "They're worried about me."
+    },
+    {
+      "slot": 879,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I'm the one who should apologize."
+    },
+    {
+      "slot": 880,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I'm happy with things as they are."
+    },
+    {
+      "slot": 881,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I'm not a girl, you know."
+    },
+    {
+      "slot": 882,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I watch movies and stuff."
+    },
+    {
+      "slot": 883,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I'm not giving up."
+    },
+    {
+      "slot": 884,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Me too."
+    },
+    {
+      "slot": 885,
+      "uses": 3,
+      "kind": "choice",
+      "en": "I think so too."
+    },
+    {
+      "slot": 886,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I have a favorite book too..."
+    },
+    {
+      "slot": 887,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I'll be careful too."
+    },
+    {
+      "slot": 888,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I'll watch out too."
+    },
+    {
+      "slot": 889,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I can't handle them either."
+    },
+    {
+      "slot": 890,
+      "uses": 1,
+      "kind": "choice",
+      "en": "You're a kind big brother."
+    },
+    {
+      "slot": 891,
+      "uses": 1,
+      "kind": "choice",
+      "en": "You're really sweet."
+    },
+    {
+      "slot": 892,
+      "uses": 2,
+      "kind": "choice",
+      "en": "I'd like someone kind."
+    },
+    {
+      "slot": 893,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I'm glad he seems to be doing well."
+    },
+    {
+      "slot": 894,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I feel better now."
+    },
+    {
+      "slot": 895,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I'm glad you're my big brother."
+    },
+    {
+      "slot": 896,
+      "uses": 1,
+      "kind": "choice",
+      "en": "You'll make it for me, senpai?"
+    },
+    {
+      "slot": 897,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Your fans have it rough, senpai."
+    },
+    {
+      "slot": 898,
+      "uses": 1,
+      "kind": "choice",
+      "en": "You haven't changed a bit, senpai."
+    },
+    {
+      "slot": 899,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Have you eaten, senpai?"
+    },
+    {
+      "slot": 900,
+      "uses": 7,
+      "kind": "map",
+      "en": "Park"
+    },
+    {
+      "slot": 901,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Because you're my first friend."
+    },
+    {
+      "slot": 902,
+      "uses": 1,
+      "kind": "choice",
+      "en": "It's important to keep working at it too."
+    },
+    {
+      "slot": 903,
+      "uses": 8,
+      "kind": "choice",
+      "en": "Studying"
+    },
+    {
+      "slot": 904,
+      "uses": 435,
+      "kind": "action",
+      "en": "Count it as a win"
+    },
+    {
+      "slot": 905,
+      "uses": 435,
+      "kind": "action",
+      "en": "Victory"
+    },
+    {
+      "slot": 906,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Of course I'd celebrate with a friend."
+    },
+    {
+      "slot": 907,
+      "uses": 1,
+      "kind": "choice",
+      "en": "The other customers are saying it too."
+    },
+    {
+      "slot": 908,
+      "uses": 1,
+      "kind": "choice",
+      "en": "That's such a sad thing to say."
+    },
+    {
+      "slot": 909,
+      "uses": 7,
+      "kind": "map",
+      "en": "Shopping District"
+    },
+    {
+      "slot": 910,
+      "uses": 3,
+      "kind": "choice",
+      "en": "Fighting"
+    },
+    {
+      "slot": 911,
+      "uses": 35,
+      "kind": "action",
+      "en": "Skip the Fight"
+    },
+    {
+      "slot": 912,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Please don't say things like that."
+    },
+    {
+      "slot": 913,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I wish I had a big dream like that."
+    },
+    {
+      "slot": 914,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Food tastes better with everyone, doesn't it?"
+    },
+    {
+      "slot": 915,
+      "uses": 1,
+      "kind": "choice",
+      "en": "That sounds tough."
+    },
+    {
+      "slot": 916,
+      "uses": 7,
+      "kind": "map",
+      "en": "Main Street"
+    },
+    {
+      "slot": 917,
+      "uses": 13,
+      "kind": "choice",
+      "en": "Your Type of Girl"
+    },
+    {
+      "slot": 918,
+      "uses": 1,
+      "kind": "choice",
+      "en": "It made me happy."
+    },
+    {
+      "slot": 919,
+      "uses": 1,
+      "kind": "choice",
+      "en": "What do you mean, a fawn?!"
+    },
+    {
+      "slot": 920,
+      "uses": 7,
+      "kind": "map",
+      "en": "School"
+    },
+    {
+      "slot": 921,
+      "uses": 1,
+      "kind": "choice",
+      "en": "You don't have to worry about protecting us."
+    },
+    {
+      "slot": 922,
+      "uses": 1,
+      "kind": "choice",
+      "en": "That's a relief."
+    },
+    {
+      "slot": 923,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I actually wished for the same thing."
+    },
+    {
+      "slot": 924,
+      "uses": 1,
+      "kind": "choice",
+      "en": "My family's important to me, too."
+    },
+    {
+      "slot": 925,
+      "uses": 6,
+      "kind": "choice",
+      "en": "Family"
+    },
+    {
+      "slot": 926,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Don't oversleep."
+    },
+    {
+      "slot": 927,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I hope you get to relax a little."
+    },
+    {
+      "slot": 928,
+      "uses": 39,
+      "kind": "map",
+      "en": "Rooftop"
+    },
+    {
+      "slot": 929,
+      "uses": 39,
+      "kind": "map",
+      "en": "Hallway"
+    },
+    {
+      "slot": 930,
+      "uses": 2,
+      "kind": "choice",
+      "en": "About Him"
+    },
+    {
+      "slot": 931,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Are you worried about me, senpai?"
+    },
+    {
+      "slot": 932,
+      "uses": 1,
+      "kind": "choice",
+      "en": "How should I prepare myself?"
+    },
+    {
+      "slot": 933,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I'm sorry I worried you."
+    },
+    {
+      "slot": 934,
+      "uses": 1,
+      "kind": "choice",
+      "en": "You don't need to worry."
+    },
+    {
+      "slot": 935,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I'm rooting for you."
+    },
+    {
+      "slot": 936,
+      "uses": 1,
+      "kind": "choice",
+      "en": "This is embarrassing...!"
+    },
+    {
+      "slot": 937,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Are you embarrassed?"
+    },
+    {
+      "slot": 938,
+      "uses": 1,
+      "kind": "choice",
+      "en": "It's frustrating."
+    },
+    {
+      "slot": 939,
+      "uses": 1,
+      "kind": "choice",
+      "en": "If something's bothering you, I'll listen."
+    },
+    {
+      "slot": 940,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Did you find out what you needed?"
+    },
+    {
+      "slot": 941,
+      "uses": 2,
+      "kind": "choice",
+      "en": "I don't understand."
+    },
+    {
+      "slot": 942,
+      "uses": 1,
+      "kind": "choice",
+      "en": "That surprised me."
+    },
+    {
+      "slot": 943,
+      "uses": 2,
+      "kind": "choice",
+      "en": "I didn't expect that answer."
+    },
+    {
+      "slot": 944,
+      "uses": 435,
+      "kind": "action",
+      "en": "Success"
+    },
+    {
+      "slot": 945,
+      "uses": 435,
+      "kind": "action",
+      "en": "Alternate Success"
+    },
+    {
+      "slot": 946,
+      "uses": 435,
+      "kind": "action",
+      "en": "Wrong Input"
+    },
+    {
+      "slot": 947,
+      "uses": 1,
+      "kind": "choice",
+      "en": "When you just want them to leave you alone?"
+    },
+    {
+      "slot": 948,
+      "uses": 435,
+      "kind": "action",
+      "en": "Defeat"
+    },
+    {
+      "slot": 949,
+      "uses": 1,
+      "kind": "choice",
+      "en": "You were so good, I want you to teach me."
+    },
+    {
+      "slot": 950,
+      "uses": 39,
+      "kind": "map",
+      "en": "Classroom"
+    },
+    {
+      "slot": 951,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Totomaru, can you eat lunch on your own?"
+    },
+    {
+      "slot": 952,
+      "uses": 1,
+      "kind": "choice",
+      "en": "You looked cool, Totomaru."
+    },
+    {
+      "slot": 953,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I'd better hurry back to the cafe."
+    },
+    {
+      "slot": 954,
+      "uses": 11,
+      "kind": "choice",
+      "en": "The Past"
+    },
+    {
+      "slot": 955,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Did something happen in the past?"
+    },
+    {
+      "slot": 956,
+      "uses": 435,
+      "kind": "action",
+      "en": "Time's Up"
+    },
+    {
+      "slot": 957,
+      "uses": 1,
+      "kind": "choice",
+      "en": "You look more grown-up than usual."
+    },
+    {
+      "slot": 958,
+      "uses": 1,
+      "kind": "choice",
+      "en": "You mean Mirako-senpai."
+    },
+    {
+      "slot": 959,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Are you really happy?"
+    },
+    {
+      "slot": 960,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I'm glad you came."
+    },
+    {
+      "slot": 961,
+      "uses": 39,
+      "kind": "map",
+      "en": "School Entrance"
+    },
+    {
+      "slot": 962,
+      "uses": 39,
+      "kind": "map",
+      "en": "School Gate"
+    },
+    {
+      "slot": 963,
+      "uses": 1,
+      "kind": "choice",
+      "en": "You're trying too hard to look cool...!"
+    },
+    {
+      "slot": 964,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I had fun."
+    },
+    {
+      "slot": 965,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I wish I could enjoy studying like that."
+    },
+    {
+      "slot": 966,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Something seemed different."
+    },
+    {
+      "slot": 967,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I'll win some for you next time."
+    },
+    {
+      "slot": 968,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Please don't worry about it."
+    },
+    {
+      "slot": 969,
+      "uses": 7,
+      "kind": "map",
+      "en": "River"
+    },
+    {
+      "slot": 970,
+      "uses": 2,
+      "kind": "choice",
+      "en": "You've got a rugged charm."
+    },
+    {
+      "slot": 971,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Please don't do anything reckless."
+    },
+    {
+      "slot": 972,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I'm not blushing."
+    },
+    {
+      "slot": 973,
+      "uses": 1,
+      "kind": "choice",
+      "en": "You're really dedicated."
+    },
+    {
+      "slot": 974,
+      "uses": 9,
+      "kind": "choice",
+      "en": "Shishiku"
+    },
+    {
+      "slot": 975,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I can't forget my days at Shishiku."
+    },
+    {
+      "slot": 976,
+      "uses": 1,
+      "kind": "choice",
+      "en": "You fell for the way I live?"
+    },
+    {
+      "slot": 977,
+      "uses": 7,
+      "kind": "map",
+      "en": "Shrine"
+    },
+    {
+      "slot": 978,
+      "uses": 435,
+      "kind": "action",
+      "en": "Get up"
+    },
+    {
+      "slot": 979,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Even your ears..."
+    },
+    {
+      "slot": 980,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Would you rather I didn't ask?"
+    },
+    {
+      "slot": 981,
+      "uses": 2,
+      "kind": "choice",
+      "en": "I'll take that to heart."
+    },
+    {
+      "slot": 982,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Talk about arm wrestling"
+    },
+    {
+      "slot": 983,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I can wipe it off myself!"
+    },
+    {
+      "slot": 984,
+      "uses": 1,
+      "kind": "choice",
+      "en": "You're doing it to feel better about yourself."
+    },
+    {
+      "slot": 985,
+      "uses": 8,
+      "kind": "choice",
+      "en": "Weak Spots"
+    },
+    {
+      "slot": 986,
+      "uses": 5,
+      "kind": "choice",
+      "en": "Looks"
+    },
+    {
+      "slot": 987,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I don't recognize you!"
+    },
+    {
+      "slot": 988,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Who do you mean?"
+    },
+    {
+      "slot": 989,
+      "uses": 435,
+      "kind": "action",
+      "en": "Give up"
+    },
+    {
+      "slot": 990,
+      "uses": 2,
+      "kind": "choice",
+      "en": "You really have a presence."
+    },
+    {
+      "slot": 991,
+      "uses": 6,
+      "kind": "choice",
+      "en": "Hobbies"
+    },
+    {
+      "slot": 992,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I don't want to be a burden."
+    },
+    {
+      "slot": 993,
+      "uses": 1,
+      "kind": "choice",
+      "en": "That can't be right."
+    },
+    {
+      "slot": 994,
+      "uses": 1,
+      "kind": "choice",
+      "en": "You can't keep avoiding it."
+    },
+    {
+      "slot": 995,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Because you're so disciplined, Konparu-kun."
+    },
+    {
+      "slot": 996,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Because you're strong, Konparu-kun."
+    },
+    {
+      "slot": 997,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I train, so I'll be fine!"
+    },
+    {
+      "slot": 998,
+      "uses": 1,
+      "kind": "choice",
+      "en": "Please back up!"
+    },
+    {
+      "slot": 999,
+      "uses": 1,
+      "kind": "choice",
+      "en": "You don't have to keep your distance."
+    },
+    {
+      "slot": 1000,
+      "uses": 1,
+      "kind": "choice",
+      "en": "This is what being young is all about."
+    },
+    {
+      "slot": 1001,
+      "uses": 1,
+      "kind": "choice",
+      "en": "I'm counting on you."
+    },
+    {
+      "slot": 1002,
+      "uses": 7,
+      "kind": "map",
+      "en": "Station"
+    },
+    {
+      "slot": 1003,
+      "uses": 1,
+      "kind": "choice",
+      "en": "It's unusual to be afraid of birds."
+    }
+  ]
+}

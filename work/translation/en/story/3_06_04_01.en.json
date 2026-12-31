@@ -1,0 +1,463 @@
+{
+  "name": "3_06_04_01.ks",
+  "offset": 79511,
+  "head": 518,
+  "size": 10565,
+  "count": 257,
+  "tag": "0xc2838f30847d900a",
+  "source_sha256": "8f2dffbe30a26865dc6565c0d2d6afc8e5ad74ad1fbe981a9a9f12ecb3d1b209",
+  "labels": {
+    "219": "Director",
+    "223": "Boy A",
+    "224": "Boy B",
+    "222": "Young Kira",
+    "256": "???",
+    "217": "Kira"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 123,
+      "slot": 191,
+      "en": "Wow... This brings back memories. It's been about two months, hasn't it?",
+      "flat": 192
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 123,
+      "slot": 212,
+      "en": "I wonder how everyone's doing at Suzukaze."
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 219,
+      "slot": 188,
+      "en": "Well, it's been a while. Come on, have a seat."
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 123,
+      "slot": 198,
+      "en": "I'm sorry, Director. I left so suddenly, and I haven't even been in touch...",
+      "flat": 199
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 219,
+      "slot": 154,
+      "en": "That's all right. You found your brother and you're living with him now, aren't you?",
+      "flat": 155
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 219,
+      "slot": 207,
+      "en": "It must be lovely getting to spend every day with your family."
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 123,
+      "slot": 146,
+      "en": "Ah, ahaha... Yes, it is..."
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 123,
+      "slot": 254,
+      "en": "(Even if he's the kind of brother who'd kidnap his little sister...)"
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 219,
+      "slot": 177,
+      "en": "Well, I'm glad to see you looking so well. And how's school going?",
+      "flat": 178
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 123,
+      "slot": 164,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 219,
+      "slot": 208,
+      "en": "You finally got your wish to go to an all-girls school. Are you enjoying it?",
+      "flat": 209
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 123,
+      "slot": 147,
+      "en": "Oh... Y-yes. It's so much fun! I've made lots of friends. It's one fight after another, though...",
+      "flat": 148
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 219,
+      "slot": 193,
+      "en": "Fights?"
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 123,
+      "slot": 156,
+      "en": "No! I mean... martial arts! I joined the martial arts club, so I have practice every day...",
+      "flat": 157
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 219,
+      "slot": 182,
+      "en": "Haha, I see. We make sure all the children here learn martial arts from an early age, but you were especially dedicated.",
+      "flat": 183
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 123,
+      "slot": 172,
+      "en": "Oh, I wasn't anything special."
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 219,
+      "slot": 158,
+      "en": "Yes, you were. It was around third or fourth grade that you really started putting your heart into it, wasn't it?",
+      "flat": 159
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 219,
+      "slot": 175,
+      "en": "Wasn't it because of that boy? The one you were so fond of. You called him \"Big Brother.\"",
+      "flat": 176
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 123,
+      "slot": 167,
+      "en": "Big Brother..."
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 219,
+      "slot": 149,
+      "en": "Yes, he was a year older than you. A quiet boy, but a good fighter.",
+      "flat": 150
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 219,
+      "slot": 196,
+      "en": "You used to follow him everywhere. Ah, those were the days.",
+      "flat": 197
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 223,
+      "slot": 165,
+      "en": "You don't have a mom OR a dad, do you? What a loser!",
+      "flat": 166
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 224,
+      "slot": 184,
+      "en": "All alone, all alone!"
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 222,
+      "slot": 190,
+      "en": "Cut it out!",
+      "display": 256
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 123,
+      "slot": 167,
+      "en": "Big Brother..."
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 222,
+      "slot": 170,
+      "en": "She's not alone... I'm her big brother. Nobody gets away with picking on my little sister!",
+      "display": 256,
+      "flat": 171
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 223,
+      "slot": 189,
+      "en": "Uh-oh... This guy's super strong!"
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 224,
+      "slot": 161,
+      "en": "Eek... R-run!"
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 123,
+      "slot": 169,
+      "en": "Big Brother!"
+    },
+    {
+      "id": "dummy2.001",
+      "speaker": 222,
+      "slot": 203,
+      "en": "You all right, Hinako?",
+      "display": 256
+    },
+    {
+      "id": "name01_01.001",
+      "speaker": 222,
+      "slot": 201,
+      "en": "You all right, $myname2();?",
+      "display": 256,
+      "flat": 202,
+      "flat_en": "You all right, ${myname2()}?"
+    },
+    {
+      "id": "name01_02.001",
+      "speaker": 123,
+      "slot": 160,
+      "en": "Y-yeah..."
+    },
+    {
+      "id": "name01_02.002",
+      "speaker": 222,
+      "slot": 151,
+      "en": "Don't listen to those guys. Whatever happens, I'll always protect you.",
+      "display": 256,
+      "flat": 152
+    },
+    {
+      "id": "name01_02.003",
+      "speaker": 123,
+      "slot": 168,
+      "en": "Big Brother...!"
+    },
+    {
+      "id": "dummy3.001",
+      "speaker": 222,
+      "slot": 185,
+      "en": "Hinako, you're my little sister.",
+      "display": 256
+    },
+    {
+      "id": "name02_01.001",
+      "speaker": 222,
+      "slot": 140,
+      "en": "$myname2();, you're my little sister.",
+      "display": 256,
+      "flat": 141,
+      "flat_en": "${myname2()}, you're my little sister."
+    },
+    {
+      "id": "name02_02.001",
+      "speaker": 123,
+      "slot": 162,
+      "en": "Yeah. Thank you."
+    },
+    {
+      "id": "name02_02.002",
+      "speaker": 123,
+      "slot": 235,
+      "en": "(Big Brother... I can't even remember his face now. But he was strong, and whenever anyone picked on me, he'd come to my rescue.)",
+      "flat": 236
+    },
+    {
+      "id": "name02_02.003",
+      "speaker": 123,
+      "slot": 244,
+      "en": "(He was just like a real big brother. I thought he was so cool.)",
+      "flat": 245
+    },
+    {
+      "id": "name02_02.004",
+      "speaker": 123,
+      "slot": 250,
+      "en": "(I wanted to be just like him. That's why I trained so hard in martial arts...)",
+      "flat": 251
+    },
+    {
+      "id": "name02_02.005",
+      "speaker": 219,
+      "slot": 210,
+      "en": "It brings back memories, doesn't it? You two were so close.",
+      "flat": 211
+    },
+    {
+      "id": "name02_02.006",
+      "speaker": 123,
+      "slot": 173,
+      "en": "Were we that close? It's a little embarrassing to hear that...",
+      "flat": 174
+    },
+    {
+      "id": "name02_02.007",
+      "speaker": 123,
+      "slot": 205,
+      "en": "The truth is, I don't remember much about him. I was so attached to him, too. How cold of me.",
+      "flat": 206
+    },
+    {
+      "id": "name02_02.008",
+      "speaker": 219,
+      "slot": 143,
+      "en": "...Children that age are sensitive to all sorts of things. Don't let it weigh on you too much.",
+      "flat": 144
+    },
+    {
+      "id": "name02_02.009",
+      "speaker": 123,
+      "slot": 145,
+      "en": "...Okay."
+    },
+    {
+      "id": "name02_02.010",
+      "speaker": 123,
+      "slot": 248,
+      "en": "(I feel like there's something else I've forgotten. Something more important...)",
+      "flat": 249
+    },
+    {
+      "id": "name02_02.011",
+      "speaker": 123,
+      "slot": 239,
+      "en": "(Why are my memories of Big Brother so hazy?)",
+      "flat": 240
+    },
+    {
+      "id": "name02_02.012",
+      "speaker": 123,
+      "slot": 252,
+      "en": "(I wonder how he's doing. I don't think anyone here has heard from him since his parents took him back.)",
+      "flat": 253
+    },
+    {
+      "id": "name02_02.013",
+      "speaker": 123,
+      "slot": 255,
+      "en": "(Big Brother, always coming to my rescue...)"
+    },
+    {
+      "id": "name02_02.014",
+      "speaker": 217,
+      "slot": 142,
+      "en": "..."
+    },
+    {
+      "id": "name02_02.015",
+      "speaker": 123,
+      "slot": 237,
+      "en": "(Wow... Every last one of them went quiet in an instant.)",
+      "flat": 238
+    },
+    {
+      "id": "name02_02.016",
+      "speaker": 217,
+      "slot": 204,
+      "en": "You all right?"
+    },
+    {
+      "id": "name02_02.017",
+      "speaker": 123,
+      "slot": 163,
+      "en": "Huh...?"
+    },
+    {
+      "id": "name02_02.018",
+      "speaker": 217,
+      "slot": 200,
+      "en": "I asked if you're all right."
+    },
+    {
+      "id": "name02_02.019",
+      "speaker": 123,
+      "slot": 180,
+      "en": "Y-Yes..."
+    },
+    {
+      "id": "name02_02.020",
+      "speaker": 123,
+      "slot": 213,
+      "en": "!"
+    },
+    {
+      "id": "name02_02.021",
+      "speaker": 219,
+      "slot": 179,
+      "en": "What's wrong?"
+    },
+    {
+      "id": "name02_02.022",
+      "speaker": 123,
+      "slot": 153,
+      "en": "N-no, it's nothing."
+    },
+    {
+      "id": "name02_02.023",
+      "speaker": 123,
+      "slot": 241,
+      "en": "(Why did I just think of Kira-senpai?)",
+      "flat": 242
+    },
+    {
+      "id": "name02_02.024",
+      "speaker": 123,
+      "slot": 231,
+      "en": "(Is it because the way he came to my rescue that day reminded me a little of Big Brother?)",
+      "flat": 232
+    },
+    {
+      "id": "name02_02.025",
+      "speaker": 123,
+      "slot": 233,
+      "en": "(But even so, there's no way Kira-senpai could be Big Brother...)",
+      "flat": 234
+    },
+    {
+      "id": "dummy4.001",
+      "speaker": 123,
+      "slot": 194,
+      "en": "Thank you for today."
+    },
+    {
+      "id": "dummy4.002",
+      "speaker": 219,
+      "slot": 186,
+      "en": "Come by anytime. This will always be your home.",
+      "flat": 187
+    },
+    {
+      "id": "dummy4.003",
+      "speaker": 123,
+      "slot": 181,
+      "en": "I will! See you again."
+    },
+    {
+      "id": "dummy4.004",
+      "speaker": 219,
+      "slot": 195,
+      "en": "Take care."
+    },
+    {
+      "id": "dummy4.005",
+      "speaker": 123,
+      "slot": 246,
+      "en": "(It really does put me at ease to come back to the place where I grew up.)",
+      "flat": 247
+    },
+    {
+      "id": "dummy4.006",
+      "speaker": 123,
+      "slot": 243,
+      "en": "(I'll have to visit again soon.)"
+    }
+  ]
+}

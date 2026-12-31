@@ -1,0 +1,1003 @@
+{
+  "name": "konp_02_01_fren.ks",
+  "offset": 263816,
+  "head": 980,
+  "size": 26180,
+  "count": 488,
+  "tag": "0x233608ae671900d0",
+  "source_sha256": "b5a294fcbcbf623762d9b51d0cc7ae2e75cbb055d264700ee75a039e41d715a3",
+  "labels": {
+    "464": "Minowa",
+    "453": "Kira",
+    "460": "Mirako",
+    "461": "Tadashi",
+    "472": "Tadashi",
+    "462": "Yuka",
+    "473": "Yuka",
+    "451": "Tomoko",
+    "470": "Tomoko",
+    "474": "Konparu",
+    "457": "Minoru",
+    "471": "Minoru",
+    "468": "Konparu's Mom",
+    "469": "Mrs. Konparu",
+    "477": "Hikaru"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 464,
+      "slot": 308,
+      "en": "So you spent Christmas with Konparu? You could've invited us too!",
+      "flat": 309
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 453,
+      "slot": 392,
+      "en": "A big group of us would only get in the way at the hospital."
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 460,
+      "slot": 389,
+      "en": "Imagine what people would think if a whole parade of guys our size showed up at the hospital.",
+      "flat": 390
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 198,
+      "slot": 378,
+      "en": "I'll invite you next time I go to Konparu-kun's house. If he says it's okay, that is.",
+      "flat": 379
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 464,
+      "slot": 361,
+      "en": "All right, let's go."
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 198,
+      "slot": 263,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 464,
+      "slot": 405,
+      "en": "Let's go wish him a happy New Year. Konparu didn't even come to the shrine with us today.",
+      "flat": 406
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 198,
+      "slot": 320,
+      "en": "That's because Minoru-kun... his little brother got permission to come home for a bit. He wanted to spend New Year's with his family.",
+      "flat": 321
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 464,
+      "slot": 338,
+      "en": "Perfect timing, then. Let's all go say hi right now!",
+      "flat": 339
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 460,
+      "slot": 261,
+      "en": "What, this whole crew? Right now?"
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 464,
+      "slot": 355,
+      "en": "Hey, Konparu? We're coming over. You're home, right?",
+      "flat": 356
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 198,
+      "slot": 328,
+      "en": "Wait, Totomaru!"
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 464,
+      "slot": 417,
+      "en": "You've got a ton of brothers and sisters, right? We'll bring some snacks. Okay, see you in a bit.",
+      "flat": 418
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 453,
+      "slot": 400,
+      "en": "Way to steamroll him."
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 198,
+      "slot": 428,
+      "en": "Did Konparu-kun say it was okay...?"
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 464,
+      "slot": 244,
+      "en": "Oh, it'll be fine! We're just dropping in to say hi.",
+      "flat": 245
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 460,
+      "slot": 394,
+      "en": "Aren't the kids going to be terrified of you, Rintaro? Maybe we should practice smiling before we go.",
+      "flat": 395
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 453,
+      "slot": 234,
+      "en": "...I'll wait outside."
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 198,
+      "slot": 351,
+      "en": "Th-They're all sweet, cheerful kids. I'm sure it'll be fine.",
+      "flat": 352
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 464,
+      "slot": 359,
+      "en": "Oh man, I wanna see Kira practice smiling."
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 453,
+      "slot": 360,
+      "en": "Not happening."
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 198,
+      "slot": 336,
+      "en": "Well, if we're going, let's pick up some gifts. Should we bring New Year's money too?",
+      "flat": 337
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 464,
+      "slot": 279,
+      "en": "New Year's money, huh? That's one gift where the lighter the envelope, the happier they are.",
+      "flat": 280
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 460,
+      "slot": 398,
+      "en": "Sure, you'd rather find a single bill in there than a whole pile of loose change.",
+      "flat": 399
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 198,
+      "slot": 285,
+      "en": "Bills?! I-I don't have that kind of money.",
+      "flat": 286
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 464,
+      "slot": 407,
+      "en": "A relative once gave me this really thick envelope. Thought I'd hit the jackpot. Opened it up and found a 100-yen coin taped to some paper.",
+      "flat": 408
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 198,
+      "slot": 335,
+      "en": "So you're saying we should do that?"
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 460,
+      "slot": 393,
+      "en": "Let's spare the poor kids that crushing disappointment."
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 453,
+      "slot": 281,
+      "en": "It's the thought that counts with New Year's gifts. We're students too, after all.",
+      "flat": 282
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 464,
+      "slot": 411,
+      "en": "The thought, huh... Let me think..."
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 461,
+      "slot": 243,
+      "en": "Happy New Year!!",
+      "display": 472
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 462,
+      "slot": 243,
+      "en": "Happy New Year!!",
+      "display": 473
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 451,
+      "slot": 243,
+      "en": "Happy New Year!!",
+      "display": 470
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 462,
+      "slot": 364,
+      "en": "Yay, New Year's money! Thank you!",
+      "display": 473
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 461,
+      "slot": 273,
+      "en": "Whoa, look at all the candy in here!",
+      "display": 472
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 451,
+      "slot": 300,
+      "en": "This bag's so cute! Hehe, I'm gonna show my friends!",
+      "display": 470,
+      "flat": 301
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 464,
+      "slot": 227,
+      "en": "...K-Kids have some serious energy...!"
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 453,
+      "slot": 305,
+      "en": "You can tell they're Konparu's siblings... Nothing scares them.",
+      "flat": 306
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 460,
+      "slot": 333,
+      "en": "They're so cheerful and honest, though. What happened with the oldest brother? Some kind of mutation?",
+      "flat": 334
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 474,
+      "slot": 254,
+      "en": "Shut up, please."
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 457,
+      "slot": 287,
+      "en": "I'm so happy I get to see you right at the start of the year! Oh, happy New Year!",
+      "display": 471,
+      "flat": 288
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 198,
+      "slot": 396,
+      "en": "Happy New Year, Minoru-kun. I'm glad you got to come home, even if it's just for the holiday.",
+      "flat": 397
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 457,
+      "slot": 259,
+      "en": "Yeah! Christmas was fun, but it's so lively here today, I'm having a blast!",
+      "display": 471,
+      "flat": 260
+    },
+    {
+      "id": "dummy1.044",
+      "speaker": 198,
+      "slot": 317,
+      "en": "Oh, good. I'm glad we came."
+    },
+    {
+      "id": "dummy1.045",
+      "speaker": 474,
+      "slot": 384,
+      "en": "Even though I told you not to..."
+    },
+    {
+      "id": "dummy1.046",
+      "speaker": 198,
+      "slot": 239,
+      "en": "Oh, I had a feeling you did. Sorry we all showed up on your doorstep like this...",
+      "flat": 240
+    },
+    {
+      "id": "dummy1.047",
+      "speaker": 474,
+      "slot": 414,
+      "en": "All these big guys crammed into our tiny place. If the kids weren't so happy, I'd have sent you packing.",
+      "flat": 415
+    },
+    {
+      "id": "dummy1.048",
+      "speaker": 462,
+      "slot": 340,
+      "en": "Hey, big bro, this candy's so good! Here, have some, have some!",
+      "display": 473,
+      "flat": 341
+    },
+    {
+      "id": "dummy1.049",
+      "speaker": 474,
+      "slot": 353,
+      "en": "Mmph-- Don't shove it in my mouth...!",
+      "flat": 354
+    },
+    {
+      "id": "dummy1.050",
+      "speaker": 198,
+      "slot": 235,
+      "en": "...I'm glad you're having fun."
+    },
+    {
+      "id": "dummy1.051",
+      "speaker": 468,
+      "slot": 283,
+      "en": "Sorry to keep you waiting. It's nothing fancy, I'm afraid.",
+      "display": 469,
+      "flat": 284
+    },
+    {
+      "id": "dummy1.052",
+      "speaker": 453,
+      "slot": 304,
+      "en": "We didn't come expecting you to feed us... Sorry for the trouble."
+    },
+    {
+      "id": "dummy1.053",
+      "speaker": 451,
+      "slot": 291,
+      "en": "And here's some tea for the pretty, handsome guy too!",
+      "display": 470,
+      "flat": 292
+    },
+    {
+      "id": "dummy1.054",
+      "speaker": 460,
+      "slot": 293,
+      "en": "Gah, so honest... Take a page out of her book, big brother Konparu!",
+      "flat": 294
+    },
+    {
+      "id": "dummy1.055",
+      "speaker": 474,
+      "slot": 404,
+      "en": "If you have any complaints, feel free to leave."
+    },
+    {
+      "id": "dummy1.056",
+      "speaker": 457,
+      "slot": 376,
+      "en": "It's fun having so many people here. Thanks for everything.",
+      "display": 471,
+      "flat": 377
+    },
+    {
+      "id": "dummy1.057",
+      "speaker": 198,
+      "slot": 253,
+      "en": "Don't mention it. I always have fun here too."
+    },
+    {
+      "id": "dummy1.058",
+      "speaker": 464,
+      "slot": 380,
+      "en": "Today was my idea, you know! I even thought up what to put in the New Year's envelopes.",
+      "flat": 381
+    },
+    {
+      "id": "dummy1.059",
+      "speaker": 457,
+      "slot": 237,
+      "en": "Oh, so this heavy envelope's from you too--",
+      "display": 471,
+      "flat": 238
+    },
+    {
+      "id": "dummy1.060",
+      "speaker": 457,
+      "slot": 310,
+      "en": "Th-There's a ten-yen coin taped in here... And it says... \"Great Fortune\"...",
+      "display": 471,
+      "flat": 311
+    },
+    {
+      "id": "dummy1.061",
+      "speaker": 464,
+      "slot": 267,
+      "en": "Yeah! Lucky way to start the year, huh? It's a New Year's gift and a fortune slip in one!",
+      "flat": 268
+    },
+    {
+      "id": "dummy1.062",
+      "speaker": 198,
+      "slot": 426,
+      "en": "Don't get Minoru-kun's hopes up with a heavy envelope and then let him down like that! At least make it a hundred yen!",
+      "flat": 427
+    },
+    {
+      "id": "dummy1.063",
+      "speaker": 453,
+      "slot": 278,
+      "en": "Why do both of you think like grade schoolers?"
+    },
+    {
+      "id": "dummy1.064",
+      "speaker": 198,
+      "slot": 429,
+      "en": "I'm sorry we stayed so long."
+    },
+    {
+      "id": "dummy1.065",
+      "speaker": 468,
+      "slot": 246,
+      "en": "Not at all. Come back soon.",
+      "display": 469
+    },
+    {
+      "id": "dummy1.066",
+      "speaker": 464,
+      "slot": 366,
+      "en": "See you at school, Konparu! Don't forget your winter break homework.",
+      "flat": 367
+    },
+    {
+      "id": "dummy1.067",
+      "speaker": 474,
+      "slot": 276,
+      "en": "What are you, my private tutor...? Oh, Hikaru.",
+      "flat": 277
+    },
+    {
+      "id": "dummy1.068",
+      "speaker": 198,
+      "slot": 365,
+      "en": "Hm? What's up?"
+    },
+    {
+      "id": "dummy1.069",
+      "speaker": 474,
+      "slot": 424,
+      "en": "Things are starting to fall into place, so I'd like to get back to serious training for the rookie tournament.",
+      "flat": 425
+    },
+    {
+      "id": "dummy1.070",
+      "speaker": 474,
+      "slot": 318,
+      "en": "So... if you're willing, could you train with me again?",
+      "flat": 319
+    },
+    {
+      "id": "dummy1.071",
+      "speaker": 198,
+      "slot": 357,
+      "en": "Of course! Let's practice whenever we have a little free time at school too.",
+      "flat": 358
+    },
+    {
+      "id": "dummy1.072",
+      "speaker": 474,
+      "slot": 387,
+      "en": "That'd help. Two months will go by in a flash. I can't afford to waste a minute.",
+      "flat": 388
+    },
+    {
+      "id": "dummy1.073",
+      "speaker": 198,
+      "slot": 224,
+      "en": "...Yeah. I'm rooting for you. Let's do this."
+    },
+    {
+      "id": "dummy1.074",
+      "speaker": 474,
+      "slot": 241,
+      "en": "Right. I'm counting on you."
+    },
+    {
+      "id": "dummy1.075",
+      "speaker": 198,
+      "slot": 324,
+      "en": "I'm home!"
+    },
+    {
+      "id": "dummy1.076",
+      "speaker": 477,
+      "slot": 269,
+      "en": "Welcome back! Hey, give me a hand. Your hand.",
+      "flat": 270
+    },
+    {
+      "id": "dummy1.077",
+      "speaker": 198,
+      "slot": 265,
+      "en": "Huh? What's this all of a sudden?"
+    },
+    {
+      "id": "dummy1.078",
+      "speaker": 477,
+      "slot": 372,
+      "en": "I want to practice doing nails. My friends keep asking me to paint theirs.",
+      "flat": 373
+    },
+    {
+      "id": "dummy1.079",
+      "speaker": 198,
+      "slot": 220,
+      "en": "...You're getting girlier by the day. Okay, as long as you take it off afterward.",
+      "flat": 221
+    },
+    {
+      "id": "dummy1.080",
+      "speaker": 477,
+      "slot": 271,
+      "en": "Okaaay. What color should we go with? Pink, maybe? Though it'd look absolutely awful with what you're wearing now.",
+      "flat": 272
+    },
+    {
+      "id": "dummy1.081",
+      "speaker": 198,
+      "slot": 416,
+      "en": "A boy's outfit and pink nails..."
+    },
+    {
+      "id": "dummy1.082",
+      "speaker": 477,
+      "slot": 312,
+      "en": "Sooo gross!"
+    },
+    {
+      "id": "dummy1.083",
+      "speaker": 198,
+      "slot": 347,
+      "en": "Yeah, yeah. Just hurry up and finish."
+    },
+    {
+      "id": "dummy1.084",
+      "speaker": 477,
+      "slot": 409,
+      "en": "You've been pretty relaxed lately. Got yourself a boyfriend?",
+      "flat": 410
+    },
+    {
+      "id": "dummy1.085",
+      "speaker": 198,
+      "slot": 342,
+      "en": "Wh-What?! I'm living as a high school boy! How am I supposed to get a boyfriend?",
+      "flat": 343
+    },
+    {
+      "id": "dummy1.086",
+      "speaker": 477,
+      "slot": 264,
+      "en": "Oh, I don't know. You didn't come home till morning at Christmas..."
+    },
+    {
+      "id": "dummy1.087",
+      "speaker": 198,
+      "slot": 322,
+      "en": "I stayed over at Konparu-kun's house. I told you that!",
+      "flat": 323
+    },
+    {
+      "id": "dummy1.088",
+      "speaker": 477,
+      "slot": 262,
+      "en": "Wait, so is Konparu your boyfriend?"
+    },
+    {
+      "id": "dummy1.089",
+      "speaker": 198,
+      "slot": 331,
+      "en": "No. He. Isn't! Konparu-kun's my friend. ...I think we've become really good friends.",
+      "flat": 332
+    },
+    {
+      "id": "dummy1.090",
+      "speaker": 477,
+      "slot": 233,
+      "en": "...Hmm. Good for you."
+    },
+    {
+      "id": "dummy1.091",
+      "speaker": 198,
+      "slot": 257,
+      "en": "Yeah. But I don't think we'd have gotten here without you and Sakaguchi-san helping me... Thank you so much.",
+      "flat": 258
+    },
+    {
+      "id": "dummy1.092",
+      "speaker": 477,
+      "slot": 225,
+      "en": "...Huuuh? Hey, hold still. You're making me get polish all over your fingers.",
+      "flat": 226
+    },
+    {
+      "id": "dummy1.093",
+      "speaker": 198,
+      "slot": 302,
+      "en": "Sorry, sorry. You get embarrassed pretty easily, don't you, Hikaru?",
+      "flat": 303
+    },
+    {
+      "id": "dummy1.094",
+      "speaker": 477,
+      "slot": 255,
+      "en": "Oh, shut up. You're standing in for me. The least I can do is bail you out.",
+      "flat": 256
+    },
+    {
+      "id": "dummy1.095",
+      "speaker": 477,
+      "slot": 368,
+      "en": "You're not alone anymore, you know. Next time, talk to me before you're in trouble, okay?",
+      "flat": 369
+    },
+    {
+      "id": "dummy1.096",
+      "speaker": 198,
+      "slot": 232,
+      "en": "...Hikaru..."
+    },
+    {
+      "id": "dummy1.097",
+      "speaker": 477,
+      "slot": 222,
+      "en": "...Oh, right! Might as well add some rhinestones. Let's see, for the design, I'll just...",
+      "flat": 223
+    },
+    {
+      "id": "dummy1.098",
+      "speaker": 198,
+      "slot": 480,
+      "en": "(I'm not alone anymore... I never thought he'd say that to me.)",
+      "flat": 481
+    },
+    {
+      "id": "dummy1.099",
+      "speaker": 198,
+      "slot": 482,
+      "en": "(When I get home, Hikaru and Sakaguchi-san are there. When I go to school, I get to see everyone.)",
+      "flat": 483
+    },
+    {
+      "id": "dummy1.100",
+      "speaker": 198,
+      "slot": 484,
+      "en": "(I love Konparu-kun's little brothers and sisters like they're my own...)",
+      "flat": 485
+    },
+    {
+      "id": "dummy1.101",
+      "speaker": 198,
+      "slot": 486,
+      "en": "(And Konparu-kun talks to me so much more freely now. He's a very dear friend.)",
+      "flat": 487
+    },
+    {
+      "id": "dummy1.102",
+      "speaker": 198,
+      "slot": 478,
+      "en": "(I even get to help him follow his dream... I'm as happy as if it were my own.)",
+      "flat": 479
+    },
+    {
+      "id": "dummy1.103",
+      "speaker": null,
+      "slot": 466,
+      "en": "It struck me all over again just how many people I had in my life now.",
+      "flat": 467
+    },
+    {
+      "id": "dummy1.104",
+      "speaker": 198,
+      "slot": 363,
+      "en": "Okay, here I come!"
+    },
+    {
+      "id": "dummy1.105",
+      "speaker": 474,
+      "slot": 329,
+      "en": "Wait a second. I understand practicing stand-up, but--",
+      "flat": 330
+    },
+    {
+      "id": "dummy1.106",
+      "speaker": 198,
+      "slot": 401,
+      "en": "No time-outs!!"
+    },
+    {
+      "id": "dummy1.107",
+      "speaker": 464,
+      "slot": 437,
+      "en": "Germany's invasion of which country in 1939 sparked World War II?",
+      "flat": 438
+    },
+    {
+      "id": "dummy1.108",
+      "speaker": 474,
+      "slot": 346,
+      "en": "What?!"
+    },
+    {
+      "id": "dummy1.109",
+      "speaker": 198,
+      "slot": 348,
+      "en": "Hah!!"
+    },
+    {
+      "id": "dummy1.110",
+      "speaker": 464,
+      "slot": 436,
+      "en": "Ten, nine, eight, seven..."
+    },
+    {
+      "id": "dummy1.111",
+      "speaker": 474,
+      "slot": 266,
+      "en": "Hey, I've got no time to think!!"
+    },
+    {
+      "id": "dummy1.112",
+      "speaker": 464,
+      "slot": 297,
+      "en": "For something this easy, the answer should be a reflex. A reflex! Same as in a fight, right?",
+      "flat": 298
+    },
+    {
+      "id": "dummy1.113",
+      "speaker": 474,
+      "slot": 412,
+      "en": "Be reasonable! ...Ngh!!",
+      "flat": 413
+    },
+    {
+      "id": "dummy1.114",
+      "speaker": 198,
+      "slot": 402,
+      "en": "So close! I thought that last combination flowed really well.",
+      "flat": 403
+    },
+    {
+      "id": "dummy1.115",
+      "speaker": 464,
+      "slot": 230,
+      "en": "...And zero! The answer's Poland. Better put World War II down for review.",
+      "flat": 231
+    },
+    {
+      "id": "dummy1.116",
+      "speaker": 474,
+      "slot": 327,
+      "en": "I told you! Quit trying to do both at once!"
+    },
+    {
+      "id": "dummy1.117",
+      "speaker": 464,
+      "slot": 432,
+      "en": "I figure practicing using your brain and your body at the same time might come in handy in a pinch.",
+      "flat": 433
+    },
+    {
+      "id": "dummy1.118",
+      "speaker": 474,
+      "slot": 228,
+      "en": "...At least give me slightly easier questions...",
+      "flat": 229
+    },
+    {
+      "id": "dummy1.119",
+      "speaker": 464,
+      "slot": 251,
+      "en": "That was easy, wasn't it...? You sure you're gonna be okay for finals at this rate?",
+      "flat": 252
+    },
+    {
+      "id": "dummy1.120",
+      "speaker": 474,
+      "slot": 391,
+      "en": "I wouldn't be studying if I was going to be okay."
+    },
+    {
+      "id": "dummy1.121",
+      "speaker": 464,
+      "slot": 430,
+      "en": "He admits it! Well, I kinda like how you own it. Next question!!",
+      "flat": 431
+    },
+    {
+      "id": "dummy1.122",
+      "speaker": 198,
+      "slot": 362,
+      "en": "Okay, this time I'm going all out...!"
+    },
+    {
+      "id": "dummy1.123",
+      "speaker": 474,
+      "slot": 434,
+      "en": "Please, just do them separately! I can manage if we do them one at a time...!!",
+      "flat": 435
+    },
+    {
+      "id": "dummy1.124",
+      "speaker": 464,
+      "slot": 439,
+      "en": "In 1945, the leaders of Britain, the US and the Soviet Union announced--",
+      "flat": 440
+    },
+    {
+      "id": "dummy1.125",
+      "speaker": 474,
+      "slot": 325,
+      "en": "I told you I CAN'T DO BOTH!!",
+      "flat": 326
+    },
+    {
+      "id": "dummy1.126",
+      "speaker": 474,
+      "slot": 344,
+      "en": "Hah... Hah... I've never been so exhausted in my life...",
+      "flat": 345
+    },
+    {
+      "id": "dummy1.127",
+      "speaker": 198,
+      "slot": 289,
+      "en": "Nice work. You were doing a lot better toward the end.",
+      "flat": 290
+    },
+    {
+      "id": "dummy1.128",
+      "speaker": 464,
+      "slot": 419,
+      "en": "Though the questions got a hell of a lot easier toward the end too."
+    },
+    {
+      "id": "dummy1.129",
+      "speaker": 474,
+      "slot": 299,
+      "en": "Let's never train like that again."
+    },
+    {
+      "id": "dummy1.130",
+      "speaker": 464,
+      "slot": 249,
+      "en": "Come on, how else are you gonna make it to second year AND win the rookie tournament?",
+      "flat": 250
+    },
+    {
+      "id": "dummy1.131",
+      "speaker": 474,
+      "slot": 295,
+      "en": "Ugh... I'll pay a little more attention in class...",
+      "flat": 296
+    },
+    {
+      "id": "dummy1.132",
+      "speaker": 198,
+      "slot": 370,
+      "en": "We need to give you a few more options on your feet too. Kicks, for instance... Oh, I know. Let's ask Mirako-senpai about those.",
+      "flat": 371
+    },
+    {
+      "id": "dummy1.133",
+      "speaker": 464,
+      "slot": 274,
+      "en": "Yeah, kicks are Mirako's specialty. Let's have him teach you his sneaky tricks.",
+      "flat": 275
+    },
+    {
+      "id": "dummy1.134",
+      "speaker": 198,
+      "slot": 422,
+      "en": "Sneaky...? Oh, I asked Kira-senpai about workouts you can do at home too. He said you should build up your neck muscles, Konparu-kun.",
+      "flat": 423
+    },
+    {
+      "id": "dummy1.135",
+      "speaker": 464,
+      "slot": 374,
+      "en": "Strength training, boxer style? Maybe you should get Kira to spar with you too.",
+      "flat": 375
+    },
+    {
+      "id": "dummy1.136",
+      "speaker": 198,
+      "slot": 313,
+      "en": "Good idea. I'm pretty small, so if you get too used to my height, you might have trouble against bigger opponents...",
+      "flat": 314
+    },
+    {
+      "id": "dummy1.137",
+      "speaker": 474,
+      "slot": 236,
+      "en": "...Thanks for going to all this trouble."
+    },
+    {
+      "id": "dummy1.138",
+      "speaker": 198,
+      "slot": 349,
+      "en": "We're just getting started. Better build up your stamina so you don't collapse.",
+      "flat": 350
+    },
+    {
+      "id": "dummy1.139",
+      "speaker": 464,
+      "slot": 420,
+      "en": "Let's get some meat in you! I found this great-looking steakhouse. Hell, wanna go now?",
+      "flat": 421
+    },
+    {
+      "id": "dummy1.140",
+      "speaker": 474,
+      "slot": 382,
+      "en": "Can't today. I'm stopping by Minoru's hospital on the way home.",
+      "flat": 383
+    },
+    {
+      "id": "dummy1.141",
+      "speaker": 464,
+      "slot": 307,
+      "en": "Oh, well. Another time, then."
+    },
+    {
+      "id": "dummy1.142",
+      "speaker": 198,
+      "slot": 385,
+      "en": "I've been thinking of going to see him again too. Have they set a date for his surgery yet?",
+      "flat": 386
+    },
+    {
+      "id": "dummy1.143",
+      "speaker": 474,
+      "slot": 247,
+      "en": "No, not yet... But they said his test results come back today and they'll set a date after that.",
+      "flat": 248
+    },
+    {
+      "id": "dummy1.144",
+      "speaker": 198,
+      "slot": 315,
+      "en": "I see. Let me know when they do. I'll try to go see him soon either way.",
+      "flat": 316
+    },
+    {
+      "id": "dummy1.145",
+      "speaker": 474,
+      "slot": 242,
+      "en": "Yeah. Please do."
+    }
+  ]
+}

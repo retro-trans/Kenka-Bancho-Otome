@@ -1,0 +1,154 @@
+{
+  "name": "2_05_09_02.ks",
+  "offset": 32983,
+  "head": 263,
+  "size": 4421,
+  "count": 130,
+  "tag": "0xe9be507a16d6cccd",
+  "source_sha256": "137da133e1fb6bfc26e2dd52cdcbde799bb4052b62d21fb2bf2b16deef7661ce",
+  "labels": {
+    "122": "Konparu",
+    "120": "Minowa"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 122,
+      "slot": 114,
+      "en": "You two hear about the pin hunters?"
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 69,
+      "slot": 91,
+      "en": "Yeah. Looks like they've only gone after first-years so far.",
+      "flat": 92
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 122,
+      "slot": 89,
+      "en": "Right. They got a few guys in my class, too. Word is they're from Ushimata High.",
+      "flat": 90
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 120,
+      "slot": 111,
+      "en": "Ushimata...? They're a rough bunch, sure, but I can't see them picking a fight with Shishiku out in the open like this.",
+      "flat": 112
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 122,
+      "slot": 105,
+      "en": "There's no mistaking those uniforms. Whatever their reasons, more people will get hurt if we don't do something.",
+      "flat": 106
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 69,
+      "slot": 128,
+      "en": "(And here I am, still trying to get the first-years to come together...)",
+      "flat": 129
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 69,
+      "slot": 126,
+      "en": "(But if it's the first-years they're after, then as their leader, I have to do something about it.)",
+      "flat": 127
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 69,
+      "slot": 97,
+      "en": "Then... I'll start looking into it after school today.",
+      "flat": 98
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 120,
+      "slot": 113,
+      "en": "Wait, you're gonna...?"
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 69,
+      "slot": 95,
+      "en": "I'm the top first-year at Shishiku. It's up to me to handle this. I don't have much to go on, but I'll try.",
+      "flat": 96
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 122,
+      "slot": 85,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 69,
+      "slot": 101,
+      "en": "Besides... I have a feeling if I can put a stop to this, I might be able to bring the first-years together, too.",
+      "flat": 102
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 69,
+      "slot": 103,
+      "en": "So however long it takes, I'll catch whoever's behind this!",
+      "flat": 104
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 120,
+      "slot": 87,
+      "en": "...Yeah. I'm coming with you, then."
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 122,
+      "slot": 88,
+      "en": "Same here. Can't very well leave you to it."
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 69,
+      "slot": 94,
+      "en": "Huh? You're both... going to help me?"
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 120,
+      "slot": 107,
+      "en": "What kinda question is that? Of course we'll help! That's what friends do!",
+      "flat": 108
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 122,
+      "slot": 99,
+      "en": "And I have no intention of letting anyone get away with picking a fight with Shishiku.",
+      "flat": 100
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 69,
+      "slot": 86,
+      "en": "...Thanks, Totomaru. You too, Konparu-kun."
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 120,
+      "slot": 109,
+      "en": "Haha, like you even gotta ask! All right, we start digging after school!",
+      "flat": 110
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 69,
+      "slot": 93,
+      "en": "Right!"
+    }
+  ]
+}

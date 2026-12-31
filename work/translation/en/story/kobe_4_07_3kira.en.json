@@ -1,0 +1,412 @@
+{
+  "name": "kobe_4_07_3kira.ks",
+  "offset": 85392,
+  "head": 449,
+  "size": 8018,
+  "count": 223,
+  "tag": "0xd17c19b810cae469",
+  "source_sha256": "fb706f7e22d41c3bcff4ab04fab8a9453120abd6b2de8c7e33a7152594830068",
+  "labels": {
+    "194": "Kira",
+    "195": "Young Kira",
+    "222": "???"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 107,
+      "slot": 147,
+      "en": "Oh, Kira-senpai. What are you doing here?",
+      "flat": 148
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 194,
+      "slot": 182,
+      "en": "Kudo and the others were getting noisy, so I escaped."
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 107,
+      "slot": 159,
+      "en": "I see."
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 107,
+      "slot": 213,
+      "en": "(I'm so used to seeing him on the roof. This is a nice change.)",
+      "flat": 214
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 194,
+      "slot": 156,
+      "en": "Are you hiding from Mirako?"
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 107,
+      "slot": 153,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 194,
+      "slot": 183,
+      "en": "He's been following you around, hasn't he?"
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 107,
+      "slot": 129,
+      "en": "Oh... Yes. He keeps saying he thinks I'm a girl...",
+      "flat": 130
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 194,
+      "slot": 137,
+      "en": "He's just amusing himself. Ignore him.",
+      "flat": 138
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 107,
+      "slot": 162,
+      "en": "But..."
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 194,
+      "slot": 154,
+      "en": "Have more confidence in yourself. Hold your head high and eventually he'll give up and leave you alone.",
+      "flat": 155
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 107,
+      "slot": 171,
+      "en": "Senpai..."
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 194,
+      "slot": 139,
+      "en": "And besides... Well, it'll work out. Just have confidence in yourself.",
+      "flat": 140
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 107,
+      "slot": 178,
+      "en": "Kira-senpai, did you just give up on giving me advice?",
+      "flat": 179
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 194,
+      "slot": 160,
+      "en": "No. ...I just couldn't find the right words.",
+      "flat": 161
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 107,
+      "slot": 207,
+      "en": "(Isn't that called giving up...?)"
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 107,
+      "slot": 208,
+      "en": "(But he's trying to cheer me up in his own way, isn't he?)",
+      "flat": 209
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 107,
+      "slot": 220,
+      "en": "(He hardly ever talks, but he made the effort to find something to say to me.)",
+      "flat": 221
+    },
+    {
+      "id": "select01.001",
+      "speaker": 107,
+      "slot": 142,
+      "en": "Thank you. I feel a lot better now.",
+      "flat": 145
+    },
+    {
+      "id": "select01.002",
+      "speaker": 107,
+      "slot": 187,
+      "en": "There's no point worrying about it all by myself, right?"
+    },
+    {
+      "id": "select01.003",
+      "speaker": 107,
+      "slot": 173,
+      "en": "Talking to you really cleared my head. I'll try not to let it get to me.",
+      "flat": 174
+    },
+    {
+      "id": "dummy2.001",
+      "speaker": 194,
+      "slot": 126,
+      "en": "...I see. Good, then."
+    },
+    {
+      "id": "select02.001",
+      "speaker": 107,
+      "slot": 143,
+      "en": "Thank you. I'm sorry I made you worry.",
+      "flat": 146
+    },
+    {
+      "id": "select02.002",
+      "speaker": 194,
+      "slot": 185,
+      "en": "Don't worry about it. It's good to take things seriously, but try not to overthink them.",
+      "flat": 186
+    },
+    {
+      "id": "select02.003",
+      "speaker": 107,
+      "slot": 132,
+      "en": "Oh, you're right. I'll try not to let it get to me, then.",
+      "flat": 133
+    },
+    {
+      "id": "select02.004",
+      "speaker": 194,
+      "slot": 135,
+      "en": "Yeah. Do that."
+    },
+    {
+      "id": "select_end.001",
+      "speaker": 194,
+      "slot": 184,
+      "en": "Don't listen to anything Mirako says."
+    },
+    {
+      "id": "select_end.002",
+      "speaker": 194,
+      "slot": 169,
+      "en": "Whatever happens, I'll always...!"
+    },
+    {
+      "id": "select_end.003",
+      "speaker": 107,
+      "slot": 177,
+      "en": "Senpai?"
+    },
+    {
+      "id": "select_end.004",
+      "speaker": 194,
+      "slot": 131,
+      "en": "Oh, no, it's nothing."
+    },
+    {
+      "id": "select_end.005",
+      "speaker": 107,
+      "slot": 210,
+      "en": "(Those words...)"
+    },
+    {
+      "id": "select_end.006",
+      "speaker": 195,
+      "slot": 149,
+      "en": "Don't listen to those guys. Whatever happens, I'll always protect you.",
+      "display": 222,
+      "flat": 150
+    },
+    {
+      "id": "select_end.007",
+      "speaker": 107,
+      "slot": 219,
+      "en": "(He used to say that to me all the time.)"
+    },
+    {
+      "id": "select_end.008",
+      "speaker": 107,
+      "slot": 204,
+      "en": "(Now that I remember Big Brother's face, he really hasn't changed.)",
+      "flat": 205
+    },
+    {
+      "id": "select_end.009",
+      "speaker": 107,
+      "slot": 216,
+      "en": "(He had such a beautiful face as a little boy. He still does, even now that he's grown up.)",
+      "flat": 217
+    },
+    {
+      "id": "select_end.010",
+      "speaker": 194,
+      "slot": 125,
+      "en": "..."
+    },
+    {
+      "id": "select_end.011",
+      "speaker": 194,
+      "slot": 163,
+      "en": "Anyway, if anything happens, you can always come to me."
+    },
+    {
+      "id": "select_end.012",
+      "speaker": 107,
+      "slot": 165,
+      "en": "Okay."
+    },
+    {
+      "id": "select_end.013",
+      "speaker": 107,
+      "slot": 212,
+      "en": "(He's just as kind as he used to be, too...)"
+    },
+    {
+      "id": "select_end.014",
+      "speaker": 107,
+      "slot": 175,
+      "en": "You're so kind, Senpai."
+    },
+    {
+      "id": "select_end.015",
+      "speaker": 107,
+      "slot": 134,
+      "en": "Oh, I just..."
+    },
+    {
+      "id": "select_end.016",
+      "speaker": 107,
+      "slot": 218,
+      "en": "(I said that out loud.)"
+    },
+    {
+      "id": "select_end.017",
+      "speaker": 194,
+      "slot": 125,
+      "en": "..."
+    },
+    {
+      "id": "select_end.018",
+      "speaker": 194,
+      "slot": 127,
+      "en": "...I'm not kind. I'm just selfish.",
+      "flat": 128
+    },
+    {
+      "id": "select_end.019",
+      "speaker": 107,
+      "slot": 172,
+      "en": "You are?"
+    },
+    {
+      "id": "select_end.020",
+      "speaker": 194,
+      "slot": 170,
+      "en": "If I were kind, I'd have helped others, too."
+    },
+    {
+      "id": "select_end.021",
+      "speaker": 107,
+      "slot": 168,
+      "en": "Others?"
+    },
+    {
+      "id": "select_end.022",
+      "speaker": 194,
+      "slot": 164,
+      "en": "It's nothing. I'd better get..."
+    },
+    {
+      "id": "select_end.023",
+      "speaker": 194,
+      "slot": 166,
+      "en": "Hm?"
+    },
+    {
+      "id": "select_end.024",
+      "speaker": 107,
+      "slot": 176,
+      "en": "Senpai? What's wrong?"
+    },
+    {
+      "id": "select_end.025",
+      "speaker": 194,
+      "slot": 151,
+      "en": "Oh... I found this in my pocket."
+    },
+    {
+      "id": "select_end.026",
+      "speaker": 107,
+      "slot": 167,
+      "en": "A chocolate bar? Is it yours?"
+    },
+    {
+      "id": "select_end.027",
+      "speaker": 194,
+      "slot": 157,
+      "en": "Kudo gave it to me earlier. I forgot I had it. Take it if you want.",
+      "flat": 158
+    },
+    {
+      "id": "select_end.028",
+      "speaker": 107,
+      "slot": 152,
+      "en": "Huh? Are you sure?"
+    },
+    {
+      "id": "select_end.029",
+      "speaker": 194,
+      "slot": 180,
+      "en": "If you like chocolate. Something sweet might help take your mind off things.",
+      "flat": 181
+    },
+    {
+      "id": "select_end.030",
+      "speaker": 107,
+      "slot": 203,
+      "en": "(Oh... He's still looking out for me.)"
+    },
+    {
+      "id": "select_end.031",
+      "speaker": 107,
+      "slot": 141,
+      "en": "Thank you. I'll take you up on that, then.",
+      "flat": 144
+    },
+    {
+      "id": "select_end.032",
+      "speaker": 194,
+      "slot": 136,
+      "en": "Sure."
+    },
+    {
+      "id": "select_end.033",
+      "speaker": 107,
+      "slot": 215,
+      "en": "(I still think Kira-senpai's kind.)"
+    },
+    {
+      "id": "select_end.034",
+      "speaker": 107,
+      "slot": 206,
+      "en": "(But he had such a grim look on his face a minute ago.)"
+    },
+    {
+      "id": "select_end.035",
+      "speaker": 107,
+      "slot": 211,
+      "en": "(Who did he mean by \"others\"?)"
+    },
+    {
+      "id": "select_end.036",
+      "speaker": 107,
+      "slot": 201,
+      "en": "(What happened to Big Brother after he left the children's home...?)",
+      "flat": 202
+    }
+  ]
+}

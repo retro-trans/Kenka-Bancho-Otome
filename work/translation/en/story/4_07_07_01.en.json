@@ -1,0 +1,106 @@
+{
+  "name": "4_07_07_01.ks",
+  "offset": 21775,
+  "head": 233,
+  "size": 3176,
+  "count": 115,
+  "tag": "0x701006861c1f9af1",
+  "source_sha256": "5b722253a2b6a4a848a0966ed55a1e3c3563a828d8697ed2cc885420bd7e058c",
+  "labels": {
+    "107": "Sakaguchi"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 67,
+      "slot": 99,
+      "en": "Haaaaah... I'm so full of dread..."
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 107,
+      "slot": 97,
+      "en": "What's wrong, Young Miss? I don't think I've ever heard anyone actually say they're full of dread.",
+      "flat": 98
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 67,
+      "slot": 95,
+      "en": "It's swimming today."
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 107,
+      "slot": 83,
+      "en": "Ah, you feel bad about pretending to be sick. I'm afraid there's no getting around it.",
+      "flat": 84
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 67,
+      "slot": 89,
+      "en": "I know... But I'm even more worried about Mirako-senpai.",
+      "flat": 90
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 107,
+      "slot": 93,
+      "en": "He flatly refused your challenge, didn't he?",
+      "flat": 94
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 67,
+      "slot": 100,
+      "en": "Yes. The name Onigashima put him off."
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 107,
+      "slot": 85,
+      "en": "Ah, with Houoh-san in the third year, I suppose he wants to avoid any trouble a fight might cause.",
+      "flat": 86
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 67,
+      "slot": 96,
+      "en": "What should I do?"
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 107,
+      "slot": 91,
+      "en": "Then your only option is to show him your manly spirit while he's still coming to school.",
+      "flat": 92
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 67,
+      "slot": 104,
+      "en": "Show him my manly spirit..."
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 107,
+      "slot": 87,
+      "en": "Precisely. If he won't fight you and you don't want him coming to the pool, you'll have to show him what those fists of yours can do.",
+      "flat": 88
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 107,
+      "slot": 102,
+      "en": "Don't worry! A young lady like you can show him what a real man looks like in no time!",
+      "flat": 103
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 67,
+      "slot": 101,
+      "en": "O-okay."
+    }
+  ]
+}

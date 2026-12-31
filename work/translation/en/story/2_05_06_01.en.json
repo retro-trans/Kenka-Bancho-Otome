@@ -1,0 +1,105 @@
+{
+  "name": "2_05_06_01.ks",
+  "offset": 23549,
+  "head": 233,
+  "size": 2814,
+  "count": 115,
+  "tag": "0x3fa5b69d50b72bd3",
+  "source_sha256": "65b7af7a5a7fcb3543c51bd8b873499a05f41671c3d25df353092bec51a8ed71",
+  "labels": {
+    "109": "Kira"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 70,
+      "slot": 94,
+      "en": "Sigh... Back to school today. I hope nobody picks a fight with me again.",
+      "flat": 95
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 70,
+      "slot": 91,
+      "en": "But worrying about it won't solve anything. I'll have to do something.",
+      "flat": 92
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 70,
+      "slot": 105,
+      "en": "Oh! Kira-senpai..."
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 109,
+      "slot": 87,
+      "en": "...Something on your mind?"
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 70,
+      "slot": 88,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 109,
+      "slot": 98,
+      "en": "The state of things. The first-years are all over the place. I hear there's one little scuffle after another.",
+      "flat": 99
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 70,
+      "slot": 93,
+      "en": "How do you know about..."
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 109,
+      "slot": 100,
+      "en": "Strength alone won't solve it."
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 70,
+      "slot": 104,
+      "en": "What do you mean?!"
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 109,
+      "slot": 101,
+      "en": "Showing people how strong you are won't make them follow you. There's more you need to show them.",
+      "flat": 102
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 109,
+      "slot": 96,
+      "en": "Think about what it takes to lead. What makes someone big enough for the job?",
+      "flat": 97
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 70,
+      "slot": 85,
+      "en": "...And there he goes. What was that all about?",
+      "flat": 86
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 70,
+      "slot": 89,
+      "en": "He was trying to give me a hint about how to turn things around, wasn't he?",
+      "flat": 90
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 70,
+      "slot": 103,
+      "en": "I'd better come up with something soon..."
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "name": "1_04_11_01.ks",
+  "offset": 19874,
+  "head": 221,
+  "size": 2442,
+  "count": 109,
+  "tag": "0xcfc9395967ae420f",
+  "source_sha256": "9160ece7e770dd9fcae4dc2d57ab0d2e720ce762b4063e8a7641d95341c74f95",
+  "labels": {
+    "100": "Kudo",
+    "101": "Kudo",
+    "95": "Maekawa",
+    "96": "Maekawa",
+    "97": "Kira",
+    "108": "???",
+    "105": "Kikukawa",
+    "106": "Kikukawa"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 100,
+      "slot": 92,
+      "en": "The field's narrowing fast for top first-year.",
+      "display": 101
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 95,
+      "slot": 91,
+      "en": "Looks like Konparu's the favorite, just like we thought.",
+      "display": 96
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 100,
+      "slot": 83,
+      "en": "But he's not even in the battle royal, is he?",
+      "display": 101,
+      "flat": 84
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 100,
+      "slot": 87,
+      "en": "The real dark horse is Hikaru Onigashima.",
+      "display": 101,
+      "flat": 88
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 100,
+      "slot": 89,
+      "en": "Who'd have thought he'd beat Minowa and make it this far? He wasn't even on my radar.",
+      "display": 101,
+      "flat": 90
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 97,
+      "slot": 76,
+      "en": "...",
+      "display": 108
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 105,
+      "slot": 79,
+      "en": "H-Hey, look. Speak of the devil.",
+      "display": 106,
+      "flat": 80
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 100,
+      "slot": 81,
+      "en": "Oh, there's Hikaru-kun, bright-eyed and ready for school again.",
+      "display": 101,
+      "flat": 82
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 95,
+      "slot": 85,
+      "en": "He's built like a little girl. How the hell does he keep all those punks in line?",
+      "display": 96,
+      "flat": 86
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 97,
+      "slot": 77,
+      "en": "...! That's...",
+      "display": 108,
+      "flat": 78
+    }
+  ]
+}

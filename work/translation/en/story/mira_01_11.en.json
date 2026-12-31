@@ -1,0 +1,1636 @@
+{
+  "name": "mira_01_11.ks",
+  "offset": 631356,
+  "head": 1844,
+  "size": 50079,
+  "count": 920,
+  "tag": "0x646bdc3086a1cff",
+  "source_sha256": "234f70d8f851cc9b426c86d2afcb8cd7d33c4a5725d300f587614364fb208c37",
+  "labels": {
+    "863": "Houoh",
+    "862": "Mr. Onigashima",
+    "861": "Hikaru",
+    "835": "Sakaguchi",
+    "834": "Kira",
+    "854": "Minowa",
+    "858": "Konparu",
+    "851": "Mirako"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 863,
+      "slot": 729,
+      "en": "Morning, Dad."
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 862,
+      "slot": 587,
+      "en": "Oh, Houoh. Sorry I've been keeping you here so much lately. You've barely had a chance to go to school, have you?",
+      "flat": 588
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 863,
+      "slot": 786,
+      "en": "Don't worry about it. It's only natural I'd do my part for the family.",
+      "flat": 787
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 863,
+      "slot": 625,
+      "en": "So, any news on the Uramijima Family?"
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 862,
+      "slot": 532,
+      "en": "Yeah. They haven't made an open move against us, but they've got a lot going on behind the scenes. They've got a hell of a lot more men, too.",
+      "flat": 533
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 862,
+      "slot": 777,
+      "en": "Looks like they've got their fingers in a lot of pies. I've got the boys looking into it.",
+      "flat": 778
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 863,
+      "slot": 501,
+      "en": "...I see. I'll do a little digging myself.",
+      "flat": 502
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 862,
+      "slot": 520,
+      "en": "...Houoh, you don't have to put the family first all the time. You're still in school. There must be things you want to do.",
+      "flat": 521
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 863,
+      "slot": 559,
+      "en": "No, Dad. As long as I can be of some use to you and the family, I'm happy.",
+      "flat": 560
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 862,
+      "slot": 617,
+      "en": "I see... Ah, if only Hikaru had an ounce of that spirit.",
+      "flat": 618
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 863,
+      "slot": 698,
+      "en": "Hikaru? But at Shishiku, he's been..."
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 862,
+      "slot": 727,
+      "en": "You hear about this? One of the men told me the other day.",
+      "flat": 728
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 863,
+      "slot": 679,
+      "en": "Yes?"
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 862,
+      "slot": 534,
+      "en": "Apparently, he's an idol now."
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 863,
+      "slot": 673,
+      "en": "Huh? An idol?!"
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 861,
+      "slot": 493,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 446,
+      "slot": 687,
+      "en": "Morning, Hikaru. Oh, breakfast looks delicious as always!",
+      "flat": 688
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 835,
+      "slot": 590,
+      "en": "Good morning, Young Miss. I'm glad to hear it. Help yourself to as many refills as you like.",
+      "flat": 591
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 446,
+      "slot": 592,
+      "en": "Good morning! Thanks for cooking for us every day!",
+      "flat": 593
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 861,
+      "slot": 493,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 446,
+      "slot": 885,
+      "en": "(What's wrong? He hasn't said a word all morning.)",
+      "flat": 886
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 861,
+      "slot": 493,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 446,
+      "slot": 904,
+      "en": "(And what's with that stare...? He's looking at me, right?)",
+      "flat": 905
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 446,
+      "slot": 689,
+      "en": "Hikaru, you're going to be late if you don't hurry up and eat."
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 861,
+      "slot": 500,
+      "en": "...Yeah, you're right."
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 446,
+      "slot": 866,
+      "en": "(...I can still feel him watching me. What's going on?)"
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 861,
+      "slot": 667,
+      "en": "Hey, do you just have practice today? Or are you taping the show? I wonder if Mirako-kun's working again today.",
+      "flat": 668
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 446,
+      "slot": 750,
+      "en": "Just practice. Mirako-senpai said he'd be working till noon... We're practicing this afternoon. Why do you ask?",
+      "flat": 751
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 446,
+      "slot": 902,
+      "en": "(He's never asked about my schedule before...)"
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 861,
+      "slot": 705,
+      "en": "Hmm, I see. Then you'll be home early today.",
+      "flat": 706
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 446,
+      "slot": 568,
+      "en": "Y-Yeah."
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 446,
+      "slot": 913,
+      "en": "(Does he miss me because I've been getting home so late? I'd be happy if he did... but I'd hate to think I've made him lonely.)",
+      "flat": 914
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 446,
+      "slot": 665,
+      "en": "Hey, Hikaru. I'll come home early today. Want to have dinner together?",
+      "flat": 666
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 861,
+      "slot": 581,
+      "en": "Huh? You don't have to do that. You and Mirako-kun have my full support, you know.",
+      "flat": 582
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 446,
+      "slot": 686,
+      "en": "Hikaru..."
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 446,
+      "slot": 890,
+      "en": "(He can be a little selfish sometimes, but he's so considerate at times like this.)",
+      "flat": 891
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 446,
+      "slot": 897,
+      "en": "(I think I'll come home early and spend some time with him after all...)"
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 446,
+      "slot": 910,
+      "en": "(Classes are over. Time to head to rehearsal.)"
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 834,
+      "slot": 690,
+      "en": "Hikaru, your sister's at the front gate."
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 446,
+      "slot": 577,
+      "en": "Huh? Kira-senpai...? My sister's... HUH?!",
+      "flat": 578
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 834,
+      "slot": 491,
+      "en": "That's a lot of huhs. Calm down and take a look out the window.",
+      "flat": 492
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 446,
+      "slot": 671,
+      "en": "R-Right..."
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 446,
+      "slot": 518,
+      "en": "...Out the window...? What's with that crowd?!"
+    },
+    {
+      "id": "dummy1.044",
+      "speaker": 446,
+      "slot": 647,
+      "en": "H-Hey, what's going on?!"
+    },
+    {
+      "id": "dummy1.045",
+      "speaker": 854,
+      "slot": 589,
+      "en": "Oh, Hikaru! There you are!"
+    },
+    {
+      "id": "dummy1.046",
+      "speaker": 446,
+      "slot": 779,
+      "en": "Totomaru? And Konparu-kun, too?"
+    },
+    {
+      "id": "dummy1.047",
+      "speaker": 858,
+      "slot": 596,
+      "en": "Some guys were about to start hassling your sister again. Just like at the pool.",
+      "flat": 597
+    },
+    {
+      "id": "dummy1.048",
+      "speaker": 446,
+      "slot": 527,
+      "en": "Oh, so you've both been looking out for her. Thanks so much.",
+      "flat": 528
+    },
+    {
+      "id": "dummy1.049",
+      "speaker": 861,
+      "slot": 580,
+      "en": "Waaah! I was sooo scared!"
+    },
+    {
+      "id": "dummy1.050",
+      "speaker": 446,
+      "slot": 494,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.051",
+      "speaker": 446,
+      "slot": 624,
+      "en": "So what exactly are you doing here?"
+    },
+    {
+      "id": "dummy1.052",
+      "speaker": 861,
+      "slot": 748,
+      "en": "You're not taping today, right? I'm dying to see Mirako-kun rehearse! Take me to the studio with you!",
+      "flat": 749
+    },
+    {
+      "id": "dummy1.053",
+      "speaker": 446,
+      "slot": 672,
+      "en": "What?!"
+    },
+    {
+      "id": "dummy1.054",
+      "speaker": 446,
+      "slot": 759,
+      "en": "I was wondering what you were after... No. It's not up to me to decide.",
+      "flat": 760
+    },
+    {
+      "id": "dummy1.055",
+      "speaker": 861,
+      "slot": 602,
+      "en": "Please! I swear I won't get in the way."
+    },
+    {
+      "id": "dummy1.056",
+      "speaker": 446,
+      "slot": 909,
+      "en": "(Even if you put your hands together and beg...)"
+    },
+    {
+      "id": "dummy1.057",
+      "speaker": 861,
+      "slot": 600,
+      "en": "Pretty please! You know how you get one big favor in your whole life? I'm cashing mine in!",
+      "flat": 601
+    },
+    {
+      "id": "dummy1.058",
+      "speaker": 446,
+      "slot": 563,
+      "en": "No, that's not going to... Oh! Is that why you asked about my schedule this morning?!",
+      "flat": 564
+    },
+    {
+      "id": "dummy1.059",
+      "speaker": 861,
+      "slot": 615,
+      "en": "Yep! I figured if it was just rehearsal, I could tag along.",
+      "flat": 616
+    },
+    {
+      "id": "dummy1.060",
+      "speaker": 446,
+      "slot": 756,
+      "en": "You've got to be kidding."
+    },
+    {
+      "id": "dummy1.061",
+      "speaker": 446,
+      "slot": 895,
+      "en": "(I'm the one who got all misty-eyed thinking he missed me, but still... That hurts.)",
+      "flat": 896
+    },
+    {
+      "id": "dummy1.062",
+      "speaker": 834,
+      "slot": 507,
+      "en": "...Heh. Even you get pushed around by your little sister, huh?",
+      "flat": 508
+    },
+    {
+      "id": "dummy1.063",
+      "speaker": 446,
+      "slot": 793,
+      "en": "Don't laugh!"
+    },
+    {
+      "id": "dummy1.064",
+      "speaker": 854,
+      "slot": 651,
+      "en": "But come on, is it really out of the question? We haven't all gotten together since that trip over summer break.",
+      "flat": 652
+    },
+    {
+      "id": "dummy1.065",
+      "speaker": 858,
+      "slot": 767,
+      "en": "We're hardly a tight-knit circle of friends. I don't see why we have to go out of our way to get together.",
+      "flat": 768
+    },
+    {
+      "id": "dummy1.066",
+      "speaker": 854,
+      "slot": 707,
+      "en": "There you go bein' all cold again! I know everybody's busy, but once in a while wouldn't hurt, would it?",
+      "flat": 708
+    },
+    {
+      "id": "dummy1.067",
+      "speaker": 446,
+      "slot": 887,
+      "en": "(Totomaru's got a point. This might be a good chance for Mirako-senpai to get a little closer to everyone...)",
+      "flat": 888
+    },
+    {
+      "id": "dummy1.068",
+      "speaker": 854,
+      "slot": 626,
+      "en": "Besides, I wanna see how you and Mirako practice. You're curious too, right, Konparu?",
+      "flat": 627
+    },
+    {
+      "id": "dummy1.069",
+      "speaker": 858,
+      "slot": 561,
+      "en": "Quit dragging me into everything. ...Though I'd be lying if I said I wasn't curious what Hikaru's been up to.",
+      "flat": 562
+    },
+    {
+      "id": "dummy1.070",
+      "speaker": 834,
+      "slot": 622,
+      "en": "Same here. I've been wondering how Mirako's doing, too. If it's all right with you, Hikaru, I'd like to see you rehearse sometime.",
+      "flat": 623
+    },
+    {
+      "id": "dummy1.071",
+      "speaker": 446,
+      "slot": 714,
+      "en": "You guys..."
+    },
+    {
+      "id": "dummy1.072",
+      "speaker": 446,
+      "slot": 884,
+      "en": "(It makes me so happy to hear them say that.)"
+    },
+    {
+      "id": "dummy1.073",
+      "speaker": 446,
+      "slot": 889,
+      "en": "(But...)"
+    },
+    {
+      "id": "dummy1.074",
+      "speaker": 861,
+      "slot": 669,
+      "en": "Please? I'll be quiet, and I won't get in your way! If you say no today, I'll just come back tomorrow, you know.",
+      "flat": 670
+    },
+    {
+      "id": "dummy1.075",
+      "speaker": 446,
+      "slot": 522,
+      "en": "...!"
+    },
+    {
+      "id": "dummy1.076",
+      "speaker": 446,
+      "slot": 916,
+      "en": "(He really would, too...)"
+    },
+    {
+      "id": "select01_01.001",
+      "speaker": 446,
+      "slot": 711,
+      "en": "Well, Mirako-senpai might be happy to see a fan there...",
+      "flat": 712
+    },
+    {
+      "id": "select01_01.002",
+      "speaker": 861,
+      "slot": 646,
+      "en": "Right?! That's what I think, too!"
+    },
+    {
+      "id": "select01_01.003",
+      "speaker": 446,
+      "slot": 509,
+      "en": "...You really are an optimist."
+    },
+    {
+      "id": "select01_02.001",
+      "speaker": 446,
+      "slot": 892,
+      "en": "(I've got to hand it to Hikaru...)"
+    },
+    {
+      "id": "select01_02.002",
+      "speaker": 446,
+      "slot": 899,
+      "en": "(I wish I could be that forward.)"
+    },
+    {
+      "id": "select01_02.003",
+      "speaker": 861,
+      "slot": 696,
+      "en": "Hikaru! I'm coming with you whether you like it or not, so you'd better be ready!",
+      "flat": 697
+    },
+    {
+      "id": "select01_02.004",
+      "speaker": 446,
+      "slot": 867,
+      "en": "(...On second thought, maybe I'm fine as I am.)"
+    },
+    {
+      "id": "select01_end.001",
+      "speaker": 446,
+      "slot": 674,
+      "en": "All right, all right... But we have to check with Mirako-senpai before we go.",
+      "flat": 675
+    },
+    {
+      "id": "select01_end.002",
+      "speaker": 446,
+      "slot": 740,
+      "en": "If he says no, that's it."
+    },
+    {
+      "id": "select01_end.003",
+      "speaker": 861,
+      "slot": 573,
+      "en": "Uh-huh, got it! Go on, ask him!",
+      "flat": 574
+    },
+    {
+      "id": "select01_end.004",
+      "speaker": 446,
+      "slot": 903,
+      "en": "(He might still be at work. I'll send him an email.)"
+    },
+    {
+      "id": "select01_end.005",
+      "speaker": 446,
+      "slot": 746,
+      "en": "I just emailed him. Now we wait for an answer...",
+      "flat": 747
+    },
+    {
+      "id": "select01_end.006",
+      "speaker": 446,
+      "slot": 900,
+      "en": "(I'm going to get to the studio later than usual.)",
+      "flat": 901
+    },
+    {
+      "id": "select01_end.007",
+      "speaker": 861,
+      "slot": 720,
+      "en": "Okay, let's head to the studio! No sense wasting time while we wait to hear back!",
+      "flat": 721
+    },
+    {
+      "id": "select01_end.008",
+      "speaker": 446,
+      "slot": 876,
+      "en": "(When did Hikaru take charge? I'm glad we're getting a move on, but...)",
+      "flat": 877
+    },
+    {
+      "id": "select01_end.009",
+      "speaker": 446,
+      "slot": 917,
+      "en": "(He really does do whatever he wants.)"
+    },
+    {
+      "id": "select01_end.010",
+      "speaker": 446,
+      "slot": 510,
+      "en": "...Thanks for letting everyone come watch us today.",
+      "flat": 511
+    },
+    {
+      "id": "select01_end.011",
+      "speaker": 851,
+      "slot": 742,
+      "en": "Haha, why not? We all know each other, and I've got to take good care of my fans.",
+      "flat": 743
+    },
+    {
+      "id": "select01_end.012",
+      "speaker": 861,
+      "slot": 649,
+      "en": "That's right, Mirako-kun! I won't even tell my friends. Today will be our little secret. Just you and me!",
+      "flat": 650
+    },
+    {
+      "id": "select01_end.013",
+      "speaker": 851,
+      "slot": 556,
+      "en": "I like that. Now, what should I make you do for me if you let it slip?",
+      "flat": 557
+    },
+    {
+      "id": "select01_end.014",
+      "speaker": 446,
+      "slot": 880,
+      "en": "(Wh-What a flirt... Well, as long as Hikaru's happy, I guess.)",
+      "flat": 881
+    },
+    {
+      "id": "select01_end.015",
+      "speaker": 861,
+      "slot": 584,
+      "en": "Ooh, I wonder...!"
+    },
+    {
+      "id": "select01_end.016",
+      "speaker": 851,
+      "slot": 682,
+      "en": "Haha... Aren't you a forward little sister?"
+    },
+    {
+      "id": "select01_end.017",
+      "speaker": 446,
+      "slot": 870,
+      "en": "(...I'm embarrassed just watching them. Wait a minute. Hikaru IS a guy, right?!)",
+      "flat": 871
+    },
+    {
+      "id": "select01_end.018",
+      "speaker": 851,
+      "slot": 643,
+      "en": "But if you're too forward, some bad boy might just gobble you up. So...",
+      "flat": 644
+    },
+    {
+      "id": "select01_end.019",
+      "speaker": 851,
+      "slot": 550,
+      "en": "Let's keep a little distance, okay? I know it's hard, cutie, but it's for your own good.",
+      "flat": 551
+    },
+    {
+      "id": "select01_end.020",
+      "speaker": 861,
+      "slot": 603,
+      "en": "Eee! You're so cool! If it's with you, Mirako-kun, I'm sure I'd enjoy a little danger!",
+      "flat": 604
+    },
+    {
+      "id": "select01_end.021",
+      "speaker": 446,
+      "slot": 868,
+      "en": "(...Wow. That's all I can say. The way he brushes Hikaru off so smoothly...)",
+      "flat": 869
+    },
+    {
+      "id": "select01_end.022",
+      "speaker": 854,
+      "slot": 496,
+      "en": "...I've been listenin' to those two for a while now. Aren't they embarrassed?",
+      "flat": 497
+    },
+    {
+      "id": "select01_end.023",
+      "speaker": 446,
+      "slot": 610,
+      "en": "I-I don't know. They both seem to be enjoying themselves...",
+      "flat": 611
+    },
+    {
+      "id": "select01_end.024",
+      "speaker": 446,
+      "slot": 872,
+      "en": "(Hmm? What's up with Kira-senpai? Oh, maybe he wants to talk to Mirako-senpai.)",
+      "flat": 873
+    },
+    {
+      "id": "select01_end.025",
+      "speaker": 446,
+      "slot": 898,
+      "en": "(Okay, let's get Hikaru out of the way...)"
+    },
+    {
+      "id": "select01_end.026",
+      "speaker": 446,
+      "slot": 664,
+      "en": "Hey, come over here for a second."
+    },
+    {
+      "id": "select01_end.027",
+      "speaker": 861,
+      "slot": 579,
+      "en": "Aww... What is it now?"
+    },
+    {
+      "id": "select01_end.028",
+      "speaker": 854,
+      "slot": 585,
+      "en": "H-Hey, his sister's comin' over! Wait, Konparu! Where do you think you're goin'?!",
+      "flat": 586
+    },
+    {
+      "id": "select01_end.029",
+      "speaker": 858,
+      "slot": 796,
+      "en": "Let go of my arm! You're pulling my sleeve off! That blush on your face is creeping me out!",
+      "flat": 797
+    },
+    {
+      "id": "select01_end.030",
+      "speaker": 854,
+      "slot": 565,
+      "en": "I can't help it, man! You hardly ever talk to girls either. C'mon, let's build up our immunity together!",
+      "flat": 566
+    },
+    {
+      "id": "select01_end.031",
+      "speaker": 858,
+      "slot": 780,
+      "en": "I refuse!"
+    },
+    {
+      "id": "select01_end.032",
+      "speaker": 446,
+      "slot": 882,
+      "en": "(Now Kira-senpai and Mirako-senpai should have a chance to talk in private... right?)",
+      "flat": 883
+    },
+    {
+      "id": "select01_end.033",
+      "speaker": 851,
+      "slot": 653,
+      "en": "What's up, Rintaro?"
+    },
+    {
+      "id": "select01_end.034",
+      "speaker": 834,
+      "slot": 594,
+      "en": "It's been a while since we saw each other like this. I was wondering how you were doing.",
+      "flat": 595
+    },
+    {
+      "id": "select01_end.035",
+      "speaker": 851,
+      "slot": 598,
+      "en": "You've got such a poker face I can never tell what you're thinking, but you do keep an eye out for me, don't you?",
+      "flat": 599
+    },
+    {
+      "id": "select01_end.036",
+      "speaker": 834,
+      "slot": 512,
+      "en": "...We're in the same year."
+    },
+    {
+      "id": "select01_end.037",
+      "speaker": 851,
+      "slot": 683,
+      "en": "Haha, that's all it takes? You're a bigger softie than I thought.",
+      "flat": 684
+    },
+    {
+      "id": "select01_end.038",
+      "speaker": 834,
+      "slot": 790,
+      "en": "Am I? Well... you look like you're having fun.",
+      "flat": 791
+    },
+    {
+      "id": "select01_end.039",
+      "speaker": 851,
+      "slot": 725,
+      "en": "Hmm? Yeah, I guess. Hikaru brings out all kinds of feelings in me.",
+      "flat": 726
+    },
+    {
+      "id": "select01_end.040",
+      "speaker": 834,
+      "slot": 619,
+      "en": "I see."
+    },
+    {
+      "id": "select01_end.041",
+      "speaker": 851,
+      "slot": 548,
+      "en": "So many I don't know what to make of them sometimes. You ever get that?",
+      "flat": 549
+    },
+    {
+      "id": "select01_end.042",
+      "speaker": 834,
+      "slot": 691,
+      "en": "With Hikaru? ...I'm not sure."
+    },
+    {
+      "id": "select01_end.043",
+      "speaker": 851,
+      "slot": 703,
+      "en": "Hmm. So maybe I'm the only one who feels that way about the kid.",
+      "flat": 704
+    },
+    {
+      "id": "select01_end.044",
+      "speaker": 834,
+      "slot": 523,
+      "en": "...?"
+    },
+    {
+      "id": "select01_end.045",
+      "speaker": 851,
+      "slot": 529,
+      "en": "Oh, never mind. Just thinking out loud."
+    },
+    {
+      "id": "select01_end.046",
+      "speaker": 851,
+      "slot": 773,
+      "en": "Funny thing is, his sister's got the exact same face and I don't feel a thing for her.",
+      "flat": 774
+    },
+    {
+      "id": "select01_end.047",
+      "speaker": 851,
+      "slot": 715,
+      "en": "I guess it really is what's inside that counts."
+    },
+    {
+      "id": "select01_end.048",
+      "speaker": 834,
+      "slot": 792,
+      "en": "Where did that come from?"
+    },
+    {
+      "id": "select01_end.049",
+      "speaker": 851,
+      "slot": 680,
+      "en": "Haha, to tell the truth, I've always been the type to let a pretty face get away with anything.",
+      "flat": 681
+    },
+    {
+      "id": "select01_end.050",
+      "speaker": 834,
+      "slot": 517,
+      "en": "...You're the worst."
+    },
+    {
+      "id": "select01_end.051",
+      "speaker": 851,
+      "slot": 572,
+      "en": "Yep. The worst."
+    },
+    {
+      "id": "select01_end.052",
+      "speaker": 851,
+      "slot": 641,
+      "en": "But you know, there's something about realizing it's what's inside that counts. It feels damn good.",
+      "flat": 642
+    },
+    {
+      "id": "select01_end.053",
+      "speaker": 834,
+      "slot": 685,
+      "en": "What?"
+    },
+    {
+      "id": "select01_end.054",
+      "speaker": 851,
+      "slot": 639,
+      "en": "It's like... How do I put it? Having someone special in my life is changing me.",
+      "flat": 640
+    },
+    {
+      "id": "select01_end.055",
+      "speaker": 851,
+      "slot": 732,
+      "en": "If I wanted to sound cool, I'd say my broken heart's started beating again... Ugh, that's corny.",
+      "flat": 733
+    },
+    {
+      "id": "select01_end.056",
+      "speaker": 834,
+      "slot": 805,
+      "en": "Did you hit your head?"
+    },
+    {
+      "id": "select01_end.057",
+      "speaker": 851,
+      "slot": 754,
+      "en": "I'd say it hit me about that hard. ...It's too early to say for sure, though. I think I'll put it to the test a little more.",
+      "flat": 755
+    },
+    {
+      "id": "select01_end.058",
+      "speaker": 834,
+      "slot": 495,
+      "en": "...Don't get too carried away."
+    },
+    {
+      "id": "select01_end.059",
+      "speaker": 851,
+      "slot": 765,
+      "en": "I know, I know... It's just so easy to go a little too far.",
+      "flat": 766
+    },
+    {
+      "id": "select01_end.060",
+      "speaker": 851,
+      "slot": 612,
+      "en": "Well, I guess we'd better get started. Hikaru! Time to practice!",
+      "flat": 613
+    },
+    {
+      "id": "select01_end.061",
+      "speaker": 446,
+      "slot": 676,
+      "en": "Whew... It's still hard, but I can finally listen to the music while I dance.",
+      "flat": 677
+    },
+    {
+      "id": "select01_end.062",
+      "speaker": 851,
+      "slot": 554,
+      "en": "You look like you're having fun dancing, too. At this rate, you'll pick it up in no time.",
+      "flat": 555
+    },
+    {
+      "id": "select01_end.063",
+      "speaker": 854,
+      "slot": 734,
+      "en": "Damn, Hikaru! I can't believe how much better you've gotten!",
+      "flat": 735
+    },
+    {
+      "id": "select01_end.064",
+      "speaker": 446,
+      "slot": 620,
+      "en": "You think so? I'm glad to hear it. But I've still got a long way to go compared to Mirako-senpai.",
+      "flat": 621
+    },
+    {
+      "id": "select01_end.065",
+      "speaker": 851,
+      "slot": 493,
+      "en": "..."
+    },
+    {
+      "id": "select01_end.066",
+      "speaker": 854,
+      "slot": 794,
+      "en": "I'm no pro, so I dunno about the finer points, but I could really see how hard you've been workin'.",
+      "flat": 795
+    },
+    {
+      "id": "select01_end.067",
+      "speaker": 446,
+      "slot": 659,
+      "en": "You're making me blush. Thanks, though."
+    },
+    {
+      "id": "select01_end.068",
+      "speaker": 858,
+      "slot": 744,
+      "en": "There's no point comparing yourself to a veteran like Mirako-senpai. Just picture your best performance and keep practicing till you get there.",
+      "flat": 745
+    },
+    {
+      "id": "select01_end.069",
+      "speaker": 446,
+      "slot": 723,
+      "en": "Yeah, you're right! Thanks, Konparu-kun. Hearing what you both think really gives me a boost.",
+      "flat": 724
+    },
+    {
+      "id": "select01_end.070",
+      "speaker": 851,
+      "slot": 506,
+      "en": "...Hikaru."
+    },
+    {
+      "id": "select01_end.071",
+      "speaker": 446,
+      "slot": 807,
+      "en": "!"
+    },
+    {
+      "id": "select01_end.072",
+      "speaker": 446,
+      "slot": 524,
+      "en": "Oh... What's up, Mirako-senpai?"
+    },
+    {
+      "id": "select01_end.073",
+      "speaker": 446,
+      "slot": 908,
+      "en": "(He startled me, putting his hand on my head out of nowhere...)"
+    },
+    {
+      "id": "select01_end.074",
+      "speaker": 446,
+      "slot": 540,
+      "en": "Um, I'm all sweaty. Could you take your hand off my-- Whoa!"
+    },
+    {
+      "id": "select01_end.075",
+      "speaker": 851,
+      "slot": 788,
+      "en": "That's why I brought you a towel. Hold still and let me dry you off.",
+      "flat": 789
+    },
+    {
+      "id": "select01_end.076",
+      "speaker": 446,
+      "slot": 648,
+      "en": "W-Wait a second...!"
+    },
+    {
+      "id": "select02_01.001",
+      "speaker": 446,
+      "slot": 614,
+      "en": "I-I can wipe it off myself! Mirako-senpai!!"
+    },
+    {
+      "id": "select02_01.002",
+      "speaker": 851,
+      "slot": 631,
+      "en": "Let your senpai spoil you once in a while. Sheesh, you sure are a handful.",
+      "flat": 632
+    },
+    {
+      "id": "select02_01.003",
+      "speaker": 446,
+      "slot": 629,
+      "en": "You say that, but... Stop messing up my hair!",
+      "flat": 630
+    },
+    {
+      "id": "select02_02.001",
+      "speaker": 446,
+      "slot": 525,
+      "en": "U-Um! Please stop, this is embarrassing! I can dry myself off...",
+      "flat": 526
+    },
+    {
+      "id": "select02_02.002",
+      "speaker": 851,
+      "slot": 660,
+      "en": "What's there to be embarrassed about? We're both guys... Wait, you're actually blushing.",
+      "flat": 661
+    },
+    {
+      "id": "select02_02.003",
+      "speaker": 446,
+      "slot": 752,
+      "en": "I can't help it...! You're really... Oh, come on!",
+      "flat": 753
+    },
+    {
+      "id": "select02_02.004",
+      "speaker": 851,
+      "slot": 662,
+      "en": "There's something so girly about the way you react. Every little thing you do is cute...",
+      "flat": 663
+    },
+    {
+      "id": "select02_end.001",
+      "speaker": 851,
+      "slot": 757,
+      "en": "So much for putting it to the test. The minute I try, I'm the one who loses his cool.",
+      "flat": 758
+    },
+    {
+      "id": "select02_end.002",
+      "speaker": 446,
+      "slot": 538,
+      "en": "Um, Senpai...? What are you...?"
+    },
+    {
+      "id": "select02_end.003",
+      "speaker": 861,
+      "slot": 782,
+      "en": "Mirako-san! No fair! Me too, me too!!",
+      "flat": 783
+    },
+    {
+      "id": "select02_end.004",
+      "speaker": 851,
+      "slot": 775,
+      "en": "But little sis, you haven't broken a sweat, have you?"
+    },
+    {
+      "id": "select02_end.005",
+      "speaker": 861,
+      "slot": 645,
+      "en": "Then pat me on the head!"
+    },
+    {
+      "id": "select02_end.006",
+      "speaker": 851,
+      "slot": 656,
+      "en": "I see. Well then, who's a good girl?"
+    },
+    {
+      "id": "select02_end.007",
+      "speaker": 861,
+      "slot": 605,
+      "en": "Eee! I'm so happy!"
+    },
+    {
+      "id": "select02_end.008",
+      "speaker": 446,
+      "slot": 894,
+      "en": "(Whew, what a relief...)"
+    },
+    {
+      "id": "select02_end.009",
+      "speaker": 851,
+      "slot": 657,
+      "en": "Your sister's like a little puppy that's taken a real shine to me.",
+      "flat": 658
+    },
+    {
+      "id": "select02_end.010",
+      "speaker": 446,
+      "slot": 906,
+      "en": "(A puppy, huh...? I wonder if he thinks of me the same... What am I even thinking?)",
+      "flat": 907
+    },
+    {
+      "id": "select02_end.011",
+      "speaker": 446,
+      "slot": 785,
+      "en": "Thanks for the towel, Mirako-senpai."
+    },
+    {
+      "id": "select02_end.012",
+      "speaker": 851,
+      "slot": 713,
+      "en": "Where are you going? I'm not done drying you off."
+    },
+    {
+      "id": "select02_end.013",
+      "speaker": 446,
+      "slot": 798,
+      "en": "I can do the rest myself. I was in the middle of talking to Totomaru and Konparu-kun...!",
+      "flat": 799
+    },
+    {
+      "id": "select02_end.014",
+      "speaker": 446,
+      "slot": 893,
+      "en": "(Whew... Why am I so restless?)"
+    },
+    {
+      "id": "select02_end.015",
+      "speaker": 851,
+      "slot": 493,
+      "en": "..."
+    },
+    {
+      "id": "select02_end.016",
+      "speaker": 446,
+      "slot": 609,
+      "en": "Sorry we got cut off."
+    },
+    {
+      "id": "select02_end.017",
+      "speaker": 854,
+      "slot": 769,
+      "en": "I don't mind, but does Mirako always do stuff like that? He sure likes to fuss over you.",
+      "flat": 770
+    },
+    {
+      "id": "select02_end.018",
+      "speaker": 446,
+      "slot": 569,
+      "en": "No, he doesn't usually do that. I wonder what's gotten into him...",
+      "flat": 570
+    },
+    {
+      "id": "select02_end.019",
+      "speaker": 858,
+      "slot": 709,
+      "en": "He probably wanted to show off what a good senpai he is. He's got quite an audience today.",
+      "flat": 710
+    },
+    {
+      "id": "select02_end.020",
+      "speaker": 446,
+      "slot": 654,
+      "en": "That makes sense. He does like to show off.",
+      "flat": 655
+    },
+    {
+      "id": "select02_end.021",
+      "speaker": 446,
+      "slot": 864,
+      "en": "(...Oh, I forgot to ask them something earlier.)",
+      "flat": 865
+    },
+    {
+      "id": "select02_end.022",
+      "speaker": 446,
+      "slot": 541,
+      "en": "Hey, you both said I've gotten better, right? Does that mean...?",
+      "flat": 542
+    },
+    {
+      "id": "select02_end.023",
+      "speaker": 854,
+      "slot": 530,
+      "en": "Yeah, when I saw you dance on TV, I couldn't believe my eyes. But you're gonna nail it this time!",
+      "flat": 531
+    },
+    {
+      "id": "select02_end.024",
+      "speaker": 446,
+      "slot": 716,
+      "en": "So you DID watch it?! What about you, Konparu-kun...?",
+      "flat": 717
+    },
+    {
+      "id": "select02_end.025",
+      "speaker": 858,
+      "slot": 515,
+      "en": "...Sorry. My whole family watched it together."
+    },
+    {
+      "id": "select02_end.026",
+      "speaker": 446,
+      "slot": 878,
+      "en": "(Ugh... I didn't tell them when it was on because I didn't want them to see it...)",
+      "flat": 879
+    },
+    {
+      "id": "select02_end.027",
+      "speaker": 854,
+      "slot": 633,
+      "en": "Aaargh! Everybody sucks at first! If you've got time to mope, you've got time to shake it off! Like this!",
+      "flat": 634
+    },
+    {
+      "id": "select02_end.028",
+      "speaker": 446,
+      "slot": 722,
+      "en": "Whoa!"
+    },
+    {
+      "id": "select02_end.029",
+      "speaker": 446,
+      "slot": 911,
+      "en": "(Totomaru's got his arm around my shoulders... Wait, I'm going to knock heads with Konparu-kun!)",
+      "flat": 912
+    },
+    {
+      "id": "select02_end.030",
+      "speaker": 446,
+      "slot": 606,
+      "en": "S-Sorry, I'm sorry! I was just a little down for a second. I'll keep working hard, I promise!",
+      "flat": 607
+    },
+    {
+      "id": "select02_end.031",
+      "speaker": 854,
+      "slot": 738,
+      "en": "Nope! Apology rejected! Take your punishment like a man! Noogies!",
+      "flat": 739
+    },
+    {
+      "id": "select02_end.032",
+      "speaker": 858,
+      "slot": 718,
+      "en": "Get off, you're heavy! Hey! What's this got to do with me?!",
+      "flat": 719
+    },
+    {
+      "id": "select02_end.033",
+      "speaker": 854,
+      "slot": 692,
+      "en": "It's for Hikaru's sake! Suck it up! I'm not lettin' go till he's learned his lesson!",
+      "flat": 693
+    },
+    {
+      "id": "select02_end.034",
+      "speaker": 446,
+      "slot": 567,
+      "en": "W-Waaah!"
+    },
+    {
+      "id": "select02_end.035",
+      "speaker": 851,
+      "slot": 543,
+      "en": "Hey. ...Hikaru's on a break. Can't you show a little consideration and let him get some rest? This is why I can't stand kids...",
+      "flat": 544
+    },
+    {
+      "id": "select02_end.036",
+      "speaker": 854,
+      "slot": 535,
+      "en": "Oh, sorry, Hikaru. I was just messin' around like always...",
+      "flat": 536
+    },
+    {
+      "id": "select02_end.037",
+      "speaker": 446,
+      "slot": 571,
+      "en": "It's okay. You cheered me up."
+    },
+    {
+      "id": "select02_end.038",
+      "speaker": 446,
+      "slot": 547,
+      "en": "Um, Senpai..."
+    },
+    {
+      "id": "select02_end.039",
+      "speaker": 851,
+      "slot": 741,
+      "en": "Tch."
+    },
+    {
+      "id": "select02_end.040",
+      "speaker": 446,
+      "slot": 874,
+      "en": "(It's not like him to get this angry... Something's definitely off with him today.)",
+      "flat": 875
+    },
+    {
+      "id": "select02_end.041",
+      "speaker": 446,
+      "slot": 608,
+      "en": "Sorry, I'll be right back."
+    },
+    {
+      "id": "select02_end.042",
+      "speaker": 834,
+      "slot": 519,
+      "en": "...You were going to put it to the test. Looks like you're the one being tested."
+    },
+    {
+      "id": "select02_end.043",
+      "speaker": 851,
+      "slot": 806,
+      "en": "Rintaro... What are you talking about?"
+    },
+    {
+      "id": "select02_end.044",
+      "speaker": 446,
+      "slot": 918,
+      "en": "(Now they're talking. It's hard to get a word in...)",
+      "flat": 919
+    },
+    {
+      "id": "select02_end.045",
+      "speaker": 834,
+      "slot": 776,
+      "en": "You're jealous, aren't you?"
+    },
+    {
+      "id": "select02_end.046",
+      "speaker": 851,
+      "slot": 493,
+      "en": "..."
+    },
+    {
+      "id": "select02_end.047",
+      "speaker": 446,
+      "slot": 539,
+      "en": "Um, Senpai? Where are you going?"
+    },
+    {
+      "id": "select02_end.048",
+      "speaker": 851,
+      "slot": 552,
+      "en": "Do I have to tell you everywhere I go?",
+      "flat": 553
+    },
+    {
+      "id": "select02_end.049",
+      "speaker": 446,
+      "slot": 558,
+      "en": "No..."
+    },
+    {
+      "id": "select02_end.050",
+      "speaker": 851,
+      "slot": 635,
+      "en": "Besides, don't you think that was a bit much for a break? I told you you'd get hurt if you didn't rest when you had the chance.",
+      "flat": 636
+    },
+    {
+      "id": "select02_end.051",
+      "speaker": 446,
+      "slot": 678,
+      "en": "Yes..."
+    },
+    {
+      "id": "select02_end.052",
+      "speaker": 858,
+      "slot": 694,
+      "en": "Hikaru's sorry, and we're the ones who were making a racket. Aren't you blaming the wrong person?",
+      "flat": 695
+    },
+    {
+      "id": "select02_end.053",
+      "speaker": 851,
+      "slot": 802,
+      "en": "Could the outsiders keep their mouths shut?"
+    },
+    {
+      "id": "select03_01.001",
+      "speaker": 446,
+      "slot": 763,
+      "en": "Senpai. That's a terrible way to put it. Please apologize.",
+      "flat": 764
+    },
+    {
+      "id": "select03_01.002",
+      "speaker": 851,
+      "slot": 513,
+      "en": "...No. As a professional, I stand by what I said.",
+      "flat": 514
+    },
+    {
+      "id": "select03_01.003",
+      "speaker": 446,
+      "slot": 803,
+      "en": "You're right about practice. But saying it like that hurts Konparu-kun.",
+      "flat": 804
+    },
+    {
+      "id": "select03_01.004",
+      "speaker": 446,
+      "slot": 800,
+      "en": "And if you hurt someone, Mirako-senpai, I know you'll regret it later.",
+      "flat": 801
+    },
+    {
+      "id": "select03_01.005",
+      "speaker": 854,
+      "slot": 545,
+      "en": "Look, I kept my mouth shut 'cause you've got a point, Mirako, but you're way outta line blamin' Hikaru for this.",
+      "flat": 546
+    },
+    {
+      "id": "select03_01.006",
+      "speaker": 851,
+      "slot": 699,
+      "en": "Hmph. If you want to play at being best buddies, could you do it somewhere else?",
+      "flat": 700
+    },
+    {
+      "id": "select03_01.007",
+      "speaker": 834,
+      "slot": 781,
+      "en": "Mirako, why don't you cool off?"
+    },
+    {
+      "id": "select03_01.008",
+      "speaker": 851,
+      "slot": 730,
+      "en": "I'm always cool. Anyway, one thing's clear to me now. Hikaru isn't serious about this.",
+      "flat": 731
+    },
+    {
+      "id": "select03_02.001",
+      "speaker": 446,
+      "slot": 761,
+      "en": "Senpai, Konparu-kun and the others could tell I was worried. They were putting on a cheerful face to lift my spirits.",
+      "flat": 762
+    },
+    {
+      "id": "select03_02.002",
+      "speaker": 446,
+      "slot": 637,
+      "en": "So it's my fault. I'm sorry.",
+      "flat": 638
+    },
+    {
+      "id": "select03_02.003",
+      "speaker": 851,
+      "slot": 505,
+      "en": "...Why are you sticking up for him?"
+    },
+    {
+      "id": "select03_02.004",
+      "speaker": 446,
+      "slot": 784,
+      "en": "Mirako-senpai...?"
+    },
+    {
+      "id": "select03_02.005",
+      "speaker": 854,
+      "slot": 545,
+      "en": "Look, I kept my mouth shut 'cause you've got a point, Mirako, but you're way outta line blamin' Hikaru for this.",
+      "flat": 546
+    },
+    {
+      "id": "select03_02.006",
+      "speaker": 851,
+      "slot": 699,
+      "en": "Hmph. If you want to play at being best buddies, could you do it somewhere else?",
+      "flat": 700
+    },
+    {
+      "id": "select03_02.007",
+      "speaker": 834,
+      "slot": 781,
+      "en": "Mirako, why don't you cool off?"
+    },
+    {
+      "id": "select03_02.008",
+      "speaker": 851,
+      "slot": 730,
+      "en": "I'm always cool. Anyway, one thing's clear to me now. Hikaru isn't serious about this.",
+      "flat": 731
+    },
+    {
+      "id": "select03_end.001",
+      "speaker": 446,
+      "slot": 575,
+      "en": "Huh...? Wait a minute! Why would you say I'm not serious?",
+      "flat": 576
+    },
+    {
+      "id": "select03_end.002",
+      "speaker": 851,
+      "slot": 771,
+      "en": "You brought your friends along and you're busy goofing off with them. You really have to ask?",
+      "flat": 772
+    },
+    {
+      "id": "select03_end.003",
+      "speaker": 446,
+      "slot": 503,
+      "en": "...You've got it all wrong. I can work this hard because my friends are cheering me on.",
+      "flat": 504
+    },
+    {
+      "id": "select03_end.004",
+      "speaker": 851,
+      "slot": 537,
+      "en": "Oh, really? Well, I'm not seeing it."
+    },
+    {
+      "id": "select03_end.005",
+      "speaker": 446,
+      "slot": 628,
+      "en": "But..."
+    },
+    {
+      "id": "select03_end.006",
+      "speaker": 834,
+      "slot": 736,
+      "en": "A good punch is the quickest way to snap a guy out of a sulk.",
+      "flat": 737
+    },
+    {
+      "id": "select03_end.007",
+      "speaker": 446,
+      "slot": 583,
+      "en": "Huh?"
+    },
+    {
+      "id": "select03_end.008",
+      "speaker": 858,
+      "slot": 498,
+      "en": "...True. I don't know what's eating him, but that'll bring him back to his senses.",
+      "flat": 499
+    },
+    {
+      "id": "select03_end.009",
+      "speaker": 446,
+      "slot": 915,
+      "en": "(Fight Mirako-senpai...?)"
+    },
+    {
+      "id": "select03_end.010",
+      "speaker": 446,
+      "slot": 516,
+      "en": "...If the only way to get through to you is with my fists, I'll do it."
+    },
+    {
+      "id": "select03_end.011",
+      "speaker": 851,
+      "slot": 701,
+      "en": "Hmm, why not? I'll take you on. Come at me.",
+      "flat": 702
+    }
+  ]
+}

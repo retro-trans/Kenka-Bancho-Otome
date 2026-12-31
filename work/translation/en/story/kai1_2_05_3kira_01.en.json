@@ -1,0 +1,78 @@
+{
+  "name": "kai1_2_05_3kira_01.ks",
+  "offset": 13750,
+  "head": 179,
+  "size": 1843,
+  "count": 88,
+  "tag": "0xbb227575e6ccf42",
+  "source_sha256": "d967bc16422b4212440207715275228caadb9eb60c417bf4b35cf6278e114a70",
+  "labels": {
+    "79": "Kira"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 54,
+      "slot": 86,
+      "en": "(Maybe he's really got his eye on me now that I'm the top first-year. I'll ask.)",
+      "flat": 87
+    },
+    {
+      "id": "start.002",
+      "speaker": 54,
+      "slot": 69,
+      "en": "Um, Kira-senpai, what do you think about me becoming the top first-year?",
+      "flat": 70
+    },
+    {
+      "id": "start.003",
+      "speaker": 79,
+      "slot": 73,
+      "en": "Nothing in particular."
+    },
+    {
+      "id": "start.004",
+      "speaker": 54,
+      "slot": 71,
+      "en": "Really?"
+    },
+    {
+      "id": "start.005",
+      "speaker": 79,
+      "slot": 67,
+      "en": "..."
+    },
+    {
+      "id": "start.006",
+      "speaker": 54,
+      "slot": 85,
+      "en": "(And there's the end of that conversation.)"
+    },
+    {
+      "id": "start.007",
+      "speaker": 54,
+      "slot": 83,
+      "en": "(Maybe Kira-senpai doesn't have it in for me after all?)",
+      "flat": 84
+    },
+    {
+      "id": "start.008",
+      "speaker": 79,
+      "slot": 72,
+      "en": "Are we done?"
+    },
+    {
+      "id": "start.009",
+      "speaker": 54,
+      "slot": 68,
+      "en": "Oh..."
+    },
+    {
+      "id": "start.010",
+      "speaker": 54,
+      "slot": 74,
+      "en": "He's gone... I still have no idea what he's thinking.",
+      "flat": 75
+    }
+  ]
+}

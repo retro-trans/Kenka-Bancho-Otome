@@ -1,0 +1,65 @@
+{
+  "name": "kai0_1_04_2konn_01.ks",
+  "offset": 70314,
+  "head": 704,
+  "size": 12759,
+  "count": 350,
+  "tag": "0x697f75de8ca37914",
+  "source_sha256": "e5c2e57172ea3ef659e9230ba37fe22ecb7f5800af33b697acc6666a8bddc0ee",
+  "labels": {
+    "343": "Konparu"
+  },
+  "rows": [
+    {
+      "id": "repstart.001",
+      "speaker": 265,
+      "slot": 315,
+      "en": "Konparu-kun, um..."
+    },
+    {
+      "id": "repstart.002",
+      "speaker": 343,
+      "slot": 314,
+      "en": "You again."
+    },
+    {
+      "id": "repstart.003",
+      "speaker": 265,
+      "slot": 311,
+      "en": "No, I'm not asking you to fight this time. Could we just talk for a bit?",
+      "flat": 312
+    },
+    {
+      "id": "repstart.004",
+      "speaker": 265,
+      "slot": 348,
+      "en": "(If I can learn even a little about Konparu-kun, maybe I'll find an opening.)",
+      "flat": 349
+    },
+    {
+      "id": "repstart.005",
+      "speaker": 343,
+      "slot": 308,
+      "en": "..."
+    },
+    {
+      "id": "repstart.006",
+      "speaker": 265,
+      "slot": 313,
+      "en": "I-Is that okay?"
+    },
+    {
+      "id": "repstart.007",
+      "speaker": 343,
+      "slot": 309,
+      "en": "...Fine. Going back and forth about it is more trouble than it's worth.",
+      "flat": 310
+    },
+    {
+      "id": "repstart.008",
+      "speaker": 265,
+      "slot": 347,
+      "en": "(Um, what should I ask him?)"
+    }
+  ]
+}

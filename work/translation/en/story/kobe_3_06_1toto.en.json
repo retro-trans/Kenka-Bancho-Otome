@@ -1,0 +1,390 @@
+{
+  "name": "kobe_3_06_1toto.ks",
+  "offset": 83894,
+  "head": 467,
+  "size": 9822,
+  "count": 232,
+  "tag": "0x58f48591c689a11c",
+  "source_sha256": "1e822b3cd1ddcfbdfef387fe3575bf56d53e5aca59d611e840ccb2b6347857b9",
+  "labels": {
+    "213": "Minowa"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 105,
+      "slot": 153,
+      "en": "Mmm, that breeze feels good."
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 105,
+      "slot": 164,
+      "en": "A walk somewhere like this really clears your head... Huh?",
+      "flat": 165
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 105,
+      "slot": 139,
+      "en": "Is that Totomaru over there? What's he doing?",
+      "flat": 140
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 213,
+      "slot": 127,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 105,
+      "slot": 222,
+      "en": "(Actually, is he doing anything? Looks like he's just staring off at the opposite bank.)",
+      "flat": 223
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 105,
+      "slot": 220,
+      "en": "(I know! Maybe I'll sneak up on him and give him a scare.)",
+      "flat": 221
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 213,
+      "slot": 191,
+      "en": "Are they the same after all? Nah, no way... Hmm, but then...",
+      "flat": 192
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 105,
+      "slot": 193,
+      "en": "BOO!!"
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 213,
+      "slot": 149,
+      "en": "AAAAH!! Wh-who's there?!"
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 105,
+      "slot": 166,
+      "en": "S-sorry, Totomaru! It's me, it's me!"
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 213,
+      "slot": 190,
+      "en": "Huh? ...Oh! Hikaru?!"
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 105,
+      "slot": 150,
+      "en": "Yeah. I happened to spot you and thought I'd give you a little scare.",
+      "flat": 151
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 105,
+      "slot": 167,
+      "en": "Sorry. I didn't think you'd jump that much.",
+      "flat": 168
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 213,
+      "slot": 143,
+      "en": "It's fine. Don't worry about it. Man, you've got a lot of energy after everything we went through at the sports festival yesterday.",
+      "flat": 144
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 105,
+      "slot": 196,
+      "en": "I wasn't in that many events. If anything, the tough part came afterward...",
+      "flat": 197
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 213,
+      "slot": 200,
+      "en": "Oh! Y-yeah... Right."
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 105,
+      "slot": 230,
+      "en": "(What's up with Totomaru? He was muttering to himself earlier, too.)",
+      "flat": 231
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 105,
+      "slot": 186,
+      "en": "Hey, Totomaru. Was something on your mind just now?",
+      "flat": 187
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 213,
+      "slot": 161,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 105,
+      "slot": 194,
+      "en": "Before I scared you. From where I was standing, you looked pretty lost in thought.",
+      "flat": 195
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 213,
+      "slot": 189,
+      "en": "Wha--?! Oh! Well, uh..."
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 105,
+      "slot": 218,
+      "en": "(...He's really flustered. Is it something that's hard to talk about?)",
+      "flat": 219
+    },
+    {
+      "id": "select01.001",
+      "speaker": 105,
+      "slot": 156,
+      "en": "Um, should I not have asked? You don't have to tell me if you don't want to.",
+      "flat": 157
+    },
+    {
+      "id": "select01.002",
+      "speaker": 213,
+      "slot": 130,
+      "en": "Oh, no, it's not that."
+    },
+    {
+      "id": "select01.003",
+      "speaker": 105,
+      "slot": 171,
+      "en": "It's not?"
+    },
+    {
+      "id": "select01.004",
+      "speaker": 213,
+      "slot": 162,
+      "en": "N-nah... I mean, yeah, it's kinda hard to talk about, but that's my problem.",
+      "flat": 163
+    },
+    {
+      "id": "select01.005",
+      "speaker": 213,
+      "slot": 172,
+      "en": "See... I was thinking about... you.",
+      "flat": 173
+    },
+    {
+      "id": "select02.001",
+      "speaker": 105,
+      "slot": 158,
+      "en": "Um, if something's bothering you, I'll listen. I might not be much help, but I want to do what I can for a friend.",
+      "flat": 159
+    },
+    {
+      "id": "dummy2.001",
+      "speaker": 213,
+      "slot": 188,
+      "en": "Hikaru..."
+    },
+    {
+      "id": "dummy2.002",
+      "speaker": 105,
+      "slot": 131,
+      "en": "Oh, but only if you want to! You can tell me whenever you're ready.",
+      "flat": 132
+    },
+    {
+      "id": "dummy2.003",
+      "speaker": 213,
+      "slot": 128,
+      "en": "...Nah. After hearing you say that, I gotta tell you. Thanks, Hikaru.",
+      "flat": 129
+    },
+    {
+      "id": "dummy2.004",
+      "speaker": 213,
+      "slot": 172,
+      "en": "See... I was thinking about... you.",
+      "flat": 173
+    },
+    {
+      "id": "select_end.001",
+      "speaker": 105,
+      "slot": 160,
+      "en": "Huh? Me?"
+    },
+    {
+      "id": "select_end.002",
+      "speaker": 213,
+      "slot": 137,
+      "en": "Yeah. That thing from yesterday you just mentioned... Seeing you in that outfit really hit me hard...",
+      "flat": 138
+    },
+    {
+      "id": "select_end.003",
+      "speaker": 105,
+      "slot": 155,
+      "en": "What?!"
+    },
+    {
+      "id": "select_end.004",
+      "speaker": 105,
+      "slot": 226,
+      "en": "(He means when I dressed up as a girl at the sports festival?! It did cause a huge fuss, but... He hasn't figured me out, has he?)",
+      "flat": 227
+    },
+    {
+      "id": "select_end.005",
+      "speaker": 213,
+      "slot": 145,
+      "en": "Look, I know as your buddy I shouldn't make a big deal out of it like the other guys! You're a guy! No doubt about it!",
+      "flat": 146
+    },
+    {
+      "id": "select_end.006",
+      "speaker": 213,
+      "slot": 180,
+      "en": "But... I can't get it outta my head! I'm a simple guy, okay?!",
+      "flat": 181
+    },
+    {
+      "id": "select_end.007",
+      "speaker": 105,
+      "slot": 170,
+      "en": "O-oh, I see."
+    },
+    {
+      "id": "select_end.008",
+      "speaker": 213,
+      "slot": 174,
+      "en": "So I came here to cool my head, and what do I see but that...",
+      "flat": 175
+    },
+    {
+      "id": "select_end.009",
+      "speaker": 105,
+      "slot": 142,
+      "en": "What?"
+    },
+    {
+      "id": "select_end.010",
+      "speaker": 213,
+      "slot": 141,
+      "en": "Look across the river..."
+    },
+    {
+      "id": "select_end.011",
+      "speaker": 105,
+      "slot": 154,
+      "en": "Huh...? Oh!"
+    },
+    {
+      "id": "select_end.012",
+      "speaker": 105,
+      "slot": 228,
+      "en": "(That sandlot baseball game on the opposite bank... They've got cheerleaders?!)",
+      "flat": 229
+    },
+    {
+      "id": "select_end.013",
+      "speaker": 213,
+      "slot": 182,
+      "en": "Maybe they've got a tournament coming up. Damn it, can't they practice in sweats?!",
+      "flat": 183
+    },
+    {
+      "id": "select_end.014",
+      "speaker": 105,
+      "slot": 169,
+      "en": "Y-yeah..."
+    },
+    {
+      "id": "select_end.015",
+      "speaker": 213,
+      "slot": 178,
+      "en": "Man, I wasn't expecting to run into you, either. That really threw me for a loop.",
+      "flat": 179
+    },
+    {
+      "id": "select_end.016",
+      "speaker": 213,
+      "slot": 199,
+      "en": "You look even less like a guy outta uniform."
+    },
+    {
+      "id": "select_end.017",
+      "speaker": 105,
+      "slot": 198,
+      "en": "Totomaru?"
+    },
+    {
+      "id": "select_end.018",
+      "speaker": 213,
+      "slot": 176,
+      "en": "It's nothing! Anyway, I'm really sorry about all this...",
+      "flat": 177
+    },
+    {
+      "id": "select_end.019",
+      "speaker": 105,
+      "slot": 147,
+      "en": "No, it's not your fault, Totomaru! Blame Shishiku and its traditions!",
+      "flat": 148
+    },
+    {
+      "id": "select_end.020",
+      "speaker": 105,
+      "slot": 133,
+      "en": "Oh, want to spar right now? You won't see me as a girl after that!",
+      "flat": 134
+    },
+    {
+      "id": "select_end.021",
+      "speaker": 213,
+      "slot": 201,
+      "en": "Hey! That might work!"
+    },
+    {
+      "id": "select_end.022",
+      "speaker": 105,
+      "slot": 184,
+      "en": "Right? Come on, take me on. I won't lose!",
+      "flat": 185
+    },
+    {
+      "id": "select_end.023",
+      "speaker": 213,
+      "slot": 135,
+      "en": "Yeah, all right. Let's go a round, Hikaru!",
+      "flat": 136
+    },
+    {
+      "id": "select_end.024",
+      "speaker": 105,
+      "slot": 152,
+      "en": "Okay!"
+    },
+    {
+      "id": "select_end.025",
+      "speaker": 105,
+      "slot": 224,
+      "en": "(All right! Please let this get Totomaru's mind off that outfit!)",
+      "flat": 225
+    }
+  ]
+}

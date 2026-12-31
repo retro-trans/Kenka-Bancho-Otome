@@ -1,0 +1,46 @@
+{
+  "name": "kai0_3_06_3kira_02.ks",
+  "offset": 66285,
+  "head": 678,
+  "size": 12356,
+  "count": 337,
+  "tag": "0x9bd7f42989221d0f",
+  "source_sha256": "cd1cc27778262fa0d1948397dfd9e76017442f471dc18bed22085c8216d94ab2",
+  "labels": {
+    "321": "Kira"
+  },
+  "rows": [
+    {
+      "id": "repstart.001",
+      "speaker": 259,
+      "slot": 306,
+      "en": "Kira-senpai! Please take part in the sports festival!"
+    },
+    {
+      "id": "repstart.002",
+      "speaker": 321,
+      "slot": 302,
+      "en": "...I haven't changed my mind."
+    },
+    {
+      "id": "repstart.003",
+      "speaker": 321,
+      "slot": 304,
+      "en": "I'm not taking part. If you want to talk about something else, I'll listen.",
+      "flat": 305
+    },
+    {
+      "id": "repstart.004",
+      "speaker": 259,
+      "slot": 335,
+      "en": "(Maybe getting to know him will give me a clue how to get him to participate. I'll try asking a few questions, at least.)",
+      "flat": 336
+    },
+    {
+      "id": "repstart.005",
+      "speaker": 259,
+      "slot": 303,
+      "en": "In that case..."
+    }
+  ]
+}

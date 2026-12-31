@@ -1,0 +1,775 @@
+{
+  "name": "config014",
+  "offset": 1068,
+  "head": 387,
+  "size": 3483,
+  "count": 192,
+  "tag": "0x1824582118e962e7",
+  "source_sha256": "f5ed06d9234df8132ef070046e4c0323541bb1dea1d7bd9627776e65da875cde",
+  "rows": [
+    {
+      "slot": 1,
+      "en": "Apr 11 Evening"
+    },
+    {
+      "slot": 2,
+      "en": "Apr 11 Noon"
+    },
+    {
+      "slot": 3,
+      "en": "Apr 11 Morning"
+    },
+    {
+      "slot": 4,
+      "en": "Apr 12 Evening"
+    },
+    {
+      "slot": 5,
+      "en": "Apr 12 Noon"
+    },
+    {
+      "slot": 6,
+      "en": "Apr 12 Morning"
+    },
+    {
+      "slot": 7,
+      "en": "Apr 13 Evening"
+    },
+    {
+      "slot": 8,
+      "en": "Apr 13 Noon"
+    },
+    {
+      "slot": 9,
+      "en": "Apr 13 Morning"
+    },
+    {
+      "slot": 10,
+      "en": "Apr 14 Evening"
+    },
+    {
+      "slot": 11,
+      "en": "Apr 14 Noon"
+    },
+    {
+      "slot": 12,
+      "en": "Apr 14 Morning"
+    },
+    {
+      "slot": 13,
+      "en": "Apr 15 Evening"
+    },
+    {
+      "slot": 14,
+      "en": "Apr 15 Night"
+    },
+    {
+      "slot": 15,
+      "en": "Apr 15 Morning"
+    },
+    {
+      "slot": 16,
+      "en": "Apr 16 Morning"
+    },
+    {
+      "slot": 17,
+      "en": "Apr 4 Evening"
+    },
+    {
+      "slot": 18,
+      "en": "Apr 4 Noon"
+    },
+    {
+      "slot": 19,
+      "en": "Apr 4 Morning"
+    },
+    {
+      "slot": 20,
+      "en": "Apr 5 Evening"
+    },
+    {
+      "slot": 21,
+      "en": "Apr 5 Noon"
+    },
+    {
+      "slot": 22,
+      "en": "Apr 5 Morning"
+    },
+    {
+      "slot": 23,
+      "en": "Apr 6 Evening"
+    },
+    {
+      "slot": 24,
+      "en": "Apr 6 Noon"
+    },
+    {
+      "slot": 25,
+      "en": "Apr 6 Morning"
+    },
+    {
+      "slot": 26,
+      "en": "Apr 7 Evening"
+    },
+    {
+      "slot": 27,
+      "en": "Apr 7 Noon"
+    },
+    {
+      "slot": 28,
+      "en": "Apr 7 Morning"
+    },
+    {
+      "slot": 29,
+      "en": "Apr 8 Evening"
+    },
+    {
+      "slot": 30,
+      "en": "Apr 8 Noon"
+    },
+    {
+      "slot": 31,
+      "en": "Apr 8 Morning"
+    },
+    {
+      "slot": 32,
+      "en": "Apr 9 Noon"
+    },
+    {
+      "slot": 33,
+      "en": "May 10 Evening"
+    },
+    {
+      "slot": 34,
+      "en": "May 10 Noon"
+    },
+    {
+      "slot": 35,
+      "en": "May 10 Morning"
+    },
+    {
+      "slot": 36,
+      "en": "May 11 Evening"
+    },
+    {
+      "slot": 37,
+      "en": "May 11 Noon"
+    },
+    {
+      "slot": 38,
+      "en": "May 11 Morning"
+    },
+    {
+      "slot": 39,
+      "en": "May 12 Evening"
+    },
+    {
+      "slot": 40,
+      "en": "May 12 Night"
+    },
+    {
+      "slot": 41,
+      "en": "May 12 Noon"
+    },
+    {
+      "slot": 42,
+      "en": "May 12 Morning"
+    },
+    {
+      "slot": 43,
+      "en": "May 13 Evening"
+    },
+    {
+      "slot": 44,
+      "en": "May 13 Noon"
+    },
+    {
+      "slot": 45,
+      "en": "May 13 Morning"
+    },
+    {
+      "slot": 46,
+      "en": "May 18 Evening"
+    },
+    {
+      "slot": 47,
+      "en": "May 18 Noon"
+    },
+    {
+      "slot": 48,
+      "en": "May 2 Evening"
+    },
+    {
+      "slot": 49,
+      "en": "May 2 Noon"
+    },
+    {
+      "slot": 50,
+      "en": "May 2 Morning"
+    },
+    {
+      "slot": 51,
+      "en": "May 3 Morning"
+    },
+    {
+      "slot": 52,
+      "en": "May 4 Noon"
+    },
+    {
+      "slot": 53,
+      "en": "May 5 Noon"
+    },
+    {
+      "slot": 54,
+      "en": "May 5 Morning"
+    },
+    {
+      "slot": 55,
+      "en": "May 6 Evening"
+    },
+    {
+      "slot": 56,
+      "en": "May 6 Noon"
+    },
+    {
+      "slot": 57,
+      "en": "May 6 Morning"
+    },
+    {
+      "slot": 58,
+      "en": "May 7 Noon"
+    },
+    {
+      "slot": 59,
+      "en": "May 7 Morning"
+    },
+    {
+      "slot": 60,
+      "en": "May 9 Evening"
+    },
+    {
+      "slot": 61,
+      "en": "May 9 Noon"
+    },
+    {
+      "slot": 62,
+      "en": "May 9 Morning"
+    },
+    {
+      "slot": 63,
+      "en": "Jun 10 Evening"
+    },
+    {
+      "slot": 64,
+      "en": "Jun 10 Morning"
+    },
+    {
+      "slot": 65,
+      "en": "Jun 11 Noon"
+    },
+    {
+      "slot": 66,
+      "en": "Jun 1 Evening"
+    },
+    {
+      "slot": 67,
+      "en": "Jun 1 Noon"
+    },
+    {
+      "slot": 68,
+      "en": "Jun 1 Morning"
+    },
+    {
+      "slot": 69,
+      "en": "Jun 2 Night"
+    },
+    {
+      "slot": 70,
+      "en": "Jun 2 Noon"
+    },
+    {
+      "slot": 71,
+      "en": "Jun 2 Morning"
+    },
+    {
+      "slot": 72,
+      "en": "Jun 3 Evening"
+    },
+    {
+      "slot": 73,
+      "en": "Jun 3 Noon"
+    },
+    {
+      "slot": 74,
+      "en": "Jun 3 Morning"
+    },
+    {
+      "slot": 75,
+      "en": "Jun 4 Evening"
+    },
+    {
+      "slot": 76,
+      "en": "Jun 4 Noon"
+    },
+    {
+      "slot": 77,
+      "en": "Jun 6 Evening"
+    },
+    {
+      "slot": 78,
+      "en": "Jun 6 Noon"
+    },
+    {
+      "slot": 79,
+      "en": "Jun 6 Morning"
+    },
+    {
+      "slot": 80,
+      "en": "Jun 7 Evening"
+    },
+    {
+      "slot": 81,
+      "en": "Jun 7 Noon"
+    },
+    {
+      "slot": 82,
+      "en": "Jun 7 Morning"
+    },
+    {
+      "slot": 83,
+      "en": "Jun 8 Evening"
+    },
+    {
+      "slot": 84,
+      "en": "Jun 8 Morning"
+    },
+    {
+      "slot": 85,
+      "en": "Jun 9 Noon"
+    },
+    {
+      "slot": 86,
+      "en": "Jun 9 Morning"
+    },
+    {
+      "slot": 87,
+      "en": "Jul 11 Evening"
+    },
+    {
+      "slot": 88,
+      "en": "Jul 11 Noon"
+    },
+    {
+      "slot": 89,
+      "en": "Jul 11 Morning"
+    },
+    {
+      "slot": 90,
+      "en": "Jul 12 Evening"
+    },
+    {
+      "slot": 91,
+      "en": "Jul 12 Noon"
+    },
+    {
+      "slot": 92,
+      "en": "Jul 12 Morning"
+    },
+    {
+      "slot": 93,
+      "en": "Jul 13 Evening"
+    },
+    {
+      "slot": 94,
+      "en": "Jul 13 Noon"
+    },
+    {
+      "slot": 95,
+      "en": "Jul 13 Morning"
+    },
+    {
+      "slot": 96,
+      "en": "Jul 14 Evening"
+    },
+    {
+      "slot": 97,
+      "en": "Jul 14 Noon"
+    },
+    {
+      "slot": 98,
+      "en": "Jul 14 Morning"
+    },
+    {
+      "slot": 99,
+      "en": "Jul 15 Evening"
+    },
+    {
+      "slot": 100,
+      "en": "Jul 15 Noon"
+    },
+    {
+      "slot": 101,
+      "en": "Jul 15 Morning"
+    },
+    {
+      "slot": 102,
+      "en": "Jul 16 Evening"
+    },
+    {
+      "slot": 103,
+      "en": "Jul 16 Noon"
+    },
+    {
+      "slot": 104,
+      "en": "Jul 1 Evening"
+    },
+    {
+      "slot": 105,
+      "en": "Jul 1 Noon"
+    },
+    {
+      "slot": 106,
+      "en": "Jul 1 Morning"
+    },
+    {
+      "slot": 107,
+      "en": "Jul 2 Evening"
+    },
+    {
+      "slot": 108,
+      "en": "Jul 2 Noon"
+    },
+    {
+      "slot": 109,
+      "en": "Jul 2 Morning"
+    },
+    {
+      "slot": 110,
+      "en": "Jul 4 Night"
+    },
+    {
+      "slot": 111,
+      "en": "Jul 4 Noon"
+    },
+    {
+      "slot": 112,
+      "en": "Jul 4 Morning"
+    },
+    {
+      "slot": 113,
+      "en": "Jul 5 Night"
+    },
+    {
+      "slot": 114,
+      "en": "Jul 5 Noon"
+    },
+    {
+      "slot": 115,
+      "en": "Jul 5 Morning"
+    },
+    {
+      "slot": 116,
+      "en": "Jul 6 Evening"
+    },
+    {
+      "slot": 117,
+      "en": "Jul 6 Noon"
+    },
+    {
+      "slot": 118,
+      "en": "Jul 6 Morning"
+    },
+    {
+      "slot": 119,
+      "en": "Jul 7 Evening"
+    },
+    {
+      "slot": 120,
+      "en": "Jul 7 Noon"
+    },
+    {
+      "slot": 121,
+      "en": "Jul 7 Morning"
+    },
+    {
+      "slot": 122,
+      "en": "Jul 8 Evening"
+    },
+    {
+      "slot": 123,
+      "en": "Jul 8 Noon"
+    },
+    {
+      "slot": 124,
+      "en": "Jul 8 Morning"
+    },
+    {
+      "slot": 125,
+      "en": "Jul 9 Evening"
+    },
+    {
+      "slot": 126,
+      "en": "Jul 9 Noon"
+    },
+    {
+      "slot": 127,
+      "en": "Jul 9 Morning"
+    },
+    {
+      "slot": 128,
+      "en": "Prologue"
+    },
+    {
+      "slot": 129,
+      "en": "Kira Jan Friends"
+    },
+    {
+      "slot": 130,
+      "en": "Kira Jan Love"
+    },
+    {
+      "slot": 131,
+      "en": "Kira Oct"
+    },
+    {
+      "slot": 132,
+      "en": "Kira Nov"
+    },
+    {
+      "slot": 133,
+      "en": "Kira Dec"
+    },
+    {
+      "slot": 134,
+      "en": "Kira Dec Friends"
+    },
+    {
+      "slot": 135,
+      "en": "Kira Dec Love"
+    },
+    {
+      "slot": 136,
+      "en": "Kira Feb Friends"
+    },
+    {
+      "slot": 137,
+      "en": "Kira Feb Love"
+    },
+    {
+      "slot": 138,
+      "en": "Kira Mar Friends"
+    },
+    {
+      "slot": 139,
+      "en": "Kira Mar Love"
+    },
+    {
+      "slot": 140,
+      "en": "Kira Sep"
+    },
+    {
+      "slot": 141,
+      "en": "Summer Kira"
+    },
+    {
+      "slot": 142,
+      "en": "Summer Minowa"
+    },
+    {
+      "slot": 143,
+      "en": "Summer Mirako"
+    },
+    {
+      "slot": 144,
+      "en": "Summer Konparu"
+    },
+    {
+      "slot": 145,
+      "en": "Summer 1"
+    },
+    {
+      "slot": 146,
+      "en": "Summer 2"
+    },
+    {
+      "slot": 147,
+      "en": "Minowa Jan Friends"
+    },
+    {
+      "slot": 148,
+      "en": "Minowa Jan Love"
+    },
+    {
+      "slot": 149,
+      "en": "Minowa Oct"
+    },
+    {
+      "slot": 150,
+      "en": "Minowa Nov"
+    },
+    {
+      "slot": 151,
+      "en": "Minowa Nov Friends"
+    },
+    {
+      "slot": 152,
+      "en": "Minowa Nov Love"
+    },
+    {
+      "slot": 153,
+      "en": "Minowa Dec Friends"
+    },
+    {
+      "slot": 154,
+      "en": "Minowa Dec Love"
+    },
+    {
+      "slot": 155,
+      "en": "Minowa Feb Friends"
+    },
+    {
+      "slot": 156,
+      "en": "Minowa Feb Love"
+    },
+    {
+      "slot": 157,
+      "en": "Minowa Mar Friends"
+    },
+    {
+      "slot": 158,
+      "en": "Minowa Mar Love"
+    },
+    {
+      "slot": 159,
+      "en": "Minowa Sep"
+    },
+    {
+      "slot": 160,
+      "en": "Mirako Jan Friends"
+    },
+    {
+      "slot": 161,
+      "en": "Mirako Jan Love"
+    },
+    {
+      "slot": 162,
+      "en": "Mirako Oct"
+    },
+    {
+      "slot": 163,
+      "en": "Mirako Nov"
+    },
+    {
+      "slot": 164,
+      "en": "Mirako Nov Friends"
+    },
+    {
+      "slot": 165,
+      "en": "Mirako Nov Love"
+    },
+    {
+      "slot": 166,
+      "en": "Mirako Dec Friends"
+    },
+    {
+      "slot": 167,
+      "en": "Mirako Dec Love"
+    },
+    {
+      "slot": 168,
+      "en": "Mirako Feb Friends"
+    },
+    {
+      "slot": 169,
+      "en": "Mirako Feb Love"
+    },
+    {
+      "slot": 170,
+      "en": "Mirako Mar Friends"
+    },
+    {
+      "slot": 171,
+      "en": "Mirako Mar Love"
+    },
+    {
+      "slot": 172,
+      "en": "Mirako Sep"
+    },
+    {
+      "slot": 173,
+      "en": "Konparu Jan Friends"
+    },
+    {
+      "slot": 174,
+      "en": "Konparu Jan Love"
+    },
+    {
+      "slot": 175,
+      "en": "Konparu Oct"
+    },
+    {
+      "slot": 176,
+      "en": "Konparu Nov"
+    },
+    {
+      "slot": 177,
+      "en": "Konparu Dec"
+    },
+    {
+      "slot": 178,
+      "en": "Konparu Dec Friends"
+    },
+    {
+      "slot": 179,
+      "en": "Konparu Dec Love"
+    },
+    {
+      "slot": 180,
+      "en": "Konparu Feb Friends"
+    },
+    {
+      "slot": 181,
+      "en": "Konparu Feb Love"
+    },
+    {
+      "slot": 182,
+      "en": "Konparu Mar Friends"
+    },
+    {
+      "slot": 183,
+      "en": "Konparu Mar Love"
+    },
+    {
+      "slot": 184,
+      "en": "Konparu Sep"
+    },
+    {
+      "slot": 185,
+      "en": "Houoh Jan"
+    },
+    {
+      "slot": 186,
+      "en": "Houoh Oct"
+    },
+    {
+      "slot": 187,
+      "en": "Houoh Nov"
+    },
+    {
+      "slot": 188,
+      "en": "Houoh Dec"
+    },
+    {
+      "slot": 189,
+      "en": "Houoh Feb"
+    },
+    {
+      "slot": 190,
+      "en": "Houoh Mar"
+    },
+    {
+      "slot": 191,
+      "en": "Houoh Sep"
+    }
+  ]
+}

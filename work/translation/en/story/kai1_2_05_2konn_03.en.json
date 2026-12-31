@@ -1,0 +1,112 @@
+{
+  "name": "kai1_2_05_2konn_03.ks",
+  "offset": 25766,
+  "head": 221,
+  "size": 3393,
+  "count": 109,
+  "tag": "0xd32c06beada83401",
+  "source_sha256": "1dfff00d3b6a408465c1bc132ce47ad3ba8500c6cdc256030a407dc787716bbd",
+  "labels": {
+    "102": "Konparu"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 64,
+      "slot": 95,
+      "en": "Is there anything you can't handle, Konparu-kun?"
+    },
+    {
+      "id": "start.002",
+      "speaker": 102,
+      "slot": 80,
+      "en": "...Girls."
+    },
+    {
+      "id": "start.003",
+      "speaker": 64,
+      "slot": 87,
+      "en": "Huh?"
+    },
+    {
+      "id": "start.004",
+      "speaker": 102,
+      "slot": 83,
+      "en": "They're weak. On top of that, they're selfish and cry at the drop of a hat. They're a pain.",
+      "flat": 84
+    },
+    {
+      "id": "start.005",
+      "speaker": 64,
+      "slot": 107,
+      "en": "(Isn't that a little unfair...?)"
+    },
+    {
+      "id": "select01.001",
+      "speaker": 64,
+      "slot": 91,
+      "en": "They're not all like that. There are plenty of girls who are kind and patient, too.",
+      "flat": 92
+    },
+    {
+      "id": "select01.002",
+      "speaker": 64,
+      "slot": 89,
+      "en": "Besides, hearing you say that makes me a little sad...",
+      "flat": 90
+    },
+    {
+      "id": "dummy1.001",
+      "speaker": 102,
+      "slot": 96,
+      "en": "Why are you so quick to take their side?"
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 64,
+      "slot": 85,
+      "en": "Huh? I'm not trying to... I just wanted to say there's more to girls than you think, Konparu-kun.",
+      "flat": 86
+    },
+    {
+      "id": "select02.001",
+      "speaker": 64,
+      "slot": 88,
+      "en": "That's pretty harsh. Did something happen to you?"
+    },
+    {
+      "id": "select02.002",
+      "speaker": 102,
+      "slot": 93,
+      "en": "Nothing in particular. After grade school and middle school, it's the only conclusion I could come to.",
+      "flat": 94
+    },
+    {
+      "id": "select02.003",
+      "speaker": 102,
+      "slot": 81,
+      "en": "They think all they have to do is cry to get their way.",
+      "flat": 82
+    },
+    {
+      "id": "select02.004",
+      "speaker": 64,
+      "slot": 108,
+      "en": "(What kind of girls did he grow up with...?)"
+    },
+    {
+      "id": "select_end.001",
+      "speaker": 102,
+      "slot": 78,
+      "en": "...Anyway, I want nothing to do with girls. Watch out you don't get mixed up with some crazy girl, either.",
+      "flat": 79
+    },
+    {
+      "id": "select_end.002",
+      "speaker": 64,
+      "slot": 105,
+      "en": "(...If Konparu-kun finds out I'm a girl, he might faint.)",
+      "flat": 106
+    }
+  ]
+}

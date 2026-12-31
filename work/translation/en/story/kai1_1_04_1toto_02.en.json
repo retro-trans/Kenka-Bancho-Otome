@@ -1,0 +1,103 @@
+{
+  "name": "kai1_1_04_1toto_02.ks",
+  "offset": 25279,
+  "head": 225,
+  "size": 3456,
+  "count": 111,
+  "tag": "0x2f62f35c26913bb6",
+  "source_sha256": "5b183e030dc963d6bb5125052c3abaeb0810fa208f3649bb462b526b02778d4f",
+  "labels": {
+    "107": "Minowa"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 63,
+      "slot": 100,
+      "en": "What do you think of Shishiku, Totomaru?",
+      "flat": 101
+    },
+    {
+      "id": "start.002",
+      "speaker": 107,
+      "slot": 91,
+      "en": "Well, first thing that comes to mind is it's the number one school for delinquents in the prefecture.",
+      "flat": 92
+    },
+    {
+      "id": "start.003",
+      "speaker": 107,
+      "slot": 82,
+      "en": "They say if you make it to the top here, every punk around will bow down to you.",
+      "flat": 83
+    },
+    {
+      "id": "start.004",
+      "speaker": 63,
+      "slot": 84,
+      "en": "Wow... That's some school."
+    },
+    {
+      "id": "start.005",
+      "speaker": 107,
+      "slot": 87,
+      "en": "That's why everybody wants the top spot! Prove how strong you are with your fists! That's what being a man's all about!",
+      "flat": 88
+    },
+    {
+      "id": "start.006",
+      "speaker": 107,
+      "slot": 89,
+      "en": "So I'm counting on you! First things first, you've gotta take over the first year!",
+      "flat": 90
+    },
+    {
+      "id": "select01.001",
+      "speaker": 63,
+      "slot": 78,
+      "en": "Yeah, I'll do my best. I'm counting on you too, Totomaru.",
+      "flat": 79
+    },
+    {
+      "id": "select01.002",
+      "speaker": 107,
+      "slot": 93,
+      "en": "You don't have to ask! I'm your buddy, remember?",
+      "flat": 94
+    },
+    {
+      "id": "select01.003",
+      "speaker": 107,
+      "slot": 98,
+      "en": "Don't worry. Just stand tall and you'll be fine!",
+      "flat": 99
+    },
+    {
+      "id": "select02.001",
+      "speaker": 63,
+      "slot": 97,
+      "en": "Leave it to me."
+    },
+    {
+      "id": "dummy1.001",
+      "speaker": 107,
+      "slot": 80,
+      "en": "Whoa! Now that's a guy I can count on! Short and sweet, too. Gave me chills!",
+      "flat": 81
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 107,
+      "slot": 85,
+      "en": "With that attitude, you'll be top dog among the first-years in no time!",
+      "flat": 86
+    },
+    {
+      "id": "select_end.001",
+      "speaker": 107,
+      "slot": 95,
+      "en": "I've got your back all the way. Anything you need, just ask!",
+      "flat": 96
+    }
+  ]
+}

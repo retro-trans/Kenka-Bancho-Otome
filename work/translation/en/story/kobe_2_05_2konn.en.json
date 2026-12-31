@@ -1,0 +1,278 @@
+{
+  "name": "kobe_2_05_2konn.ks",
+  "offset": 66667,
+  "head": 371,
+  "size": 6679,
+  "count": 184,
+  "tag": "0x9693652a9e4f9240",
+  "source_sha256": "67b0e191f1b0ab4cce1a37946e270de405f89c07fbde4bf22a8d7fd1187bb960",
+  "labels": {
+    "178": "Konparu"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 97,
+      "slot": 120,
+      "en": "Huh? Is that...?"
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 178,
+      "slot": 146,
+      "en": "Whew... Hm? Oh, Hikaru."
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 97,
+      "slot": 130,
+      "en": "Fancy running into you here. Are you training, Konparu-kun?",
+      "flat": 131
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 178,
+      "slot": 115,
+      "en": "Yeah. I was about to do some strength training..."
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 97,
+      "slot": 113,
+      "en": "Oh, want me to spar with you?"
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 178,
+      "slot": 165,
+      "en": "Would you? I'd appreciate it."
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 97,
+      "slot": 123,
+      "en": "Sure. Let's do it."
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 178,
+      "slot": 145,
+      "en": "Hah... Hah..."
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 97,
+      "slot": 145,
+      "en": "Hah... Hah..."
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 178,
+      "slot": 147,
+      "en": "You really do move well. That was a good tackle, too.",
+      "flat": 148
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 97,
+      "slot": 154,
+      "en": "Really? Hearing that from you gives me a real confidence boost, Konparu-kun.",
+      "flat": 155
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 178,
+      "slot": 137,
+      "en": "It does?"
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 97,
+      "slot": 124,
+      "en": "Yeah, because..."
+    },
+    {
+      "id": "select01.001",
+      "speaker": 97,
+      "slot": 161,
+      "en": "You're so disciplined. It means a lot to get a compliment from someone who's always pushing himself to do better.",
+      "flat": 162
+    },
+    {
+      "id": "dummy2.001",
+      "speaker": 178,
+      "slot": 158,
+      "en": "I wouldn't go that far... but it's nice to hear.",
+      "flat": 159
+    },
+    {
+      "id": "dummy2.002",
+      "speaker": 178,
+      "slot": 141,
+      "en": "You're practically the definition of self-improvement yourself, though.",
+      "flat": 142
+    },
+    {
+      "id": "dummy2.003",
+      "speaker": 97,
+      "slot": 134,
+      "en": "You think so?"
+    },
+    {
+      "id": "dummy2.004",
+      "speaker": 178,
+      "slot": 116,
+      "en": "Yeah. When you hit a wall, you face it head-on instead of running away. That's the kind of person I think you are.",
+      "flat": 117
+    },
+    {
+      "id": "select02.001",
+      "speaker": 97,
+      "slot": 163,
+      "en": "You're strong, Konparu-kun. Of course I'm happy when someone as strong as you compliments me.",
+      "flat": 164
+    },
+    {
+      "id": "select02.002",
+      "speaker": 178,
+      "slot": 128,
+      "en": "You beat me one-on-one, remember? It's strange seeing you that happy about it.",
+      "flat": 129
+    },
+    {
+      "id": "select02.003",
+      "speaker": 97,
+      "slot": 132,
+      "en": "Is it? Then let's keep sparring so we can both get even better.",
+      "flat": 133
+    },
+    {
+      "id": "select02.004",
+      "speaker": 178,
+      "slot": 114,
+      "en": "Yeah. Let's do that."
+    },
+    {
+      "id": "select_end.001",
+      "speaker": 97,
+      "slot": 160,
+      "en": "Are you heading home now, Konparu-kun?"
+    },
+    {
+      "id": "select_end.002",
+      "speaker": 178,
+      "slot": 122,
+      "en": "No. Before that... there's this!"
+    },
+    {
+      "id": "select_end.003",
+      "speaker": 97,
+      "slot": 166,
+      "en": "Oh! Is that... a flyer for the Chinese place on the shopping street?",
+      "flat": 167
+    },
+    {
+      "id": "select_end.004",
+      "speaker": 178,
+      "slot": 118,
+      "en": "Yeah. Looks like they just started offering a student special."
+    },
+    {
+      "id": "select_end.005",
+      "speaker": 178,
+      "slot": 139,
+      "en": "Next on my training schedule, I'm bulking up with triple portions of fried rice and ramen!",
+      "flat": 140
+    },
+    {
+      "id": "select_end.006",
+      "speaker": 97,
+      "slot": 127,
+      "en": "What?!"
+    },
+    {
+      "id": "select_end.007",
+      "speaker": 178,
+      "slot": 156,
+      "en": "Middle and high school boys get triple the food for the regular price. Can't pass that up.",
+      "flat": 157
+    },
+    {
+      "id": "select_end.008",
+      "speaker": 97,
+      "slot": 183,
+      "en": "(He's got that fire in his eyes...!)"
+    },
+    {
+      "id": "select_end.009",
+      "speaker": 97,
+      "slot": 143,
+      "en": "But isn't triple a bit much? And you're getting both fried rice AND ramen...",
+      "flat": 144
+    },
+    {
+      "id": "select_end.010",
+      "speaker": 178,
+      "slot": 121,
+      "en": "No. This is as much a part of training as anything else."
+    },
+    {
+      "id": "select_end.011",
+      "speaker": 178,
+      "slot": 152,
+      "en": "I'll see it through to the end...! Want to come along?",
+      "flat": 153
+    },
+    {
+      "id": "select_end.012",
+      "speaker": 97,
+      "slot": 126,
+      "en": "What?! Um, I don't know about that..."
+    },
+    {
+      "id": "select_end.013",
+      "speaker": 178,
+      "slot": 149,
+      "en": "Putting on some weight would give you all kinds of advantages."
+    },
+    {
+      "id": "select_end.014",
+      "speaker": 97,
+      "slot": 135,
+      "en": "Maybe, but... Oh, my stomach's a little upset today.",
+      "flat": 136
+    },
+    {
+      "id": "select_end.015",
+      "speaker": 178,
+      "slot": 138,
+      "en": "I see."
+    },
+    {
+      "id": "select_end.016",
+      "speaker": 97,
+      "slot": 181,
+      "en": "(Sorry, Konparu-kun. But I don't want to gain weight!)",
+      "flat": 182
+    },
+    {
+      "id": "select_end.017",
+      "speaker": 97,
+      "slot": 150,
+      "en": "I'll spar with you anytime, though! Just ask.",
+      "flat": 151
+    },
+    {
+      "id": "select_end.018",
+      "speaker": 178,
+      "slot": 119,
+      "en": "Yeah. I look forward to it."
+    },
+    {
+      "id": "select_end.019",
+      "speaker": 97,
+      "slot": 125,
+      "en": "Me too!"
+    }
+  ]
+}

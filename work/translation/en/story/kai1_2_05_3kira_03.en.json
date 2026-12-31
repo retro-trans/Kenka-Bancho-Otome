@@ -1,0 +1,117 @@
+{
+  "name": "kai1_2_05_3kira_03.ks",
+  "offset": 24980,
+  "head": 219,
+  "size": 3151,
+  "count": 108,
+  "tag": "0xc0d344c765d7f8c1",
+  "source_sha256": "d0a441e5a57c5d14877dd53647eb81910b3f6305b655dcb3c5252ebc2b26d4be",
+  "labels": {
+    "100": "Kira"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 62,
+      "slot": 87,
+      "en": "Nothing ever seems to faze you, Kira-senpai. Is there anything you can't handle?",
+      "flat": 88
+    },
+    {
+      "id": "start.002",
+      "speaker": 100,
+      "slot": 91,
+      "en": "Anything I can't handle...? Birds."
+    },
+    {
+      "id": "start.003",
+      "speaker": 62,
+      "slot": 94,
+      "en": "Birds? Oh, you mean you don't like eating chicken?"
+    },
+    {
+      "id": "start.004",
+      "speaker": 100,
+      "slot": 79,
+      "en": "No... It's the way they look. The way they move."
+    },
+    {
+      "id": "start.005",
+      "speaker": 62,
+      "slot": 106,
+      "en": "(I don't get it, but he's got such a grim look on his face.)",
+      "flat": 107
+    },
+    {
+      "id": "select01.001",
+      "speaker": 62,
+      "slot": 82,
+      "en": "But aren't they cute if you look closely? Like baby chicks. Plush ones are so cute I just want to hug them...",
+      "flat": 83
+    },
+    {
+      "id": "dummy1.001",
+      "speaker": 100,
+      "slot": 76,
+      "en": "...Plush ones?"
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 62,
+      "slot": 77,
+      "en": "Oh, that was just an example! I'm not into stuffed animals or anything!",
+      "flat": 78
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 100,
+      "slot": 95,
+      "en": "Huh. I see."
+    },
+    {
+      "id": "select02.001",
+      "speaker": 62,
+      "slot": 92,
+      "en": "That's unusual. I don't think I know anyone else who has a problem with birds.",
+      "flat": 93
+    },
+    {
+      "id": "select02.002",
+      "speaker": 100,
+      "slot": 80,
+      "en": "Maybe. Doesn't change the fact that I can't stand them."
+    },
+    {
+      "id": "select02.003",
+      "speaker": 100,
+      "slot": 85,
+      "en": "Why do we have to share the same earth...? It's beyond me.",
+      "flat": 86
+    },
+    {
+      "id": "select02.004",
+      "speaker": 62,
+      "slot": 105,
+      "en": "(H-he hates them that much...?)"
+    },
+    {
+      "id": "select_end.001",
+      "speaker": 100,
+      "slot": 84,
+      "en": "Are we done? I feel sick."
+    },
+    {
+      "id": "select_end.002",
+      "speaker": 62,
+      "slot": 81,
+      "en": "That bad...?"
+    },
+    {
+      "id": "select_end.003",
+      "speaker": 62,
+      "slot": 89,
+      "en": "Well, all I found out is that he hates birds.",
+      "flat": 90
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "name": "kai1_4_07_4mira_01.ks",
+  "offset": 24276,
+  "head": 217,
+  "size": 3878,
+  "count": 107,
+  "tag": "0xc8b27b63f16f1653",
+  "source_sha256": "0d465fd6a6ae184523013070d9ed545fe90e9427eb9b03a31223f927490fc372",
+  "labels": {
+    "103": "Mirako"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 62,
+      "slot": 82,
+      "en": "Why do you keep asking if I'm a girl? I don't see what it's got to do with you.",
+      "flat": 83
+    },
+    {
+      "id": "start.002",
+      "speaker": 103,
+      "slot": 79,
+      "en": "Because it's fun, obviously. A girl dressing up as a guy to go to an all-boys school? That's straight out of a manga or a video game.",
+      "flat": 80
+    },
+    {
+      "id": "start.003",
+      "speaker": 103,
+      "slot": 77,
+      "en": "Besides, I get such great reactions when I tease you. C'mon, just admit it already.",
+      "flat": 78
+    },
+    {
+      "id": "start.004",
+      "speaker": 62,
+      "slot": 81,
+      "en": "You can say what you want, but..."
+    },
+    {
+      "id": "select01.001",
+      "speaker": 62,
+      "slot": 92,
+      "en": "I'm not a girl."
+    },
+    {
+      "id": "select01.002",
+      "speaker": 103,
+      "slot": 86,
+      "en": "Wow, stubborn, aren't we? Wonder how long you can keep up the tough act.",
+      "flat": 87
+    },
+    {
+      "id": "select01.003",
+      "speaker": 103,
+      "slot": 88,
+      "en": "Well, that's fine. Breaking through it is half the fun.",
+      "flat": 89
+    },
+    {
+      "id": "select02.001",
+      "speaker": 62,
+      "slot": 93,
+      "en": "I'm not going to back down."
+    },
+    {
+      "id": "select02.002",
+      "speaker": 62,
+      "slot": 96,
+      "en": "All the first-years have accepted me as their leader. I don't want to betray their trust.",
+      "flat": 97
+    },
+    {
+      "id": "dummy1.001",
+      "speaker": 103,
+      "slot": 84,
+      "en": "Hmm, nice speech. But if you think that'll get me to back off, you're dead wrong.",
+      "flat": 85
+    },
+    {
+      "id": "select_end.001",
+      "speaker": 103,
+      "slot": 75,
+      "en": "I WILL find out who you really are. Better brace yourself.",
+      "flat": 76
+    },
+    {
+      "id": "select_end.002",
+      "speaker": 62,
+      "slot": 94,
+      "en": "Okay... But you can ask as many times as you want. My answer won't change!",
+      "flat": 95
+    },
+    {
+      "id": "select_end.003",
+      "speaker": 103,
+      "slot": 90,
+      "en": "Okay. Then I've got a few tricks to try. Look forward to it.",
+      "flat": 91
+    }
+  ]
+}

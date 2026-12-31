@@ -1,0 +1,2794 @@
+{
+  "name": "config017",
+  "offset": 17432,
+  "head": 1648,
+  "size": 24526,
+  "count": 822,
+  "tag": "0x342bc7da85b8b25f",
+  "source_sha256": "5679ed06d613df9e559ff87f0edd4d05352af700de01827391bebfce9e997544",
+  "notes": "21 sets of 19 replies. Opponent list index 9 has no lines. Slot 494 is the named Minowa variant. Leave internal reaction labels, voice IDs and emotion keys unchanged.",
+  "rows": [
+    {
+      "slot": 400,
+      "voice": [
+        "30_tank_yab_08"
+      ],
+      "en": "..."
+    },
+    {
+      "slot": 401,
+      "voice": [
+        "09_tank_tato_09"
+      ],
+      "en": "...Huh?"
+    },
+    {
+      "slot": 402,
+      "voice": [
+        "09_tank_tato_07"
+      ],
+      "en": "...Enough. Shut up."
+    },
+    {
+      "slot": 403,
+      "voice": [
+        "30_tank_yab_06"
+      ],
+      "en": "...Get to the point."
+    },
+    {
+      "slot": 404,
+      "voice": [
+        "29_tank_yaa_05"
+      ],
+      "en": "...What was that?"
+    },
+    {
+      "slot": 405,
+      "voice": [
+        "23_tank_tab1_10"
+      ],
+      "en": "...What's the big idea?"
+    },
+    {
+      "slot": 406,
+      "voice": [
+        "29_tank_yaa_08"
+      ],
+      "en": "...Makes no sense."
+    },
+    {
+      "slot": 407,
+      "voice": [
+        "02_tank_kanh_02"
+      ],
+      "en": "Fine. I'll take you on!"
+    },
+    {
+      "slot": 408,
+      "voice": [
+        "31_tank_tab2_05"
+      ],
+      "en": "Shut up! Get lost!"
+    },
+    {
+      "slot": 409,
+      "voice": [
+        "04_tank_mira_09"
+      ],
+      "en": "Huh...? Isn't that cheating?"
+    },
+    {
+      "slot": 410,
+      "voice": [
+        "14_tank_tate_15"
+      ],
+      "en": "T-Threats won't work on me!"
+    },
+    {
+      "slot": 411,
+      "voice": [
+        "21_tank_gaa_02"
+      ],
+      "en": "Damn it! I'm not going down!"
+    },
+    {
+      "slot": 412,
+      "voice": [
+        "30_tank_yab_15"
+      ],
+      "en": "Watch that tone."
+    },
+    {
+      "slot": 413,
+      "voice": [
+        "25_tank_sia_11"
+      ],
+      "en": "I'm not falling for that!"
+    },
+    {
+      "slot": 414,
+      "voice": [
+        "09_tank_tato_17"
+      ],
+      "en": "It'll take more to break me!"
+    },
+    {
+      "slot": 415,
+      "voice": [
+        "09_tank_tato_06"
+      ],
+      "en": "So that's the kind of guy you are..."
+    },
+    {
+      "slot": 416,
+      "voice": [
+        "24_tank_taa_09"
+      ],
+      "en": "Wha... Huh? You're kidding, right?"
+    },
+    {
+      "slot": 417,
+      "voice": [
+        "22_tank_gab_07"
+      ],
+      "en": "Who do you think you are?!"
+    },
+    {
+      "slot": 418,
+      "voice": [
+        "04_tank_mira_07"
+      ],
+      "en": "Aw, what a buzzkill."
+    },
+    {
+      "slot": 419,
+      "voice": [
+        "30_tank_yab_16"
+      ],
+      "en": "You've gone too far...!"
+    },
+    {
+      "slot": 420,
+      "voice": [
+        "22_tank_gab_09"
+      ],
+      "en": "Cut it out! That's gross!"
+    },
+    {
+      "slot": 421,
+      "voice": [
+        "32_tank_tab3_13"
+      ],
+      "en": "Stop! You trying to kill me?!"
+    },
+    {
+      "slot": 422,
+      "voice": [
+        "15_tank_scrg_13"
+      ],
+      "en": "How the hell would I know?"
+    },
+    {
+      "slot": 423,
+      "voice": [
+        "14_tank_tate_12"
+      ],
+      "en": "I don't remember that stuff!"
+    },
+    {
+      "slot": 424,
+      "voice": [
+        "28_tank_tin_11"
+      ],
+      "en": "Don't tease an old guy like me!"
+    },
+    {
+      "slot": 425,
+      "voice": [
+        "21_tank_gaa_17"
+      ],
+      "en": "You mean that for real?!"
+    },
+    {
+      "slot": 426,
+      "voice": [
+        "22_tank_gab_12"
+      ],
+      "en": "Even I know that!"
+    },
+    {
+      "slot": 427,
+      "voice": [
+        "27_tank_sic_08"
+      ],
+      "en": "So this is what they call cringe..."
+    },
+    {
+      "slot": 428,
+      "voice": [
+        "26_tank_sib_03"
+      ],
+      "en": "I'm just as cool as you!"
+    },
+    {
+      "slot": 429,
+      "voice": [
+        "09_tank_tato_15"
+      ],
+      "en": "Trying to scare me?!"
+    },
+    {
+      "slot": 430,
+      "voice": [
+        "24_tank_taa_15"
+      ],
+      "en": "Like I'd be scared!"
+    },
+    {
+      "slot": 431,
+      "voice": [
+        "29_tank_yaa_04"
+      ],
+      "en": "That fire in your eyes... Damn!"
+    },
+    {
+      "slot": 432,
+      "voice": [
+        "03_tank_kira_14"
+      ],
+      "en": "You plan to teach me?"
+    },
+    {
+      "slot": 433,
+      "voice": [
+        "15_tank_scrg_02"
+      ],
+      "en": "Beating you should be worth it."
+    },
+    {
+      "slot": 434,
+      "voice": [
+        "32_tank_tab3_14"
+      ],
+      "en": "Like hell I'm gonna study!"
+    },
+    {
+      "slot": 435,
+      "voice": [
+        "11_tank_hebi_14"
+      ],
+      "en": "Enough with the studying."
+    },
+    {
+      "slot": 436,
+      "voice": [
+        "26_tank_sib_13"
+      ],
+      "en": "Are you here to fight or what?!"
+    },
+    {
+      "slot": 437,
+      "voice": [
+        "32_tank_tab3_11"
+      ],
+      "en": "Like I'd be happy to hear that!"
+    },
+    {
+      "slot": 438,
+      "voice": [
+        "32_tank_tab3_17"
+      ],
+      "en": "Your fists better be tough, too!"
+    },
+    {
+      "slot": 439,
+      "voice": [
+        "26_tank_sib_18"
+      ],
+      "en": "Even a dog on a walk finds trouble."
+    },
+    {
+      "slot": 440,
+      "voice": [
+        "02_tank_kanh_19"
+      ],
+      "en": "A man's word is iron."
+    },
+    {
+      "slot": 441,
+      "voice": [
+        "15_tank_scrg_17"
+      ],
+      "en": "Trying to sound like a bancho?"
+    },
+    {
+      "slot": 442,
+      "voice": [
+        "31_tank_tab2_14"
+      ],
+      "en": "Acting all serious, huh?!"
+    },
+    {
+      "slot": 443,
+      "voice": [
+        "26_tank_sib_04"
+      ],
+      "en": "Enough with the lectures!"
+    },
+    {
+      "slot": 444,
+      "voice": [
+        "26_tank_sib_11"
+      ],
+      "en": "Like I'd fall for that cutesy act!"
+    },
+    {
+      "slot": 445,
+      "voice": [
+        "01_tank_mino_06"
+      ],
+      "en": "Huh?! What's that mean?"
+    },
+    {
+      "slot": 446,
+      "voice": [
+        "32_tank_tab3_10"
+      ],
+      "en": "Don't just make stuff up!"
+    },
+    {
+      "slot": 447,
+      "voice": [
+        "32_tank_tab3_15"
+      ],
+      "en": "Quit acting tough!"
+    },
+    {
+      "slot": 448,
+      "voice": [
+        "24_tank_taa_03"
+      ],
+      "en": "Think you're tough, huh?!"
+    },
+    {
+      "slot": 449,
+      "voice": [
+        "01_tank_mino_13"
+      ],
+      "en": "Cramming for a test NOW?!"
+    },
+    {
+      "slot": 450,
+      "voice": [
+        "29_tank_yaa_13"
+      ],
+      "en": "Where the hell did that come from?!"
+    },
+    {
+      "slot": 451,
+      "voice": [
+        "25_tank_sia_10"
+      ],
+      "en": "Even for you, that's...!"
+    },
+    {
+      "slot": 452,
+      "voice": [
+        "11_tank_hebi_02"
+      ],
+      "en": "Ooh, you're game..."
+    },
+    {
+      "slot": 453,
+      "voice": [
+        "31_tank_tab2_03"
+      ],
+      "en": "Shut up and come at me!"
+    },
+    {
+      "slot": 454,
+      "voice": [
+        "15_tank_scrg_14"
+      ],
+      "en": "Go study somewhere else!"
+    },
+    {
+      "slot": 455,
+      "voice": [
+        "22_tank_gab_01"
+      ],
+      "en": "Quit trying to look cool!"
+    },
+    {
+      "slot": 456,
+      "voice": [
+        "11_tank_hebi_01"
+      ],
+      "en": "Heh heh. Love that face!"
+    },
+    {
+      "slot": 457,
+      "voice": [
+        "02_tank_kanh_09"
+      ],
+      "en": "Gah! A sneak attack like that..."
+    },
+    {
+      "slot": 458,
+      "voice": [
+        "09_tank_tato_01"
+      ],
+      "en": "Damn it, I won't lose!"
+    },
+    {
+      "slot": 459,
+      "voice": [
+        "28_tank_tin_02"
+      ],
+      "en": "Grr... I've heard enough!"
+    },
+    {
+      "slot": 460,
+      "voice": [
+        "01_tank_mino_02"
+      ],
+      "en": "Damn! You're fired up!"
+    },
+    {
+      "slot": 461,
+      "voice": [
+        "22_tank_gab_03"
+      ],
+      "en": "I'll give it all I've got, too!"
+    },
+    {
+      "slot": 462,
+      "voice": [
+        "31_tank_tab2_17"
+      ],
+      "en": "That won't make me flinch!"
+    },
+    {
+      "slot": 463,
+      "voice": [
+        "02_tank_kanh_17"
+      ],
+      "en": "What's with the sudden change?!"
+    },
+    {
+      "slot": 464,
+      "voice": [
+        "25_tank_sia_04"
+      ],
+      "en": "I've heard enough!"
+    },
+    {
+      "slot": 465,
+      "voice": [
+        "32_tank_tab3_04"
+      ],
+      "en": "Like I'd be scared of this guy!"
+    },
+    {
+      "slot": 466,
+      "voice": [
+        "15_tank_scrg_07"
+      ],
+      "en": "I'll make this quick."
+    },
+    {
+      "slot": 467,
+      "voice": [
+        "27_tank_sic_02"
+      ],
+      "en": "R-Right back at you!"
+    },
+    {
+      "slot": 468,
+      "voice": [
+        "02_tank_kanh_11"
+      ],
+      "en": "D-Don't say another word!!"
+    },
+    {
+      "slot": 469,
+      "voice": [
+        "23_tank_tab1_16"
+      ],
+      "en": "D-Don't say another word!"
+    },
+    {
+      "slot": 470,
+      "voice": [
+        "31_tank_tab2_10"
+      ],
+      "en": "That's what you're into?!"
+    },
+    {
+      "slot": 471,
+      "voice": [
+        "05_tank_onig_11"
+      ],
+      "en": "Yeah? I could get used to that."
+    },
+    {
+      "slot": 472,
+      "voice": [
+        "31_tank_tab2_04"
+      ],
+      "en": "I'll shut that mouth for you!"
+    },
+    {
+      "slot": 473,
+      "voice": [
+        "32_tank_tab3_03"
+      ],
+      "en": "Hell, even I could say that!"
+    },
+    {
+      "slot": 474,
+      "voice": [
+        "11_tank_hebi_13"
+      ],
+      "en": "I know THAT much, you know."
+    },
+    {
+      "slot": 475,
+      "voice": [
+        "27_tank_sic_01"
+      ],
+      "en": "Think that makes you cool?!"
+    },
+    {
+      "slot": 476,
+      "voice": [
+        "05_tank_onig_06"
+      ],
+      "en": "Can't say I like that."
+    },
+    {
+      "slot": 477,
+      "voice": [
+        "02_tank_kanh_13"
+      ],
+      "en": "What's that supposed to mean?"
+    },
+    {
+      "slot": 478,
+      "voice": [
+        "21_tank_gaa_15"
+      ],
+      "en": "That's what you're like?!"
+    },
+    {
+      "slot": 479,
+      "voice": [
+        "26_tank_sib_10"
+      ],
+      "en": "I'm not into that!"
+    },
+    {
+      "slot": 480,
+      "voice": [
+        "30_tank_yab_04"
+      ],
+      "en": "Gah! I didn't expect such fire...!"
+    },
+    {
+      "slot": 481,
+      "voice": [
+        "21_tank_gaa_01"
+      ],
+      "en": "Gah! That look in your eyes...!"
+    },
+    {
+      "slot": 482,
+      "voice": [
+        "24_tank_taa_02"
+      ],
+      "en": "Gah! You won't shout me down!"
+    },
+    {
+      "slot": 483,
+      "voice": [
+        "25_tank_sia_09"
+      ],
+      "en": "No way my heart just skipped a beat!"
+    },
+    {
+      "slot": 484,
+      "voice": [
+        "02_tank_kanh_10"
+      ],
+      "en": "Wh-What are you saying?!"
+    },
+    {
+      "slot": 485,
+      "voice": [
+        "04_tank_mira_04"
+      ],
+      "en": "Not half bad."
+    },
+    {
+      "slot": 486,
+      "voice": [
+        "29_tank_yaa_03"
+      ],
+      "en": "You've got some nerve!"
+    },
+    {
+      "slot": 487,
+      "voice": [
+        "25_tank_sia_01"
+      ],
+      "en": "Get off your high horse!"
+    },
+    {
+      "slot": 488,
+      "voice": [
+        "02_tank_kanh_14"
+      ],
+      "en": "What was that spell...?"
+    },
+    {
+      "slot": 489,
+      "voice": [
+        "03_tank_kira_17"
+      ],
+      "en": "How could you say that...?!"
+    },
+    {
+      "slot": 490,
+      "voice": [
+        "21_tank_gaa_12"
+      ],
+      "en": "What're you trying to prove?!"
+    },
+    {
+      "slot": 491,
+      "voice": [
+        "04_tank_mira_06"
+      ],
+      "en": "Why'd I get my hopes up?"
+    },
+    {
+      "slot": 492,
+      "voice": [
+        "11_tank_hebi_09"
+      ],
+      "en": "Huh? Come again?"
+    },
+    {
+      "slot": 493,
+      "voice": [
+        "01_tank_mino_05"
+      ],
+      "en": "Quit screwing around!"
+    },
+    {
+      "slot": 494,
+      "voice": [
+        "01_tank_mino_05"
+      ],
+      "en": "Quit screwing around!!"
+    },
+    {
+      "slot": 495,
+      "voice": [
+        "04_tank_mira_13"
+      ],
+      "en": "Hehe. Teach me something more fun."
+    },
+    {
+      "slot": 496,
+      "voice": [
+        "15_tank_scrg_15"
+      ],
+      "en": "Oh, playing tough?"
+    },
+    {
+      "slot": 497,
+      "voice": [
+        "04_tank_mira_16"
+      ],
+      "en": "Oh? Trying to scare me?"
+    },
+    {
+      "slot": 498,
+      "voice": [
+        "30_tank_yab_17"
+      ],
+      "en": "I'll start by shutting you up."
+    },
+    {
+      "slot": 499,
+      "voice": [
+        "26_tank_sib_07"
+      ],
+      "en": "Learn to talk trash!"
+    },
+    {
+      "slot": 500,
+      "voice": [
+        "27_tank_sic_15"
+      ],
+      "en": "Y-You wanna go, punk?!"
+    },
+    {
+      "slot": 501,
+      "voice": [
+        "24_tank_taa_01"
+      ],
+      "en": "That's my line!"
+    },
+    {
+      "slot": 502,
+      "voice": [
+        "05_tank_onig_05"
+      ],
+      "en": "Hm? Did I hear that right?"
+    },
+    {
+      "slot": 503,
+      "voice": [
+        "01_tank_mino_16"
+      ],
+      "en": "Your choice of lines..."
+    },
+    {
+      "slot": 504,
+      "voice": [
+        "05_tank_onig_01"
+      ],
+      "en": "I can feel that fighting spirit!"
+    },
+    {
+      "slot": 505,
+      "voice": [
+        "24_tank_taa_13"
+      ],
+      "en": "What are you, my teacher?!"
+    },
+    {
+      "slot": 506,
+      "voice": [
+        "32_tank_tab3_05"
+      ],
+      "en": "You suck at talking trash!"
+    },
+    {
+      "slot": 507,
+      "voice": [
+        "11_tank_hebi_15"
+      ],
+      "en": "Think that makes you cool?"
+    },
+    {
+      "slot": 508,
+      "voice": [
+        "04_tank_mira_01"
+      ],
+      "en": "Big talk for such a cute face."
+    },
+    {
+      "slot": 509,
+      "voice": [
+        "28_tank_tin_16"
+      ],
+      "en": "Watch how you use those words, kid."
+    },
+    {
+      "slot": 510,
+      "voice": [
+        "24_tank_taa_16"
+      ],
+      "en": "Talk alone won't scare me!"
+    },
+    {
+      "slot": 511,
+      "voice": [
+        "23_tank_tab1_03"
+      ],
+      "en": "You're good with words, at least."
+    },
+    {
+      "slot": 512,
+      "voice": [
+        "23_tank_tab1_02"
+      ],
+      "en": "This guy's pretty good..."
+    },
+    {
+      "slot": 513,
+      "voice": [
+        "23_tank_tab1_01"
+      ],
+      "en": "Tch. Come at me already!"
+    },
+    {
+      "slot": 514,
+      "voice": [
+        "28_tank_tin_03"
+      ],
+      "en": "Tch! Quit playing tough!"
+    },
+    {
+      "slot": 515,
+      "voice": [
+        "11_tank_hebi_17"
+      ],
+      "en": "Ooh, I'm about to wet myself."
+    },
+    {
+      "slot": 516,
+      "voice": [
+        "27_tank_sic_06"
+      ],
+      "en": "Trying to gross me out?"
+    },
+    {
+      "slot": 517,
+      "voice": [
+        "31_tank_tab2_06"
+      ],
+      "en": "Give the bullshit a rest!"
+    },
+    {
+      "slot": 518,
+      "voice": [
+        "14_tank_tate_02"
+      ],
+      "en": "Think you're scaring me?"
+    },
+    {
+      "slot": 519,
+      "voice": [
+        "31_tank_tab2_01"
+      ],
+      "en": "Quit flapping your gums!"
+    },
+    {
+      "slot": 520,
+      "voice": [
+        "01_tank_mino_15"
+      ],
+      "en": "Get that out of a manga?!"
+    },
+    {
+      "slot": 521,
+      "voice": [
+        "02_tank_kanh_01"
+      ],
+      "en": "You're ready, I see."
+    },
+    {
+      "slot": 522,
+      "voice": [
+        "30_tank_yab_02"
+      ],
+      "en": "I'll give you points for guts."
+    },
+    {
+      "slot": 523,
+      "voice": [
+        "25_tank_sia_03"
+      ],
+      "en": "Smooth talker, huh?"
+    },
+    {
+      "slot": 524,
+      "voice": [
+        "04_tank_mira_15"
+      ],
+      "en": "Even your dirty talk's cute."
+    },
+    {
+      "slot": 525,
+      "voice": [
+        "31_tank_tab2_19"
+      ],
+      "en": "Chase two hares and catch neither."
+    },
+    {
+      "slot": 526,
+      "voice": [
+        "30_tank_yab_18"
+      ],
+      "en": "Things come in threes."
+    },
+    {
+      "slot": 527,
+      "voice": [
+        "14_tank_tate_19"
+      ],
+      "en": "To fell a rider, shoot his horse."
+    },
+    {
+      "slot": 528,
+      "voice": [
+        "11_tank_hebi_12"
+      ],
+      "en": "Now? Are you kidding me?"
+    },
+    {
+      "slot": 529,
+      "voice": [
+        "27_tank_sic_04"
+      ],
+      "en": "Quit acting so damn smug!"
+    },
+    {
+      "slot": 530,
+      "voice": [
+        "05_tank_onig_07"
+      ],
+      "en": "Gotta show you how it's done?"
+    },
+    {
+      "slot": 531,
+      "voice": [
+        "09_tank_tato_12"
+      ],
+      "en": "Playing the model student?"
+    },
+    {
+      "slot": 532,
+      "voice": [
+        "29_tank_yaa_14"
+      ],
+      "en": "Go home if you wanna study!"
+    },
+    {
+      "slot": 533,
+      "voice": [
+        "25_tank_sia_14"
+      ],
+      "en": "Telling me to study, huh?!"
+    },
+    {
+      "slot": 534,
+      "voice": [
+        "01_tank_mino_14"
+      ],
+      "en": "Wanna take me on in class?"
+    },
+    {
+      "slot": 535,
+      "voice": [
+        "21_tank_gaa_14"
+      ],
+      "en": "To hell with studying!"
+    },
+    {
+      "slot": 536,
+      "voice": [
+        "24_tank_taa_10"
+      ],
+      "en": "Like that'd throw me off!"
+    },
+    {
+      "slot": 537,
+      "voice": [
+        "30_tank_yab_10"
+      ],
+      "en": "Trying to throw me off?"
+    },
+    {
+      "slot": 538,
+      "voice": [
+        "15_tank_scrg_18"
+      ],
+      "en": "Winners are heroes, losers outlaws."
+    },
+    {
+      "slot": 539,
+      "voice": [
+        "22_tank_gab_19"
+      ],
+      "en": "Love your child? Let 'em travel."
+    },
+    {
+      "slot": 540,
+      "voice": [
+        "24_tank_taa_17"
+      ],
+      "en": "That's some big talk!"
+    },
+    {
+      "slot": 541,
+      "voice": [
+        "25_tank_sia_18"
+      ],
+      "en": "Love breeds skill."
+    },
+    {
+      "slot": 542,
+      "voice": [
+        "21_tank_gaa_03"
+      ],
+      "en": "Watch your damn mouth!"
+    },
+    {
+      "slot": 543,
+      "voice": [
+        "30_tank_yab_01"
+      ],
+      "en": "You get a passing grade for spirit."
+    },
+    {
+      "slot": 544,
+      "voice": [
+        "30_tank_yab_14"
+      ],
+      "en": "I've got a decent education."
+    },
+    {
+      "slot": 545,
+      "voice": [
+        "25_tank_sia_12"
+      ],
+      "en": "A student's duty is to study, huh?"
+    },
+    {
+      "slot": 546,
+      "voice": [
+        "24_tank_taa_14"
+      ],
+      "en": "Cut it out with the big words!"
+    },
+    {
+      "slot": 547,
+      "voice": [
+        "27_tank_sic_16"
+      ],
+      "en": "Too late for threats!"
+    },
+    {
+      "slot": 548,
+      "voice": [
+        "29_tank_yaa_11"
+      ],
+      "en": "Go play lovebirds somewhere else!"
+    },
+    {
+      "slot": 549,
+      "voice": [
+        "28_tank_tin_06"
+      ],
+      "en": "That makes no sense!"
+    },
+    {
+      "slot": 550,
+      "voice": [
+        "27_tank_sic_13"
+      ],
+      "en": "I threw my textbooks out!"
+    },
+    {
+      "slot": 551,
+      "voice": [
+        "29_tank_yaa_06"
+      ],
+      "en": "That what the kids say now?"
+    },
+    {
+      "slot": 552,
+      "voice": [
+        "29_tank_yaa_16"
+      ],
+      "en": "You really think I'm a joke?"
+    },
+    {
+      "slot": 553,
+      "voice": [
+        "29_tank_yaa_01"
+      ],
+      "en": "You really wanna pick a fight!"
+    },
+    {
+      "slot": 554,
+      "voice": [
+        "15_tank_scrg_11"
+      ],
+      "en": "Are you serious?"
+    },
+    {
+      "slot": 555,
+      "voice": [
+        "01_tank_mino_03"
+      ],
+      "en": "This is gonna be fun!"
+    },
+    {
+      "slot": 556,
+      "voice": [
+        "03_tank_kira_03"
+      ],
+      "en": "All fired up, huh?"
+    },
+    {
+      "slot": 557,
+      "voice": [
+        "14_tank_tate_03"
+      ],
+      "en": "I'm not backing down to a glare!"
+    },
+    {
+      "slot": 558,
+      "voice": [
+        "02_tank_kanh_03"
+      ],
+      "en": "A worthy opponent!"
+    },
+    {
+      "slot": 559,
+      "voice": [
+        "09_tank_tato_19"
+      ],
+      "en": "Give up flesh to break bone."
+    },
+    {
+      "slot": 560,
+      "voice": [
+        "14_tank_tate_01"
+      ],
+      "en": "Threats won't work on me!"
+    },
+    {
+      "slot": 561,
+      "voice": [
+        "27_tank_sic_03"
+      ],
+      "en": "You mouthy little punk!"
+    },
+    {
+      "slot": 562,
+      "voice": [
+        "29_tank_yaa_02"
+      ],
+      "en": "I see you're dead serious."
+    },
+    {
+      "slot": 563,
+      "voice": [
+        "11_tank_hebi_04"
+      ],
+      "en": "Someone's got a mouth on him."
+    },
+    {
+      "slot": 564,
+      "voice": [
+        "23_tank_tab1_17"
+      ],
+      "en": "Like hell I'm running away!"
+    },
+    {
+      "slot": 565,
+      "voice": [
+        "26_tank_sib_17"
+      ],
+      "en": "You're the one who's scared, huh?"
+    },
+    {
+      "slot": 566,
+      "voice": [
+        "03_tank_kira_10"
+      ],
+      "en": "Caught me off guard. Well played."
+    },
+    {
+      "slot": 567,
+      "voice": [
+        "26_tank_sib_16"
+      ],
+      "en": "I'm not shaking!"
+    },
+    {
+      "slot": 568,
+      "voice": [
+        "28_tank_tin_10"
+      ],
+      "en": "You outta your mind?!"
+    },
+    {
+      "slot": 569,
+      "voice": [
+        "23_tank_tab1_14"
+      ],
+      "en": "Looks like you've got brains."
+    },
+    {
+      "slot": 570,
+      "voice": [
+        "25_tank_sia_16"
+      ],
+      "en": "Cute face, filthy mouth!"
+    },
+    {
+      "slot": 571,
+      "voice": [
+        "23_tank_tab1_11"
+      ],
+      "en": "Quit talking nonsense."
+    },
+    {
+      "slot": 573,
+      "voice": [
+        "09_tank_tato_08"
+      ],
+      "en": "Oh, yeah...?"
+    },
+    {
+      "slot": 574,
+      "voice": [
+        "30_tank_yab_09"
+      ],
+      "en": "Out of the question."
+    },
+    {
+      "slot": 575,
+      "voice": [
+        "04_tank_mira_12"
+      ],
+      "en": "Wait, do you think I'm dumb?"
+    },
+    {
+      "slot": 576,
+      "voice": [
+        "15_tank_scrg_05"
+      ],
+      "en": "You disappoint me."
+    },
+    {
+      "slot": 577,
+      "voice": [
+        "15_tank_scrg_12"
+      ],
+      "en": "Ah, I'll pass on that."
+    },
+    {
+      "slot": 578,
+      "voice": [
+        "28_tank_tin_14"
+      ],
+      "en": "Quit playing the good kid!"
+    },
+    {
+      "slot": 579,
+      "voice": [
+        "03_tank_kira_13"
+      ],
+      "en": "Good attitude."
+    },
+    {
+      "slot": 580,
+      "voice": [
+        "02_tank_kanh_15"
+      ],
+      "en": "Nice spirit. Impressive."
+    },
+    {
+      "slot": 581,
+      "voice": [
+        "05_tank_onig_02"
+      ],
+      "en": "I like that look."
+    },
+    {
+      "slot": 582,
+      "voice": [
+        "22_tank_gab_15"
+      ],
+      "en": "Where'd THAT come from?!"
+    },
+    {
+      "slot": 583,
+      "voice": [
+        "09_tank_tato_10"
+      ],
+      "en": "No, wait a second."
+    },
+    {
+      "slot": 584,
+      "voice": [
+        "11_tank_hebi_11"
+      ],
+      "en": "Yeah, that's a no from me."
+    },
+    {
+      "slot": 585,
+      "voice": [
+        "28_tank_tin_08"
+      ],
+      "en": "Yikes..."
+    },
+    {
+      "slot": 586,
+      "voice": [
+        "11_tank_hebi_03"
+      ],
+      "en": "Whoa, a little too fired up, huh?"
+    },
+    {
+      "slot": 587,
+      "voice": [
+        "28_tank_tin_09"
+      ],
+      "en": "WHAAAAAT?!"
+    },
+    {
+      "slot": 588,
+      "voice": [
+        "14_tank_tate_09"
+      ],
+      "en": "Huh?! What did you say?!"
+    },
+    {
+      "slot": 589,
+      "voice": [
+        "24_tank_taa_12"
+      ],
+      "en": "Huh? What was that?"
+    },
+    {
+      "slot": 590,
+      "voice": [
+        "01_tank_mino_08"
+      ],
+      "en": "O-Oh, right..."
+    },
+    {
+      "slot": 591,
+      "voice": [
+        "15_tank_scrg_08"
+      ],
+      "en": "Hey, now..."
+    },
+    {
+      "slot": 592,
+      "voice": [
+        "15_tank_scrg_01"
+      ],
+      "en": "Oh, big talk."
+    },
+    {
+      "slot": 593,
+      "voice": [
+        "32_tank_tab3_16"
+      ],
+      "en": "You're the real deal?!"
+    },
+    {
+      "slot": 594,
+      "voice": [
+        "29_tank_yaa_09"
+      ],
+      "en": "You messing with me?"
+    },
+    {
+      "slot": 595,
+      "voice": [
+        "24_tank_taa_04"
+      ],
+      "en": "Spare me the corny lines!"
+    },
+    {
+      "slot": 596,
+      "voice": [
+        "09_tank_tato_14"
+      ],
+      "en": "Tch. You won't shake me!"
+    },
+    {
+      "slot": 597,
+      "voice": [
+        "03_tank_kira_02"
+      ],
+      "en": "Tch. Not bad...!"
+    },
+    {
+      "slot": 598,
+      "voice": [
+        "29_tank_yaa_17"
+      ],
+      "en": "I do this for a living, kid."
+    },
+    {
+      "slot": 600,
+      "voice": [
+        "32_tank_tab3_06"
+      ],
+      "en": "You little runt!"
+    },
+    {
+      "slot": 601,
+      "voice": [
+        "25_tank_sia_02"
+      ],
+      "en": "Don't think you've won yet."
+    },
+    {
+      "slot": 602,
+      "voice": [
+        "22_tank_gab_04"
+      ],
+      "en": "Shut up already!"
+    },
+    {
+      "slot": 603,
+      "voice": [
+        "04_tank_mira_08"
+      ],
+      "en": "O-Oh, okay..."
+    },
+    {
+      "slot": 604,
+      "voice": [
+        "26_tank_sib_08"
+      ],
+      "en": "I see..."
+    },
+    {
+      "slot": 605,
+      "voice": [
+        "14_tank_tate_04"
+      ],
+      "en": "Looks like you're serious, too."
+    },
+    {
+      "slot": 606,
+      "voice": [
+        "14_tank_tate_16"
+      ],
+      "en": "Like that's gonna scare me!"
+    },
+    {
+      "slot": 607,
+      "voice": [
+        "11_tank_hebi_16"
+      ],
+      "en": "That's quite a mouth on you."
+    },
+    {
+      "slot": 608,
+      "voice": [
+        "05_tank_onig_10"
+      ],
+      "en": "I'll take those feelings to heart."
+    },
+    {
+      "slot": 609,
+      "voice": [
+        "29_tank_yaa_12"
+      ],
+      "en": "Any grown-up knows that much."
+    },
+    {
+      "slot": 610,
+      "voice": [
+        "14_tank_tate_13"
+      ],
+      "en": "That's playing dirty!"
+    },
+    {
+      "slot": 611,
+      "voice": [
+        "01_tank_mino_10"
+      ],
+      "en": "You say that and I..."
+    },
+    {
+      "slot": 612,
+      "voice": [
+        "28_tank_tin_04"
+      ],
+      "en": "Took the words outta my mouth!"
+    },
+    {
+      "slot": 613,
+      "voice": [
+        "01_tank_mino_07"
+      ],
+      "en": "Think that'll scare me?"
+    },
+    {
+      "slot": 614,
+      "voice": [
+        "01_tank_mino_12"
+      ],
+      "en": "Everybody knows that!"
+    },
+    {
+      "slot": 615,
+      "voice": [
+        "03_tank_kira_16"
+      ],
+      "en": "You shouldn't say things like that."
+    },
+    {
+      "slot": 616,
+      "voice": [
+        "09_tank_tato_02"
+      ],
+      "en": "You can't scare me off that easy!"
+    },
+    {
+      "slot": 617,
+      "voice": [
+        "14_tank_tate_17"
+      ],
+      "en": "Quit glaring at me like that!"
+    },
+    {
+      "slot": 618,
+      "voice": [
+        "04_tank_mira_17"
+      ],
+      "en": "Hey, don't threaten an idol!"
+    },
+    {
+      "slot": 619,
+      "voice": [
+        "11_tank_hebi_06"
+      ],
+      "en": "Kinda creeping me out here."
+    },
+    {
+      "slot": 620,
+      "voice": [
+        "15_tank_scrg_04"
+      ],
+      "en": "Tch. Quite a mouth on you."
+    },
+    {
+      "slot": 621,
+      "voice": [
+        "09_tank_tato_16"
+      ],
+      "en": "Damn, that's one hell of a glare...!"
+    },
+    {
+      "slot": 622,
+      "voice": [
+        "28_tank_tin_07"
+      ],
+      "en": "What a damn fool!"
+    },
+    {
+      "slot": 623,
+      "voice": [
+        "14_tank_tate_05"
+      ],
+      "en": "What's that supposed to mean?"
+    },
+    {
+      "slot": 624,
+      "voice": [
+        "02_tank_kanh_06"
+      ],
+      "en": "What are you playing at?"
+    },
+    {
+      "slot": 625,
+      "voice": [
+        "30_tank_yab_05"
+      ],
+      "en": "What's that mean?"
+    },
+    {
+      "slot": 626,
+      "voice": [
+        "25_tank_sia_17"
+      ],
+      "en": "Bet you're all talk!"
+    },
+    {
+      "slot": 627,
+      "voice": [
+        "22_tank_gab_11"
+      ],
+      "en": "Wha-- Uh..."
+    },
+    {
+      "slot": 628,
+      "voice": [
+        "01_tank_mino_09"
+      ],
+      "en": "Wha-- Where'd that come from?!"
+    },
+    {
+      "slot": 629,
+      "voice": [
+        "24_tank_taa_05"
+      ],
+      "en": "What're you talking about?"
+    },
+    {
+      "slot": 630,
+      "voice": [
+        "03_tank_kira_09"
+      ],
+      "en": "You... what...?"
+    },
+    {
+      "slot": 631,
+      "voice": [
+        "09_tank_tato_03"
+      ],
+      "en": "What's with all this pressure...?!"
+    },
+    {
+      "slot": 632,
+      "voice": [
+        "02_tank_kanh_08"
+      ],
+      "en": "What was that...?"
+    },
+    {
+      "slot": 633,
+      "voice": [
+        "31_tank_tab2_09"
+      ],
+      "en": "What'd you say?!"
+    },
+    {
+      "slot": 634,
+      "voice": [
+        "32_tank_tab3_01"
+      ],
+      "en": "What did you just say...?!"
+    },
+    {
+      "slot": 635,
+      "voice": [
+        "22_tank_gab_02"
+      ],
+      "en": "What'd you say?!"
+    },
+    {
+      "slot": 636,
+      "voice": [
+        "27_tank_sic_14"
+      ],
+      "en": "What, you bragging?!"
+    },
+    {
+      "slot": 637,
+      "voice": [
+        "03_tank_kira_01"
+      ],
+      "en": "Such intensity...!"
+    },
+    {
+      "slot": 638,
+      "voice": [
+        "23_tank_tab1_12"
+      ],
+      "en": "Why bring that up now?"
+    },
+    {
+      "slot": 639,
+      "voice": [
+        "09_tank_tato_13"
+      ],
+      "en": "What's the big idea?"
+    },
+    {
+      "slot": 640,
+      "voice": [
+        "29_tank_yaa_15"
+      ],
+      "en": "What's this little act?"
+    },
+    {
+      "slot": 641,
+      "voice": [
+        "14_tank_tate_08"
+      ],
+      "en": "Uh, right..."
+    },
+    {
+      "slot": 642,
+      "voice": [
+        "03_tank_kira_08"
+      ],
+      "en": "*Sigh*..."
+    },
+    {
+      "slot": 643,
+      "voice": [
+        "31_tank_tab2_08"
+      ],
+      "en": "*Siiigh*..."
+    },
+    {
+      "slot": 644,
+      "voice": [
+        "21_tank_gaa_09"
+      ],
+      "en": "WHAAAAT?!"
+    },
+    {
+      "slot": 645,
+      "voice": [
+        "05_tank_onig_17"
+      ],
+      "en": "Haha! Trying to threaten ME?"
+    },
+    {
+      "slot": 646,
+      "voice": [
+        "04_tank_mira_03"
+      ],
+      "en": "Whoo! So cool!"
+    },
+    {
+      "slot": 647,
+      "voice": [
+        "14_tank_tate_06"
+      ],
+      "en": "You joke around too much."
+    },
+    {
+      "slot": 648,
+      "voice": [
+        "02_tank_kanh_07"
+      ],
+      "en": "Keep joking and I'll leave."
+    },
+    {
+      "slot": 649,
+      "voice": [
+        "09_tank_tato_05"
+      ],
+      "en": "Quit screwing around!"
+    },
+    {
+      "slot": 650,
+      "voice": [
+        "26_tank_sib_02"
+      ],
+      "en": "Cut the crap!"
+    },
+    {
+      "slot": 651,
+      "voice": [
+        "02_tank_kanh_16"
+      ],
+      "en": "Heh... How retro."
+    },
+    {
+      "slot": 652,
+      "voice": [
+        "24_tank_taa_08"
+      ],
+      "en": "Huh..."
+    },
+    {
+      "slot": 653,
+      "voice": [
+        "04_tank_mira_10"
+      ],
+      "en": "Oh, so that's how you feel."
+    },
+    {
+      "slot": 654,
+      "voice": [
+        "05_tank_onig_13"
+      ],
+      "en": "Hey, you know your stuff."
+    },
+    {
+      "slot": 655,
+      "voice": [
+        "25_tank_sia_08"
+      ],
+      "en": "Oh, yeah...?"
+    },
+    {
+      "slot": 656,
+      "voice": [
+        "11_tank_hebi_05"
+      ],
+      "en": "Huh? What was that?"
+    },
+    {
+      "slot": 657,
+      "voice": [
+        "11_tank_hebi_07"
+      ],
+      "en": "Maybe quit while you're ahead?"
+    },
+    {
+      "slot": 658,
+      "voice": [
+        "03_tank_kira_15"
+      ],
+      "en": "Stop. Threats don't work on me."
+    },
+    {
+      "slot": 659,
+      "voice": [
+        "01_tank_mino_01"
+      ],
+      "en": "Not bad at all!!"
+    },
+    {
+      "slot": 660,
+      "voice": [
+        "05_tank_onig_08"
+      ],
+      "en": "Good grief..."
+    },
+    {
+      "slot": 661,
+      "voice": [
+        "30_tank_yab_03"
+      ],
+      "en": "All right. You've got a fight."
+    },
+    {
+      "slot": 662,
+      "voice": [
+        "30_tank_yab_12"
+      ],
+      "en": "If you know better, go home."
+    },
+    {
+      "slot": 663,
+      "voice": [
+        "11_tank_hebi_10"
+      ],
+      "en": "Wow, you'd really say that?"
+    },
+    {
+      "slot": 664,
+      "voice": [
+        "28_tank_tin_01"
+      ],
+      "en": "What was that, punk?!"
+    },
+    {
+      "slot": 665,
+      "voice": [
+        "21_tank_gaa_13"
+      ],
+      "en": "Like I give a damn!"
+    },
+    {
+      "slot": 666,
+      "voice": [
+        "21_tank_gaa_05"
+      ],
+      "en": "You moron!"
+    },
+    {
+      "slot": 667,
+      "voice": [
+        "05_tank_onig_15"
+      ],
+      "en": "Our family's got more class than that."
+    },
+    {
+      "slot": 668,
+      "voice": [
+        "01_tank_mino_11"
+      ],
+      "en": "Is that how you feel?"
+    },
+    {
+      "slot": 669,
+      "voice": [
+        "22_tank_gab_13"
+      ],
+      "en": "You damn nerd!"
+    },
+    {
+      "slot": 670,
+      "voice": [
+        "26_tank_sib_09"
+      ],
+      "en": "Don't say creepy stuff."
+    },
+    {
+      "slot": 671,
+      "voice": [
+        "26_tank_sib_01"
+      ],
+      "en": "Quit blabbing!"
+    },
+    {
+      "slot": 672,
+      "voice": [
+        "25_tank_sia_07"
+      ],
+      "en": "Yep, you're small fry!"
+    },
+    {
+      "slot": 673,
+      "voice": [
+        "21_tank_gaa_04"
+      ],
+      "en": "Don't think that makes you cool!"
+    },
+    {
+      "slot": 674,
+      "voice": [
+        "27_tank_sic_05"
+      ],
+      "en": "Lame."
+    },
+    {
+      "slot": 675,
+      "voice": [
+        "21_tank_gaa_07"
+      ],
+      "en": "What a damn wimp!"
+    },
+    {
+      "slot": 676,
+      "voice": [
+        "23_tank_tab1_04"
+      ],
+      "en": "Don't think that makes us square!"
+    },
+    {
+      "slot": 677,
+      "voice": [
+        "25_tank_sia_15"
+      ],
+      "en": "That's playing dirty!"
+    },
+    {
+      "slot": 678,
+      "voice": [
+        "25_tank_sia_06"
+      ],
+      "en": "Wet yourself and lose your mind?"
+    },
+    {
+      "slot": 679,
+      "voice": [
+        "23_tank_tab1_15"
+      ],
+      "en": "You're serious, huh?"
+    },
+    {
+      "slot": 680,
+      "voice": [
+        "31_tank_tab2_02"
+      ],
+      "en": "Quit acting tough, punk!"
+    },
+    {
+      "slot": 681,
+      "voice": [
+        "26_tank_sib_06"
+      ],
+      "en": "Is that supposed to be a joke?!"
+    },
+    {
+      "slot": 682,
+      "voice": [
+        "21_tank_gaa_06"
+      ],
+      "en": "Idiot!"
+    },
+    {
+      "slot": 683,
+      "voice": [
+        "32_tank_tab3_08"
+      ],
+      "en": "What an idiot..."
+    },
+    {
+      "slot": 684,
+      "voice": [
+        "23_tank_tab1_08"
+      ],
+      "en": "Are you stupid?"
+    },
+    {
+      "slot": 685,
+      "voice": [
+        "02_tank_kanh_05"
+      ],
+      "en": "Are you mocking me?"
+    },
+    {
+      "slot": 686,
+      "voice": [
+        "27_tank_sic_11",
+        "32_tank_tab3_09",
+        "28_tank_tin_13"
+      ],
+      "en": "You making fun of me?!"
+    },
+    {
+      "slot": 687,
+      "voice": [
+        "27_tank_sic_09"
+      ],
+      "en": "Don't be stupid!"
+    },
+    {
+      "slot": 688,
+      "voice": [
+        "31_tank_tab2_15"
+      ],
+      "en": "Are you trying to kill me?!"
+    },
+    {
+      "slot": 689,
+      "voice": [
+        "27_tank_sic_17"
+      ],
+      "en": "Holy crap!"
+    },
+    {
+      "slot": 691,
+      "voice": [
+        "26_tank_sib_14"
+      ],
+      "en": "Get your head in the game!"
+    },
+    {
+      "slot": 692,
+      "voice": [
+        "05_tank_onig_09"
+      ],
+      "en": "What's gotten into you?"
+    },
+    {
+      "slot": 693,
+      "voice": [
+        "15_tank_scrg_09"
+      ],
+      "en": "What the hell are you up to?"
+    },
+    {
+      "slot": 694,
+      "voice": [
+        "24_tank_taa_18"
+      ],
+      "en": "Who knows what lies ahead?"
+    },
+    {
+      "slot": 695,
+      "voice": [
+        "02_tank_kanh_18"
+      ],
+      "en": "Even heaven yields to resolve."
+    },
+    {
+      "slot": 696,
+      "voice": [
+        "23_tank_tab1_18"
+      ],
+      "en": "Out of the frying pan, into the fire."
+    },
+    {
+      "slot": 697,
+      "voice": [
+        "04_tank_mira_11"
+      ],
+      "en": "A sneak attack? My weak spot."
+    },
+    {
+      "slot": 702,
+      "voice": [
+        "14_tank_tate_18"
+      ],
+      "en": "Stake it all on one throw."
+    },
+    {
+      "slot": 703,
+      "voice": [
+        "22_tank_gab_10"
+      ],
+      "en": "Never open your mouth again!"
+    },
+    {
+      "slot": 704,
+      "voice": [
+        "29_tank_yaa_19"
+      ],
+      "en": "Six of one, half a dozen of the other."
+    },
+    {
+      "slot": 705,
+      "voice": [
+        "05_tank_onig_19"
+      ],
+      "en": "Any land can be your resting place."
+    },
+    {
+      "slot": 706,
+      "voice": [
+        "21_tank_gaa_10"
+      ],
+      "en": "We're in a fight here!"
+    },
+    {
+      "slot": 707,
+      "voice": [
+        "22_tank_gab_14"
+      ],
+      "en": "What's that got to do with this?!"
+    },
+    {
+      "slot": 708,
+      "voice": [
+        "24_tank_taa_07"
+      ],
+      "en": "Try talking to me here!"
+    },
+    {
+      "slot": 709,
+      "voice": [
+        "14_tank_tate_07"
+      ],
+      "en": "Can't even talk to you."
+    },
+    {
+      "slot": 710,
+      "voice": [
+        "25_tank_sia_13"
+      ],
+      "en": "Is this some kind of plan?"
+    },
+    {
+      "slot": 711,
+      "voice": [
+        "30_tank_yab_13"
+      ],
+      "en": "What's your game?"
+    },
+    {
+      "slot": 712,
+      "voice": [
+        "04_tank_mira_05"
+      ],
+      "en": "What's your point?"
+    },
+    {
+      "slot": 713,
+      "voice": [
+        "03_tank_kira_06"
+      ],
+      "en": "What's your point?"
+    },
+    {
+      "slot": 714,
+      "voice": [
+        "23_tank_tab1_05"
+      ],
+      "en": "Come again?"
+    },
+    {
+      "slot": 715,
+      "voice": [
+        "31_tank_tab2_12"
+      ],
+      "en": "What's that? Never heard of it."
+    },
+    {
+      "slot": 716,
+      "voice": [
+        "24_tank_taa_06"
+      ],
+      "en": "What's the big idea?"
+    },
+    {
+      "slot": 717,
+      "voice": [
+        "22_tank_gab_06",
+        "27_tank_sic_10"
+      ],
+      "en": "What're you on about?!"
+    },
+    {
+      "slot": 718,
+      "voice": [
+        "15_tank_scrg_06"
+      ],
+      "en": "What're you on about?"
+    },
+    {
+      "slot": 719,
+      "voice": [
+        "03_tank_kira_11"
+      ],
+      "en": "What do you want me to do?"
+    },
+    {
+      "slot": 720,
+      "voice": [
+        "05_tank_onig_04"
+      ],
+      "en": "Better give it my all, too."
+    },
+    {
+      "slot": 721,
+      "voice": [
+        "02_tank_kanh_04"
+      ],
+      "en": "I don't plan to lose either!"
+    },
+    {
+      "slot": 722,
+      "voice": [
+        "05_tank_onig_03"
+      ],
+      "en": "Think you can beat me?"
+    },
+    {
+      "slot": 723,
+      "voice": [
+        "23_tank_tab1_13"
+      ],
+      "en": "Think you're a model student?"
+    },
+    {
+      "slot": 724,
+      "voice": [
+        "29_tank_yaa_07"
+      ],
+      "en": "This doesn't bode well."
+    },
+    {
+      "slot": 725,
+      "voice": [
+        "29_tank_yaa_10"
+      ],
+      "en": "That's taking the joke too far."
+    },
+    {
+      "slot": 726,
+      "voice": [
+        "31_tank_tab2_11"
+      ],
+      "en": "You're kidding, right?!"
+    },
+    {
+      "slot": 727,
+      "voice": [
+        "15_tank_scrg_10"
+      ],
+      "en": "You're joking, right?"
+    },
+    {
+      "slot": 728,
+      "voice": [
+        "30_tank_yab_11"
+      ],
+      "en": "Enough joking around."
+    },
+    {
+      "slot": 729,
+      "voice": [
+        "03_tank_kira_12"
+      ],
+      "en": "Study while you can."
+    },
+    {
+      "slot": 730,
+      "voice": [
+        "05_tank_onig_14"
+      ],
+      "en": "Save the studying for later."
+    },
+    {
+      "slot": 731,
+      "voice": [
+        "05_tank_onig_12"
+      ],
+      "en": "Good at school, too? Impressive."
+    },
+    {
+      "slot": 733,
+      "voice": [
+        "04_tank_mira_14"
+      ],
+      "en": "Study? I get by on my looks!"
+    },
+    {
+      "slot": 734,
+      "voice": [
+        "03_tank_kira_18"
+      ],
+      "en": "Work hard. Live simply."
+    },
+    {
+      "slot": 735,
+      "voice": [
+        "02_tank_kanh_12"
+      ],
+      "en": "Playing dirty...!"
+    },
+    {
+      "slot": 736,
+      "voice": [
+        "21_tank_gaa_16"
+      ],
+      "en": "What a filthy mouth!"
+    },
+    {
+      "slot": 737,
+      "voice": [
+        "28_tank_tin_18"
+      ],
+      "en": "A little white lie never hurt."
+    },
+    {
+      "slot": 738,
+      "voice": [
+        "32_tank_tab3_18"
+      ],
+      "en": "Nations fall. Mountains and rivers remain."
+    },
+    {
+      "slot": 739,
+      "voice": [
+        "21_tank_gaa_19"
+      ],
+      "en": "One insult deserves another."
+    },
+    {
+      "slot": 740,
+      "voice": [
+        "22_tank_gab_08"
+      ],
+      "en": "You're a weird one."
+    },
+    {
+      "slot": 741,
+      "voice": [
+        "22_tank_gab_16"
+      ],
+      "en": "Talk about a personality change!"
+    },
+    {
+      "slot": 742,
+      "voice": [
+        "03_tank_kira_07"
+      ],
+      "en": "Don't disappoint me."
+    },
+    {
+      "slot": 743,
+      "voice": [
+        "27_tank_sic_12"
+      ],
+      "en": "Cut the weird crap!"
+    },
+    {
+      "slot": 744,
+      "voice": [
+        "14_tank_tate_14"
+      ],
+      "en": "Go back to school!"
+    },
+    {
+      "slot": 745,
+      "voice": [
+        "24_tank_taa_11"
+      ],
+      "en": "I've got a girlfriend."
+    },
+    {
+      "slot": 746,
+      "voice": [
+        "28_tank_tin_19"
+      ],
+      "en": "Regret always comes too late."
+    },
+    {
+      "slot": 747,
+      "voice": [
+        "28_tank_tin_15"
+      ],
+      "en": "Save the speeches!"
+    },
+    {
+      "slot": 748,
+      "voice": [
+        "22_tank_gab_17"
+      ],
+      "en": "I'm not scared of you!"
+    },
+    {
+      "slot": 749,
+      "voice": [
+        "22_tank_gab_18"
+      ],
+      "en": "More haste, less speed."
+    },
+    {
+      "slot": 754,
+      "voice": [
+        "25_tank_sia_05"
+      ],
+      "en": "Wanna embarrass yourself?"
+    },
+    {
+      "slot": 755,
+      "voice": [
+        "21_tank_gaa_11"
+      ],
+      "en": "That makes no damn sense!"
+    },
+    {
+      "slot": 756,
+      "voice": [
+        "26_tank_sib_05"
+      ],
+      "en": "You're not making sense!"
+    },
+    {
+      "slot": 757,
+      "voice": [
+        "28_tank_tin_12"
+      ],
+      "en": "Man, that takes me back!"
+    },
+    {
+      "slot": 758,
+      "voice": [
+        "11_tank_hebi_18"
+      ],
+      "en": "Quick hands, quicker tongue."
+    },
+    {
+      "slot": 759,
+      "voice": [
+        "09_tank_tato_18"
+      ],
+      "en": "Rise again after a fall."
+    },
+    {
+      "slot": 760,
+      "voice": [
+        "01_tank_mino_18"
+      ],
+      "en": "A fist opens into a palm."
+    },
+    {
+      "slot": 761,
+      "voice": [
+        "26_tank_sib_15"
+      ],
+      "en": "Some new kind of joke?"
+    },
+    {
+      "slot": 762,
+      "voice": [
+        "14_tank_tate_11"
+      ],
+      "en": "Got your wires crossed?"
+    },
+    {
+      "slot": 763,
+      "voice": [
+        "27_tank_sic_07"
+      ],
+      "en": "Speak Japanese!"
+    },
+    {
+      "slot": 764,
+      "voice": [
+        "03_tank_kira_05"
+      ],
+      "en": "What a letdown."
+    },
+    {
+      "slot": 765,
+      "voice": [
+        "09_tank_tato_04"
+      ],
+      "en": "I'm coming at you full force!"
+    },
+    {
+      "slot": 766,
+      "voice": [
+        "15_tank_scrg_03"
+      ],
+      "en": "Looks like you'll be fun."
+    },
+    {
+      "slot": 771,
+      "voice": [
+        "27_tank_sic_19"
+      ],
+      "en": "Good things come to those who wait."
+    },
+    {
+      "slot": 772,
+      "voice": [
+        "04_tank_mira_02"
+      ],
+      "en": "You're fired up, huh?"
+    },
+    {
+      "slot": 773,
+      "voice": [
+        "32_tank_tab3_07"
+      ],
+      "en": "Put some damn heart into it!"
+    },
+    {
+      "slot": 774,
+      "voice": [
+        "11_tank_hebi_19"
+      ],
+      "en": "Two fight, a third profits."
+    },
+    {
+      "slot": 775,
+      "voice": [
+        "25_tank_sia_19"
+      ],
+      "en": "Easy money."
+    },
+    {
+      "slot": 776,
+      "voice": [
+        "05_tank_onig_16"
+      ],
+      "en": "Easy. You're not ready for that yet."
+    },
+    {
+      "slot": 777,
+      "voice": [
+        "11_tank_hebi_08"
+      ],
+      "en": "Running a fever...?"
+    },
+    {
+      "slot": 778,
+      "voice": [
+        "26_tank_sib_19"
+      ],
+      "en": "Pearls before swine."
+    },
+    {
+      "slot": 779,
+      "voice": [
+        "09_tank_tato_11"
+      ],
+      "en": "I don't get it..."
+    },
+    {
+      "slot": 780,
+      "voice": [
+        "32_tank_tab3_02"
+      ],
+      "en": "You cocky little punk!"
+    },
+    {
+      "slot": 781,
+      "voice": [
+        "22_tank_gab_05"
+      ],
+      "en": "Go get your head checked!"
+    },
+    {
+      "slot": 782,
+      "voice": [
+        "32_tank_tab3_19"
+      ],
+      "en": "Ignorance is bliss."
+    },
+    {
+      "slot": 783,
+      "voice": [
+        "31_tank_tab2_07"
+      ],
+      "en": "Who gives a damn?!"
+    },
+    {
+      "slot": 784,
+      "voice": [
+        "28_tank_tin_05"
+      ],
+      "en": "Read the damn room!"
+    },
+    {
+      "slot": 785,
+      "voice": [
+        "14_tank_tate_10"
+      ],
+      "en": "I'm hearing things, right?"
+    },
+    {
+      "slot": 786,
+      "voice": [
+        "26_tank_sib_12"
+      ],
+      "en": "You're hurting my ears."
+    },
+    {
+      "slot": 787,
+      "voice": [
+        "01_tank_mino_19"
+      ],
+      "en": "True friends hide nothing."
+    },
+    {
+      "slot": 788,
+      "voice": [
+        "01_tank_mino_17"
+      ],
+      "en": "Threats won't work on me!"
+    },
+    {
+      "slot": 789,
+      "voice": [
+        "28_tank_tin_17"
+      ],
+      "en": "You threatening me?!"
+    },
+    {
+      "slot": 790,
+      "voice": [
+        "31_tank_tab2_18"
+      ],
+      "en": "Sweep it under the rug."
+    },
+    {
+      "slot": 791,
+      "voice": [
+        "21_tank_gaa_18"
+      ],
+      "en": "Dumplings over flowers."
+    },
+    {
+      "slot": 792,
+      "voice": [
+        "04_tank_mira_18"
+      ],
+      "en": "Wild and dazzling."
+    },
+    {
+      "slot": 801,
+      "voice": [
+        "15_tank_scrg_16"
+      ],
+      "en": "Listen to you talk."
+    },
+    {
+      "slot": 802,
+      "voice": [
+        "31_tank_tab2_16"
+      ],
+      "en": "Anybody can talk big!"
+    },
+    {
+      "slot": 803,
+      "voice": [
+        "03_tank_kira_04"
+      ],
+      "en": "Big words."
+    },
+    {
+      "slot": 804,
+      "voice": [
+        "24_tank_taa_19"
+      ],
+      "en": "Some things are best left unsaid."
+    },
+    {
+      "slot": 805,
+      "voice": [
+        "21_tank_gaa_08"
+      ],
+      "en": "Makes no sense..."
+    },
+    {
+      "slot": 806,
+      "voice": [
+        "30_tank_yab_07"
+      ],
+      "en": "This is going nowhere."
+    },
+    {
+      "slot": 807,
+      "voice": [
+        "01_tank_mino_04"
+      ],
+      "en": "Can't let you beat me!"
+    },
+    {
+      "slot": 808,
+      "voice": [
+        "15_tank_scrg_19"
+      ],
+      "en": "Even a galloping horse needs a whip."
+    },
+    {
+      "slot": 809,
+      "voice": [
+        "30_tank_yab_19"
+      ],
+      "en": "Better safe than sorry."
+    },
+    {
+      "slot": 810,
+      "voice": [
+        "23_tank_tab1_07"
+      ],
+      "en": "What's that got to do with it?"
+    },
+    {
+      "slot": 811,
+      "voice": [
+        "32_tank_tab3_12"
+      ],
+      "en": "Quit using big words!"
+    },
+    {
+      "slot": 812,
+      "voice": [
+        "03_tank_kira_19"
+      ],
+      "en": "Dripping water wears away stone."
+    },
+    {
+      "slot": 813,
+      "voice": [
+        "05_tank_onig_18"
+      ],
+      "en": "Aim high."
+    },
+    {
+      "slot": 814,
+      "voice": [
+        "23_tank_tab1_06"
+      ],
+      "en": "Hit your head?"
+    },
+    {
+      "slot": 815,
+      "voice": [
+        "31_tank_tab2_13"
+      ],
+      "en": "You're giving me a headache!"
+    },
+    {
+      "slot": 816,
+      "voice": [
+        "29_tank_yaa_18"
+      ],
+      "en": "In one ear and out the other."
+    },
+    {
+      "slot": 817,
+      "voice": [
+        "23_tank_tab1_19"
+      ],
+      "en": "Even demons shed tears."
+    },
+    {
+      "slot": 818,
+      "voice": [
+        "04_tank_mira_19"
+      ],
+      "en": "One good turn deserves another."
+    },
+    {
+      "slot": 819,
+      "voice": [
+        "23_tank_tab1_09"
+      ],
+      "en": "You're giving me the creeps."
+    },
+    {
+      "slot": 820,
+      "voice": [
+        "27_tank_sic_18"
+      ],
+      "en": "A crane lives 1,000 years, a turtle 10,000."
+    }
+  ]
+}

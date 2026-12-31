@@ -1,0 +1,275 @@
+{
+  "name": "3_06_02_02.ks",
+  "offset": 53467,
+  "head": 389,
+  "size": 8214,
+  "count": 193,
+  "tag": "0x9d6eae5d3811e1af",
+  "source_sha256": "d83f45e93a835e1e3e49fb11b9d5805c5da09348e39d3668a849a6f96cb894f5",
+  "labels": {
+    "188": "Hikaru",
+    "177": "Sakaguchi"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 188,
+      "slot": 153,
+      "en": "Death Parade?"
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 96,
+      "slot": 135,
+      "en": "Yeah. Every school day until the sports festival, we have to protect the first-years so nobody gets hurt...",
+      "flat": 136
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 188,
+      "slot": 148,
+      "en": "Hmm... The sports festival's next Wednesday, right? So that's three days in all.",
+      "flat": 149
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 188,
+      "slot": 143,
+      "en": "And on top of that, you've got to drag Kira out into the spotlight.",
+      "flat": 144
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 96,
+      "slot": 122,
+      "en": "Yeah. Protecting the first-years is hard enough. I don't even know where to start with getting Kira-senpai on board.",
+      "flat": 123
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 188,
+      "slot": 140,
+      "en": "Hey, what's with the defeatist attitude?"
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 188,
+      "slot": 129,
+      "en": "You do remember you'll have to move out if you can't do this, right? If you think you can't, find a way you can.",
+      "flat": 130
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 96,
+      "slot": 121,
+      "en": "Ugh... I know, but..."
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 188,
+      "slot": 145,
+      "en": "Sigh... Totomaru and the others are helping with the first-years, right? So work together and do your best.",
+      "flat": 146
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 188,
+      "slot": 160,
+      "en": "I don't know about Kira, but you could at least try talking to him.",
+      "flat": 161
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 96,
+      "slot": 169,
+      "en": "Oh! Y-you're right. Maybe if I talk to him, it'll be easier than I think...",
+      "flat": 170
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 188,
+      "slot": 151,
+      "en": "Well, let's hope that works."
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 96,
+      "slot": 191,
+      "en": "(Geez! Just when I thought he was cheering me on, he goes and makes me nervous again... Meanie.)",
+      "flat": 192
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 188,
+      "slot": 139,
+      "en": "Still, that's Shishiku for you."
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 96,
+      "slot": 131,
+      "en": "What do you mean?"
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 188,
+      "slot": 165,
+      "en": "These traditions of theirs. They really make you work for that top spot.",
+      "flat": 166
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 188,
+      "slot": 141,
+      "en": "I mean, by the time you've made it through all those rites of passage, you've naturally got what it takes to be a full-fledged yakuza, right?",
+      "flat": 142
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 188,
+      "slot": 167,
+      "en": "Now I get why generations of Onigashimas have sent their sons to Shishiku.",
+      "flat": 168
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 96,
+      "slot": 114,
+      "en": "...You're the one who was supposed to go through all this, Hikaru-kun.",
+      "flat": 115
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 188,
+      "slot": 162,
+      "en": "No thanks. Talking about idols with the girls is much more my style.",
+      "flat": 163
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 96,
+      "slot": 152,
+      "en": "Idols?"
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 188,
+      "slot": 119,
+      "en": "Oh, are you interested, too? I got hooked before I knew it!",
+      "flat": 120
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 188,
+      "slot": 156,
+      "en": "There's this idol group everyone's crazy about at school right now.",
+      "flat": 157
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 188,
+      "slot": 154,
+      "en": "I read up on them just so I could keep up with the conversation, but lately even I think they're hot, and I'm a guy...",
+      "flat": 155
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 96,
+      "slot": 150,
+      "en": "Hmm... So it's a boy band."
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 188,
+      "slot": 137,
+      "en": "Well, yeah. It's an all-girls school. Hehe, the girls promised to show me a concert DVD next time!",
+      "flat": 138
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 96,
+      "slot": 134,
+      "en": "Oh, r-really..."
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 96,
+      "slot": 189,
+      "en": "(Hikaru-kun... I feel like he's getting more and more in touch with his feminine side. I-is he going to be okay?)",
+      "flat": 190
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 177,
+      "slot": 126,
+      "en": "Well, you two sound like you're having fun."
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 188,
+      "slot": 116,
+      "en": "Oh, welcome back, Sakaguchi. All done shopping?"
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 177,
+      "slot": 124,
+      "en": "Yes, I just got in. I'll get started on dinner right away...",
+      "flat": 125
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 177,
+      "slot": 117,
+      "en": "Oh, that's right, Young Miss. There was a letter for you in the mailbox.",
+      "flat": 118
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 96,
+      "slot": 164,
+      "en": "A letter? ...Oh!"
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 96,
+      "slot": 127,
+      "en": "It's from the children's home! The director wrote to me!",
+      "flat": 128
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": null,
+      "slot": 171,
+      "en": "\"It's been a while. How are you getting along? Please come visit when you have time.\"",
+      "flat": 172
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": null,
+      "slot": 173,
+      "en": "\"You left so suddenly. Everyone misses you. Take good care of yourself.\"",
+      "flat": 174
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 96,
+      "slot": 132,
+      "en": "Oh, right... Things have been so hectic since I got kidnapped, I completely forgot...!",
+      "flat": 133
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 177,
+      "slot": 158,
+      "en": "Why don't you pay them a visit this Sunday? I'm sure everyone would be delighted.",
+      "flat": 159
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 96,
+      "slot": 147,
+      "en": "Yes... I think I will!"
+    }
+  ]
+}

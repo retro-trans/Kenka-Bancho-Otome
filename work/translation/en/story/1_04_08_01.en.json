@@ -1,0 +1,40 @@
+{
+  "name": "1_04_08_01.ks",
+  "offset": 8652,
+  "head": 165,
+  "size": 1709,
+  "count": 81,
+  "tag": "0x4d930e172fab0c2a",
+  "source_sha256": "8982c1770cc102a82c1137cba1018775e114ce7607793aaeb92630a29c2d1965",
+  "labels": {},
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 55,
+      "slot": 79,
+      "en": "(It's Friday. The first weekend since the entrance ceremony is finally here.)",
+      "flat": 80
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 55,
+      "slot": 73,
+      "en": "(This might've been the most eventful week of my life.)",
+      "flat": 74
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 55,
+      "slot": 77,
+      "en": "(All I was supposed to do was go to the entrance ceremony. Somehow I ended up switching places with Hikaru-kun.)",
+      "flat": 78
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 55,
+      "slot": 75,
+      "en": "(And now I'm trying to become the top first-year at Shishiku... How much longer can this go on?)",
+      "flat": 76
+    }
+  ]
+}

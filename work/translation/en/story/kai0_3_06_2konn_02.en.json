@@ -1,0 +1,70 @@
+{
+  "name": "kai0_3_06_2konn_02.ks",
+  "offset": 71087,
+  "head": 692,
+  "size": 12439,
+  "count": 344,
+  "tag": "0xe29c3d6226c1b3fa",
+  "source_sha256": "1812e5846f4af3dd5c972b0c643a21382098e767ae5a2622b2dc468356ed4b4c",
+  "labels": {
+    "341": "Konparu"
+  },
+  "rows": [
+    {
+      "id": "repstart.001",
+      "speaker": 262,
+      "slot": 305,
+      "en": "Oh, Konparu-ku--"
+    },
+    {
+      "id": "repstart.002",
+      "speaker": 341,
+      "slot": 315,
+      "en": "Need something?"
+    },
+    {
+      "id": "repstart.003",
+      "speaker": 262,
+      "slot": 314,
+      "en": "Whoa! Don't sneak up on me like that!"
+    },
+    {
+      "id": "repstart.004",
+      "speaker": 341,
+      "slot": 312,
+      "en": "Heh. Your fault for leaving yourself open. Never let your guard down.",
+      "flat": 313
+    },
+    {
+      "id": "repstart.005",
+      "speaker": 262,
+      "slot": 307,
+      "en": "O-okay..."
+    },
+    {
+      "id": "repstart.006",
+      "speaker": 341,
+      "slot": 311,
+      "en": "So? Did you need something?"
+    },
+    {
+      "id": "repstart.007",
+      "speaker": 262,
+      "slot": 308,
+      "en": "No, nothing important. Can we talk for a bit?",
+      "flat": 309
+    },
+    {
+      "id": "repstart.008",
+      "speaker": 341,
+      "slot": 306,
+      "en": "Sure."
+    },
+    {
+      "id": "repstart.009",
+      "speaker": 262,
+      "slot": 310,
+      "en": "Let's see..."
+    }
+  ]
+}

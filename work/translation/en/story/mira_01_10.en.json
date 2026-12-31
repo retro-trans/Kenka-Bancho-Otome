@@ -1,0 +1,3219 @@
+{
+  "name": "mira_01_10.ks",
+  "offset": 747534,
+  "head": 4270,
+  "size": 92684,
+  "count": 1422,
+  "tag": "0x43692a6c23ba6ed9",
+  "source_sha256": "2ee31c1bfb24d97f45764e94865ca46cdef8ea10814bf6af3e67ae808bdaa90b",
+  "labels": {
+    "1238": "Mirako",
+    "1202": "Staff A",
+    "1218": "Host",
+    "1203": "Staff B",
+    "1204": "Producer",
+    "1246": "Minowa",
+    "1251": "Konparu",
+    "1254": "Hikaru",
+    "1219": "Sakaguchi",
+    "1244": "Tatesato",
+    "1245": "Tatesato",
+    "1227": "Uramijima A",
+    "1421": "???"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": null,
+      "slot": 1235,
+      "en": "About a month had passed since we formed our temporary idol duo.",
+      "flat": 1236
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": null,
+      "slot": 1241,
+      "en": "We'd spent September getting the hard parts out of the way, from planning the show to meeting the sponsors. Today was my debut as an idol.",
+      "flat": 1242
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 557,
+      "slot": 1348,
+      "en": "(I chose to do this myself, but now that I'm actually going to be on TV...)",
+      "flat": 1349
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 557,
+      "slot": 1317,
+      "en": "(What do I do? My hands won't stop shaking.)"
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 1238,
+      "slot": 605,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 557,
+      "slot": 1391,
+      "en": "(Is Mirako-senpai asleep? How can he be so relaxed right before we go on...?)",
+      "flat": 1392
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 557,
+      "slot": 689,
+      "en": "Ah!"
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 557,
+      "slot": 1369,
+      "en": "(I dropped my script... Ugh.)"
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 1238,
+      "slot": 620,
+      "en": "...Heh heh. So even you get nervous, huh?"
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 557,
+      "slot": 1169,
+      "en": "Nervous...? You were awake?"
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 1238,
+      "slot": 985,
+      "en": "Yep. Having a great time watching you."
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 557,
+      "slot": 1261,
+      "en": "(Wh-What a terrible hobby...!)"
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 1238,
+      "slot": 702,
+      "en": "Uh-oh. Did I make you mad?"
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 557,
+      "slot": 1118,
+      "en": "I'm not mad, but anyone would be nervous. And here you are enjoying it...",
+      "flat": 1119
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 1238,
+      "slot": 956,
+      "en": "Haha! Can you blame me? I thought you had more nerve than that.",
+      "flat": 957
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 1238,
+      "slot": 941,
+      "en": "Here. Your script."
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 557,
+      "slot": 665,
+      "en": "Oh, thank you..."
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 1238,
+      "slot": 1026,
+      "en": "After that big showdown you pulled off at my concert, I can't believe you're nervous over a little thing like this.",
+      "flat": 1027
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 557,
+      "slot": 768,
+      "en": "A little thing...? I'm going on TV. How am I supposed to stay calm?",
+      "flat": 769
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 1238,
+      "slot": 967,
+      "en": "Hmm. Is that how it works?"
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 557,
+      "slot": 661,
+      "en": "...Don't you ever get nervous, Mirako-senpai?"
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 1238,
+      "slot": 1032,
+      "en": "Me? Never."
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 557,
+      "slot": 1296,
+      "en": "(W-Wow...)"
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 1238,
+      "slot": 871,
+      "en": "So I have no idea how you feel. Honestly, I think you're kind of pathetic.",
+      "flat": 872
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 557,
+      "slot": 1376,
+      "en": "(Pathetic... Ouch. Right through the heart.)"
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 1238,
+      "slot": 983,
+      "en": "But then, if I leave it at that, I'm no different from the way I used to be...",
+      "flat": 984
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 557,
+      "slot": 1140,
+      "en": "Mirako-senpai...? Um, why are you sitting next to me?",
+      "flat": 1141
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 1238,
+      "slot": 1071,
+      "en": "Guess I've got no choice. I'll run through the script with you.",
+      "flat": 1072
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 1238,
+      "slot": 893,
+      "en": "Most of it's ad-libbed, though. Who knows how much good it'll do?",
+      "flat": 894
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 557,
+      "slot": 822,
+      "en": "P-Please! I'd love that!"
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 1238,
+      "slot": 946,
+      "en": "Okay, okay, no need to get all excited. I just don't want you dragging me down.",
+      "flat": 947
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 557,
+      "slot": 842,
+      "en": "I'm still glad. Thank you."
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 557,
+      "slot": 1358,
+      "en": "(\"No different from the way I used to be\"... He's trying to change.)",
+      "flat": 1359
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 1238,
+      "slot": 758,
+      "en": "You can thank me by nailing the taping. First, where you'll be standing...",
+      "flat": 759
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 557,
+      "slot": 934,
+      "en": "Right...!"
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 557,
+      "slot": 1405,
+      "en": "(Maybe it's all in my head, but having him next to me like this makes me feel like I'm not alone.)",
+      "flat": 1406
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 557,
+      "slot": 1336,
+      "en": "(I'm still nervous, but I'm starting to think I can do this.)",
+      "flat": 1337
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 1238,
+      "slot": 1021,
+      "en": "Did you come up with answers for the interview?"
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 557,
+      "slot": 942,
+      "en": "Yes. I had the producer look them over too, and he said they were fine.",
+      "flat": 943
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 1238,
+      "slot": 1035,
+      "en": "You'll look pretty lame if we have to put up cue cards, so make sure you've got them memorized.",
+      "flat": 1036
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 557,
+      "slot": 870,
+      "en": "I-I've got it covered."
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 557,
+      "slot": 1307,
+      "en": "(Probably.)"
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 1238,
+      "slot": 1061,
+      "en": "You just looked away. I bet you were thinking \"probably\" or something, weren't you?",
+      "flat": 1062
+    },
+    {
+      "id": "dummy1.044",
+      "speaker": 557,
+      "slot": 741,
+      "en": "Ugh... Well..."
+    },
+    {
+      "id": "dummy1.045",
+      "speaker": 1238,
+      "slot": 1055,
+      "en": "Oh, I feel so reassured. ...If you get stuck, I'll make something up for you. You've been warned.",
+      "flat": 1056
+    },
+    {
+      "id": "dummy1.046",
+      "speaker": 557,
+      "slot": 913,
+      "en": "Wh-What are you going to say?"
+    },
+    {
+      "id": "dummy1.047",
+      "speaker": 1238,
+      "slot": 1108,
+      "en": "\"I went into showbiz because I look up to my beloved senpai.\" Something like that. Whatever comes to mind.",
+      "flat": 1109
+    },
+    {
+      "id": "dummy1.048",
+      "speaker": 557,
+      "slot": 1107,
+      "en": "My beloved senpai...?"
+    },
+    {
+      "id": "select01_01.001",
+      "speaker": 557,
+      "slot": 743,
+      "en": "Hmm, who do you mean? I do know a senpai who's kind of pushy...",
+      "flat": 744
+    },
+    {
+      "id": "select01_01.002",
+      "speaker": 1238,
+      "slot": 1024,
+      "en": "Me, obviously. Well, if you've got it in you to crack jokes like that, you'll be fine. Have a little faith in yourself.",
+      "flat": 1025
+    },
+    {
+      "id": "select01_01.003",
+      "speaker": 557,
+      "slot": 852,
+      "en": "I can only do that because it's you, Mirako-senpai..."
+    },
+    {
+      "id": "select01_01.004",
+      "speaker": 1238,
+      "slot": 1080,
+      "en": "What? You're not going to listen to me?"
+    },
+    {
+      "id": "select01_01.005",
+      "speaker": 557,
+      "slot": 1011,
+      "en": "O-Okay, I will...!"
+    },
+    {
+      "id": "select01_02.001",
+      "speaker": 557,
+      "slot": 1143,
+      "en": "You mean Mirako-senpai, of course! ...Just--",
+      "flat": 1144
+    },
+    {
+      "id": "select01_02.002",
+      "speaker": 557,
+      "slot": 1260,
+      "en": "(H-Huh...?)"
+    },
+    {
+      "id": "select01_02.003",
+      "speaker": 1238,
+      "slot": 658,
+      "en": "...It's embarrassing when you give me a straight answer."
+    },
+    {
+      "id": "select01_02.004",
+      "speaker": 557,
+      "slot": 1365,
+      "en": "(I was going to tell him I was kidding... But seeing him react like that, now I'm embarrassed too...)",
+      "flat": 1366
+    },
+    {
+      "id": "select01_02.005",
+      "speaker": 557,
+      "slot": 1292,
+      "en": "(Now I'm even more nervous. What was I trying to do...?!)",
+      "flat": 1293
+    },
+    {
+      "id": "select01_end.001",
+      "speaker": 557,
+      "slot": 1190,
+      "en": "!!"
+    },
+    {
+      "id": "select01_end.002",
+      "speaker": 1202,
+      "slot": 1136,
+      "en": "Mirako-san, Onigashima-san, please stand by.",
+      "flat": 1137
+    },
+    {
+      "id": "select01_end.003",
+      "speaker": 557,
+      "slot": 1281,
+      "en": "(Th-This is it...!)"
+    },
+    {
+      "id": "select01_end.004",
+      "speaker": 1238,
+      "slot": 939,
+      "en": "Okay, be right there."
+    },
+    {
+      "id": "select01_end.005",
+      "speaker": 557,
+      "slot": 644,
+      "en": "...Right!"
+    },
+    {
+      "id": "select01_end.006",
+      "speaker": 1238,
+      "slot": 767,
+      "en": "We've come this far. Time to man up."
+    },
+    {
+      "id": "select01_end.007",
+      "speaker": 557,
+      "slot": 799,
+      "en": "Y-Yeah, you're right."
+    },
+    {
+      "id": "select01_end.008",
+      "speaker": 557,
+      "slot": 1395,
+      "en": "(I'm not really a guy, but... right now, I need to be Hikaru through and through.)",
+      "flat": 1396
+    },
+    {
+      "id": "select01_end.009",
+      "speaker": 1238,
+      "slot": 650,
+      "en": "...If you really can't handle it, just look at me.",
+      "flat": 651
+    },
+    {
+      "id": "select01_end.010",
+      "speaker": 557,
+      "slot": 749,
+      "en": "Huh...?!"
+    },
+    {
+      "id": "select01_end.011",
+      "speaker": 1238,
+      "slot": 1033,
+      "en": "Better than thinking about the cameras, right? Though I never thought I'd be saying that to a guy.",
+      "flat": 1034
+    },
+    {
+      "id": "select01_end.012",
+      "speaker": 557,
+      "slot": 820,
+      "en": "R-Right... Well, thanks for the thought.",
+      "flat": 821
+    },
+    {
+      "id": "select01_end.013",
+      "speaker": 557,
+      "slot": 1407,
+      "en": "(Just when I'd made up my mind to be a guy, he goes and says that... Now my heart's racing for a whole other reason.)",
+      "flat": 1408
+    },
+    {
+      "id": "select01_end.014",
+      "speaker": 557,
+      "slot": 1285,
+      "en": "(Snap out of it. Focus on the taping.)"
+    },
+    {
+      "id": "select01_end.015",
+      "speaker": 1218,
+      "slot": 1069,
+      "en": "Welcome back to Road to Stardom, the show that takes you behind the scenes with idols from all walks of life! And today's guests are... drumroll, please!",
+      "flat": 1070
+    },
+    {
+      "id": "select01_end.016",
+      "speaker": 1218,
+      "slot": 1053,
+      "en": "Fresh out of FroBlue and making a brand-new start as a solo artist, it's Yuta Mirako! And joining him today...",
+      "flat": 1054
+    },
+    {
+      "id": "select01_end.017",
+      "speaker": 557,
+      "slot": 1401,
+      "en": "(The spotlight's going to be on me next. Oh, no... I can't stop shaking.)",
+      "flat": 1402
+    },
+    {
+      "id": "select01_end.018",
+      "speaker": 1238,
+      "slot": 1174,
+      "en": "What did I tell you? Just keep your eyes on me. You should take your senpai's advice.",
+      "flat": 1175
+    },
+    {
+      "id": "select01_end.019",
+      "speaker": 557,
+      "slot": 796,
+      "en": "Oh, right..."
+    },
+    {
+      "id": "select01_end.020",
+      "speaker": 557,
+      "slot": 1308,
+      "en": "(But he shines brighter than anyone else here. I'm embarrassed just looking at him.)",
+      "flat": 1309
+    },
+    {
+      "id": "select01_end.021",
+      "speaker": 557,
+      "slot": 1352,
+      "en": "(I think I know how his fans feel...)"
+    },
+    {
+      "id": "select01_end.022",
+      "speaker": 1218,
+      "slot": 829,
+      "en": "Give it up for Mirako-kun's partner in a special limited-time duo, Hikaru Onigashima!",
+      "flat": 830
+    },
+    {
+      "id": "select01_end.023",
+      "speaker": 1238,
+      "slot": 1067,
+      "en": "Thanks so much for having us today. I never imagined I'd be coming on the show like this.",
+      "flat": 1068
+    },
+    {
+      "id": "select01_end.024",
+      "speaker": 1238,
+      "slot": 912,
+      "en": "Right, Hikaru?"
+    },
+    {
+      "id": "select01_end.025",
+      "speaker": 557,
+      "slot": 925,
+      "en": "R-Right!"
+    },
+    {
+      "id": "select01_end.026",
+      "speaker": 1218,
+      "slot": 739,
+      "en": "Well, I certainly never thought I'd get to see you in your school uniform, Mirako-kun.",
+      "flat": 740
+    },
+    {
+      "id": "select01_end.027",
+      "speaker": 1218,
+      "slot": 775,
+      "en": "Just your standard black school uniforms, but put you two side by side and you really light up the stage!",
+      "flat": 776
+    },
+    {
+      "id": "select01_end.028",
+      "speaker": 1238,
+      "slot": 809,
+      "en": "You think so? I don't see it myself, but for an idol, there's no greater compliment.",
+      "flat": 810
+    },
+    {
+      "id": "select01_end.029",
+      "speaker": 557,
+      "slot": 1298,
+      "en": "(He's being so gracious... I didn't know he could act like this.)",
+      "flat": 1299
+    },
+    {
+      "id": "select01_end.030",
+      "speaker": 1218,
+      "slot": 918,
+      "en": "I hear you two go to the same high school, a year apart. That's why we've asked you to come in uniform today.",
+      "flat": 919
+    },
+    {
+      "id": "select01_end.031",
+      "speaker": 1218,
+      "slot": 831,
+      "en": "And now you're teaming up exclusively for our show! How does that feel?",
+      "flat": 832
+    },
+    {
+      "id": "select01_end.032",
+      "speaker": 1238,
+      "slot": 1015,
+      "en": "Hmm... Well, it's made me realize all over again that I need to be a senpai my juniors can count on.",
+      "flat": 1016
+    },
+    {
+      "id": "select01_end.033",
+      "speaker": 1218,
+      "slot": 955,
+      "en": "Haha, I'd say you're a pretty great senpai already!"
+    },
+    {
+      "id": "select01_end.034",
+      "speaker": 1238,
+      "slot": 772,
+      "en": "Oh, I wonder. But I don't want him getting ahead of me either, so I'm planning to work harder than ever.",
+      "flat": 773
+    },
+    {
+      "id": "select01_end.035",
+      "speaker": 557,
+      "slot": 1350,
+      "en": "(Wow... Mirako-senpai's even more polished than I imagined when he's in idol mode.)",
+      "flat": 1351
+    },
+    {
+      "id": "select01_end.036",
+      "speaker": 1218,
+      "slot": 838,
+      "en": "And you're his junior, Onigashima-kun. What's Mirako-kun like as a senpai?",
+      "flat": 839
+    },
+    {
+      "id": "select01_end.037",
+      "speaker": 557,
+      "slot": 745,
+      "en": "Huh...? Oh, yes. Um..."
+    },
+    {
+      "id": "select01_end.038",
+      "speaker": 557,
+      "slot": 1318,
+      "en": "(Oh, no. That question wasn't in the script. What am I supposed to say?)",
+      "flat": 1319
+    },
+    {
+      "id": "select01_end.039",
+      "speaker": 1238,
+      "slot": 864,
+      "en": "Come on, don't put the poor guy on the spot like that.",
+      "flat": 865
+    },
+    {
+      "id": "select01_end.040",
+      "speaker": 1218,
+      "slot": 953,
+      "en": "Haha! See how smoothly Mirako-kun stepped in for you? What a cool guy!",
+      "flat": 954
+    },
+    {
+      "id": "select01_end.041",
+      "speaker": 557,
+      "slot": 924,
+      "en": "Y-Yes. I think so too..."
+    },
+    {
+      "id": "select01_end.042",
+      "speaker": 1218,
+      "slot": 1095,
+      "en": "What exactly do you think is cool about him?"
+    },
+    {
+      "id": "select01_end.043",
+      "speaker": 557,
+      "slot": 845,
+      "en": "Well... Um... The way he always carries himself so well, and... how confident he is, I guess.",
+      "flat": 846
+    },
+    {
+      "id": "select01_end.044",
+      "speaker": 1218,
+      "slot": 883,
+      "en": "There you have it, Mirako-senpai!"
+    },
+    {
+      "id": "select01_end.045",
+      "speaker": 1238,
+      "slot": 1116,
+      "en": "Can't let my juniors see me shaking in my boots, can I? If I don't keep my head up, they'll pass me in no time.",
+      "flat": 1117
+    },
+    {
+      "id": "select01_end.046",
+      "speaker": 1218,
+      "slot": 680,
+      "en": "Oh, I see. Putting on a bit of a show, huh?",
+      "flat": 681
+    },
+    {
+      "id": "select01_end.047",
+      "speaker": 1238,
+      "slot": 1051,
+      "en": "Haha! Trying too hard isn't a good look either. I'll do my best to just be myself.",
+      "flat": 1052
+    },
+    {
+      "id": "select01_end.048",
+      "speaker": 1218,
+      "slot": 738,
+      "en": "Now that's how a senpai should be!"
+    },
+    {
+      "id": "select01_end.049",
+      "speaker": 557,
+      "slot": 1360,
+      "en": "(The conversation's flowing fine, but... I'm leaning on him for everything.)",
+      "flat": 1361
+    },
+    {
+      "id": "select01_end.050",
+      "speaker": 1218,
+      "slot": 825,
+      "en": "And the way you look out for your junior! Gives me chills. Any advice for Onigashima-kun?",
+      "flat": 826
+    },
+    {
+      "id": "select01_end.051",
+      "speaker": 1238,
+      "slot": 1098,
+      "en": "He's new to all this, but he's giving it everything he's got. Still, if you're aiming to outdo me, you'd better keep your eyes on me.",
+      "flat": 1099
+    },
+    {
+      "id": "select01_end.052",
+      "speaker": 557,
+      "slot": 1419,
+      "en": "(!! ...That's right.)"
+    },
+    {
+      "id": "select01_end.053",
+      "speaker": 557,
+      "slot": 1399,
+      "en": "(He's been telling me to look at him since we were in the dressing room, and I've been staring at the floor.)",
+      "flat": 1400
+    },
+    {
+      "id": "select01_end.054",
+      "speaker": 1238,
+      "slot": 1001,
+      "en": "There. You finally looked up."
+    },
+    {
+      "id": "select01_end.055",
+      "speaker": 557,
+      "slot": 694,
+      "en": "Um, I've been so nervous I've left everything up to Mirako-senpai... Honestly, I feel pretty pathetic.",
+      "flat": 695
+    },
+    {
+      "id": "select01_end.056",
+      "speaker": 557,
+      "slot": 1155,
+      "en": "Next time I come on the show, I'll be ready to speak up more. I hope you'll have me back!",
+      "flat": 1156
+    },
+    {
+      "id": "select01_end.057",
+      "speaker": 1218,
+      "slot": 752,
+      "en": "Oh, listen to you go! Yes, I'd love to hear more from you.",
+      "flat": 753
+    },
+    {
+      "id": "select01_end.058",
+      "speaker": 1218,
+      "slot": 782,
+      "en": "How about we take some questions from our viewers and get you to answer them right now?",
+      "flat": 783
+    },
+    {
+      "id": "select01_end.059",
+      "speaker": 557,
+      "slot": 936,
+      "en": "Sure! I'll do my best to answer, so ask me anything!",
+      "flat": 937
+    },
+    {
+      "id": "select01_end.060",
+      "speaker": 557,
+      "slot": 1330,
+      "en": "(Phew... Thank goodness I made it through those questions.)"
+    },
+    {
+      "id": "select01_end.061",
+      "speaker": 1238,
+      "slot": 960,
+      "en": "Okay, smile, smile! Nobody wants to see how tired you are.",
+      "flat": 961
+    },
+    {
+      "id": "select01_end.062",
+      "speaker": 557,
+      "slot": 1075,
+      "en": "Even while we're on break...?"
+    },
+    {
+      "id": "select01_end.063",
+      "speaker": 1238,
+      "slot": 1039,
+      "en": "Can't have the staff thinking you're unfriendly.",
+      "flat": 1040
+    },
+    {
+      "id": "select01_end.064",
+      "speaker": 557,
+      "slot": 916,
+      "en": "I see... Being an idol's hard work."
+    },
+    {
+      "id": "select01_end.065",
+      "speaker": 1238,
+      "slot": 1129,
+      "en": "Isn't that normal? Well, I guess it's a whole other world to a regular high school kid.",
+      "flat": 1130
+    },
+    {
+      "id": "select01_end.066",
+      "speaker": 557,
+      "slot": 1274,
+      "en": "(Yeah, I think I underestimated this. I'll have to try harder...)",
+      "flat": 1275
+    },
+    {
+      "id": "select01_end.067",
+      "speaker": 1218,
+      "slot": 819,
+      "en": "You two got a minute?"
+    },
+    {
+      "id": "select01_end.068",
+      "speaker": 1238,
+      "slot": 747,
+      "en": "Sure. What's up?"
+    },
+    {
+      "id": "select01_end.069",
+      "speaker": 1218,
+      "slot": 1049,
+      "en": "That's a wrap on the interview, but we thought we'd have you perform a song together.",
+      "flat": 1050
+    },
+    {
+      "id": "select01_end.070",
+      "speaker": 557,
+      "slot": 614,
+      "en": "...Huh? Um, a song? I haven't practiced anything...!",
+      "flat": 615
+    },
+    {
+      "id": "select01_end.071",
+      "speaker": 1218,
+      "slot": 992,
+      "en": "We won't make you sing something you've never heard! You know that solo single Mirako-kun just put out? Just sing it together.",
+      "flat": 993
+    },
+    {
+      "id": "select01_end.072",
+      "speaker": 1218,
+      "slot": 843,
+      "en": "Besides, we want that amateur feel. It's fine if you can't sing it well. That's why we didn't tell you ahead of time.",
+      "flat": 844
+    },
+    {
+      "id": "select01_end.073",
+      "speaker": 1238,
+      "slot": 850,
+      "en": "What's that supposed to mean?"
+    },
+    {
+      "id": "select01_end.074",
+      "speaker": 557,
+      "slot": 1014,
+      "en": "Whoa..."
+    },
+    {
+      "id": "select01_end.075",
+      "speaker": 557,
+      "slot": 1386,
+      "en": "(Mirako-senpai just stepped in front of me...)"
+    },
+    {
+      "id": "select01_end.076",
+      "speaker": 1238,
+      "slot": 1114,
+      "en": "I don't think he's ready to show people what he can do yet. Or am I the only one who thinks so?",
+      "flat": 1115
+    },
+    {
+      "id": "select01_end.077",
+      "speaker": 557,
+      "slot": 1393,
+      "en": "(Mirako-senpai...? Is it me, or did his voice just drop? He's got that familiar edge to his voice again too.)",
+      "flat": 1394
+    },
+    {
+      "id": "select01_end.078",
+      "speaker": 1218,
+      "slot": 877,
+      "en": "That's just it! We want to show what he can do now. The whole point is to watch him grow, so we need to see where he's starting from.",
+      "flat": 878
+    },
+    {
+      "id": "select01_end.079",
+      "speaker": 557,
+      "slot": 691,
+      "en": "Um, I really can't sing or dance...",
+      "flat": 692
+    },
+    {
+      "id": "select01_end.080",
+      "speaker": 557,
+      "slot": 1387,
+      "en": "(I have a rough idea how his solo single goes because Hikaru plays it all the time, but...)",
+      "flat": 1388
+    },
+    {
+      "id": "select01_end.081",
+      "speaker": 1218,
+      "slot": 886,
+      "en": "Don't worry! Just wing it.",
+      "flat": 887
+    },
+    {
+      "id": "select01_end.082",
+      "speaker": 557,
+      "slot": 1417,
+      "en": "(Wing it...? I can't do that.)"
+    },
+    {
+      "id": "select01_end.083",
+      "speaker": 1218,
+      "slot": 784,
+      "en": "Well, can I get you two to stand by? Show our viewers how cool you are!",
+      "flat": 785
+    },
+    {
+      "id": "select01_end.084",
+      "speaker": 557,
+      "slot": 605,
+      "en": "..."
+    },
+    {
+      "id": "select01_end.085",
+      "speaker": 557,
+      "slot": 1375,
+      "en": "(It's pathetic, but my legs are frozen.)"
+    },
+    {
+      "id": "select01_end.086",
+      "speaker": 1238,
+      "slot": 635,
+      "en": "...What do you want to do?"
+    },
+    {
+      "id": "select01_end.087",
+      "speaker": 557,
+      "slot": 1310,
+      "en": "(But I want to be someone Mirako-senpai can trust, so...)",
+      "flat": 1311
+    },
+    {
+      "id": "select01_end.088",
+      "speaker": 557,
+      "slot": 652,
+      "en": "...I'll do it. What kind of man would I be if I ran away now?",
+      "flat": 653
+    },
+    {
+      "id": "select01_end.089",
+      "speaker": 1238,
+      "slot": 971,
+      "en": "Well, well. That's our top guy for you! Now you're talking.",
+      "flat": 972
+    },
+    {
+      "id": "select01_end.090",
+      "speaker": 1238,
+      "slot": 1046,
+      "en": "For the dance, stand just behind me off to one side and copy my steps. Keep your eyes on me.",
+      "flat": 1047
+    },
+    {
+      "id": "select01_end.091",
+      "speaker": 557,
+      "slot": 925,
+      "en": "R-Right!"
+    },
+    {
+      "id": "select01_end.092",
+      "speaker": 1238,
+      "slot": 781,
+      "en": "Shall we go, then? My sweet, adorable little junior."
+    },
+    {
+      "id": "select01_end.093",
+      "speaker": 557,
+      "slot": 1328,
+      "en": "(*sigh* Everyone laughed at me. Can't blame them after all those mistakes...)",
+      "flat": 1329
+    },
+    {
+      "id": "select01_end.094",
+      "speaker": 557,
+      "slot": 1403,
+      "en": "(I got through the singing somehow, but the dancing was a disaster, just as I thought... I lost count of how many times I fell. My butt kind of hurts.)",
+      "flat": 1404
+    },
+    {
+      "id": "select01_end.095",
+      "speaker": 1238,
+      "slot": 990,
+      "en": "Well, you're an idol. Shouldn't you have seen something like this coming and done a little prep?",
+      "flat": 991
+    },
+    {
+      "id": "select01_end.096",
+      "speaker": 557,
+      "slot": 815,
+      "en": "You're right... I'm sorry. I underestimated what it takes to work in this business...",
+      "flat": 816
+    },
+    {
+      "id": "select01_end.097",
+      "speaker": 1202,
+      "slot": 700,
+      "en": "Ahahaha! Man, that was painful to watch!",
+      "flat": 701
+    },
+    {
+      "id": "select01_end.098",
+      "speaker": 1238,
+      "slot": 605,
+      "en": "..."
+    },
+    {
+      "id": "select01_end.099",
+      "speaker": 557,
+      "slot": 1164,
+      "en": "I don't blame them for laughing."
+    },
+    {
+      "id": "select01_end.100",
+      "speaker": 1238,
+      "slot": 605,
+      "en": "..."
+    },
+    {
+      "id": "select01_end.101",
+      "speaker": 557,
+      "slot": 1383,
+      "en": "(Mirako-senpai's looking grimmer by the second. I really let him down...)",
+      "flat": 1384
+    },
+    {
+      "id": "select01_end.102",
+      "speaker": 1203,
+      "slot": 1167,
+      "en": "Amateurs are a dime a dozen, but that kid's gotta be one of the worst.",
+      "flat": 1168
+    },
+    {
+      "id": "select01_end.103",
+      "speaker": 557,
+      "slot": 1312,
+      "en": "(I want to give Mirako-senpai a proper apology, but right now I just want to get out of this studio.)",
+      "flat": 1313
+    },
+    {
+      "id": "select01_end.104",
+      "speaker": 1203,
+      "slot": 715,
+      "en": "Where'd they even find him? And they're putting on a concert in March, right? Imagine getting laughed off the stage by a live audience. Brutal!",
+      "flat": 716
+    },
+    {
+      "id": "select01_end.105",
+      "speaker": 557,
+      "slot": 616,
+      "en": "...Huh? A concert? Um... They're talking about us, aren't they?",
+      "flat": 617
+    },
+    {
+      "id": "select01_end.106",
+      "speaker": 1238,
+      "slot": 1191,
+      "en": "?! What's this about...? First I've heard of it."
+    },
+    {
+      "id": "select01_end.107",
+      "speaker": 557,
+      "slot": 1093,
+      "en": "You didn't know either, senpai?"
+    },
+    {
+      "id": "select01_end.108",
+      "speaker": 1238,
+      "slot": 682,
+      "en": "Nope. I thought the two of us were only teaming up for the TV show.",
+      "flat": 683
+    },
+    {
+      "id": "select01_end.109",
+      "speaker": 1238,
+      "slot": 1065,
+      "en": "First that stunt at the taping, now this. What's that producer thinking...? There he is.",
+      "flat": 1066
+    },
+    {
+      "id": "select01_end.110",
+      "speaker": 557,
+      "slot": 746,
+      "en": "Huh...? Wait! Where are you going?!"
+    },
+    {
+      "id": "select01_end.111",
+      "speaker": 557,
+      "slot": 1258,
+      "en": "(I-I know that walk. He's definitely angry...! What's he going to do? I'd better follow him just in case...)",
+      "flat": 1259
+    },
+    {
+      "id": "select01_end.112",
+      "speaker": 1238,
+      "slot": 605,
+      "en": "..."
+    },
+    {
+      "id": "select01_end.113",
+      "speaker": 1204,
+      "slot": 705,
+      "en": "Well, well, Mirako-kun! You're really letting your wild side show today.",
+      "flat": 706
+    },
+    {
+      "id": "select01_end.114",
+      "speaker": 1204,
+      "slot": 726,
+      "en": "I like it! A whole new side of you! Though it's more of a brooding antihero look, I'd say.",
+      "flat": 727
+    },
+    {
+      "id": "select01_end.115",
+      "speaker": 557,
+      "slot": 1286,
+      "en": "(Can't he tell Mirako-senpai's genuinely angry?)",
+      "flat": 1287
+    },
+    {
+      "id": "select01_end.116",
+      "speaker": 1238,
+      "slot": 981,
+      "en": "Well, I was a delinquent before I became an idol. Maybe that's why, given the right circumstances, I could make a pretty good antihero.",
+      "flat": 982
+    },
+    {
+      "id": "select01_end.117",
+      "speaker": 557,
+      "slot": 1139,
+      "en": "Mirako-senpai...! Let's go back to the dressing room."
+    },
+    {
+      "id": "select01_end.118",
+      "speaker": 1238,
+      "slot": 1106,
+      "en": "I've got something important to discuss. Stay out of it."
+    },
+    {
+      "id": "select01_end.119",
+      "speaker": 557,
+      "slot": 1304,
+      "en": "(But...)"
+    },
+    {
+      "id": "select01_end.120",
+      "speaker": 1238,
+      "slot": 1059,
+      "en": "I just overheard something. Is it true we're putting on a concert in March?",
+      "flat": 1060
+    },
+    {
+      "id": "select01_end.121",
+      "speaker": 1204,
+      "slot": 678,
+      "en": "That's right! Great idea, isn't it? A chronicle of Hikaru Onigashima's rise to stardom!",
+      "flat": 679
+    },
+    {
+      "id": "select01_end.122",
+      "speaker": 1204,
+      "slot": 1161,
+      "en": "And who stands in his way? Mirako-senpai! Ohhh, now there's a place we could use that antihero image!",
+      "flat": 1162
+    },
+    {
+      "id": "select01_end.123",
+      "speaker": 1204,
+      "slot": 840,
+      "en": "Then at the final concert, the two of you make up!",
+      "flat": 841
+    },
+    {
+      "id": "select01_end.124",
+      "speaker": 557,
+      "slot": 1343,
+      "en": "(I don't really follow, but I guess the concert's happening.)"
+    },
+    {
+      "id": "select01_end.125",
+      "speaker": 1238,
+      "slot": 1022,
+      "en": "The deal was that our duo would only appear on the show, right? Why didn't you tell us we'd be performing in front of a live audience?",
+      "flat": 1023
+    },
+    {
+      "id": "select01_end.126",
+      "speaker": 1204,
+      "slot": 1018,
+      "en": "Hmm, because I thought of it later. Nothing gets people excited like a live show!",
+      "flat": 1019
+    },
+    {
+      "id": "select01_end.127",
+      "speaker": 1204,
+      "slot": 1110,
+      "en": "And if you mess up, just play it for laughs like you did today. Right?",
+      "flat": 1111
+    },
+    {
+      "id": "select01_end.128",
+      "speaker": 1204,
+      "slot": 836,
+      "en": "Well, I've got somewhere to be. Great work today!",
+      "flat": 837
+    },
+    {
+      "id": "select01_end.129",
+      "speaker": 1238,
+      "slot": 605,
+      "en": "..."
+    },
+    {
+      "id": "select01_end.130",
+      "speaker": 557,
+      "slot": 1418,
+      "en": "(!! The look on Mirako-senpai's face... He's about to--)",
+      "flat": 1420
+    },
+    {
+      "id": "select01_end.131",
+      "speaker": 1238,
+      "slot": 699,
+      "en": "That bastard..."
+    },
+    {
+      "id": "select01_end.132",
+      "speaker": 557,
+      "slot": 1148,
+      "en": "Mirako-senpai! Don't!"
+    },
+    {
+      "id": "select01_end.133",
+      "speaker": 557,
+      "slot": 1297,
+      "en": "(He's so strong...! It's all I can do to hold him back.)"
+    },
+    {
+      "id": "select01_end.134",
+      "speaker": 1238,
+      "slot": 962,
+      "en": "Hikaru! Let go!!"
+    },
+    {
+      "id": "select01_end.135",
+      "speaker": 557,
+      "slot": 1371,
+      "en": "(I'm scared, but if I let go now, he'll ruin his career!)",
+      "flat": 1372
+    },
+    {
+      "id": "select01_end.136",
+      "speaker": 557,
+      "slot": 1045,
+      "en": "No! I'm not letting go!"
+    },
+    {
+      "id": "select01_end.137",
+      "speaker": 1238,
+      "slot": 770,
+      "en": "You're okay with him making a fool of you like that?!"
+    },
+    {
+      "id": "select01_end.138",
+      "speaker": 557,
+      "slot": 631,
+      "en": "...Never mind that. Do you know what's going to happen if you throw that punch, senpai?",
+      "flat": 632
+    },
+    {
+      "id": "select01_end.139",
+      "speaker": 557,
+      "slot": 1087,
+      "en": "Is that all your career means to you?!",
+      "flat": 1088
+    },
+    {
+      "id": "select01_end.140",
+      "speaker": 1238,
+      "slot": 608,
+      "en": "...Damn it!"
+    },
+    {
+      "id": "select01_end.141",
+      "speaker": 557,
+      "slot": 690,
+      "en": "Ah?!"
+    },
+    {
+      "id": "select01_end.142",
+      "speaker": 557,
+      "slot": 1094,
+      "en": "Senpai!"
+    },
+    {
+      "id": "select01_end.143",
+      "speaker": 557,
+      "slot": 1416,
+      "en": "(He's gone...)"
+    },
+    {
+      "id": "select01_end.144",
+      "speaker": 557,
+      "slot": 1267,
+      "en": "(Just knowing he'd get that angry for me is more than enough...)",
+      "flat": 1268
+    },
+    {
+      "id": "select01_end.145",
+      "speaker": 557,
+      "slot": 1301,
+      "en": "(I have to tell him that.)"
+    },
+    {
+      "id": "select01_end.146",
+      "speaker": 1238,
+      "slot": 646,
+      "en": "...Hikaru, I'm sorry."
+    },
+    {
+      "id": "select01_end.147",
+      "speaker": 557,
+      "slot": 994,
+      "en": "M-Mirako-senpai?! Please stop bowing! Why are you apologizing?",
+      "flat": 995
+    },
+    {
+      "id": "select01_end.148",
+      "speaker": 1238,
+      "slot": 905,
+      "en": "Why? They made you do something we'd never agreed on. Of course I'm sorry.",
+      "flat": 906
+    },
+    {
+      "id": "select01_end.149",
+      "speaker": 1238,
+      "slot": 703,
+      "en": "That show... The whole point was to make a laughingstock of you.",
+      "flat": 704
+    },
+    {
+      "id": "select01_end.150",
+      "speaker": 557,
+      "slot": 1257,
+      "en": "(...He looks so hurt.)"
+    },
+    {
+      "id": "select01_end.151",
+      "speaker": 557,
+      "slot": 1346,
+      "en": "(For my sake... No, he's the kind of person who really cares about his friends.)",
+      "flat": 1347
+    },
+    {
+      "id": "select01_end.152",
+      "speaker": 557,
+      "slot": 1302,
+      "en": "(Just knowing that makes me happy. So...)",
+      "flat": 1303
+    },
+    {
+      "id": "select01_end.153",
+      "speaker": 557,
+      "slot": 853,
+      "en": "You're wrong about that, senpai. Were you listening to what the host said?",
+      "flat": 854
+    },
+    {
+      "id": "select01_end.154",
+      "speaker": 1238,
+      "slot": 645,
+      "en": "...Huh?"
+    },
+    {
+      "id": "select01_end.155",
+      "speaker": 557,
+      "slot": 1165,
+      "en": "It's about seeing how far a complete amateur can go as an idol. The show's going to follow my progress.",
+      "flat": 1166
+    },
+    {
+      "id": "select01_end.156",
+      "speaker": 557,
+      "slot": 1362,
+      "en": "(I'd be lying if I said it didn't hurt, but I don't want the show to end over something like this.)",
+      "flat": 1363
+    },
+    {
+      "id": "select01_end.157",
+      "speaker": 1238,
+      "slot": 612,
+      "en": "...Even after the way they treated you, you can still smile. You're really no ordinary guy.",
+      "flat": 613
+    },
+    {
+      "id": "select01_end.158",
+      "speaker": 557,
+      "slot": 664,
+      "en": "Ah, ahahaha..."
+    },
+    {
+      "id": "select01_end.159",
+      "speaker": 557,
+      "slot": 1411,
+      "en": "(I have mixed feelings about him thinking of me as a guy, but...)"
+    },
+    {
+      "id": "select01_end.160",
+      "speaker": 1238,
+      "slot": 765,
+      "en": "Listen, if it gets too painful and you really want to quit, you can. I asked you to do this, after all.",
+      "flat": 766
+    },
+    {
+      "id": "select01_end.161",
+      "speaker": 557,
+      "slot": 1005,
+      "en": "I won't quit. I'd look pretty lame dropping out halfway through.",
+      "flat": 1006
+    },
+    {
+      "id": "select01_end.162",
+      "speaker": 1238,
+      "slot": 611,
+      "en": "...You're plenty cool just the way you are."
+    },
+    {
+      "id": "select01_end.163",
+      "speaker": 557,
+      "slot": 1145,
+      "en": "Second only to you, Mirako-senpai?"
+    },
+    {
+      "id": "select01_end.164",
+      "speaker": 1238,
+      "slot": 647,
+      "en": "...Hehe. Obviously. It'll take a while before you're on my level as an idol, don't you think?",
+      "flat": 648
+    },
+    {
+      "id": "select02_01.001",
+      "speaker": 557,
+      "slot": 813,
+      "en": "I suppose so. I'll have to work really hard to become an idol like you.",
+      "flat": 814
+    },
+    {
+      "id": "select02_01.002",
+      "speaker": 557,
+      "slot": 807,
+      "en": "I know! Starting today, I'll watch your DVDs with my little sister every morning and night!",
+      "flat": 808
+    },
+    {
+      "id": "select02_01.003",
+      "speaker": 1238,
+      "slot": 1135,
+      "en": "Morning AND night?!"
+    },
+    {
+      "id": "select02_01.004",
+      "speaker": 557,
+      "slot": 944,
+      "en": "Yeah! So I can be even a little more like you. I'll study your photo books too, and cover my walls with your posters...",
+      "flat": 945
+    },
+    {
+      "id": "select02_01.005",
+      "speaker": 1238,
+      "slot": 891,
+      "en": "H-Hold on! Now you're creeping me out.",
+      "flat": 892
+    },
+    {
+      "id": "select02_01.006",
+      "speaker": 557,
+      "slot": 896,
+      "en": "But if I want to be an idol like you, isn't watching you the best way to learn?",
+      "flat": 897
+    },
+    {
+      "id": "select02_01.007",
+      "speaker": 1238,
+      "slot": 1102,
+      "en": "You don't have to copy me. You've got your own good points.",
+      "flat": 1103
+    },
+    {
+      "id": "select02_01.008",
+      "speaker": 557,
+      "slot": 748,
+      "en": "Huh...? Oh, thank you."
+    },
+    {
+      "id": "select02_01.009",
+      "speaker": 1238,
+      "slot": 1100,
+      "en": "I'm just saying, don't push yourself. It's impossible to get to my level anyway.",
+      "flat": 1101
+    },
+    {
+      "id": "select02_01.010",
+      "speaker": 557,
+      "slot": 671,
+      "en": "Oh, right..."
+    },
+    {
+      "id": "select02_01.011",
+      "speaker": 557,
+      "slot": 1342,
+      "en": "(Thank goodness. He's back to his usual self.)"
+    },
+    {
+      "id": "select02_02.001",
+      "speaker": 557,
+      "slot": 949,
+      "en": "Yes! So please keep showing me how it's done! Let's prove them wrong!",
+      "flat": 950
+    },
+    {
+      "id": "select02_02.002",
+      "speaker": 1238,
+      "slot": 965,
+      "en": "Hehe. Now you're talking! All right, I'll see this through to the end with you.",
+      "flat": 966
+    },
+    {
+      "id": "select02_02.003",
+      "speaker": 1238,
+      "slot": 1133,
+      "en": "I was never going to go easy on you, but today really lit a fire under me. I might make you cry, you know.",
+      "flat": 1134
+    },
+    {
+      "id": "select02_02.004",
+      "speaker": 557,
+      "slot": 1271,
+      "en": "(Ugh... It's going to be really tough. But...)",
+      "flat": 1272
+    },
+    {
+      "id": "select02_02.005",
+      "speaker": 557,
+      "slot": 760,
+      "en": "I'll give it my all!"
+    },
+    {
+      "id": "select02_02.006",
+      "speaker": 557,
+      "slot": 1342,
+      "en": "(Thank goodness. He's back to his usual self.)"
+    },
+    {
+      "id": "select02_end.001",
+      "speaker": 1238,
+      "slot": 920,
+      "en": "Hey... Why are you willing to go so far for me?",
+      "flat": 921
+    },
+    {
+      "id": "select02_end.002",
+      "speaker": 557,
+      "slot": 1327,
+      "en": "(Why...? How do I explain it?)"
+    },
+    {
+      "id": "select02_end.003",
+      "speaker": 1238,
+      "slot": 731,
+      "en": "I know I practically begged you, but I still don't get it. If there's no particular reason, that's fine too.",
+      "flat": 732
+    },
+    {
+      "id": "select02_end.004",
+      "speaker": 557,
+      "slot": 629,
+      "en": "...Well, I think I understand a little of how you feel, Mirako-senpai.",
+      "flat": 630
+    },
+    {
+      "id": "select02_end.005",
+      "speaker": 1238,
+      "slot": 899,
+      "en": "What do you mean? What do you understand?"
+    },
+    {
+      "id": "select02_end.006",
+      "speaker": 557,
+      "slot": 1104,
+      "en": "I think I mentioned it before, but I never had any friends until high school.",
+      "flat": 1105
+    },
+    {
+      "id": "select02_end.007",
+      "speaker": 1238,
+      "slot": 686,
+      "en": "Oh, right. All through middle school and even elementary school, wasn't it?",
+      "flat": 687
+    },
+    {
+      "id": "select02_end.008",
+      "speaker": 557,
+      "slot": 792,
+      "en": "Y-Yeah."
+    },
+    {
+      "id": "select02_end.009",
+      "speaker": 557,
+      "slot": 873,
+      "en": "So I was always alone... All I could do was watch groups of friends from a distance.",
+      "flat": 874
+    },
+    {
+      "id": "select02_end.010",
+      "speaker": 557,
+      "slot": 833,
+      "en": "It really hurt... I was lonely."
+    },
+    {
+      "id": "select02_end.011",
+      "speaker": 1238,
+      "slot": 659,
+      "en": "...Well, I'm not hurting. And I'm not lonely.",
+      "flat": 660
+    },
+    {
+      "id": "select02_end.012",
+      "speaker": 557,
+      "slot": 940,
+      "en": "I know. I'm telling you how I felt."
+    },
+    {
+      "id": "select02_end.013",
+      "speaker": 557,
+      "slot": 866,
+      "en": "But then I came to Shishiku and made my first friends. I found out how much fun it is to work toward something together.",
+      "flat": 867
+    },
+    {
+      "id": "select02_end.014",
+      "speaker": 557,
+      "slot": 1089,
+      "en": "You knew what that felt like up until middle school. I thought maybe you couldn't forget that feeling... and you wanted it back.",
+      "flat": 1090
+    },
+    {
+      "id": "select02_end.015",
+      "speaker": 1238,
+      "slot": 1188,
+      "en": "!! You really can go on and on about this stuff without getting embarrassed, can't you?",
+      "flat": 1189
+    },
+    {
+      "id": "select02_end.016",
+      "speaker": 557,
+      "slot": 889,
+      "en": "I don't think I can get my feelings across unless I put them into words.",
+      "flat": 890
+    },
+    {
+      "id": "select02_end.017",
+      "speaker": 557,
+      "slot": 1355,
+      "en": "(Especially with someone who finds it so hard to trust people...)",
+      "flat": 1356
+    },
+    {
+      "id": "select02_end.018",
+      "speaker": 557,
+      "slot": 875,
+      "en": "So, thank you for what you did earlier. It made me so happy when you stood up for me.",
+      "flat": 876
+    },
+    {
+      "id": "select02_end.019",
+      "speaker": 1238,
+      "slot": 649,
+      "en": "...You really do throw me off my game."
+    },
+    {
+      "id": "select02_end.020",
+      "speaker": 557,
+      "slot": 963,
+      "en": "Hehe. Do I? I think you're just being a little more honest with me.",
+      "flat": 964
+    },
+    {
+      "id": "select02_end.021",
+      "speaker": 1238,
+      "slot": 742,
+      "en": "Oh, shut up. What a pain in the neck you are."
+    },
+    {
+      "id": "select02_end.022",
+      "speaker": 557,
+      "slot": 1323,
+      "en": "(Is he mad? What did I say wrong?)",
+      "flat": 1324
+    },
+    {
+      "id": "select02_end.023",
+      "speaker": 1238,
+      "slot": 882,
+      "en": "Still, I'm a pretty bad guy, aren't I?"
+    },
+    {
+      "id": "select02_end.024",
+      "speaker": 557,
+      "slot": 907,
+      "en": "How come?"
+    },
+    {
+      "id": "select02_end.025",
+      "speaker": 1238,
+      "slot": 884,
+      "en": "Well, I've taken away time you could've spent with your friends, haven't I?",
+      "flat": 885
+    },
+    {
+      "id": "select02_end.026",
+      "speaker": 1238,
+      "slot": 1003,
+      "en": "You know what, go on back to Shishiku. I'll just wing it here.",
+      "flat": 1004
+    },
+    {
+      "id": "select02_end.027",
+      "speaker": 557,
+      "slot": 858,
+      "en": "But then you'll be all alone!",
+      "flat": 859
+    },
+    {
+      "id": "select02_end.028",
+      "speaker": 557,
+      "slot": 1063,
+      "en": "I just told you, didn't I? How lonely it is to be on your own, how much it hurts. I don't want you to go through that, Mirako-senpai.",
+      "flat": 1064
+    },
+    {
+      "id": "select02_end.029",
+      "speaker": 557,
+      "slot": 996,
+      "en": "When I go back to the others, you're coming with me!"
+    },
+    {
+      "id": "select02_end.030",
+      "speaker": 557,
+      "slot": 855,
+      "en": "And what's this about just winging it?!"
+    },
+    {
+      "id": "select02_end.031",
+      "speaker": 557,
+      "slot": 1412,
+      "en": "(After what he told me before the taping...)",
+      "flat": 1413
+    },
+    {
+      "id": "select02_end.032",
+      "speaker": 1238,
+      "slot": 625,
+      "en": "...You say that, but do you realize you're holding me back?",
+      "flat": 626
+    },
+    {
+      "id": "select02_end.033",
+      "speaker": 557,
+      "slot": 997,
+      "en": "O-Of course I do. I've never felt like this before...",
+      "flat": 998
+    },
+    {
+      "id": "select02_end.034",
+      "speaker": 1238,
+      "slot": 663,
+      "en": "...Hm?"
+    },
+    {
+      "id": "select02_end.035",
+      "speaker": 557,
+      "slot": 1183,
+      "en": "I never realized it when I was watching from a distance. When you want to do something with someone and you can't keep up, it hurts.",
+      "flat": 1184
+    },
+    {
+      "id": "select02_end.036",
+      "speaker": 557,
+      "slot": 1192,
+      "en": "It hurts ten times, a hundred times more than watching from the sidelines all alone...",
+      "flat": 1193
+    },
+    {
+      "id": "select02_end.037",
+      "speaker": 557,
+      "slot": 879,
+      "en": "So I want to practice hard and earn my place by your side.",
+      "flat": 880
+    },
+    {
+      "id": "select02_end.038",
+      "speaker": 1238,
+      "slot": 1028,
+      "en": "A place by my side, huh..."
+    },
+    {
+      "id": "select02_end.039",
+      "speaker": 557,
+      "slot": 951,
+      "en": "Yes! I know I'm asking a lot, but please stick with me to the end.",
+      "flat": 952
+    },
+    {
+      "id": "select02_end.040",
+      "speaker": 1238,
+      "slot": 707,
+      "en": "Here I thought you were doing me a favor. When did it turn into me doing you a favor?",
+      "flat": 708
+    },
+    {
+      "id": "select02_end.041",
+      "speaker": 557,
+      "slot": 672,
+      "en": "Oh, you're right... But that's how serious I am about this.",
+      "flat": 673
+    },
+    {
+      "id": "select02_end.042",
+      "speaker": 1238,
+      "slot": 1158,
+      "en": "Guys who get this fired up are such a pain."
+    },
+    {
+      "id": "select02_end.043",
+      "speaker": 557,
+      "slot": 793,
+      "en": "A-Aw, come on..."
+    },
+    {
+      "id": "select02_end.044",
+      "speaker": 1238,
+      "slot": 881,
+      "en": "But... thanks."
+    },
+    {
+      "id": "select02_end.045",
+      "speaker": 557,
+      "slot": 719,
+      "en": "N-No! You don't need to thank me.",
+      "flat": 720
+    },
+    {
+      "id": "select02_end.046",
+      "speaker": 557,
+      "slot": 1389,
+      "en": "(I've seen Mirako-senpai smile so many times, but that was the most beautiful smile I've ever seen...)",
+      "flat": 1390
+    },
+    {
+      "id": "select02_end.047",
+      "speaker": 557,
+      "slot": 1370,
+      "en": "(Maybe we're a little closer now.)"
+    },
+    {
+      "id": "select02_end.048",
+      "speaker": 557,
+      "slot": 1377,
+      "en": "(It's great to be fired up and all, but first I have to figure out how to practice.)",
+      "flat": 1378
+    },
+    {
+      "id": "select02_end.049",
+      "speaker": 557,
+      "slot": 1379,
+      "en": "(I don't have much time, so I've got to make the most of it...)"
+    },
+    {
+      "id": "select02_end.050",
+      "speaker": 1246,
+      "slot": 914,
+      "en": "Hey, Hikaru. You've been frowning all morning. Something up?",
+      "flat": 915
+    },
+    {
+      "id": "select02_end.051",
+      "speaker": 557,
+      "slot": 674,
+      "en": "Oh, yeah. I was thinking how hard it is to be an idol.",
+      "flat": 675
+    },
+    {
+      "id": "select02_end.052",
+      "speaker": 1251,
+      "slot": 1096,
+      "en": "Nothing comes easy at first. Especially when it's a job.",
+      "flat": 1097
+    },
+    {
+      "id": "select02_end.053",
+      "speaker": 1246,
+      "slot": 636,
+      "en": "...Man, you and Konparu seem so grown-up all of a sudden.",
+      "flat": 637
+    },
+    {
+      "id": "select02_end.054",
+      "speaker": 1251,
+      "slot": 754,
+      "en": "You're just a child. Get a part-time job and do some growing up yourself.",
+      "flat": 755
+    },
+    {
+      "id": "select02_end.055",
+      "speaker": 1238,
+      "slot": 1002,
+      "en": "Found you at last."
+    },
+    {
+      "id": "select02_end.056",
+      "speaker": 557,
+      "slot": 1142,
+      "en": "Mirako-senpai, what's up?"
+    },
+    {
+      "id": "select02_end.057",
+      "speaker": 1238,
+      "slot": 709,
+      "en": "You're so tiny I had trouble finding you. Don't you think you should grow a little?",
+      "flat": 710
+    },
+    {
+      "id": "select02_end.058",
+      "speaker": 557,
+      "slot": 1150,
+      "en": "You just got here and you're already insulting me... Besides, I don't think I'm that small...",
+      "flat": 1151
+    },
+    {
+      "id": "select02_end.059",
+      "speaker": 1238,
+      "slot": 938,
+      "en": "Here. Make sure you go through all of these."
+    },
+    {
+      "id": "select02_end.060",
+      "speaker": 557,
+      "slot": 621,
+      "en": "...What's all this?"
+    },
+    {
+      "id": "select02_end.061",
+      "speaker": 557,
+      "slot": 1397,
+      "en": "(Books? \"Dance for Beginners,\" and this one's about singing... Oh, and a DVD.)",
+      "flat": 1398
+    },
+    {
+      "id": "select02_end.062",
+      "speaker": 1238,
+      "slot": 1171,
+      "en": "You've got limited practice time. Read the books at school and study the videos at home. Got it?",
+      "flat": 1172
+    },
+    {
+      "id": "select02_end.063",
+      "speaker": 557,
+      "slot": 666,
+      "en": "Th-Thank you...!"
+    },
+    {
+      "id": "select02_end.064",
+      "speaker": 557,
+      "slot": 1344,
+      "en": "(He brought all this for me... No, for the two of us.)",
+      "flat": 1345
+    },
+    {
+      "id": "select02_end.065",
+      "speaker": 1238,
+      "slot": 803,
+      "en": "Oh, and Totomaru, Konparu. Don't get in his way, okay? You're doing me a favor too.",
+      "flat": 804
+    },
+    {
+      "id": "select02_end.066",
+      "speaker": 1238,
+      "slot": 834,
+      "en": "Well, I'm off to work. Oh, one more thing! Don't skip your lessons. I should have time tomorrow to see how you're coming along.",
+      "flat": 835
+    },
+    {
+      "id": "select02_end.067",
+      "speaker": 557,
+      "slot": 665,
+      "en": "Oh, thank you..."
+    },
+    {
+      "id": "select02_end.068",
+      "speaker": 557,
+      "slot": 1382,
+      "en": "(Something about Mirako-senpai seems different...)"
+    },
+    {
+      "id": "select02_end.069",
+      "speaker": 1246,
+      "slot": 1131,
+      "en": "Comes in, insults everybody, leaves. But hey, is it me, or's there something different about Mirako? He's kinda... nicer?",
+      "flat": 1132
+    },
+    {
+      "id": "select02_end.070",
+      "speaker": 1251,
+      "slot": 1152,
+      "en": "He does seem to have softened up a bit. ...Maybe he's happy his solo career's going well.",
+      "flat": 1153
+    },
+    {
+      "id": "select02_end.071",
+      "speaker": 557,
+      "slot": 1338,
+      "en": "(They feel it too.)"
+    },
+    {
+      "id": "select02_end.072",
+      "speaker": 557,
+      "slot": 1290,
+      "en": "(It's okay to think this means he's learning to trust us a little at a time, right?)",
+      "flat": 1291
+    },
+    {
+      "id": "select02_end.073",
+      "speaker": 1246,
+      "slot": 900,
+      "en": "What's up? You're grinning to yourself."
+    },
+    {
+      "id": "select02_end.074",
+      "speaker": 557,
+      "slot": 750,
+      "en": "Huh? Oh, nothing... I was just thinking how much fun this is."
+    },
+    {
+      "id": "select02_end.075",
+      "speaker": 557,
+      "slot": 1367,
+      "en": "(Mirako-senpai said that to me before too. Do I really grin that much...?)",
+      "flat": 1368
+    },
+    {
+      "id": "select02_end.076",
+      "speaker": 1246,
+      "slot": 1007,
+      "en": "Dunno what you mean, but I'm glad you're having fun. I was worried you might be nervous with all this new stuff going on.",
+      "flat": 1008
+    },
+    {
+      "id": "select02_end.077",
+      "speaker": 557,
+      "slot": 1123,
+      "en": "Totomaru... Thanks. Of course I'm nervous, but now I feel like I can manage.",
+      "flat": 1124
+    },
+    {
+      "id": "select02_end.078",
+      "speaker": 1246,
+      "slot": 823,
+      "en": "Yeah? Well, I can't wait to see you two on TV! You taped the show the other day, right?",
+      "flat": 824
+    },
+    {
+      "id": "select02_end.079",
+      "speaker": 557,
+      "slot": 721,
+      "en": "Uh, you know, I don't think you really need to watch that one...",
+      "flat": 722
+    },
+    {
+      "id": "select02_end.080",
+      "speaker": 1251,
+      "slot": 903,
+      "en": "Why not? Minoru's looking forward to it too. My brothers and sisters and I are all going to watch together.",
+      "flat": 904
+    },
+    {
+      "id": "select02_end.081",
+      "speaker": 557,
+      "slot": 1278,
+      "en": "(E-Even his family knows about it...)"
+    },
+    {
+      "id": "select02_end.082",
+      "speaker": 557,
+      "slot": 1265,
+      "en": "(Just thinking about them seeing what a disaster I was is getting me down...)",
+      "flat": 1266
+    },
+    {
+      "id": "select02_end.083",
+      "speaker": 557,
+      "slot": 1269,
+      "en": "(They said I could use the studio to practice whenever I want, but...)",
+      "flat": 1270
+    },
+    {
+      "id": "select02_end.084",
+      "speaker": 557,
+      "slot": 1276,
+      "en": "(Hmm... Tap, tap, tap-tap-tap... H-Huh? I'm doing it just like the book says...)",
+      "flat": 1277
+    },
+    {
+      "id": "select02_end.085",
+      "speaker": 1238,
+      "slot": 1170,
+      "en": "How's practice... Well, I guess I can see for myself."
+    },
+    {
+      "id": "select02_end.086",
+      "speaker": 557,
+      "slot": 1146,
+      "en": "Mirako-senpai! Huh? Didn't you say you had work today too?",
+      "flat": 1147
+    },
+    {
+      "id": "select02_end.087",
+      "speaker": 1238,
+      "slot": 1127,
+      "en": "I had some time free, so I figured I'd come help you practice.",
+      "flat": 1128
+    },
+    {
+      "id": "select02_end.088",
+      "speaker": 557,
+      "slot": 856,
+      "en": "Oh, no, you must be tired after work. Don't push yourself. Please get some rest.",
+      "flat": 857
+    },
+    {
+      "id": "select02_end.089",
+      "speaker": 1238,
+      "slot": 696,
+      "en": "Look, what can one amateur do on his own?"
+    },
+    {
+      "id": "select02_end.090",
+      "speaker": 557,
+      "slot": 1084,
+      "en": "I've got the books you lent me!"
+    },
+    {
+      "id": "select02_end.091",
+      "speaker": 1238,
+      "slot": 1076,
+      "en": "What, are you saying those books are more help than I am?",
+      "flat": 1077
+    },
+    {
+      "id": "select02_end.092",
+      "speaker": 557,
+      "slot": 802,
+      "en": "That's not what I said!"
+    },
+    {
+      "id": "select02_end.093",
+      "speaker": 1238,
+      "slot": 779,
+      "en": "Then you'd rather have me teach you, right?",
+      "flat": 780
+    },
+    {
+      "id": "select02_end.094",
+      "speaker": 557,
+      "slot": 741,
+      "en": "Ugh... Well..."
+    },
+    {
+      "id": "select02_end.095",
+      "speaker": 1238,
+      "slot": 1085,
+      "en": "Your senpai asked you a question. Come on, which is it?",
+      "flat": 1086
+    },
+    {
+      "id": "select02_end.096",
+      "speaker": 557,
+      "slot": 1041,
+      "en": "That's not a fair question."
+    },
+    {
+      "id": "select02_end.097",
+      "speaker": 557,
+      "slot": 1288,
+      "en": "(Now there's no getting out of having him teach me.)",
+      "flat": 1289
+    },
+    {
+      "id": "select02_end.098",
+      "speaker": 1238,
+      "slot": 908,
+      "en": "How's it unfair? Just tell me the truth and we're done.",
+      "flat": 909
+    },
+    {
+      "id": "select02_end.099",
+      "speaker": 557,
+      "slot": 1305,
+      "en": "(He's right... I can't do this alone. I'd like him to teach me at least the basics.)",
+      "flat": 1306
+    },
+    {
+      "id": "select02_end.100",
+      "speaker": 557,
+      "slot": 662,
+      "en": "...I'd rather have you than the books, senpai."
+    },
+    {
+      "id": "select02_end.101",
+      "speaker": 1238,
+      "slot": 777,
+      "en": "So it's safe to say you want me to teach you?",
+      "flat": 778
+    },
+    {
+      "id": "select02_end.102",
+      "speaker": 557,
+      "slot": 641,
+      "en": "...Y-Yes."
+    },
+    {
+      "id": "select02_end.103",
+      "speaker": 1238,
+      "slot": 1073,
+      "en": "Well, if you insist. I'll go out of my way to give you a hand. You'd better be grateful.",
+      "flat": 1074
+    },
+    {
+      "id": "select02_end.104",
+      "speaker": 557,
+      "slot": 1414,
+      "en": "(He's the one who made me say it. But somehow I don't mind. Actually...)",
+      "flat": 1415
+    },
+    {
+      "id": "select02_end.105",
+      "speaker": 557,
+      "slot": 1340,
+      "en": "(I wouldn't have Mirako-senpai any other way.)",
+      "flat": 1341
+    },
+    {
+      "id": "select02_end.106",
+      "speaker": 1238,
+      "slot": 973,
+      "en": "Okay, stand here, feet shoulder-width apart."
+    },
+    {
+      "id": "select02_end.107",
+      "speaker": 557,
+      "slot": 948,
+      "en": "Right! Like this?"
+    },
+    {
+      "id": "select02_end.108",
+      "speaker": 1238,
+      "slot": 654,
+      "en": "...Mm, that's it. Now step in time with my clapping.",
+      "flat": 655
+    },
+    {
+      "id": "select02_end.109",
+      "speaker": 557,
+      "slot": 1011,
+      "en": "O-Okay...!"
+    },
+    {
+      "id": "select02_end.110",
+      "speaker": 1238,
+      "slot": 1042,
+      "en": "Tap, tap-tap-tap-tap, tap... No, that's wrong. Again, from the top.",
+      "flat": 1043
+    },
+    {
+      "id": "select02_end.111",
+      "speaker": 557,
+      "slot": 787,
+      "en": "Sorry!"
+    },
+    {
+      "id": "select02_end.112",
+      "speaker": 1238,
+      "slot": 1176,
+      "en": "Don't look at your feet! Imagine you're looking straight at the audience in front of you.",
+      "flat": 1177
+    },
+    {
+      "id": "select02_end.113",
+      "speaker": 1238,
+      "slot": 1057,
+      "en": "If you're not sure, look in the mirror. Watch your reflection and you'll see how you're moving.",
+      "flat": 1058
+    },
+    {
+      "id": "select02_end.114",
+      "speaker": 557,
+      "slot": 790,
+      "en": "I-I know that... but... Wh-Whoa!",
+      "flat": 791
+    },
+    {
+      "id": "select02_end.115",
+      "speaker": 1238,
+      "slot": 633,
+      "en": "...How do you manage to trip there? That's a talent in its own right.",
+      "flat": 634
+    },
+    {
+      "id": "select02_end.116",
+      "speaker": 557,
+      "slot": 1120,
+      "en": "My body won't do what I want it to. I can picture the moves from the DVD you lent me... but my feet get tangled up.",
+      "flat": 1121
+    },
+    {
+      "id": "select02_end.117",
+      "speaker": 1238,
+      "slot": 817,
+      "en": "Still... For someone so good in a fight, you've got terrible coordination.",
+      "flat": 818
+    },
+    {
+      "id": "select02_end.118",
+      "speaker": 557,
+      "slot": 1044,
+      "en": "I-I'm just bad at dancing!"
+    },
+    {
+      "id": "select02_end.119",
+      "speaker": 1238,
+      "slot": 910,
+      "en": "Either way, you're in trouble."
+    },
+    {
+      "id": "select02_end.120",
+      "speaker": 557,
+      "slot": 622,
+      "en": "...You've got me there."
+    },
+    {
+      "id": "select02_end.121",
+      "speaker": 1238,
+      "slot": 656,
+      "en": "...Since fighting's your thing, how about a little sparring to warm you up?",
+      "flat": 657
+    },
+    {
+      "id": "select02_end.122",
+      "speaker": 557,
+      "slot": 1157,
+      "en": "As a warm-up exercise...?"
+    },
+    {
+      "id": "select02_end.123",
+      "speaker": 1238,
+      "slot": 805,
+      "en": "Right. Maybe dancing's just making you tense up. It's important to loosen up, right?",
+      "flat": 806
+    },
+    {
+      "id": "select02_end.124",
+      "speaker": 557,
+      "slot": 811,
+      "en": "Yeah... Let's do it, Mirako-senpai.",
+      "flat": 812
+    },
+    {
+      "id": "select02_end.125",
+      "speaker": 1238,
+      "slot": 1082,
+      "en": "Fair warning. Even if it's just a warm-up, I'm not planning to lose.",
+      "flat": 1083
+    },
+    {
+      "id": "select02_end.126",
+      "speaker": 557,
+      "slot": 851,
+      "en": "Neither am I!"
+    },
+    {
+      "id": "battle_forceend.001",
+      "speaker": 557,
+      "slot": 928,
+      "en": "Hah... Hah... Thanks, senpai. I'm all loosened up now.",
+      "flat": 929
+    },
+    {
+      "id": "battle_forceend.002",
+      "speaker": 1238,
+      "slot": 979,
+      "en": "Yeah, this isn't bad once in a while. ...Whoa, uh-oh!",
+      "flat": 980
+    },
+    {
+      "id": "battle_forceend.003",
+      "speaker": 557,
+      "slot": 751,
+      "en": "Huh? W-Wait! Aaah!"
+    },
+    {
+      "id": "battle_forceend.004",
+      "speaker": 557,
+      "slot": 733,
+      "en": "Ow, ow..."
+    },
+    {
+      "id": "battle_forceend.005",
+      "speaker": 557,
+      "slot": 1385,
+      "en": "(I can't believe we both fell over...)"
+    },
+    {
+      "id": "battle_forceend.006",
+      "speaker": 557,
+      "slot": 1322,
+      "en": "(What's this weight on top of me...?)"
+    },
+    {
+      "id": "battle_forceend.007",
+      "speaker": 557,
+      "slot": 789,
+      "en": "S-Senpai?!"
+    },
+    {
+      "id": "battle_forceend.008",
+      "speaker": 1238,
+      "slot": 1187,
+      "en": "...!"
+    },
+    {
+      "id": "battle_forceend.009",
+      "speaker": 557,
+      "slot": 1315,
+      "en": "(Wh-What do I do...? His face is so close...!)"
+    },
+    {
+      "id": "battle_forceend.010",
+      "speaker": 1238,
+      "slot": 917,
+      "en": "Why... are you blushing?"
+    },
+    {
+      "id": "battle_forceend.011",
+      "speaker": 557,
+      "slot": 1409,
+      "en": "(Anyone would blush with a guy's face this close to theirs...!)",
+      "flat": 1410
+    },
+    {
+      "id": "battle_forceend.012",
+      "speaker": 557,
+      "slot": 1012,
+      "en": "I-I don't know...! But... you're blushing too, senpai...",
+      "flat": 1013
+    },
+    {
+      "id": "battle_forceend.013",
+      "speaker": 1238,
+      "slot": 1029,
+      "en": "I am...?"
+    },
+    {
+      "id": "select03_01.001",
+      "speaker": 557,
+      "slot": 923,
+      "en": "Y-Yeah. Even your ears... are bright red..."
+    },
+    {
+      "id": "select03_01.002",
+      "speaker": 1238,
+      "slot": 862,
+      "en": "No way. Why would I blush just because I knocked a younger guy over and landed on him?",
+      "flat": 863
+    },
+    {
+      "id": "select03_01.003",
+      "speaker": 1238,
+      "slot": 713,
+      "en": "It's because you went red. It's catching. ...There's no other way this could've happened.",
+      "flat": 714
+    },
+    {
+      "id": "select03_01.004",
+      "speaker": 557,
+      "slot": 794,
+      "en": "Y-You don't have to try so hard to convince yourself...",
+      "flat": 795
+    },
+    {
+      "id": "select03_01.005",
+      "speaker": 1238,
+      "slot": 1180,
+      "en": "I'm not! I'm just stating the facts!"
+    },
+    {
+      "id": "select03_02.001",
+      "speaker": 557,
+      "slot": 1122,
+      "en": "Are you embarrassed?"
+    },
+    {
+      "id": "select03_02.002",
+      "speaker": 1238,
+      "slot": 642,
+      "en": "...Huh? Why would I be embarrassed about falling on top of a guy from school?",
+      "flat": 643
+    },
+    {
+      "id": "select03_02.003",
+      "speaker": 557,
+      "slot": 667,
+      "en": "Oh, no, I meant maybe you're embarrassed because you're an idol and you lost your balance and fell over.",
+      "flat": 668
+    },
+    {
+      "id": "select03_02.004",
+      "speaker": 1238,
+      "slot": 895,
+      "en": "...?!"
+    },
+    {
+      "id": "select03_02.005",
+      "speaker": 557,
+      "slot": 734,
+      "en": "You're always going on and on at me about my balance, and then you go and fall over yourself.",
+      "flat": 735
+    },
+    {
+      "id": "select03_02.006",
+      "speaker": 1238,
+      "slot": 697,
+      "en": "Hey! Didn't anyone ever teach you that you don't have to say every little thing that comes into your head?!",
+      "flat": 698
+    },
+    {
+      "id": "select03_02.007",
+      "speaker": 557,
+      "slot": 868,
+      "en": "B-But I didn't want you thinking I was the only one blushing...",
+      "flat": 869
+    },
+    {
+      "id": "select03_end.001",
+      "speaker": 557,
+      "slot": 898,
+      "en": "A-Anyway, could you please get off me...?!"
+    },
+    {
+      "id": "select03_end.002",
+      "speaker": 1238,
+      "slot": 676,
+      "en": "Oh, right. I didn't think I'd take you down with me... Sorry about that.",
+      "flat": 677
+    },
+    {
+      "id": "select03_end.003",
+      "speaker": 557,
+      "slot": 730,
+      "en": "It's okay... I just wasn't paying attention."
+    },
+    {
+      "id": "select03_end.004",
+      "speaker": 1238,
+      "slot": 640,
+      "en": "...Why are you looking away?"
+    },
+    {
+      "id": "select03_end.005",
+      "speaker": 557,
+      "slot": 847,
+      "en": "Because... it's weird for two guys to talk... this close together...",
+      "flat": 848
+    },
+    {
+      "id": "select03_end.006",
+      "speaker": 557,
+      "slot": 1364,
+      "en": "(His hair's brushing against my cheek... It tickles.)"
+    },
+    {
+      "id": "select03_end.007",
+      "speaker": 1238,
+      "slot": 623,
+      "en": "...See, little things like that are so girly. That's why I get embarrassed too.",
+      "flat": 624
+    },
+    {
+      "id": "select03_end.008",
+      "speaker": 557,
+      "slot": 974,
+      "en": "I-It's my fault?!"
+    },
+    {
+      "id": "select03_end.009",
+      "speaker": 1238,
+      "slot": 771,
+      "en": "Hmm, I wonder."
+    },
+    {
+      "id": "select03_end.010",
+      "speaker": 1238,
+      "slot": 800,
+      "en": "Come to think of it, there was a time I really did think you were a girl.",
+      "flat": 801
+    },
+    {
+      "id": "select03_end.011",
+      "speaker": 557,
+      "slot": 1353,
+      "en": "(He means that time at the pool. Why bring that up now?!)",
+      "flat": 1354
+    },
+    {
+      "id": "select03_end.012",
+      "speaker": 557,
+      "slot": 797,
+      "en": "Oh, right... But we cleared that up, didn't we...?",
+      "flat": 798
+    },
+    {
+      "id": "select03_end.013",
+      "speaker": 1238,
+      "slot": 977,
+      "en": "Well, yeah... I know you're a guy. I don't have any doubts about that... do I?",
+      "flat": 978
+    },
+    {
+      "id": "select03_end.014",
+      "speaker": 557,
+      "slot": 1316,
+      "en": "(Why does that sound like a question...?)"
+    },
+    {
+      "id": "select03_end.015",
+      "speaker": 1238,
+      "slot": 638,
+      "en": "...It's weird. Every time I look at you, my pulse speeds up.",
+      "flat": 639
+    },
+    {
+      "id": "select03_end.016",
+      "speaker": 557,
+      "slot": 849,
+      "en": "That's... because we've been working out..."
+    },
+    {
+      "id": "select03_end.017",
+      "speaker": 1238,
+      "slot": 1181,
+      "en": "Nope. It only happens when I look into your eyes. Don't you want to know why?",
+      "flat": 1182
+    },
+    {
+      "id": "select03_end.018",
+      "speaker": 557,
+      "slot": 1185,
+      "en": "I'll pass... Um, I'd really like you to get off me now.",
+      "flat": 1186
+    },
+    {
+      "id": "select03_end.019",
+      "speaker": 1238,
+      "slot": 969,
+      "en": "Hmm, so you don't want to know. Why does that make me want to give you a little hands-on lesson?",
+      "flat": 970
+    },
+    {
+      "id": "select03_end.020",
+      "speaker": 557,
+      "slot": 911,
+      "en": "Wh-What's that supposed to mean?!"
+    },
+    {
+      "id": "select03_end.021",
+      "speaker": 1238,
+      "slot": 1125,
+      "en": "Long story short, I don't think you ever had a choice.",
+      "flat": 1126
+    },
+    {
+      "id": "select03_end.022",
+      "speaker": 557,
+      "slot": 1154,
+      "en": "You can't just decide that...! I'm a guy!"
+    },
+    {
+      "id": "select03_end.023",
+      "speaker": 1238,
+      "slot": 1030,
+      "en": "I always figured I was only into girls, but I think I'd make an exception for you.",
+      "flat": 1031
+    },
+    {
+      "id": "select03_end.024",
+      "speaker": 557,
+      "slot": 1081,
+      "en": "What about how I feel?!"
+    },
+    {
+      "id": "select03_end.025",
+      "speaker": 1238,
+      "slot": 1017,
+      "en": "Hmm... We can put that on hold, can't we?"
+    },
+    {
+      "id": "select03_end.026",
+      "speaker": 557,
+      "slot": 1262,
+      "en": "(Th-The devil... I'm looking the devil right in the face.)"
+    },
+    {
+      "id": "select03_end.027",
+      "speaker": 557,
+      "slot": 1325,
+      "en": "(What am I doing?! I've got to get out of this...)",
+      "flat": 1326
+    },
+    {
+      "id": "select03_end.028",
+      "speaker": 1238,
+      "slot": 711,
+      "en": "Relax. I've just decided I'm fine with you being a guy.",
+      "flat": 712
+    },
+    {
+      "id": "select03_end.029",
+      "speaker": 557,
+      "slot": 724,
+      "en": "Th-That doesn't make any sense...! Something that important takes two people who both agree to--",
+      "flat": 725
+    },
+    {
+      "id": "select03_end.030",
+      "speaker": 1238,
+      "slot": 1159,
+      "en": "So all I had to do was ask? Pretty bold of you.",
+      "flat": 1160
+    },
+    {
+      "id": "select03_end.031",
+      "speaker": 557,
+      "slot": 888,
+      "en": "No, that's not what I--!"
+    },
+    {
+      "id": "select03_end.032",
+      "speaker": 1238,
+      "slot": 603,
+      "en": "...Pfft! Ahahaha! Look at you! No need to freak out. I'm kidding. Kidding!",
+      "flat": 604
+    },
+    {
+      "id": "select03_end.033",
+      "speaker": 557,
+      "slot": 786,
+      "en": "K-Kidding...?"
+    },
+    {
+      "id": "select03_end.034",
+      "speaker": 1238,
+      "slot": 1112,
+      "en": "Obviously. Even if I meant it, I've got enough sense to pick a better spot. Sorry to disappoint, but you'll have to wait.",
+      "flat": 1113
+    },
+    {
+      "id": "select03_end.035",
+      "speaker": 557,
+      "slot": 1331,
+      "en": "(Th-That's awful... I really thought I was in danger...)",
+      "flat": 1332
+    },
+    {
+      "id": "select03_end.036",
+      "speaker": 557,
+      "slot": 788,
+      "en": "I'll gladly wait forever, thanks!"
+    },
+    {
+      "id": "select03_end.037",
+      "speaker": 1238,
+      "slot": 763,
+      "en": "Heh heh, don't be mad. Ah, that was fun. It's been ages since I got to fool around with a friend. I've missed it.",
+      "flat": 764
+    },
+    {
+      "id": "select03_end.038",
+      "speaker": 557,
+      "slot": 1334,
+      "en": "(Y-You've got that wrong. You just made a fool OUT of your friend...)",
+      "flat": 1335
+    },
+    {
+      "id": "select03_end.039",
+      "speaker": 1238,
+      "slot": 988,
+      "en": "Still can't get up? Don't tell me... Did your knees give out?",
+      "flat": 989
+    },
+    {
+      "id": "select03_end.040",
+      "speaker": 557,
+      "slot": 723,
+      "en": "J-Just leave me alone for a minute!"
+    },
+    {
+      "id": "select03_end.041",
+      "speaker": 1238,
+      "slot": 761,
+      "en": "Heh heh heh, seriously? That's all it takes to make you go weak in the knees? How innocent can you get?",
+      "flat": 762
+    },
+    {
+      "id": "select03_end.042",
+      "speaker": 557,
+      "slot": 1279,
+      "en": "(Even now that I know he was teasing me, my heart's pounding so hard it hurts...)",
+      "flat": 1280
+    },
+    {
+      "id": "select03_end.043",
+      "speaker": 557,
+      "slot": 1373,
+      "en": "(I've never dated anyone. Will I ever get used to his jokes...?)",
+      "flat": 1374
+    },
+    {
+      "id": "select03_end.044",
+      "speaker": 1238,
+      "slot": 774,
+      "en": "Well, ready to head home?"
+    },
+    {
+      "id": "select03_end.045",
+      "speaker": 557,
+      "slot": 932,
+      "en": "Yeah... Oh, I'll clean up in here before I go.",
+      "flat": 933
+    },
+    {
+      "id": "select03_end.046",
+      "speaker": 1238,
+      "slot": 930,
+      "en": "Huh? Let somebody else do it. What, are you mad at me?",
+      "flat": 931
+    },
+    {
+      "id": "select03_end.047",
+      "speaker": 557,
+      "slot": 860,
+      "en": "No, it's just that I can't stand leaving things out after I've used them.",
+      "flat": 861
+    },
+    {
+      "id": "select03_end.048",
+      "speaker": 1238,
+      "slot": 1048,
+      "en": "Tch. Fine. Guess I'll help you--"
+    },
+    {
+      "id": "select03_end.049",
+      "speaker": 557,
+      "slot": 1091,
+      "en": "Go on ahead, Senpai. You must be tired!",
+      "flat": 1092
+    },
+    {
+      "id": "select03_end.050",
+      "speaker": 557,
+      "slot": 1282,
+      "en": "(I've got to find some way to get a little time alone...)",
+      "flat": 1283
+    },
+    {
+      "id": "select03_end.051",
+      "speaker": 557,
+      "slot": 1294,
+      "en": "(Otherwise we'll end up changing together!)",
+      "flat": 1295
+    },
+    {
+      "id": "select03_end.052",
+      "speaker": 1238,
+      "slot": 627,
+      "en": "...If you insist. I'll leave you to it, then. I'm heading home.",
+      "flat": 628
+    },
+    {
+      "id": "select03_end.053",
+      "speaker": 557,
+      "slot": 935,
+      "en": "Okay! Good work today!"
+    },
+    {
+      "id": "select03_end.054",
+      "speaker": 557,
+      "slot": 1314,
+      "en": "(The day I've been dreading is finally here...)"
+    },
+    {
+      "id": "select03_end.055",
+      "speaker": 557,
+      "slot": 1380,
+      "en": "(I've been so busy thinking about practice lately, I completely forgot...)",
+      "flat": 1381
+    },
+    {
+      "id": "select03_end.056",
+      "speaker": 557,
+      "slot": 922,
+      "en": "Hey, Hikaru. Let's skip it, okay?"
+    },
+    {
+      "id": "select03_end.057",
+      "speaker": 1254,
+      "slot": 901,
+      "en": "Why? You went on TV under my name. I think I ought to see what you did with it.",
+      "flat": 902
+    },
+    {
+      "id": "select03_end.058",
+      "speaker": 1254,
+      "slot": 1078,
+      "en": "Besides, I'm a huge Mirako fan. Even if it's only temporary, I've got to check out his new act.",
+      "flat": 1079
+    },
+    {
+      "id": "select03_end.059",
+      "speaker": 557,
+      "slot": 1320,
+      "en": "(I don't see why you have to... I really don't want you to watch this...)",
+      "flat": 1321
+    },
+    {
+      "id": "select03_end.060",
+      "speaker": 557,
+      "slot": 693,
+      "en": "Um, Sakaguchi-san..."
+    },
+    {
+      "id": "select03_end.061",
+      "speaker": 1219,
+      "slot": 756,
+      "en": "Young Miss, there's no talking the Young Master out of it. Besides, I'm just as eager to see your big debut.",
+      "flat": 757
+    },
+    {
+      "id": "select03_end.062",
+      "speaker": 557,
+      "slot": 1255,
+      "en": "(...Of course he is. I guess there's no point fighting it.)",
+      "flat": 1256
+    },
+    {
+      "id": "select03_end.063",
+      "speaker": 1254,
+      "slot": 688,
+      "en": "Oh, it's starting!"
+    },
+    {
+      "id": "select03_end.064",
+      "speaker": 1219,
+      "slot": 618,
+      "en": "...Whoa! That's you up there talking on TV, Young Miss!",
+      "flat": 619
+    },
+    {
+      "id": "select03_end.065",
+      "speaker": 557,
+      "slot": 1263,
+      "en": "(Oh no, the interview's almost over.)",
+      "flat": 1264
+    },
+    {
+      "id": "select03_end.066",
+      "speaker": 557,
+      "slot": 1284,
+      "en": "(Maybe I can sneak back to my room...)"
+    },
+    {
+      "id": "select03_end.067",
+      "speaker": 1254,
+      "slot": 606,
+      "en": "...Pfft! Ahahahaha! What IS this?! Okay, now I see why you wanted to run away!",
+      "flat": 607
+    },
+    {
+      "id": "select03_end.068",
+      "speaker": 557,
+      "slot": 1273,
+      "en": "(Ouch!)"
+    },
+    {
+      "id": "select03_end.069",
+      "speaker": 1254,
+      "slot": 717,
+      "en": "Oh, my stomach! I'm crying! And with Mirako-san hitting every move right beside you, you look even worse!",
+      "flat": 718
+    },
+    {
+      "id": "select03_end.070",
+      "speaker": 1254,
+      "slot": 1009,
+      "en": "I'm impressed you managed to stay up there till the end. I'd have walked off halfway through.",
+      "flat": 1010
+    },
+    {
+      "id": "select03_end.071",
+      "speaker": 557,
+      "slot": 1339,
+      "en": "(Geez! You could at least try to spare my feelings.)"
+    },
+    {
+      "id": "select03_end.072",
+      "speaker": 557,
+      "slot": 1178,
+      "en": "I wouldn't walk off halfway through. I've made up my mind to work hard from here on out.",
+      "flat": 1179
+    },
+    {
+      "id": "select03_end.073",
+      "speaker": 1254,
+      "slot": 968,
+      "en": "Huh. So you're sticking with it."
+    },
+    {
+      "id": "select03_end.074",
+      "speaker": 557,
+      "slot": 999,
+      "en": "Of course...! I'm going to see it through to the end.",
+      "flat": 1000
+    },
+    {
+      "id": "select03_end.075",
+      "speaker": 557,
+      "slot": 1300,
+      "en": "(That's right. I promised Mirako-senpai!)"
+    },
+    {
+      "id": "select03_end.076",
+      "speaker": 1219,
+      "slot": 736,
+      "en": "Man, I never thought I'd live to see you on TV, Young Miss. And of course I'm recording the whole thing in HD!",
+      "flat": 737
+    },
+    {
+      "id": "select03_end.077",
+      "speaker": 557,
+      "slot": 1357,
+      "en": "(Please erase it right now...)"
+    },
+    {
+      "id": "select03_end.078",
+      "speaker": 557,
+      "slot": 669,
+      "en": "Oh, that reminds me. I went on TV as Hikaru Onigashima. Is that going to cause trouble with your family?",
+      "flat": 670
+    },
+    {
+      "id": "select03_end.079",
+      "speaker": 1254,
+      "slot": 684,
+      "en": "Oh, I bet they're in for a shock. A yakuza boss's son makes his idol debut?! That's priceless! Ahaha!",
+      "flat": 685
+    },
+    {
+      "id": "select03_end.080",
+      "speaker": 557,
+      "slot": 1163,
+      "en": "Is it really that funny...?"
+    },
+    {
+      "id": "select03_end.081",
+      "speaker": 1254,
+      "slot": 728,
+      "en": "It's fine. I never had any intention of taking over the family business. This ought to get the message across.",
+      "flat": 729
+    },
+    {
+      "id": "select03_end.082",
+      "speaker": 1219,
+      "slot": 1173,
+      "en": "Young Master, there you go again..."
+    },
+    {
+      "id": "select03_end.083",
+      "speaker": 557,
+      "slot": 1333,
+      "en": "(Hikaru really does hate his family.)"
+    },
+    {
+      "id": "select03_end.084",
+      "speaker": 1218,
+      "slot": 958,
+      "en": "All right, before we go, Mirako-kun, do you have a message for your fans?",
+      "flat": 959
+    },
+    {
+      "id": "select03_end.085",
+      "speaker": 1238,
+      "slot": 975,
+      "en": "Well, there you have it. I'd like to officially announce that we're teaming up as a duo.",
+      "flat": 976
+    },
+    {
+      "id": "select03_end.086",
+      "speaker": 1238,
+      "slot": 986,
+      "en": "We're still a work in progress, but I hope you'll keep cheering us on.",
+      "flat": 987
+    },
+    {
+      "id": "select03_end.087",
+      "speaker": 1244,
+      "slot": 1037,
+      "en": "Damn it! Damn it, damn it, damn it! GODDAMN IT!",
+      "display": 1245,
+      "flat": 1038
+    },
+    {
+      "id": "select03_end.088",
+      "speaker": 1244,
+      "slot": 1020,
+      "en": "Why does he get to have all the fun?! I won't let him get away with it!",
+      "display": 1245
+    },
+    {
+      "id": "select03_end.089",
+      "speaker": 1227,
+      "slot": 1149,
+      "en": "You'll break the desk.",
+      "display": 1421
+    },
+    {
+      "id": "select03_end.090",
+      "speaker": 1244,
+      "slot": 926,
+      "en": "Hah... Hah... How else am I supposed to calm down?!",
+      "display": 1245,
+      "flat": 927
+    },
+    {
+      "id": "select03_end.091",
+      "speaker": 1244,
+      "slot": 1138,
+      "en": "If there's one guy I'm gonna crush, it's Mirako!",
+      "display": 1245
+    },
+    {
+      "id": "select03_end.092",
+      "speaker": 1227,
+      "slot": 827,
+      "en": "That's the spirit. I'm sure you know this, but you'd better not screw up again.",
+      "display": 1421,
+      "flat": 828
+    },
+    {
+      "id": "select03_end.093",
+      "speaker": 1244,
+      "slot": 609,
+      "en": "...Of course. I'll take everything he's got.",
+      "display": 1245,
+      "flat": 610
+    }
+  ]
+}

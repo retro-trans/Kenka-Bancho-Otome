@@ -1,0 +1,30 @@
+{
+  "name": "1_04_05_03.ks",
+  "offset": 6114,
+  "head": 135,
+  "size": 817,
+  "count": 66,
+  "tag": "0x15c5303c0948a55c",
+  "source_sha256": "cc4ab31866b92187ce39a85477985bc66050fc101be168d6e43310bf79ad0ad4",
+  "labels": {},
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 45,
+      "slot": 64,
+      "en": "(I made it through another day somehow...)"
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 45,
+      "slot": 65,
+      "en": "(I'd better hurry home...)"
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 45,
+      "slot": 63,
+      "en": "(How much longer is this going to go on?)"
+    }
+  ]
+}

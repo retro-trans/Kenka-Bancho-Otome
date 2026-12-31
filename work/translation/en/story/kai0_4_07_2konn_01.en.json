@@ -1,0 +1,54 @@
+{
+  "name": "kai0_4_07_2konn_01.ks",
+  "offset": 68424,
+  "head": 686,
+  "size": 12726,
+  "count": 341,
+  "tag": "0xa6043aac2d1fc7f5",
+  "source_sha256": "754e21de4eda5c2cba1b399866b5120839c80619e25d9a34b1e2d3075239f68b",
+  "labels": {
+    "336": "Konparu"
+  },
+  "rows": [
+    {
+      "id": "repstart.001",
+      "speaker": 336,
+      "slot": 310,
+      "en": "Hikaru... You..."
+    },
+    {
+      "id": "repstart.002",
+      "speaker": 260,
+      "slot": 309,
+      "en": "Konparu-kun? Why do you look so surprised?"
+    },
+    {
+      "id": "repstart.003",
+      "speaker": 336,
+      "slot": 303,
+      "en": "...You're leaving fewer openings than before. Is that the result of your daily training?",
+      "flat": 304
+    },
+    {
+      "id": "repstart.004",
+      "speaker": 260,
+      "slot": 307,
+      "en": "Huh? Well, maybe? I can't really tell, myself...",
+      "flat": 308
+    },
+    {
+      "id": "repstart.005",
+      "speaker": 336,
+      "slot": 305,
+      "en": "No, I suppose that's to be expected if you're aiming for the top of Shishiku. I'd better keep up.",
+      "flat": 306
+    },
+    {
+      "id": "repstart.006",
+      "speaker": 260,
+      "slot": 339,
+      "en": "(Konparu-kun's not listening... I'll try talking a little louder.)",
+      "flat": 340
+    }
+  ]
+}

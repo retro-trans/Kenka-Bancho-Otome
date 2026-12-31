@@ -1,0 +1,106 @@
+{
+  "name": "2_05_07_01.ks",
+  "offset": 20106,
+  "head": 229,
+  "size": 3262,
+  "count": 113,
+  "tag": "0x92fe0b59f2f752c6",
+  "source_sha256": "cd5453b81f78cb13187659aa8754224babb8b66d00e0d34a451bd0c54889e904",
+  "labels": {
+    "106": "Hikaru"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 65,
+      "slot": 108,
+      "en": "(With Golden Week, it feels so strange to have another day off already.)",
+      "flat": 109
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 65,
+      "slot": 111,
+      "en": "(Deep down, I'm glad. At school there's always the chance someone'll pick a fight with me...)",
+      "flat": 112
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 106,
+      "slot": 89,
+      "en": "Yaaawn... Morning. Hm? Going somewhere?",
+      "flat": 90
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 65,
+      "slot": 83,
+      "en": "Morning, Hikaru-kun. Yeah, I thought I'd go clear my head.",
+      "flat": 84
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 106,
+      "slot": 91,
+      "en": "Hmm. Well, fine, but you are keeping up with that whole taking over the school thing, right?",
+      "flat": 92
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 106,
+      "slot": 95,
+      "en": "I was impressed you got the first-years under control by the end of April. Don't let me down now.",
+      "flat": 96
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 65,
+      "slot": 82,
+      "en": "Ugh..."
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 106,
+      "slot": 86,
+      "en": "What's with that face? Don't tell me you're about to go, \"Oops, turns out I don't have the first-years under control after all!\"",
+      "flat": 87
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 65,
+      "slot": 85,
+      "en": "N-no, I..."
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 106,
+      "slot": 93,
+      "en": "You've got the second-years to take on next. You can't afford to be having trouble with the first-years this late in the game.",
+      "flat": 94
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 65,
+      "slot": 81,
+      "en": "...I know. It'll be fine."
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 106,
+      "slot": 88,
+      "en": "Good, then."
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 65,
+      "slot": 107,
+      "en": "(Ugh, I've got to figure this out soon.)"
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 65,
+      "slot": 110,
+      "en": "(I'll think it over while I walk...)"
+    }
+  ]
+}

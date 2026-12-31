@@ -1,0 +1,105 @@
+{
+  "name": "kai1_2_05_3kira_04.ks",
+  "offset": 22356,
+  "head": 211,
+  "size": 3045,
+  "count": 104,
+  "tag": "0x73187b12b5121eae",
+  "source_sha256": "ef54a4d4c592436fd686e45c2cd594f65fe7f843727a251fb61fbb0251276527",
+  "labels": {
+    "97": "Kira"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 61,
+      "slot": 88,
+      "en": "Do you like studying, Kira-senpai?"
+    },
+    {
+      "id": "start.002",
+      "speaker": 97,
+      "slot": 87,
+      "en": "I don't mind it."
+    },
+    {
+      "id": "start.003",
+      "speaker": 97,
+      "slot": 84,
+      "en": "I read a lot. I enjoy learning new things."
+    },
+    {
+      "id": "start.004",
+      "speaker": 61,
+      "slot": 83,
+      "en": "Oh, really?"
+    },
+    {
+      "id": "select01.001",
+      "speaker": 61,
+      "slot": 85,
+      "en": "There's a book I love, too. When I was little, I thought the prince in it was so handsome. I just adored him...",
+      "flat": 86
+    },
+    {
+      "id": "dummy1.001",
+      "speaker": 97,
+      "slot": 77,
+      "en": "...The prince?"
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 61,
+      "slot": 80,
+      "en": "Oh, yes! But when I say I adored him, I mean I wanted to grow up to be just like him...",
+      "flat": 81
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 61,
+      "slot": 102,
+      "en": "(I almost sounded like a girl! I hope he didn't notice...)",
+      "flat": 103
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 97,
+      "slot": 82,
+      "en": "I see. That's a nice memory."
+    },
+    {
+      "id": "select02.001",
+      "speaker": 61,
+      "slot": 89,
+      "en": "I'm jealous. I wish I could enjoy studying the way you do.",
+      "flat": 90
+    },
+    {
+      "id": "select02.002",
+      "speaker": 97,
+      "slot": 78,
+      "en": "...It's all in how you look at it. Try to keep that in mind day to day.",
+      "flat": 79
+    },
+    {
+      "id": "select02.003",
+      "speaker": 61,
+      "slot": 91,
+      "en": "Oh! You're right. Thank you.",
+      "flat": 92
+    },
+    {
+      "id": "select_end.001",
+      "speaker": 97,
+      "slot": 76,
+      "en": "...See you."
+    },
+    {
+      "id": "select_end.002",
+      "speaker": 61,
+      "slot": 74,
+      "en": "...Did his expression soften a little? Maybe he's kinder than I thought.",
+      "flat": 75
+    }
+  ]
+}

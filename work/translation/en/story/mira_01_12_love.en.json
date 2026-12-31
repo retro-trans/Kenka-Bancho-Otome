@@ -1,0 +1,3064 @@
+{
+  "name": "mira_01_12_love.ks",
+  "offset": 686761,
+  "head": 3463,
+  "size": 78593,
+  "count": 1153,
+  "tag": "0xfa84f7ed31afb2e",
+  "source_sha256": "6ac9e21094d0edda992a3789d193eade911fe5bc046dbc25f145c20adece63bc",
+  "labels": {
+    "943": "Host",
+    "959": "Mirako",
+    "925": "Staff",
+    "928": "Producer",
+    "973": "Hikaru",
+    "944": "Sakaguchi",
+    "922": "Photographer",
+    "951": "Girl A",
+    "952": "Girl B",
+    "968": "Tatesato",
+    "969": "Tatesato",
+    "926": "Staff A",
+    "927": "Staff B"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 367,
+      "slot": 1152,
+      "en": "(I can't believe it's already December.)"
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 367,
+      "slot": 1105,
+      "en": "(Even after he found out I was a girl, he was just as tough on me during idol training. I'm glad...)",
+      "flat": 1106
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 367,
+      "slot": 1084,
+      "en": "(Today's the day I show everyone at the taping how far I've come.)",
+      "flat": 1085
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 943,
+      "slot": 734,
+      "en": "All right! You've been waiting, they've arrived, and we're all here to see them!",
+      "flat": 735
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 943,
+      "slot": 386,
+      "en": "Our high school duo, exclusive to Road to Stardom! Give it up for Yuta Mirako and Hikaru Onigashima!",
+      "flat": 387
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 367,
+      "slot": 1007,
+      "en": "(I'm nervous standing up here, but not as much as last time...)",
+      "flat": 1008
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 943,
+      "slot": 676,
+      "en": "Welcome back! It's been a while. You wouldn't believe the response we got to your last appearance.",
+      "flat": 677
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 959,
+      "slot": 534,
+      "en": "It has been a while. A lot of guys at school saw it, too. I can't tell you how many times I've heard, \"You're his senpai. Look after Hikaru!\"",
+      "flat": 535
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 943,
+      "slot": 514,
+      "en": "Oh, I bet! We've had loads of viewers tell us they're rooting for you, Onigashima-kun.",
+      "flat": 515
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 367,
+      "slot": 616,
+      "en": "Really? Even after I made such a fool of myself...? Thank you so much.",
+      "flat": 617
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 943,
+      "slot": 732,
+      "en": "Haha, flash a smile like that and all the ladies watching will be rooting for you!",
+      "flat": 733
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 367,
+      "slot": 1097,
+      "en": "(I'm glad I managed to talk to the host this time.)"
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 943,
+      "slot": 813,
+      "en": "I'm getting excited about your progress myself! I'd love to see how your singing and dancing are coming along, but we'll have to wait till March.",
+      "flat": 814
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 367,
+      "slot": 991,
+      "en": "(Oh, really? ...Then what are we doing today?)",
+      "flat": 992
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 959,
+      "slot": 472,
+      "en": "Oh? I thought we'd get a chance to show everyone how we're doing so far.",
+      "flat": 473
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 943,
+      "slot": 857,
+      "en": "Actually, we've kept this quiet so you couldn't practice ahead of time. We've got something else for you to try.",
+      "flat": 858
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 959,
+      "slot": 423,
+      "en": "...Oh, really? Another fun little surprise for us, huh?",
+      "flat": 424
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 367,
+      "slot": 1150,
+      "en": "(He's smiling, but his tone's kind of scary...)"
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 943,
+      "slot": 614,
+      "en": "That's right! This time we're challenging you to pose for a magazine spread.",
+      "flat": 615
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 367,
+      "slot": 1076,
+      "en": "(A magazine spread? So I just have to pose for the camera...)"
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 367,
+      "slot": 1081,
+      "en": "(I think I can handle that better than dancing. What a relief.)",
+      "flat": 1082
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 943,
+      "slot": 816,
+      "en": "We want you to take your shirts off and give the ladies a treat!",
+      "flat": 817
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 367,
+      "slot": 391,
+      "en": "...WHAAAT?!"
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 943,
+      "slot": 728,
+      "en": "Haha, is that such a shock? You're a guy. Don't tell me you're shy about taking your shirt off!",
+      "flat": 729
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 367,
+      "slot": 443,
+      "en": "Oh, no, I..."
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 367,
+      "slot": 1119,
+      "en": "(I am embarrassed, but... there's a much bigger problem here...)",
+      "flat": 1120
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 959,
+      "slot": 736,
+      "en": "Hikaru's just as scrawny as he looks, you know.",
+      "flat": 737
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 367,
+      "slot": 591,
+      "en": "Th-That's right...! I don't exactly have a body I can show off.",
+      "flat": 592
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 943,
+      "slot": 690,
+      "en": "Ah, I see! Well, nobody expects you to be bursting with muscle, Onigashima-kun. You'll be fine!",
+      "flat": 691
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 367,
+      "slot": 1023,
+      "en": "(N-No, I won't be fine at all...)"
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 943,
+      "slot": 634,
+      "en": "Well then, off you two go to your photo shoot!",
+      "flat": 635
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 367,
+      "slot": 1042,
+      "en": "(J-Just keep smiling... Smile... The cameras are still rolling...)",
+      "flat": 1043
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 925,
+      "slot": 719,
+      "en": "And cut! Great work, everyone!"
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 367,
+      "slot": 540,
+      "en": "Thanks, everyone... Wait, Mirako-senpai, where are you going?!",
+      "flat": 541
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 959,
+      "slot": 663,
+      "en": "I'm going to have a word with the producer."
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 367,
+      "slot": 1077,
+      "en": "(I hope they don't get into a fight... I'd better go with him.)"
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 959,
+      "slot": 586,
+      "en": "Excuse me, have you got a minute?"
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 928,
+      "slot": 868,
+      "en": "Mirako-kun! Onigashima-kun! Great work! Looks like we've got another fun segment on our hands. I'll get you the shoot schedule later.",
+      "flat": 869
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 367,
+      "slot": 539,
+      "en": "Thanks for today..."
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 959,
+      "slot": 542,
+      "en": "Thanks. About the photo shoot... Doesn't it seem a bit odd for us to go shirtless in December?",
+      "flat": 543
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 959,
+      "slot": 866,
+      "en": "Wouldn't it be more fun to have us dress up as Santa or something, given the season?",
+      "flat": 867
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 367,
+      "slot": 983,
+      "en": "(...He's taking a different tack with the producer this time.)"
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 367,
+      "slot": 1005,
+      "en": "(I'm happy he's looking out for me without putting our jobs on the line...)",
+      "flat": 1006
+    },
+    {
+      "id": "dummy1.044",
+      "speaker": 928,
+      "slot": 467,
+      "en": "Haha, no, no. I'm not changing a thing. Besides, in a way, this whole shoot is a Christmas present!",
+      "flat": 468
+    },
+    {
+      "id": "dummy1.045",
+      "speaker": 367,
+      "slot": 640,
+      "en": "What do you mean?"
+    },
+    {
+      "id": "dummy1.046",
+      "speaker": 928,
+      "slot": 915,
+      "en": "We're giving our viewers the gift of your manliness, Onigashima-kun!",
+      "flat": 916
+    },
+    {
+      "id": "dummy1.047",
+      "speaker": 959,
+      "slot": 702,
+      "en": "What...?"
+    },
+    {
+      "id": "dummy1.048",
+      "speaker": 928,
+      "slot": 794,
+      "en": "Well, remember when we bumped into each other in the hall the other day?",
+      "flat": 795
+    },
+    {
+      "id": "dummy1.049",
+      "speaker": 959,
+      "slot": 415,
+      "en": "...You did?"
+    },
+    {
+      "id": "dummy1.050",
+      "speaker": 367,
+      "slot": 994,
+      "en": "(When was that...? I bumped into him at the studio... Oh! The day Mirako-senpai found out I'm a girl.)",
+      "flat": 995
+    },
+    {
+      "id": "dummy1.051",
+      "speaker": 928,
+      "slot": 464,
+      "en": "That's when it hit me! I caught a glimpse of that troubled face in profile, like a delicate young maiden's. So adorable I just wanted to hug you!",
+      "flat": 465
+    },
+    {
+      "id": "dummy1.052",
+      "speaker": 928,
+      "slot": 899,
+      "en": "We've had loads of viewers say you don't seem like a guy at all. You're as cute as a girl!",
+      "flat": 900
+    },
+    {
+      "id": "dummy1.053",
+      "speaker": 367,
+      "slot": 520,
+      "en": "Huh...?"
+    },
+    {
+      "id": "dummy1.054",
+      "speaker": 928,
+      "slot": 883,
+      "en": "But I know how manly you can be, Onigashima-kun. So I thought, why not show that side of you to everyone on the show? Brilliant, right?!",
+      "flat": 884
+    },
+    {
+      "id": "dummy1.055",
+      "speaker": 367,
+      "slot": 1024,
+      "en": "(N-No, it's not brilliant at all...)"
+    },
+    {
+      "id": "dummy1.056",
+      "speaker": 928,
+      "slot": 887,
+      "en": "Don't you think muscles just ooze manly charm? Those bulging biceps, those chiseled abs...",
+      "flat": 888
+    },
+    {
+      "id": "dummy1.057",
+      "speaker": 959,
+      "slot": 405,
+      "en": "...Um, couldn't we pass on the photo shoot--"
+    },
+    {
+      "id": "dummy1.058",
+      "speaker": 367,
+      "slot": 1091,
+      "en": "(He's given up on getting the producer to change the idea...)"
+    },
+    {
+      "id": "dummy1.059",
+      "speaker": 928,
+      "slot": 695,
+      "en": "Oh, don't be such a wet blanket! You're killing my buzz here...",
+      "flat": 696
+    },
+    {
+      "id": "dummy1.060",
+      "speaker": 928,
+      "slot": 490,
+      "en": "Keep talking like that and I'll just find someone to replace you.",
+      "flat": 491
+    },
+    {
+      "id": "dummy1.061",
+      "speaker": 959,
+      "slot": 683,
+      "en": "What?! What do you think the viewers would say to that? You'd get complaints!",
+      "flat": 684
+    },
+    {
+      "id": "dummy1.062",
+      "speaker": 928,
+      "slot": 839,
+      "en": "It's the kind of project where we can always say, \"Oops, didn't work out!\" Don't you worry about that.",
+      "flat": 840
+    },
+    {
+      "id": "dummy1.063",
+      "speaker": 367,
+      "slot": 1004,
+      "en": "(If we get on his bad side, it's all over...)"
+    },
+    {
+      "id": "dummy1.064",
+      "speaker": 367,
+      "slot": 777,
+      "en": "I'll do it! I'll do it, so let's go ahead with it!",
+      "flat": 778
+    },
+    {
+      "id": "dummy1.065",
+      "speaker": 959,
+      "slot": 680,
+      "en": "Wh-- Hikaru!"
+    },
+    {
+      "id": "dummy1.066",
+      "speaker": 928,
+      "slot": 532,
+      "en": "Oh! That's more like it! Now I'm excited again! Well, good luck with the shoot!",
+      "flat": 533
+    },
+    {
+      "id": "dummy1.067",
+      "speaker": 367,
+      "slot": 1054,
+      "en": "(I just blurted that out on impulse... and now he's glaring down at me...!)",
+      "flat": 1055
+    },
+    {
+      "id": "dummy2.001",
+      "speaker": 959,
+      "slot": 422,
+      "en": "...Hinako, why did you agree to that without asking me?"
+    },
+    {
+      "id": "name01_01.001",
+      "speaker": 959,
+      "slot": 388,
+      "en": "...$myname2();, why did you agree to that without asking me?",
+      "flat": 389,
+      "flat_en": "...${myname2()}, why did you agree to that without asking me?"
+    },
+    {
+      "id": "name01_02.001",
+      "speaker": 367,
+      "slot": 1092,
+      "en": "(Ever since that day, he's called me by my real name whenever we're alone.)",
+      "flat": 1093
+    },
+    {
+      "id": "name01_02.002",
+      "speaker": 959,
+      "slot": 895,
+      "en": "Are you listening to me?"
+    },
+    {
+      "id": "name01_02.003",
+      "speaker": 367,
+      "slot": 446,
+      "en": "Oh, yes...! But I'm not going to apologize for saying yes. If we turned him down, that'd be the end of our duo, right?",
+      "flat": 447
+    },
+    {
+      "id": "name01_02.004",
+      "speaker": 367,
+      "slot": 636,
+      "en": "That's the last thing I want..."
+    },
+    {
+      "id": "name01_02.005",
+      "speaker": 367,
+      "slot": 1125,
+      "en": "(This job means so much to Mirako-senpai...)"
+    },
+    {
+      "id": "name01_02.006",
+      "speaker": 959,
+      "slot": 641,
+      "en": "I feel the same way, but there's no way you can do this, no matter how you look at it... *sigh*",
+      "flat": 642
+    },
+    {
+      "id": "name01_02.007",
+      "speaker": 367,
+      "slot": 1033,
+      "en": "(I can't blame him for sighing...)"
+    },
+    {
+      "id": "name01_02.008",
+      "speaker": 367,
+      "slot": 780,
+      "en": "I should've acted more like a guy...",
+      "flat": 781
+    },
+    {
+      "id": "name01_02.009",
+      "speaker": 959,
+      "slot": 485,
+      "en": "You're fine the way you are. Passing yourself off as a guy was a stretch to begin with.",
+      "flat": 486
+    },
+    {
+      "id": "name01_02.010",
+      "speaker": 367,
+      "slot": 427,
+      "en": "...Nobody else has noticed, you know."
+    },
+    {
+      "id": "name01_02.011",
+      "speaker": 959,
+      "slot": 803,
+      "en": "I thought you were a girl from the start. You remember, don't you?",
+      "flat": 804
+    },
+    {
+      "id": "name01_02.012",
+      "speaker": 367,
+      "slot": 1027,
+      "en": "(That's right. That was part of why I had to show him what I looked like in a swimsuit...)",
+      "flat": 1028
+    },
+    {
+      "id": "name01_02.013",
+      "speaker": 367,
+      "slot": 975,
+      "en": "(...Oh!)"
+    },
+    {
+      "id": "name01_02.014",
+      "speaker": 959,
+      "slot": 917,
+      "en": "!! I just had a great idea."
+    },
+    {
+      "id": "name01_02.015",
+      "speaker": 367,
+      "slot": 790,
+      "en": "I just thought of it, too... I'll ask Hikaru!",
+      "flat": 791
+    },
+    {
+      "id": "name01_02.016",
+      "speaker": 367,
+      "slot": 638,
+      "en": "So I was wondering if you'd stand in for me at the shoot, Hikaru...",
+      "flat": 639
+    },
+    {
+      "id": "name01_02.017",
+      "speaker": 973,
+      "slot": 811,
+      "en": "Really, really?! I get to work with Mirako-kun?!",
+      "flat": 812
+    },
+    {
+      "id": "name01_02.018",
+      "speaker": 367,
+      "slot": 570,
+      "en": "So you'll do it?"
+    },
+    {
+      "id": "name01_02.019",
+      "speaker": 973,
+      "slot": 765,
+      "en": "Of course! I'll wear anything if it helps Mirako-kun!",
+      "flat": 766
+    },
+    {
+      "id": "name01_02.020",
+      "speaker": 367,
+      "slot": 469,
+      "en": "Thank you, Hikaru!"
+    },
+    {
+      "id": "name01_02.021",
+      "speaker": 367,
+      "slot": 1069,
+      "en": "(He's so much more excited than I am. I'm a little worried the crew will think something's off...)",
+      "flat": 1070
+    },
+    {
+      "id": "name01_02.022",
+      "speaker": 367,
+      "slot": 578,
+      "en": "Okay, Hikaru. The fitting's next weekend, and the shoot's on Christmas Eve.",
+      "flat": 579
+    },
+    {
+      "id": "name01_02.023",
+      "speaker": 973,
+      "slot": 512,
+      "en": "Got it. You can count on me. Oh, there's no time to waste! Sakaguchi!",
+      "flat": 513
+    },
+    {
+      "id": "name01_02.024",
+      "speaker": 973,
+      "slot": 823,
+      "en": "Smaller portions for me starting today. I've got to get in shape so I don't disappoint Mirako-kun.",
+      "flat": 824
+    },
+    {
+      "id": "name01_02.025",
+      "speaker": 944,
+      "slot": 818,
+      "en": "Understood, Young Master! Your very own photo spread in bookstores... I'll preorder every copy I can get my hands on!",
+      "flat": 819
+    },
+    {
+      "id": "name01_02.026",
+      "speaker": 367,
+      "slot": 1117,
+      "en": "(I'm glad they're so enthusiastic, but I'm a little worried...)",
+      "flat": 1118
+    },
+    {
+      "id": "name01_02.027",
+      "speaker": 973,
+      "slot": 393,
+      "en": "...So why did you two come along?"
+    },
+    {
+      "id": "name01_02.028",
+      "speaker": 367,
+      "slot": 674,
+      "en": "Why do you think? You don't know anyone on the crew by name, do you?",
+      "flat": 675
+    },
+    {
+      "id": "name01_02.029",
+      "speaker": 944,
+      "slot": 808,
+      "en": "I'm here to burn the sight of you in all your glory into my memory, Young Master."
+    },
+    {
+      "id": "name01_02.030",
+      "speaker": 973,
+      "slot": 754,
+      "en": "Well, you're here now, so there's no helping it... Listen, just don't get in my way, okay?",
+      "flat": 755
+    },
+    {
+      "id": "name01_02.031",
+      "speaker": 367,
+      "slot": 1058,
+      "en": "(*sigh* I'm the one who asked him to do this, but I'm worried.)"
+    },
+    {
+      "id": "name01_02.032",
+      "speaker": 973,
+      "slot": 453,
+      "en": "Oh, Mirako-kuuun!"
+    },
+    {
+      "id": "name01_02.033",
+      "speaker": 367,
+      "slot": 872,
+      "en": "It's Mirako-senpai! Senpai!"
+    },
+    {
+      "id": "name01_02.034",
+      "speaker": 973,
+      "slot": 607,
+      "en": "Oh, right. Mirako-senpai!!"
+    },
+    {
+      "id": "name01_02.035",
+      "speaker": 959,
+      "slot": 390,
+      "en": "..."
+    },
+    {
+      "id": "name01_02.036",
+      "speaker": 367,
+      "slot": 986,
+      "en": "(...? What's going on? I can feel someone staring at me...)",
+      "flat": 987
+    },
+    {
+      "id": "name01_02.037",
+      "speaker": 973,
+      "slot": 875,
+      "en": "Mirako-senpai? Is something wrong with my sister?",
+      "flat": 876
+    },
+    {
+      "id": "name01_02.038",
+      "speaker": 959,
+      "slot": 498,
+      "en": "No, I'm just surprised to see little sis here at work."
+    },
+    {
+      "id": "name01_02.039",
+      "speaker": 973,
+      "slot": 825,
+      "en": "I had her come along just for today."
+    },
+    {
+      "id": "name01_02.040",
+      "speaker": 959,
+      "slot": 688,
+      "en": "I see. Well, let's go to our fitting, Hikaru.",
+      "flat": 689
+    },
+    {
+      "id": "name01_02.041",
+      "speaker": 973,
+      "slot": 723,
+      "en": "Yes!"
+    },
+    {
+      "id": "name01_02.042",
+      "speaker": 367,
+      "slot": 1086,
+      "en": "(I should probably keep my distance from Senpai today.)"
+    },
+    {
+      "id": "name01_02.043",
+      "speaker": 367,
+      "slot": 1127,
+      "en": "(I can't let Hikaru realize that Mirako-senpai knows I'm a girl...)",
+      "flat": 1128
+    },
+    {
+      "id": "name01_02.044",
+      "speaker": 367,
+      "slot": 1059,
+      "en": "(*sigh* I know I asked for this, but it's bad for my heart.)",
+      "flat": 1060
+    },
+    {
+      "id": "name01_02.045",
+      "speaker": 367,
+      "slot": 1136,
+      "en": "(I'm glad we made it to the day of the shoot without any trouble.)"
+    },
+    {
+      "id": "name01_02.046",
+      "speaker": 367,
+      "slot": 1087,
+      "en": "(I was so worried I tagged along again today, but...)"
+    },
+    {
+      "id": "name01_02.047",
+      "speaker": 959,
+      "slot": 404,
+      "en": "..."
+    },
+    {
+      "id": "name01_02.048",
+      "speaker": 922,
+      "slot": 496,
+      "en": "Good, that look's perfect! Now give me a cocky grin!",
+      "flat": 497
+    },
+    {
+      "id": "name01_02.049",
+      "speaker": 367,
+      "slot": 1020,
+      "en": "(Wow. This is Mirako-senpai in idol mode. I'm learning so much just watching him...)",
+      "flat": 1021
+    },
+    {
+      "id": "name01_02.050",
+      "speaker": 973,
+      "slot": 404,
+      "en": "..."
+    },
+    {
+      "id": "name01_02.051",
+      "speaker": 922,
+      "slot": 913,
+      "en": "I love that mischievous little devil look, Onigashima-kun! It's so different from your usual image. Fantastic!",
+      "flat": 914
+    },
+    {
+      "id": "name01_02.052",
+      "speaker": 944,
+      "slot": 896,
+      "en": "Young Master! You're the best!! Number one in Japan!"
+    },
+    {
+      "id": "name01_02.053",
+      "speaker": 367,
+      "slot": 843,
+      "en": "Sakaguchi-san... Maybe you should hold off on the cheering...",
+      "flat": 844
+    },
+    {
+      "id": "name01_02.054",
+      "speaker": 944,
+      "slot": 531,
+      "en": "Ooooh! You nailed that pose!"
+    },
+    {
+      "id": "name01_02.055",
+      "speaker": 367,
+      "slot": 1080,
+      "en": "(It's no use. I don't think he can hear me...)"
+    },
+    {
+      "id": "name01_02.056",
+      "speaker": 922,
+      "slot": 574,
+      "en": "Okay, can you two move a little closer together? Mirako-kun, run your hand back through your hair...",
+      "flat": 575
+    },
+    {
+      "id": "name01_02.057",
+      "speaker": 959,
+      "slot": 555,
+      "en": "Like this?"
+    },
+    {
+      "id": "name01_02.058",
+      "speaker": 367,
+      "slot": 981,
+      "en": "(...There's something so alluring about the look on his face, the way he moves... My heart's starting to race.)",
+      "flat": 982
+    },
+    {
+      "id": "name01_02.059",
+      "speaker": 367,
+      "slot": 1137,
+      "en": "(Is it strange to think a guy looks so beautiful, so alluring? I can't look him straight in the eye...)",
+      "flat": 1138
+    },
+    {
+      "id": "name01_02.060",
+      "speaker": 367,
+      "slot": 1135,
+      "en": "(I'll take a deep breath and calm down...)"
+    },
+    {
+      "id": "name01_02.061",
+      "speaker": 925,
+      "slot": 538,
+      "en": "Great work, everyone!"
+    },
+    {
+      "id": "name01_02.062",
+      "speaker": 944,
+      "slot": 536,
+      "en": "Young Miss, looks like they're back from getting changed. I'll bring the car around.",
+      "flat": 537
+    },
+    {
+      "id": "name01_02.063",
+      "speaker": 367,
+      "slot": 713,
+      "en": "Okay, thank you."
+    },
+    {
+      "id": "name01_02.064",
+      "speaker": 367,
+      "slot": 1010,
+      "en": "(All that's left is to go home. My heart's been pounding all day. I'm worn out.)",
+      "flat": 1011
+    },
+    {
+      "id": "name01_02.065",
+      "speaker": 367,
+      "slot": 921,
+      "en": "Great work today, both of you."
+    },
+    {
+      "id": "name01_02.066",
+      "speaker": 973,
+      "slot": 699,
+      "en": "Hey, hey, how'd I do?"
+    },
+    {
+      "id": "name01_02.067",
+      "speaker": 367,
+      "slot": 584,
+      "en": "You looked so cool, I almost didn't recognize you, Hikaru.",
+      "flat": 585
+    },
+    {
+      "id": "name01_02.068",
+      "speaker": 973,
+      "slot": 773,
+      "en": "I knew it! Oh, I wish we could've kept going.",
+      "flat": 774
+    },
+    {
+      "id": "name01_02.069",
+      "speaker": 959,
+      "slot": 805,
+      "en": "And how did I do?"
+    },
+    {
+      "id": "name01_02.070",
+      "speaker": 367,
+      "slot": 407,
+      "en": "...Huh? Um..."
+    },
+    {
+      "id": "name01_02.071",
+      "speaker": 367,
+      "slot": 1044,
+      "en": "(What's wrong with me? I know I have to say something, but I'm too embarrassed to get the words out...)",
+      "flat": 1045
+    },
+    {
+      "id": "name01_02.072",
+      "speaker": 959,
+      "slot": 853,
+      "en": "What's wrong, little sis? Don't you like me anymore? You won't look me in the eye, and you're not your usual bubbly self...",
+      "flat": 854
+    },
+    {
+      "id": "name01_02.073",
+      "speaker": 367,
+      "slot": 1051,
+      "en": "(Wh-Why would he bring that up now...?!)"
+    },
+    {
+      "id": "name01_02.074",
+      "speaker": 367,
+      "slot": 596,
+      "en": "N-No, that's not it! I was just surprised to see such a different side of you, Mirako-kun.",
+      "flat": 597
+    },
+    {
+      "id": "name01_02.075",
+      "speaker": 959,
+      "slot": 891,
+      "en": "I don't know if I buy that. Usually you'd come running right up to me, but today it's like you're keeping your distance.",
+      "flat": 892
+    },
+    {
+      "id": "name01_02.076",
+      "speaker": 367,
+      "slot": 742,
+      "en": "I-I'm just nervous, honest!"
+    },
+    {
+      "id": "name01_02.077",
+      "speaker": 959,
+      "slot": 576,
+      "en": "Then give me a little of your time now. If you still like me, you'll be happy to come with me, right?",
+      "flat": 577
+    },
+    {
+      "id": "name01_02.078",
+      "speaker": 973,
+      "slot": 525,
+      "en": "What?!"
+    },
+    {
+      "id": "name01_02.079",
+      "speaker": 367,
+      "slot": 727,
+      "en": "Excuse me?!"
+    },
+    {
+      "id": "name01_02.080",
+      "speaker": 959,
+      "slot": 589,
+      "en": "It's Christmas Eve and I haven't got a girl to go out with. I was getting bored. You don't mind, right, Hikaru?",
+      "flat": 590
+    },
+    {
+      "id": "name01_02.081",
+      "speaker": 973,
+      "slot": 594,
+      "en": "W-Well, I, um... Please let me come, too!",
+      "flat": 595
+    },
+    {
+      "id": "name01_02.082",
+      "speaker": 959,
+      "slot": 474,
+      "en": "Huh, since when are you such a stick in the mud, Hikaru? It's Christmas. At least let me have a date.",
+      "flat": 475
+    },
+    {
+      "id": "name01_02.083",
+      "speaker": 367,
+      "slot": 456,
+      "en": "Um, I'd be happy if Hikaru came along, too...",
+      "flat": 457
+    },
+    {
+      "id": "name01_02.084",
+      "speaker": 959,
+      "slot": 771,
+      "en": "So you really don't like me anymore. Before, you'd have jumped at the chance.",
+      "flat": 772
+    },
+    {
+      "id": "name01_02.085",
+      "speaker": 367,
+      "slot": 1022,
+      "en": "(I-Is he trying to talk me into an early grave?!)"
+    },
+    {
+      "id": "name01_02.086",
+      "speaker": 367,
+      "slot": 1014,
+      "en": "(If he keeps saying things like that, Hikaru's going to realize he knows I'm a girl...)",
+      "flat": 1015
+    },
+    {
+      "id": "name01_02.087",
+      "speaker": 367,
+      "slot": 1133,
+      "en": "(Even if he doesn't figure it out, he might get suspicious...)",
+      "flat": 1134
+    },
+    {
+      "id": "name01_02.088",
+      "speaker": 973,
+      "slot": 552,
+      "en": "Grrr... N-No, don't worry about me. Y-You should... go and have fun!",
+      "flat": 553
+    },
+    {
+      "id": "name01_02.089",
+      "speaker": 959,
+      "slot": 769,
+      "en": "I knew you'd understand, Hikaru. I'll just borrow your little sister, then.",
+      "flat": 770
+    },
+    {
+      "id": "name01_02.090",
+      "speaker": 367,
+      "slot": 544,
+      "en": "B-Borrow me...?"
+    },
+    {
+      "id": "name01_02.091",
+      "speaker": 959,
+      "slot": 631,
+      "en": "Well, now that we've got your brother's blessing, shall we go? Christmas will be over if we don't hurry.",
+      "flat": 632
+    },
+    {
+      "id": "name01_02.092",
+      "speaker": 367,
+      "slot": 440,
+      "en": "Oh..."
+    },
+    {
+      "id": "name01_02.093",
+      "speaker": 973,
+      "slot": 494,
+      "en": "Aaah! They're holding hands!!",
+      "flat": 495
+    },
+    {
+      "id": "name01_02.094",
+      "speaker": 367,
+      "slot": 870,
+      "en": "Mirako-sen-- I mean... Mirako-kun! Um... My hand...",
+      "flat": 871
+    },
+    {
+      "id": "name01_02.095",
+      "speaker": 959,
+      "slot": 841,
+      "en": "You weren't going to budge, so I had to steal you away. Just come quietly.",
+      "flat": 842
+    },
+    {
+      "id": "name01_02.096",
+      "speaker": 367,
+      "slot": 1031,
+      "en": "(That's easy for him to say...)"
+    },
+    {
+      "id": "name01_02.097",
+      "speaker": 367,
+      "slot": 1123,
+      "en": "(Nobody's ever taken my hand and pulled me along like this...)",
+      "flat": 1124
+    },
+    {
+      "id": "name01_02.098",
+      "speaker": 367,
+      "slot": 1038,
+      "en": "(But I don't mind him being a little pushy... My heart's beating so loud.)",
+      "flat": 1039
+    },
+    {
+      "id": "name01_02.099",
+      "speaker": 367,
+      "slot": 1078,
+      "en": "(We've been holding hands ever since we left the studio. Is that really okay?)",
+      "flat": 1079
+    },
+    {
+      "id": "name01_02.100",
+      "speaker": 367,
+      "slot": 458,
+      "en": "Um, Mirako-senpai, where are we going?"
+    },
+    {
+      "id": "name01_02.101",
+      "speaker": 959,
+      "slot": 560,
+      "en": "Hmm, where should we go?"
+    },
+    {
+      "id": "name01_02.102",
+      "speaker": 367,
+      "slot": 561,
+      "en": "What do you mean...? You haven't decided? Could we at least walk without holding hands?",
+      "flat": 562
+    },
+    {
+      "id": "name01_02.103",
+      "speaker": 959,
+      "slot": 510,
+      "en": "Nope."
+    },
+    {
+      "id": "name01_02.104",
+      "speaker": 367,
+      "slot": 996,
+      "en": "(Ugh, I asked him to let go. Why's he holding on even tighter...?)",
+      "flat": 997
+    },
+    {
+      "id": "name01_02.105",
+      "speaker": 951,
+      "slot": 697,
+      "en": "Hey, isn't that Mirako-kun over there?",
+      "flat": 698
+    },
+    {
+      "id": "name01_02.106",
+      "speaker": 367,
+      "slot": 990,
+      "en": "(Oh, are they fans of his...?)"
+    },
+    {
+      "id": "name01_02.107",
+      "speaker": 952,
+      "slot": 527,
+      "en": "Huh...? Oh, it is! No way, he's with a girl!",
+      "flat": 528
+    },
+    {
+      "id": "name01_02.108",
+      "speaker": 951,
+      "slot": 511,
+      "en": "You're kidding! Seriously? Does he have a girlfriend?"
+    },
+    {
+      "id": "name01_02.109",
+      "speaker": 367,
+      "slot": 1065,
+      "en": "(I knew it. He's an idol. We shouldn't be walking around holding hands.)",
+      "flat": 1066
+    },
+    {
+      "id": "name01_02.110",
+      "speaker": 367,
+      "slot": 873,
+      "en": "Mirako-senpai! Please let go of my hand!",
+      "flat": 874
+    },
+    {
+      "id": "name01_02.111",
+      "speaker": 959,
+      "slot": 800,
+      "en": "Do you hate holding hands with me that much?"
+    },
+    {
+      "id": "name01_02.112",
+      "speaker": 367,
+      "slot": 605,
+      "en": "That's not it. Some of your fans have spotted you.",
+      "flat": 606
+    },
+    {
+      "id": "name01_02.113",
+      "speaker": 959,
+      "slot": 448,
+      "en": "Oh, I see. A good-looking guy gets noticed no matter how hard he tries to hide. It's Christmas. They can cut me some slack.",
+      "flat": 449
+    },
+    {
+      "id": "name01_02.114",
+      "speaker": 959,
+      "slot": 847,
+      "en": "Ignore the peanut gallery and focus on our date, okay?",
+      "flat": 848
+    },
+    {
+      "id": "name01_02.115",
+      "speaker": 367,
+      "slot": 810,
+      "en": "Our date...? That's a strange thing to call it."
+    },
+    {
+      "id": "name01_02.116",
+      "speaker": 367,
+      "slot": 1016,
+      "en": "(Those girls were talking about a girlfriend, but I'm not his girlfriend.)",
+      "flat": 1017
+    },
+    {
+      "id": "name01_02.117",
+      "speaker": 959,
+      "slot": 678,
+      "en": "There's nothing strange about it. Look over there."
+    },
+    {
+      "id": "name01_02.118",
+      "speaker": 367,
+      "slot": 976,
+      "en": "(...The store window? Oh, I can see our reflection.)",
+      "flat": 977
+    },
+    {
+      "id": "name01_02.119",
+      "speaker": 959,
+      "slot": 679,
+      "en": "No matter how you look at it, that's a date."
+    },
+    {
+      "id": "name01_02.120",
+      "speaker": 367,
+      "slot": 984,
+      "en": "(...He's right. There I am beside Mirako-senpai, dressed as a girl.)",
+      "flat": 985
+    },
+    {
+      "id": "name01_02.121",
+      "speaker": 367,
+      "slot": 775,
+      "en": "It still feels strange. I'm always dressed as a guy when I'm next to you...",
+      "flat": 776
+    },
+    {
+      "id": "name01_02.122",
+      "speaker": 959,
+      "slot": 845,
+      "en": "It's not strange. You belong beside me. Things felt so off during the shoot, I had trouble getting through it.",
+      "flat": 846
+    },
+    {
+      "id": "name01_02.123",
+      "speaker": 367,
+      "slot": 412,
+      "en": "...Really?"
+    },
+    {
+      "id": "name01_02.124",
+      "speaker": 959,
+      "slot": 863,
+      "en": "You kept looking away from me. I thought maybe you couldn't stand to watch. I was really forcing that smile.",
+      "flat": 864
+    },
+    {
+      "id": "name01_02.125",
+      "speaker": 367,
+      "slot": 834,
+      "en": "I couldn't tell at all. The reason I wasn't looking was...",
+      "flat": 835
+    },
+    {
+      "id": "name01_02.126",
+      "speaker": 367,
+      "slot": 1075,
+      "en": "(I can't tell him he looked too good...)"
+    },
+    {
+      "id": "name01_02.127",
+      "speaker": 367,
+      "slot": 671,
+      "en": "Anyway! I still don't think you should be holding my hand when I'm dressed as a girl.",
+      "flat": 672
+    },
+    {
+      "id": "name01_02.128",
+      "speaker": 959,
+      "slot": 881,
+      "en": "I think we'd cause a nationwide uproar if I held your hand when you were dressed as a guy.",
+      "flat": 882
+    },
+    {
+      "id": "name01_02.129",
+      "speaker": 367,
+      "slot": 1032,
+      "en": "(Good point...)"
+    },
+    {
+      "id": "name01_02.130",
+      "speaker": 367,
+      "slot": 667,
+      "en": "Well, of course we would!"
+    },
+    {
+      "id": "name01_02.131",
+      "speaker": 959,
+      "slot": 889,
+      "en": "Glad you see it my way. Let's go. It'll be closed if we don't hurry.",
+      "flat": 890
+    },
+    {
+      "id": "name01_02.132",
+      "speaker": 367,
+      "slot": 526,
+      "en": "Huh? I thought you said you hadn't decided where to go..."
+    },
+    {
+      "id": "name01_02.133",
+      "speaker": 959,
+      "slot": 903,
+      "en": "I don't remember saying that. You just assumed it on your own.",
+      "flat": 904
+    },
+    {
+      "id": "name01_02.134",
+      "speaker": 367,
+      "slot": 1130,
+      "en": "(He really does have to have his way!)"
+    },
+    {
+      "id": "name01_02.135",
+      "speaker": 367,
+      "slot": 392,
+      "en": "...W..."
+    },
+    {
+      "id": "name01_02.136",
+      "speaker": 959,
+      "slot": 587,
+      "en": "W?"
+    },
+    {
+      "id": "name01_02.137",
+      "speaker": 367,
+      "slot": 580,
+      "en": "Wow... I've never been to an amusement park in my life... Um, what am I supposed to do...?",
+      "flat": 581
+    },
+    {
+      "id": "name01_02.138",
+      "speaker": 367,
+      "slot": 1083,
+      "en": "(It's so pretty all lit up...)"
+    },
+    {
+      "id": "name01_02.139",
+      "speaker": 959,
+      "slot": 487,
+      "en": "I brought you here to make you happy. Do whatever you want.",
+      "flat": 488
+    },
+    {
+      "id": "name01_02.140",
+      "speaker": 367,
+      "slot": 637,
+      "en": "What do you mean...?"
+    },
+    {
+      "id": "name01_02.141",
+      "speaker": 959,
+      "slot": 647,
+      "en": "It's nothing complicated. You told me you didn't have any friends growing up, right?",
+      "flat": 648
+    },
+    {
+      "id": "name01_02.142",
+      "speaker": 367,
+      "slot": 722,
+      "en": "Yes."
+    },
+    {
+      "id": "name01_02.143",
+      "speaker": 959,
+      "slot": 907,
+      "en": "I thought maybe you'd never been to an amusement park. This is my Christmas present to you.",
+      "flat": 908
+    },
+    {
+      "id": "name01_02.144",
+      "speaker": 367,
+      "slot": 652,
+      "en": "B-But you must be tired after work..."
+    },
+    {
+      "id": "name01_02.145",
+      "speaker": 959,
+      "slot": 503,
+      "en": "It's fine. Besides, I thought it had to be today.",
+      "flat": 504
+    },
+    {
+      "id": "name01_02.146",
+      "speaker": 367,
+      "slot": 673,
+      "en": "Why today...?"
+    },
+    {
+      "id": "name01_02.147",
+      "speaker": 367,
+      "slot": 1151,
+      "en": "(His hand's brushing my hair...)"
+    },
+    {
+      "id": "name01_02.148",
+      "speaker": 959,
+      "slot": 478,
+      "en": "Because you showed up as a girl today. What kind of idiot would pass up the chance to take a girl this cute out on a date?",
+      "flat": 479
+    },
+    {
+      "id": "name01_02.149",
+      "speaker": 367,
+      "slot": 849,
+      "en": "You're exaggerating..."
+    },
+    {
+      "id": "name01_02.150",
+      "speaker": 367,
+      "slot": 1101,
+      "en": "(Thank goodness it's dark... I know my face is bright red right now.)",
+      "flat": 1102
+    },
+    {
+      "id": "name01_02.151",
+      "speaker": 959,
+      "slot": 806,
+      "en": "I just said what I was thinking. Anyway, that's enough explaining. The park closes soon. Let's have some fun. Where do you want to go?",
+      "flat": 807
+    },
+    {
+      "id": "name01_02.152",
+      "speaker": 367,
+      "slot": 444,
+      "en": "Oh, right... Let's see..."
+    },
+    {
+      "id": "name01_02.153",
+      "speaker": 367,
+      "slot": 1113,
+      "en": "(I'm too happy to say no. Maybe just for today, I can stay like this...)",
+      "flat": 1114
+    },
+    {
+      "id": "name01_02.154",
+      "speaker": 959,
+      "slot": 830,
+      "en": "Besides, I'm looking forward to it, too. I used to come here with my buddies, but I haven't been in ages.",
+      "flat": 831
+    },
+    {
+      "id": "name01_02.155",
+      "speaker": 959,
+      "slot": 653,
+      "en": "So let's pack in as much fun as we can. If you're still against it, though, I'll give up.",
+      "flat": 654
+    },
+    {
+      "id": "name01_02.156",
+      "speaker": 367,
+      "slot": 833,
+      "en": "Senpai... You're too kind to me."
+    },
+    {
+      "id": "name01_02.157",
+      "speaker": 959,
+      "slot": 645,
+      "en": "I wouldn't say that. Come on, pick a spot. We're stuck here till you do. Here's a map.",
+      "flat": 646
+    },
+    {
+      "id": "name01_02.158",
+      "speaker": 367,
+      "slot": 470,
+      "en": "Thank you. How about we go way over there? Oh, but I want to go on that ride over there, too...",
+      "flat": 471
+    },
+    {
+      "id": "name01_02.159",
+      "speaker": 959,
+      "slot": 410,
+      "en": "...Heh heh."
+    },
+    {
+      "id": "name01_02.160",
+      "speaker": 367,
+      "slot": 518,
+      "en": "Hmm... They're at opposite ends of the park... Senpai? Come on, let's walk.",
+      "flat": 519
+    },
+    {
+      "id": "name01_02.161",
+      "speaker": 367,
+      "slot": 418,
+      "en": "...Why are you laughing?"
+    },
+    {
+      "id": "name01_02.162",
+      "speaker": 959,
+      "slot": 499,
+      "en": "Oh, I was just thinking it was a good call to hold your hand. You're exactly the type to get lost in an amusement park.",
+      "flat": 500
+    },
+    {
+      "id": "name01_02.163",
+      "speaker": 367,
+      "slot": 439,
+      "en": "...?"
+    },
+    {
+      "id": "name01_02.164",
+      "speaker": 959,
+      "slot": 501,
+      "en": "Never mind. If you've decided where we're going, lead the way.",
+      "flat": 502
+    },
+    {
+      "id": "name01_02.165",
+      "speaker": 367,
+      "slot": 703,
+      "en": "O-Okay..."
+    },
+    {
+      "id": "name01_02.166",
+      "speaker": 367,
+      "slot": 582,
+      "en": "That was so fast! Okay, next up...",
+      "flat": 583
+    },
+    {
+      "id": "name01_02.167",
+      "speaker": 959,
+      "slot": 752,
+      "en": "I had a feeling you'd like thrill rides. That's all you've picked so far.",
+      "flat": 753
+    },
+    {
+      "id": "name01_02.168",
+      "speaker": 367,
+      "slot": 604,
+      "en": "I guess I do. Are you not a fan?"
+    },
+    {
+      "id": "name01_02.169",
+      "speaker": 959,
+      "slot": 758,
+      "en": "Of course I am. But... instead of another ride, how about we go over there next?",
+      "flat": 759
+    },
+    {
+      "id": "name01_02.170",
+      "speaker": 367,
+      "slot": 451,
+      "en": "Over there...? For a picture?"
+    },
+    {
+      "id": "name01_02.171",
+      "speaker": 959,
+      "slot": 599,
+      "en": "Yep. The staff will take one for us. Let's get a souvenir.",
+      "flat": 600
+    },
+    {
+      "id": "name01_02.172",
+      "speaker": 367,
+      "slot": 489,
+      "en": "You spent all that time having your picture taken today and you still want more?"
+    },
+    {
+      "id": "name01_02.173",
+      "speaker": 959,
+      "slot": 482,
+      "en": "I haven't taken a single one with you. Excuse me! Can we get a photo?",
+      "flat": 483
+    },
+    {
+      "id": "name01_02.174",
+      "speaker": 925,
+      "slot": 714,
+      "en": "Certainly. Would you two stand side by side for me...?",
+      "flat": 715
+    },
+    {
+      "id": "name01_02.175",
+      "speaker": 367,
+      "slot": 1139,
+      "en": "(That was quick!)"
+    },
+    {
+      "id": "name01_02.176",
+      "speaker": 925,
+      "slot": 851,
+      "en": "Miss, could you snuggle up a little closer to him?",
+      "flat": 852
+    },
+    {
+      "id": "name01_02.177",
+      "speaker": 367,
+      "slot": 704,
+      "en": "O-Okay... Like this?"
+    },
+    {
+      "id": "name01_02.178",
+      "speaker": 959,
+      "slot": 910,
+      "en": "No, like this. Right? It's hardly a date if we're not at least this close.",
+      "flat": 911
+    },
+    {
+      "id": "name01_02.179",
+      "speaker": 367,
+      "slot": 438,
+      "en": "...?!"
+    },
+    {
+      "id": "name01_02.180",
+      "speaker": 925,
+      "slot": 716,
+      "en": "Yes, that's it! For a souvenir photo, you can't beat an arm around the shoulders.",
+      "flat": 717
+    },
+    {
+      "id": "name01_02.181",
+      "speaker": 367,
+      "slot": 588,
+      "en": "S-Senpai!"
+    },
+    {
+      "id": "name01_02.182",
+      "speaker": 367,
+      "slot": 1140,
+      "en": "(I can't stop thinking about how big his hand feels on my shoulder. But is this okay...? Taking a picture with me dressed as a girl...)",
+      "flat": 1141
+    },
+    {
+      "id": "name01_02.183",
+      "speaker": 925,
+      "slot": 721,
+      "en": "Okay, here we go!"
+    },
+    {
+      "id": "name01_02.184",
+      "speaker": 367,
+      "slot": 1067,
+      "en": "(I don't know if it's okay, but I don't want to say no. That much I'm sure of...)",
+      "flat": 1068
+    },
+    {
+      "id": "name01_02.185",
+      "speaker": 367,
+      "slot": 1009,
+      "en": "(So that's what we look like together...)"
+    },
+    {
+      "id": "name01_02.186",
+      "speaker": 367,
+      "slot": 428,
+      "en": "...It still feels strange to see a picture of the two of us where I'm dressed as a girl...",
+      "flat": 429
+    },
+    {
+      "id": "name01_02.187",
+      "speaker": 959,
+      "slot": 747,
+      "en": "Well, yeah. But to me, you were a girl from the very start.",
+      "flat": 748
+    },
+    {
+      "id": "name01_02.188",
+      "speaker": 959,
+      "slot": 897,
+      "en": "Remember when I hit on you in town? I thought your clothes were kind of boyish. You were pretending to be a guy then, too, huh?",
+      "flat": 898
+    },
+    {
+      "id": "name01_02.189",
+      "speaker": 367,
+      "slot": 622,
+      "en": "Now that you mention it... I was. It feels so long ago.",
+      "flat": 623
+    },
+    {
+      "id": "name01_02.190",
+      "speaker": 959,
+      "slot": 760,
+      "en": "Who would've thought we'd end up performing together as idols?",
+      "flat": 761
+    },
+    {
+      "id": "name01_02.191",
+      "speaker": 367,
+      "slot": 877,
+      "en": "I know. But here we are, so let's make it a success.",
+      "flat": 878
+    },
+    {
+      "id": "name01_02.192",
+      "speaker": 959,
+      "slot": 861,
+      "en": "Goes without saying. For now, let's get back to enjoying our date.",
+      "flat": 862
+    },
+    {
+      "id": "name01_02.193",
+      "speaker": 367,
+      "slot": 421,
+      "en": "...Okay!"
+    },
+    {
+      "id": "name01_02.194",
+      "speaker": 367,
+      "slot": 649,
+      "en": "I'm home, Hikaru."
+    },
+    {
+      "id": "name01_02.195",
+      "speaker": 973,
+      "slot": 668,
+      "en": "Hmph!"
+    },
+    {
+      "id": "name01_02.196",
+      "speaker": 367,
+      "slot": 1144,
+      "en": "(It'd be weird to apologize... I hope he's in a better mood tomorrow.)",
+      "flat": 1145
+    },
+    {
+      "id": "name01_02.197",
+      "speaker": 367,
+      "slot": 1147,
+      "en": "(I'll go to my room.)"
+    },
+    {
+      "id": "name01_02.198",
+      "speaker": 973,
+      "slot": 700,
+      "en": "Hey, have you fallen for Mirako-kun, by any chance?",
+      "flat": 701
+    },
+    {
+      "id": "name01_02.199",
+      "speaker": 367,
+      "slot": 436,
+      "en": "...?! Where'd you get that idea?! No! No way, absolutely not!",
+      "flat": 437
+    },
+    {
+      "id": "name01_02.200",
+      "speaker": 973,
+      "slot": 432,
+      "en": "...You're awfully flustered. That's suspicious."
+    },
+    {
+      "id": "name01_02.201",
+      "speaker": 367,
+      "slot": 661,
+      "en": "But... I don't have a reason to fall for him... Of course I like him as a person. I really admire his work ethic.",
+      "flat": 662
+    },
+    {
+      "id": "name01_02.202",
+      "speaker": 367,
+      "slot": 1034,
+      "en": "(But sometimes he's pushy and talks down to me, and he teases me and laughs at me...)",
+      "flat": 1035
+    },
+    {
+      "id": "name01_02.203",
+      "speaker": 367,
+      "slot": 979,
+      "en": "(...He is kind, though. I was so happy when he took me to the amusement park...)",
+      "flat": 980
+    },
+    {
+      "id": "name01_02.204",
+      "speaker": 973,
+      "slot": 460,
+      "en": "Come on, haven't you heard that classic saying? You don't need a reason to fall in love.",
+      "flat": 461
+    },
+    {
+      "id": "name01_02.205",
+      "speaker": 367,
+      "slot": 568,
+      "en": "N-No. I've never heard that one."
+    },
+    {
+      "id": "name01_02.206",
+      "speaker": 973,
+      "slot": 572,
+      "en": "Well, now you have. Remember it.",
+      "flat": 573
+    },
+    {
+      "id": "name01_02.207",
+      "speaker": 367,
+      "slot": 1061,
+      "en": "(Is Hikaru rooting for me?)"
+    },
+    {
+      "id": "name01_02.208",
+      "speaker": 367,
+      "slot": 670,
+      "en": "Anyway... I'm going to go change."
+    },
+    {
+      "id": "name01_02.209",
+      "speaker": 367,
+      "slot": 1062,
+      "en": "(That took me by surprise... I never expected Hikaru to say something like that.)",
+      "flat": 1063
+    },
+    {
+      "id": "name01_02.210",
+      "speaker": 367,
+      "slot": 1109,
+      "en": "(I really don't know what it means to be in love, but I can't stay by his side as a girl.)",
+      "flat": 1110
+    },
+    {
+      "id": "name01_02.211",
+      "speaker": 367,
+      "slot": 909,
+      "en": "Even looking at this picture from the amusement park... something feels off..."
+    },
+    {
+      "id": "name01_02.212",
+      "speaker": 367,
+      "slot": 1100,
+      "en": "(I never felt that way about the pictures from summer break.)"
+    },
+    {
+      "id": "name01_02.213",
+      "speaker": 367,
+      "slot": 1036,
+      "en": "(So why don't I want to go back to the way things were last summer...?)",
+      "flat": 1037
+    },
+    {
+      "id": "name01_02.214",
+      "speaker": 367,
+      "slot": 390,
+      "en": "..."
+    },
+    {
+      "id": "name01_02.215",
+      "speaker": 367,
+      "slot": 711,
+      "en": "*sigh* I'll stop thinking about it. Even if I find an answer, I doubt it'll solve anything.",
+      "flat": 712
+    },
+    {
+      "id": "name01_02.216",
+      "speaker": 959,
+      "slot": 718,
+      "en": "Yeah, come in!"
+    },
+    {
+      "id": "name01_02.217",
+      "speaker": 968,
+      "slot": 394,
+      "en": "...H-Hey, sorry. Got a minute?",
+      "display": 969
+    },
+    {
+      "id": "name01_02.218",
+      "speaker": 959,
+      "slot": 885,
+      "en": "Tatesato... What's the idea? I don't need you showing up at my dressing room... I'll call you when I've made up my mind.",
+      "flat": 886
+    },
+    {
+      "id": "name01_02.219",
+      "speaker": 968,
+      "slot": 441,
+      "en": "Y-Yeah... But FroBlue's at the end of the line. They even canceled the release of our next single...",
+      "display": 969,
+      "flat": 442
+    },
+    {
+      "id": "name01_02.220",
+      "speaker": 959,
+      "slot": 603,
+      "en": "Oh... I didn't realize... things were that bad."
+    },
+    {
+      "id": "name01_02.221",
+      "speaker": 968,
+      "slot": 682,
+      "en": "Please, man... I'm begging you.",
+      "display": 969
+    },
+    {
+      "id": "name01_02.222",
+      "speaker": 959,
+      "slot": 462,
+      "en": "Look, get your head off the floor. It's pathetic, and you're making me uncomfortable.",
+      "flat": 463
+    },
+    {
+      "id": "name01_02.223",
+      "speaker": 968,
+      "slot": 801,
+      "en": "It's the only thing I can do at this point...",
+      "display": 969
+    },
+    {
+      "id": "name01_02.224",
+      "speaker": 959,
+      "slot": 709,
+      "en": "*sigh* I get how you guys feel. But... give me a little more time to think about it. That's all I can say.",
+      "flat": 710
+    },
+    {
+      "id": "name01_02.225",
+      "speaker": 968,
+      "slot": 395,
+      "en": "...Okay. Sorry to bother you before work.",
+      "display": 969
+    },
+    {
+      "id": "name01_02.226",
+      "speaker": 959,
+      "slot": 404,
+      "en": "..."
+    },
+    {
+      "id": "name01_02.227",
+      "speaker": 367,
+      "slot": 1103,
+      "en": "(Here I am, out of town for work on New Year's Eve. This year really has been like no other...)",
+      "flat": 1104
+    },
+    {
+      "id": "name01_02.228",
+      "speaker": 959,
+      "slot": 693,
+      "en": "See something interesting?"
+    },
+    {
+      "id": "name01_02.229",
+      "speaker": 367,
+      "slot": 505,
+      "en": "No, nothing special. I was just watching the snow start to fall.",
+      "flat": 506
+    },
+    {
+      "id": "name01_02.230",
+      "speaker": 959,
+      "slot": 650,
+      "en": "You get a kick out of watching plain old snow. Everything's a new discovery to you, isn't it? I could watch you all day.",
+      "flat": 651
+    },
+    {
+      "id": "name01_02.231",
+      "speaker": 367,
+      "slot": 1000,
+      "en": "(Having Senpai sit down beside me like this... feels so natural.)",
+      "flat": 1001
+    },
+    {
+      "id": "name01_02.232",
+      "speaker": 367,
+      "slot": 643,
+      "en": "I don't think that's true... I know it's nothing out of the ordinary, but I like watching everything turn white a little at a time.",
+      "flat": 644
+    },
+    {
+      "id": "name01_02.233",
+      "speaker": 959,
+      "slot": 741,
+      "en": "Hmm, nothing out of the ordinary, huh...?"
+    },
+    {
+      "id": "name01_02.234",
+      "speaker": 367,
+      "slot": 1131,
+      "en": "(He looks so amused. I wonder what he's thinking.)",
+      "flat": 1132
+    },
+    {
+      "id": "name01_02.235",
+      "speaker": 959,
+      "slot": 859,
+      "en": "If you're cold, want me to warm you up in my arms?"
+    },
+    {
+      "id": "name01_02.236",
+      "speaker": 367,
+      "slot": 420,
+      "en": "...Wh-Where did that come from?!"
+    },
+    {
+      "id": "name01_02.237",
+      "speaker": 959,
+      "slot": 508,
+      "en": "Well, you said something so predictable, I felt like trying out a classic line myself. So, what's it gonna be?",
+      "flat": 509
+    },
+    {
+      "id": "name01_02.238",
+      "speaker": 367,
+      "slot": 419,
+      "en": "...What do you think? I'm not asking you to do that!"
+    },
+    {
+      "id": "name01_02.239",
+      "speaker": 959,
+      "slot": 445,
+      "en": "Oh, really? Too bad."
+    },
+    {
+      "id": "name01_02.240",
+      "speaker": 367,
+      "slot": 1018,
+      "en": "(T-Too bad...?! With the rest of the crew right here...)",
+      "flat": 1019
+    },
+    {
+      "id": "name01_02.241",
+      "speaker": 959,
+      "slot": 740,
+      "en": "Hehe, I never get tired of that flustered look, either."
+    },
+    {
+      "id": "name01_02.242",
+      "speaker": 367,
+      "slot": 832,
+      "en": "I'm not your plaything, Senpai..."
+    },
+    {
+      "id": "name01_02.243",
+      "speaker": 959,
+      "slot": 779,
+      "en": "Don't worry, I know that without you telling me."
+    },
+    {
+      "id": "name01_02.244",
+      "speaker": 367,
+      "slot": 1071,
+      "en": "(I'm trying so hard to get my point across, and he just brushes me off...)",
+      "flat": 1072
+    },
+    {
+      "id": "name01_02.245",
+      "speaker": 926,
+      "slot": 529,
+      "en": "Hey, are you serious?! Get us another way out of here, quick!",
+      "flat": 530
+    },
+    {
+      "id": "name01_02.246",
+      "speaker": 927,
+      "slot": 630,
+      "en": "That's the thing. Apparently, even cars can't get through..."
+    },
+    {
+      "id": "name01_02.247",
+      "speaker": 367,
+      "slot": 1146,
+      "en": "(Even cars can't get through...? Does that mean...)"
+    },
+    {
+      "id": "name01_02.248",
+      "speaker": 926,
+      "slot": 459,
+      "en": "Um, could I have a word with you two?"
+    },
+    {
+      "id": "name01_02.249",
+      "speaker": 959,
+      "slot": 720,
+      "en": "Sure. Is something wrong?"
+    },
+    {
+      "id": "name01_02.250",
+      "speaker": 926,
+      "slot": 855,
+      "en": "I'm afraid the road's buried in snow. The van that's supposed to pick you up can't get here.",
+      "flat": 856
+    },
+    {
+      "id": "name01_02.251",
+      "speaker": 367,
+      "slot": 1002,
+      "en": "(It's not that bad here, but it must be snowing pretty hard in places. I hope everyone's okay...)",
+      "flat": 1003
+    },
+    {
+      "id": "name01_02.252",
+      "speaker": 959,
+      "slot": 571,
+      "en": "So I guess we're spending the night here?"
+    },
+    {
+      "id": "name01_02.253",
+      "speaker": 926,
+      "slot": 523,
+      "en": "Yes. We've got rooms sorted out, so we'd like you two to head over there now. I'm sorry, on New Year's Eve of all days.",
+      "flat": 524
+    },
+    {
+      "id": "name01_02.254",
+      "speaker": 959,
+      "slot": 828,
+      "en": "It can't be helped. Don't worry about it."
+    },
+    {
+      "id": "name01_02.255",
+      "speaker": 367,
+      "slot": 612,
+      "en": "Right. Nobody's to blame for the weather. Thanks for finding us a hotel when you're so busy.",
+      "flat": 613
+    },
+    {
+      "id": "name01_02.256",
+      "speaker": 926,
+      "slot": 620,
+      "en": "I'm glad you're taking it so well. Let me show you the way.",
+      "flat": 621
+    },
+    {
+      "id": "name01_02.257",
+      "speaker": 926,
+      "slot": 633,
+      "en": "Okay, you two can share this room."
+    },
+    {
+      "id": "name01_02.258",
+      "speaker": 367,
+      "slot": 390,
+      "en": "..."
+    },
+    {
+      "id": "name01_02.259",
+      "speaker": 959,
+      "slot": 390,
+      "en": "..."
+    },
+    {
+      "id": "name01_02.260",
+      "speaker": 367,
+      "slot": 1041,
+      "en": "(I should've seen this coming!)"
+    },
+    {
+      "id": "name01_02.261",
+      "speaker": 367,
+      "slot": 1148,
+      "en": "(They've only got so many rooms, and everyone on the crew thinks I'm a guy.)",
+      "flat": 1149
+    },
+    {
+      "id": "name01_02.262",
+      "speaker": 959,
+      "slot": 694,
+      "en": "Looks like we're in for a fun night."
+    },
+    {
+      "id": "name01_02.263",
+      "speaker": 367,
+      "slot": 664,
+      "en": "D-Don't tease me!"
+    },
+    {
+      "id": "name01_02.264",
+      "speaker": 367,
+      "slot": 1048,
+      "en": "(Isn't there some way we could get separate rooms?)"
+    },
+    {
+      "id": "name01_02.265",
+      "speaker": 959,
+      "slot": 563,
+      "en": "Well, I'm freezing, so I'm off to the baths. You warm yourself up in the shower here, okay?",
+      "flat": 564
+    },
+    {
+      "id": "name01_02.266",
+      "speaker": 367,
+      "slot": 703,
+      "en": "O-Okay..."
+    },
+    {
+      "id": "name01_02.267",
+      "speaker": 367,
+      "slot": 1115,
+      "en": "(He's so casual about it. I guess I'm the only one who's conscious of us being alone together.)",
+      "flat": 1116
+    },
+    {
+      "id": "name01_02.268",
+      "speaker": 367,
+      "slot": 1094,
+      "en": "(That's fine... It makes things easier...)"
+    },
+    {
+      "id": "name01_02.269",
+      "speaker": 367,
+      "slot": 993,
+      "en": "(It should be fine... So why do I feel a little lonely?)"
+    },
+    {
+      "id": "name01_02.270",
+      "speaker": 367,
+      "slot": 1049,
+      "en": "(Wh-What am I thinking? I'd better stake out a space for myself while he's gone.)",
+      "flat": 1050
+    },
+    {
+      "id": "name01_02.271",
+      "speaker": 959,
+      "slot": 425,
+      "en": "...I can't believe they didn't have any yukata."
+    },
+    {
+      "id": "name01_02.272",
+      "speaker": 367,
+      "slot": 1064,
+      "en": "(He's back already?!)"
+    },
+    {
+      "id": "name01_02.273",
+      "speaker": 367,
+      "slot": 566,
+      "en": "W-Well, it was a last-minute booking. Good thing you brought your tracksuit.",
+      "flat": 567
+    },
+    {
+      "id": "name01_02.274",
+      "speaker": 959,
+      "slot": 707,
+      "en": "*sigh* I'm ringing in the new year in a tracksuit. Me, an idol... Maybe I'll just take it off.",
+      "flat": 708
+    },
+    {
+      "id": "name01_02.275",
+      "speaker": 367,
+      "slot": 919,
+      "en": "?! N-No! Keep it on!",
+      "flat": 920
+    },
+    {
+      "id": "name01_02.276",
+      "speaker": 959,
+      "slot": 743,
+      "en": "Kidding. Hey, remember what I told you to do? I had a hunch, but that's one flimsy barricade.",
+      "flat": 744
+    },
+    {
+      "id": "name01_02.277",
+      "speaker": 959,
+      "slot": 476,
+      "en": "I figured you'd pull something like this, so I hurried back.",
+      "flat": 477
+    },
+    {
+      "id": "name01_02.278",
+      "speaker": 367,
+      "slot": 452,
+      "en": "Oh...! Don't step over it!"
+    },
+    {
+      "id": "name01_02.279",
+      "speaker": 959,
+      "slot": 556,
+      "en": "Did you think a little thing like that would stop me? And is this any way to treat your senpai?",
+      "flat": 557
+    },
+    {
+      "id": "name01_02.280",
+      "speaker": 367,
+      "slot": 434,
+      "en": "...You've been extra mean to me lately, so I put it up just in case.",
+      "flat": 435
+    },
+    {
+      "id": "name01_02.281",
+      "speaker": 367,
+      "slot": 546,
+      "en": "I'll take it down if you promise not to tease me...",
+      "flat": 547
+    },
+    {
+      "id": "name01_02.282",
+      "speaker": 959,
+      "slot": 751,
+      "en": "Well, I can't promise I won't do anything."
+    },
+    {
+      "id": "name01_02.283",
+      "speaker": 367,
+      "slot": 624,
+      "en": "That's exactly what you're supposed to promise...! Go back to your side of the line.",
+      "flat": 625
+    },
+    {
+      "id": "name01_02.284",
+      "speaker": 959,
+      "slot": 738,
+      "en": "Hehe, I really do make you nervous, huh? Do you like me?",
+      "flat": 739
+    },
+    {
+      "id": "name01_02.285",
+      "speaker": 367,
+      "slot": 521,
+      "en": "Huh...? Oh, no... How did you get that idea? I don't understand.",
+      "flat": 522
+    },
+    {
+      "id": "name01_02.286",
+      "speaker": 367,
+      "slot": 788,
+      "en": "You don't make me nervous at all! See, I can put this stuff away!",
+      "flat": 789
+    },
+    {
+      "id": "name01_02.287",
+      "speaker": 959,
+      "slot": 558,
+      "en": "Hey, no pretending to pack up just so you can look away from me.",
+      "flat": 559
+    },
+    {
+      "id": "name01_02.288",
+      "speaker": 367,
+      "slot": 618,
+      "en": "And no holding my face between your hands while you tell me that!",
+      "flat": 619
+    },
+    {
+      "id": "name01_02.289",
+      "speaker": 959,
+      "slot": 665,
+      "en": "Geez, your face is freezing and you've been wasting time building that stupid thing. What if you catch a cold?",
+      "flat": 666
+    },
+    {
+      "id": "name01_02.290",
+      "speaker": 367,
+      "slot": 988,
+      "en": "(Oh... He really was worried about me.)",
+      "flat": 989
+    },
+    {
+      "id": "name01_02.291",
+      "speaker": 367,
+      "slot": 1111,
+      "en": "(I'm happy, but I wish he'd let go. At this rate I'm going to be burning up...)",
+      "flat": 1112
+    },
+    {
+      "id": "name01_02.292",
+      "speaker": 959,
+      "slot": 901,
+      "en": "Since you didn't do as you were told, I'll warm you up my way.",
+      "flat": 902
+    },
+    {
+      "id": "name01_02.293",
+      "speaker": 367,
+      "slot": 554,
+      "en": "N-No, thank you... Please let go."
+    },
+    {
+      "id": "name01_02.294",
+      "speaker": 367,
+      "slot": 1121,
+      "en": "(This is so embarrassing...!)"
+    },
+    {
+      "id": "name01_02.295",
+      "speaker": 959,
+      "slot": 912,
+      "en": "I can let go, but your cheeks are really hot."
+    },
+    {
+      "id": "name01_02.296",
+      "speaker": 367,
+      "slot": 593,
+      "en": "Th-That's because...!"
+    },
+    {
+      "id": "name01_02.297",
+      "speaker": 959,
+      "slot": 548,
+      "en": "Heh heh, you really are cute. You're getting to be quite a habit... I like you more and more.",
+      "flat": 549
+    },
+    {
+      "id": "name01_02.298",
+      "speaker": 367,
+      "slot": 1107,
+      "en": "(He likes me...?! No, he doesn't mean it like that. It's probably the way you'd like a cute little animal...)",
+      "flat": 1108
+    },
+    {
+      "id": "name01_02.299",
+      "speaker": 367,
+      "slot": 466,
+      "en": "Um! I'm plenty warm now, really...!"
+    },
+    {
+      "id": "name01_02.300",
+      "speaker": 959,
+      "slot": 820,
+      "en": "I tell you I like you and that's all I get? Guys are cowards, you know. Who knows when I'll work up the nerve to tell you again?",
+      "flat": 821
+    },
+    {
+      "id": "name01_02.301",
+      "speaker": 367,
+      "slot": 416,
+      "en": "...What do you mean?"
+    },
+    {
+      "id": "name01_02.302",
+      "speaker": 959,
+      "slot": 705,
+      "en": "*sigh* I guess it's pointless to expect anything from a complete beginner in love.",
+      "flat": 706
+    },
+    {
+      "id": "name01_02.303",
+      "speaker": 367,
+      "slot": 1052,
+      "en": "(I get the feeling he just said something really rude about me...)",
+      "flat": 1053
+    },
+    {
+      "id": "name01_02.304",
+      "speaker": 367,
+      "slot": 1142,
+      "en": "(Thank goodness... He finally let go. My heart couldn't have taken much more of that.)",
+      "flat": 1143
+    },
+    {
+      "id": "name01_02.305",
+      "speaker": 959,
+      "slot": 745,
+      "en": "Well, whatever you say, your face and the way you act give you away. I'll take my time winning you over.",
+      "flat": 746
+    },
+    {
+      "id": "name01_02.306",
+      "speaker": 367,
+      "slot": 455,
+      "en": "Um, what have you been talking about all this time?"
+    },
+    {
+      "id": "name01_02.307",
+      "speaker": 959,
+      "slot": 893,
+      "en": "I'm wondering how to get you to realize why you're blushing all the way to the backs of your ears.",
+      "flat": 894
+    },
+    {
+      "id": "name01_02.308",
+      "speaker": 367,
+      "slot": 978,
+      "en": "(...And what would he do once I knew?)"
+    },
+    {
+      "id": "name01_02.309",
+      "speaker": 367,
+      "slot": 454,
+      "en": "Um..."
+    },
+    {
+      "id": "name01_02.310",
+      "speaker": 959,
+      "slot": 762,
+      "en": "Never mind. Go take a shower. Even after all that warming up, you're going to catch a cold.",
+      "flat": 763
+    },
+    {
+      "id": "name01_02.311",
+      "speaker": 367,
+      "slot": 655,
+      "en": "But..."
+    },
+    {
+      "id": "name01_02.312",
+      "speaker": 959,
+      "slot": 879,
+      "en": "I won't force anything on a girl and make her cry. I promise. I left the room in the first place so you could shower in peace.",
+      "flat": 880
+    },
+    {
+      "id": "name01_02.313",
+      "speaker": 367,
+      "slot": 1025,
+      "en": "(Oh, that's why he left! And all I thought about was how much he teases me...)",
+      "flat": 1026
+    },
+    {
+      "id": "name01_02.314",
+      "speaker": 367,
+      "slot": 1040,
+      "en": "(I'd better go take that shower.)"
+    },
+    {
+      "id": "name01_02.315",
+      "speaker": 367,
+      "slot": 1056,
+      "en": "(Whew... A little time apart has helped me calm down.)",
+      "flat": 1057
+    },
+    {
+      "id": "name01_02.316",
+      "speaker": 367,
+      "slot": 998,
+      "en": "(If I don't want him to tease me, I just have to keep my cool.)",
+      "flat": 999
+    },
+    {
+      "id": "name01_02.317",
+      "speaker": 959,
+      "slot": 450,
+      "en": "Oh, you're out. ...What a difference."
+    },
+    {
+      "id": "name01_02.318",
+      "speaker": 367,
+      "slot": 829,
+      "en": "What's different?"
+    },
+    {
+      "id": "name01_02.319",
+      "speaker": 959,
+      "slot": 798,
+      "en": "The blush on your cheeks when I warmed you up and the one you've got after a shower. Two completely different shades, huh?",
+      "flat": 799
+    },
+    {
+      "id": "name01_02.320",
+      "speaker": 367,
+      "slot": 402,
+      "en": "...?"
+    },
+    {
+      "id": "name01_02.321",
+      "speaker": 959,
+      "slot": 692,
+      "en": "Your lips look so warm, too... I'm in trouble."
+    },
+    {
+      "id": "name01_02.322",
+      "speaker": 367,
+      "slot": 1046,
+      "en": "(Why's he coming closer...? Is he going to...?)"
+    },
+    {
+      "id": "name01_02.323",
+      "speaker": 959,
+      "slot": 507,
+      "en": "Ow!"
+    },
+    {
+      "id": "name01_02.324",
+      "speaker": 367,
+      "slot": 685,
+      "en": "Wh-What are you doing?!"
+    },
+    {
+      "id": "name01_02.325",
+      "speaker": 959,
+      "slot": 850,
+      "en": "Guess I blew it."
+    },
+    {
+      "id": "name01_02.326",
+      "speaker": 367,
+      "slot": 565,
+      "en": "B-Blew it?! What's that supposed to mean?!"
+    },
+    {
+      "id": "name01_02.327",
+      "speaker": 367,
+      "slot": 784,
+      "en": "I'm a girl, but I'm also a guy, sort of! I want you to treat me like a guy, Mirako-senpai!",
+      "flat": 785
+    },
+    {
+      "id": "name01_02.328",
+      "speaker": 959,
+      "slot": 492,
+      "en": "Okay, okay! That was entirely my fault. Now come out from under the covers.",
+      "flat": 493
+    },
+    {
+      "id": "name01_02.329",
+      "speaker": 367,
+      "slot": 836,
+      "en": "There are some things you just don't do, even as a joke.",
+      "flat": 837
+    },
+    {
+      "id": "name01_02.330",
+      "speaker": 959,
+      "slot": 838,
+      "en": "Who said I was joking?"
+    },
+    {
+      "id": "name01_02.331",
+      "speaker": 367,
+      "slot": 681,
+      "en": "Wh-What are you saying...? Y-You're lying..."
+    },
+    {
+      "id": "name01_02.332",
+      "speaker": 959,
+      "slot": 796,
+      "en": "I'm not lying. You've never even had a crush, right? How do I get a girl like that to fall head over heels for me? I'm winging it.",
+      "flat": 797
+    },
+    {
+      "id": "name01_02.333",
+      "speaker": 959,
+      "slot": 749,
+      "en": "Look, I know I shouldn't have done that. But what guy could keep his cool seeing the girl he likes fresh out of the bath?",
+      "flat": 750
+    },
+    {
+      "id": "name01_02.334",
+      "speaker": 367,
+      "slot": 974,
+      "en": "(...W-Wait a minute...)"
+    },
+    {
+      "id": "name01_02.335",
+      "speaker": 367,
+      "slot": 1095,
+      "en": "(Maybe someone would tell me I've got the wrong idea, but...)",
+      "flat": 1096
+    },
+    {
+      "id": "name01_02.336",
+      "speaker": 367,
+      "slot": 1129,
+      "en": "(The girl Mirako-senpai likes... Is it...?)"
+    },
+    {
+      "id": "name01_02.337",
+      "speaker": 959,
+      "slot": 626,
+      "en": "Judging by that reaction, I'd say I'm having some success. Am I right?",
+      "flat": 627
+    },
+    {
+      "id": "name01_02.338",
+      "speaker": 367,
+      "slot": 1047,
+      "en": "(Is he right...?)"
+    },
+    {
+      "id": "name01_02.339",
+      "speaker": 367,
+      "slot": 598,
+      "en": "H-How should I know?!"
+    },
+    {
+      "id": "name01_02.340",
+      "speaker": 959,
+      "slot": 601,
+      "en": "Okay. That's fine. I'm not asking for an answer right away.",
+      "flat": 602
+    },
+    {
+      "id": "name01_02.341",
+      "speaker": 367,
+      "slot": 1012,
+      "en": "(If he keeps this up, one day my heart's going to give out...)",
+      "flat": 1013
+    },
+    {
+      "id": "name01_02.342",
+      "speaker": 959,
+      "slot": 406,
+      "en": "...I never get bored when I'm with you."
+    },
+    {
+      "id": "name01_02.343",
+      "speaker": 367,
+      "slot": 786,
+      "en": "I could have a dozen hearts and it still wouldn't be enough...!",
+      "flat": 787
+    },
+    {
+      "id": "name01_02.344",
+      "speaker": 959,
+      "slot": 730,
+      "en": "Haha, when you say funny things like that, I don't want to let you go.",
+      "flat": 731
+    },
+    {
+      "id": "name01_02.345",
+      "speaker": 367,
+      "slot": 433,
+      "en": "...Let me go...? What do you mean?"
+    },
+    {
+      "id": "name01_02.346",
+      "speaker": 959,
+      "slot": 792,
+      "en": "Hmm... I just thought it'd be nice if our duo weren't temporary. If we could keep this up for good.",
+      "flat": 793
+    },
+    {
+      "id": "name01_02.347",
+      "speaker": 367,
+      "slot": 417,
+      "en": "...What made you think of that?"
+    },
+    {
+      "id": "name01_02.348",
+      "speaker": 367,
+      "slot": 1089,
+      "en": "(He wanted to learn to trust people. That's why we teamed up, and he's already changing...)",
+      "flat": 1090
+    },
+    {
+      "id": "name01_02.349",
+      "speaker": 959,
+      "slot": 430,
+      "en": "...The truth is, the guys in FroBlue have asked me to come back and work with them again.",
+      "flat": 431
+    },
+    {
+      "id": "name01_02.350",
+      "speaker": 367,
+      "slot": 608,
+      "en": "They have? Then...!"
+    },
+    {
+      "id": "name01_02.351",
+      "speaker": 959,
+      "slot": 656,
+      "en": "But I'm torn. I'm so torn I don't know what I want anymore.",
+      "flat": 657
+    },
+    {
+      "id": "name01_02.352",
+      "speaker": 367,
+      "slot": 905,
+      "en": "If you're torn, doesn't that mean part of you wants to go back?",
+      "flat": 906
+    },
+    {
+      "id": "name01_02.353",
+      "speaker": 959,
+      "slot": 767,
+      "en": "I guess it does... Being in this temporary duo with you has made me feel like I could work with someone again.",
+      "flat": 768
+    },
+    {
+      "id": "name01_02.354",
+      "speaker": 367,
+      "slot": 659,
+      "en": "Then go for it! Haven't the other guys in the group been on your mind all this time?",
+      "flat": 660
+    },
+    {
+      "id": "name01_02.355",
+      "speaker": 959,
+      "slot": 756,
+      "en": "Well, I put them through hell, and they put me through hell, too. That's not easy to forget.",
+      "flat": 757
+    },
+    {
+      "id": "name01_02.356",
+      "speaker": 367,
+      "slot": 658,
+      "en": "Then give it one more try."
+    },
+    {
+      "id": "name01_02.357",
+      "speaker": 959,
+      "slot": 413,
+      "en": "...You make it sound so easy. The same thing could happen all over again.",
+      "flat": 414
+    },
+    {
+      "id": "name01_02.358",
+      "speaker": 367,
+      "slot": 686,
+      "en": "Then you can start over again. Just like you're doing now.",
+      "flat": 687
+    },
+    {
+      "id": "name01_02.359",
+      "speaker": 959,
+      "slot": 403,
+      "en": "...Is it that simple?"
+    },
+    {
+      "id": "name01_02.360",
+      "speaker": 367,
+      "slot": 782,
+      "en": "I think... maybe that's what friends do.",
+      "flat": 783
+    },
+    {
+      "id": "name01_02.361",
+      "speaker": 367,
+      "slot": 809,
+      "en": "You fight, you make up... you laugh together..."
+    },
+    {
+      "id": "name01_02.362",
+      "speaker": 959,
+      "slot": 408,
+      "en": "...Maybe so. And when you can't do that, your thinking gets all twisted, like mine did.",
+      "flat": 409
+    },
+    {
+      "id": "name01_02.363",
+      "speaker": 367,
+      "slot": 669,
+      "en": "That's right."
+    },
+    {
+      "id": "name01_02.364",
+      "speaker": 959,
+      "slot": 396,
+      "en": "...I've made up my mind. I'm glad I talked to you. It helped me sort out my feelings.",
+      "flat": 397
+    },
+    {
+      "id": "name01_02.365",
+      "speaker": 367,
+      "slot": 569,
+      "en": "Then...!"
+    },
+    {
+      "id": "name01_02.366",
+      "speaker": 959,
+      "slot": 480,
+      "en": "I'll give our duo everything I've got through the event in March. Then we split up.",
+      "flat": 481
+    },
+    {
+      "id": "name01_02.367",
+      "speaker": 367,
+      "slot": 1098,
+      "en": "(I'd be lying if I said I wasn't sad. But more than that, my heart's racing... I can't wait to see what Mirako-senpai does next.)",
+      "flat": 1099
+    },
+    {
+      "id": "name01_02.368",
+      "speaker": 959,
+      "slot": 628,
+      "en": "After that, I'm going back to my old group instead of working solo.",
+      "flat": 629
+    },
+    {
+      "id": "name01_02.369",
+      "speaker": 367,
+      "slot": 411,
+      "en": "...That sound..."
+    },
+    {
+      "id": "name01_02.370",
+      "speaker": 959,
+      "slot": 764,
+      "en": "It's almost the new year."
+    },
+    {
+      "id": "name01_02.371",
+      "speaker": 367,
+      "slot": 426,
+      "en": "...So much has happened this year, hasn't it?"
+    },
+    {
+      "id": "name01_02.372",
+      "speaker": 959,
+      "slot": 609,
+      "en": "Yeah. It's been an unusual year for you especially. Why don't you take a minute and look back on it?",
+      "flat": 610
+    },
+    {
+      "id": "name01_02.373",
+      "speaker": 367,
+      "slot": 516,
+      "en": "Hmm... Let's see. It's been tough, but all my memories are happy ones.",
+      "flat": 517
+    },
+    {
+      "id": "name01_02.374",
+      "speaker": 367,
+      "slot": 1126,
+      "en": "(And I got to meet Mirako-senpai.)"
+    },
+    {
+      "id": "name01_02.375",
+      "speaker": 959,
+      "slot": 802,
+      "en": "And you got to meet me."
+    },
+    {
+      "id": "name01_02.376",
+      "speaker": 367,
+      "slot": 918,
+      "en": "!!"
+    },
+    {
+      "id": "name01_02.377",
+      "speaker": 959,
+      "slot": 484,
+      "en": "I can usually guess what you're thinking."
+    },
+    {
+      "id": "name01_02.378",
+      "speaker": 367,
+      "slot": 545,
+      "en": "I-I wasn't thinking that...!"
+    },
+    {
+      "id": "name01_02.379",
+      "speaker": 959,
+      "slot": 724,
+      "en": "Sure, sure. Have it your way. You should thank me for keeping the conversation at your level. You're still a rookie when it comes to love.",
+      "flat": 725
+    },
+    {
+      "id": "name01_02.380",
+      "speaker": 367,
+      "slot": 1088,
+      "en": "(He's just decided I'm a rookie...)"
+    },
+    {
+      "id": "name01_02.381",
+      "speaker": 367,
+      "slot": 1122,
+      "en": "(It kills me, but... I can't argue with that!)"
+    },
+    {
+      "id": "dummy3.001",
+      "speaker": 959,
+      "slot": 399,
+      "en": "...Sounds like the temple bells have finished ringing. Happy New Year, Hinako.",
+      "flat": 401
+    },
+    {
+      "id": "name02_01.001",
+      "speaker": 959,
+      "slot": 398,
+      "en": "...Sounds like the temple bells have finished ringing. Happy New Year, $myname2();.",
+      "flat": 400,
+      "flat_en": "...Sounds like the temple bells have finished ringing. Happy New Year, ${myname2()}."
+    },
+    {
+      "id": "name02_02.001",
+      "speaker": 367,
+      "slot": 865,
+      "en": "Happy New Year!"
+    },
+    {
+      "id": "name02_02.002",
+      "speaker": 959,
+      "slot": 822,
+      "en": "Let's make this another good year together, shall we?"
+    },
+    {
+      "id": "name02_02.003",
+      "speaker": 367,
+      "slot": 726,
+      "en": "Yes!"
+    },
+    {
+      "id": "name02_02.004",
+      "speaker": 959,
+      "slot": 826,
+      "en": "It's been a rough day, and we've got an early start tomorrow. Let's get some sleep.",
+      "flat": 827
+    },
+    {
+      "id": "name02_02.005",
+      "speaker": 367,
+      "slot": 611,
+      "en": "Good idea..."
+    },
+    {
+      "id": "name02_02.006",
+      "speaker": 959,
+      "slot": 815,
+      "en": "Want to sleep together?"
+    },
+    {
+      "id": "name02_02.007",
+      "speaker": 367,
+      "slot": 860,
+      "en": "No!"
+    },
+    {
+      "id": "name02_02.008",
+      "speaker": 959,
+      "slot": 550,
+      "en": "Heh heh, okay, okay. If you insist, I'll let you sleep on your own.",
+      "flat": 551
+    },
+    {
+      "id": "name02_02.009",
+      "speaker": 367,
+      "slot": 1073,
+      "en": "(I thought he was just having fun teasing me... Was I wrong?)",
+      "flat": 1074
+    },
+    {
+      "id": "name02_02.010",
+      "speaker": 367,
+      "slot": 1029,
+      "en": "(I'm curious about that, too, but right now I want to cheer Mirako-senpai on as he makes a fresh start...)",
+      "flat": 1030
+    }
+  ]
+}

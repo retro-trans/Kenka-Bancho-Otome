@@ -1,0 +1,629 @@
+{
+  "name": "1_04_15_02.ks",
+  "offset": 229472,
+  "head": 1104,
+  "size": 25255,
+  "count": 550,
+  "tag": "0xcb54b06d71928530",
+  "source_sha256": "58b2135f8ed374611cf50f3e95ddd370c09ec5772503980370d197a1dee87ce7",
+  "labels": {
+    "522": "Minowa",
+    "526": "Konparu",
+    "524": "Hebikawa",
+    "549": "???",
+    "511": "Minoru",
+    "547": "1st Year A",
+    "548": "1st Year B",
+    "512": "Schoolkid",
+    "507": "Kira"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 329,
+      "slot": 529,
+      "en": "(This is the warehouse the letter mentioned.)"
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 329,
+      "slot": 379,
+      "en": "...Totomaru, why would Konparu-kun send us a challenge all of a sudden?",
+      "flat": 380
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 522,
+      "slot": 413,
+      "en": "Guess all that pressure we've been putting on him the last few days finally paid off.",
+      "flat": 414
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 329,
+      "slot": 402,
+      "en": "But he wouldn't even give us the time of day. Why would he suddenly want to fight...?",
+      "flat": 403
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 522,
+      "slot": 458,
+      "en": "Who cares what did it? He's ready to fight. We couldn't ask for a better chance.",
+      "flat": 459
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 522,
+      "slot": 407,
+      "en": "We'd be crazy to turn him down."
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 329,
+      "slot": 543,
+      "en": "(Totomaru's right. This is our chance. But something about it still bothers me...)",
+      "flat": 544
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 522,
+      "slot": 444,
+      "en": "All right, Hikaru! Get fired up! Let's go!",
+      "flat": 445
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 329,
+      "slot": 491,
+      "en": "Konparu-kun."
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 522,
+      "slot": 448,
+      "en": "Konparu! We got your challenge! Time to settle this once and for all!",
+      "flat": 449
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 526,
+      "slot": 460,
+      "en": "What do you mean, you got my challenge...? You're the ones who sent it!",
+      "flat": 461
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 522,
+      "slot": 384,
+      "en": "Huh? What the hell are you talking about?"
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 526,
+      "slot": 426,
+      "en": "Don't play dumb. I never thought you'd stoop this low, Minowa. You either, Onigashima...",
+      "flat": 427
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 329,
+      "slot": 478,
+      "en": "Stoop this low? What do you...?"
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 524,
+      "slot": 462,
+      "en": "I can't believe you made me go this far. You two are real bastards, Totomaru, Onigashima...",
+      "display": 549,
+      "flat": 463
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 329,
+      "slot": 494,
+      "en": "Snake-kun...?!"
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 511,
+      "slot": 387,
+      "en": "Ugh...",
+      "display": 549
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 522,
+      "slot": 419,
+      "en": "Wait, a kid?! What the hell are you doing holding a kid hostage?!",
+      "flat": 420
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 329,
+      "slot": 383,
+      "en": "Oh! That's the little boy who...!"
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 329,
+      "slot": 537,
+      "en": "(He's the one those delinquents tried to shake down outside the convenience store!)",
+      "flat": 538
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 524,
+      "slot": 466,
+      "en": "I didn't want to do this... It's your fault I had to do this to Konparu-kun's little brother...",
+      "flat": 467
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 522,
+      "slot": 447,
+      "en": "Konparu's little brother?!"
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 524,
+      "slot": 489,
+      "en": "Konparu-kun, I'm so sorry... I swear I didn't want to do it... But I lost to Onigashima, and then...",
+      "flat": 490
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 524,
+      "slot": 411,
+      "en": "He told me to kidnap your brother and use him to threaten you...",
+      "flat": 412
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 329,
+      "slot": 431,
+      "en": "Wh-What are you talking about?! I never..."
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 526,
+      "slot": 476,
+      "en": "Day after day you came to pick a fight with me. And now you've resorted to kidnapping...? How low can you scum sink?!",
+      "flat": 477
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 329,
+      "slot": 485,
+      "en": "No! There's been some kind of mistake...!"
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 522,
+      "slot": 438,
+      "en": "Hikaru, hold on. This is bad... Looks like we walked right into a trap.",
+      "flat": 439
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 329,
+      "slot": 481,
+      "en": "A trap?"
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 522,
+      "slot": 408,
+      "en": "Way I see it, Snake probably sent the challenge. He set the whole thing up to make us fight Konparu.",
+      "flat": 409
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 329,
+      "slot": 415,
+      "en": "Then we have to explain what happened and clear this up!",
+      "flat": 416
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 522,
+      "slot": 456,
+      "en": "No good. Konparu's too pissed off to think straight. We're just gonna have to fight...",
+      "flat": 457
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 526,
+      "slot": 464,
+      "en": "I'll never forgive you... I'll crush you so badly you'll never get up again!",
+      "flat": 465
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 329,
+      "slot": 486,
+      "en": "Konparu-kun..."
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 329,
+      "slot": 539,
+      "en": "(Nothing I say is getting through to him. If I want to clear up this misunderstanding, I'll have to let my fists do the talking!)",
+      "flat": 540
+    },
+    {
+      "id": "dummy15.001",
+      "speaker": 526,
+      "slot": 400,
+      "en": "Gah..."
+    },
+    {
+      "id": "dummy15.002",
+      "speaker": 526,
+      "slot": 394,
+      "en": "I had no idea you were this strong..."
+    },
+    {
+      "id": "dummy15.003",
+      "speaker": 329,
+      "slot": 535,
+      "en": "(Konparu-kun really is as strong as they say... I took... quite a beating...)",
+      "flat": 536
+    },
+    {
+      "id": "dummy15.004",
+      "speaker": 329,
+      "slot": 487,
+      "en": "Konparu-kun... I swear it wasn't me... Kidnap your little brother...? I'd never... I...",
+      "flat": 488
+    },
+    {
+      "id": "dummy15.005",
+      "speaker": 329,
+      "slot": 546,
+      "en": "(Oh no... I'm blacking out...)"
+    },
+    {
+      "id": "dummy15.006",
+      "speaker": 522,
+      "slot": 440,
+      "en": "Hikaru! You okay?! You can barely stand. Lie down for a while.",
+      "flat": 441
+    },
+    {
+      "id": "dummy15.007",
+      "speaker": 329,
+      "slot": 473,
+      "en": "Totomaru... Thanks for holding me up."
+    },
+    {
+      "id": "dummy15.008",
+      "speaker": 524,
+      "slot": 385,
+      "en": "Well, well. You can really tell who ran Hiyodori Middle. Now that's how you fight! Heh heh.",
+      "flat": 386
+    },
+    {
+      "id": "dummy15.009",
+      "speaker": 526,
+      "slot": 484,
+      "en": "Snake..."
+    },
+    {
+      "id": "dummy15.010",
+      "speaker": 524,
+      "slot": 492,
+      "en": "Konparu-kun, you really do lose your head when it comes to your little brother, don't you?",
+      "flat": 493
+    },
+    {
+      "id": "dummy15.011",
+      "speaker": 524,
+      "slot": 474,
+      "en": "You've always been like that. You'd do anything to protect your siblings. You never hold back. So I took advantage of that.",
+      "flat": 475
+    },
+    {
+      "id": "dummy15.012",
+      "speaker": 526,
+      "slot": 378,
+      "en": "...Don't tell me you set this up?"
+    },
+    {
+      "id": "dummy15.013",
+      "speaker": 524,
+      "slot": 434,
+      "en": "Ha! You only just figured it out? All that training and you forgot to exercise your brain.",
+      "flat": 435
+    },
+    {
+      "id": "dummy15.014",
+      "speaker": 526,
+      "slot": 432,
+      "en": "What did you say...?!"
+    },
+    {
+      "id": "dummy15.015",
+      "speaker": 524,
+      "slot": 446,
+      "en": "You guys really piss me off."
+    },
+    {
+      "id": "dummy15.016",
+      "speaker": 524,
+      "slot": 417,
+      "en": "You can throw a punch, so you strut around like you own the place. Why does that make you the face of the school? It's bullshit.",
+      "flat": 418
+    },
+    {
+      "id": "dummy15.017",
+      "speaker": 524,
+      "slot": 479,
+      "en": "Sure, I'm lousy in a fight. I can't beat you guys head-on.",
+      "flat": 480
+    },
+    {
+      "id": "dummy15.018",
+      "speaker": 524,
+      "slot": 424,
+      "en": "But then it hit me. All I have to do to beat you is use my head a little. So I set the stage for the big show.",
+      "flat": 425
+    },
+    {
+      "id": "dummy15.019",
+      "speaker": 524,
+      "slot": 391,
+      "en": "Hey, boys! Get in here!"
+    },
+    {
+      "id": "dummy15.020",
+      "speaker": 547,
+      "slot": 442,
+      "en": "Our turn at last? I'm sick of waiting.",
+      "flat": 443
+    },
+    {
+      "id": "dummy15.021",
+      "speaker": 548,
+      "slot": 421,
+      "en": "Man, they're already in pieces. Did we really need to bring this many guys?",
+      "flat": 422
+    },
+    {
+      "id": "dummy15.022",
+      "speaker": 329,
+      "slot": 495,
+      "en": "!"
+    },
+    {
+      "id": "dummy15.023",
+      "speaker": 526,
+      "slot": 404,
+      "en": "Who are these...?"
+    },
+    {
+      "id": "dummy15.024",
+      "speaker": 522,
+      "slot": 428,
+      "en": "What the hell are you up to, Snake?!"
+    },
+    {
+      "id": "dummy15.025",
+      "speaker": 524,
+      "slot": 454,
+      "en": "Konparu-kun's a wreck and the little princess can't even stand. Even a lousy fighter like me can handle this, right?",
+      "flat": 455
+    },
+    {
+      "id": "dummy15.026",
+      "speaker": 522,
+      "slot": 450,
+      "en": "You bastard... You planned this from the start! Get Hikaru and Konparu to take each other out, then move in for the kill...!",
+      "flat": 451
+    },
+    {
+      "id": "dummy15.027",
+      "speaker": 522,
+      "slot": 405,
+      "en": "Fine! I'll take every last one of you on myself!",
+      "flat": 406
+    },
+    {
+      "id": "dummy15.028",
+      "speaker": 524,
+      "slot": 392,
+      "en": "Ah-ah, Totomaru-kun. You lay a finger on anyone and this kid's gonna get hurt even worse.",
+      "flat": 393
+    },
+    {
+      "id": "dummy15.029",
+      "speaker": 511,
+      "slot": 388,
+      "en": "Ugh... Please let me go...",
+      "display": 512
+    },
+    {
+      "id": "dummy15.030",
+      "speaker": 526,
+      "slot": 471,
+      "en": "Minoru!"
+    },
+    {
+      "id": "dummy15.031",
+      "speaker": 522,
+      "slot": 398,
+      "en": "Damn it! Now I can't make a move...!"
+    },
+    {
+      "id": "dummy15.032",
+      "speaker": 524,
+      "slot": 436,
+      "en": "All right, everyone! Looks like Totomaru-kun's going to behave himself too. No need to hold back!",
+      "flat": 437
+    },
+    {
+      "id": "dummy15.033",
+      "speaker": 524,
+      "slot": 423,
+      "en": "Go on, finish 'em off!"
+    },
+    {
+      "id": "dummy15.034",
+      "speaker": 547,
+      "slot": 452,
+      "en": "Hehehe! No hard feelings, huh? Raaaagh!",
+      "flat": 453
+    },
+    {
+      "id": "dummy15.035",
+      "speaker": 526,
+      "slot": 495,
+      "en": "!"
+    },
+    {
+      "id": "dummy15.036",
+      "speaker": 329,
+      "slot": 534,
+      "en": "(Oh no! If I don't do something...)"
+    },
+    {
+      "id": "dummy15.037",
+      "speaker": 524,
+      "slot": 401,
+      "en": "Gah...!"
+    },
+    {
+      "id": "dummy15.038",
+      "speaker": 547,
+      "slot": 429,
+      "en": "Wh-What the...?!"
+    },
+    {
+      "id": "dummy15.039",
+      "speaker": 522,
+      "slot": 397,
+      "en": "K-Kira...!"
+    },
+    {
+      "id": "dummy15.040",
+      "speaker": 548,
+      "slot": 468,
+      "en": "Kira...?!"
+    },
+    {
+      "id": "dummy15.041",
+      "speaker": 524,
+      "slot": 430,
+      "en": "Wh-What's Kira doing here...?"
+    },
+    {
+      "id": "dummy15.042",
+      "speaker": 507,
+      "slot": 377,
+      "en": "..."
+    },
+    {
+      "id": "dummy15.043",
+      "speaker": 329,
+      "slot": 530,
+      "en": "(Wow... Every last one of them went quiet in an instant.)",
+      "flat": 531
+    },
+    {
+      "id": "dummy15.044",
+      "speaker": 507,
+      "slot": 470,
+      "en": "You all right?"
+    },
+    {
+      "id": "dummy15.045",
+      "speaker": 329,
+      "slot": 389,
+      "en": "Huh...?"
+    },
+    {
+      "id": "dummy15.046",
+      "speaker": 507,
+      "slot": 469,
+      "en": "I asked if you're all right."
+    },
+    {
+      "id": "dummy15.047",
+      "speaker": 329,
+      "slot": 433,
+      "en": "Y-Yes..."
+    },
+    {
+      "id": "dummy15.048",
+      "speaker": 507,
+      "slot": 395,
+      "en": "You think anyone's going to respect you if you claw your way to the top with dirty tricks like this?",
+      "flat": 396
+    },
+    {
+      "id": "dummy15.049",
+      "speaker": 547,
+      "slot": 399,
+      "en": "Tch..."
+    },
+    {
+      "id": "dummy15.050",
+      "speaker": 507,
+      "slot": 472,
+      "en": "Scatter."
+    },
+    {
+      "id": "dummy15.051",
+      "speaker": 524,
+      "slot": 390,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy15.052",
+      "speaker": 507,
+      "slot": 482,
+      "en": "Didn't you hear me? I'm sick of looking at you. I said scatter.",
+      "flat": 483
+    },
+    {
+      "id": "dummy15.053",
+      "speaker": 524,
+      "slot": 410,
+      "en": "W-We're sorry!"
+    },
+    {
+      "id": "dummy15.054",
+      "speaker": 329,
+      "slot": 381,
+      "en": "Um... Thank you so much...",
+      "flat": 382
+    },
+    {
+      "id": "dummy15.055",
+      "speaker": 507,
+      "slot": 377,
+      "en": "..."
+    },
+    {
+      "id": "dummy15.056",
+      "speaker": 329,
+      "slot": 545,
+      "en": "(He's gone...)"
+    },
+    {
+      "id": "dummy15.057",
+      "speaker": 329,
+      "slot": 532,
+      "en": "(At least Snake-kun and the others ran off.)",
+      "flat": 533
+    },
+    {
+      "id": "dummy15.058",
+      "speaker": 329,
+      "slot": 541,
+      "en": "(Why did Kira-senpai help us...?)",
+      "flat": 542
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kenka Bancho Otome • English reader</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#131419;color:#fcf6eb;font:16px 'Segoe UI',Arial,sans-serif}
+body:before{content:'';display:block;height:7px;background:repeating-linear-gradient(-58deg,#ffb533 0 9px,#15151b 9px 14px)}
+main{width:min(960px,96vw);margin:auto;padding:2.4vh 0}
+header,nav,.controls{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+h1{font:clamp(25px,4.1vw,38px) Impact,'Arial Narrow',sans-serif;text-transform:uppercase;letter-spacing:.5px;margin:0 0 5px}
+small{color:#ffc356;letter-spacing:2px;font:bold 12px 'Segoe UI',sans-serif}
+button,select{font:600 15px 'Segoe UI',sans-serif;color:inherit;background:#2a2c35;border:0;border-radius:4px;padding:10px 16px;cursor:pointer}
+button:hover,select:hover{background:#464855}button:disabled{opacity:.4;cursor:default}
+.active{background:#ffba3c;color:#111217}button.active:hover{background:#ffc861}
+figure{margin:18px 0 14px;position:relative;aspect-ratio:960/544;background:#26262e;overflow:hidden;container-type:inline-size}
+img{display:block;width:100%;height:100%;object-fit:contain}
+#caption{position:absolute;inset:auto 0 0 18.8cqw;background:#fff3d9;color:#211f24;font:600 2.45cqw/1.32 'Segoe UI',sans-serif;padding:1.2cqw 2.5cqw 1cqw 2cqw;min-height:13cqw;border-top:.5cqw solid #ffb533}
+#who{position:absolute;left:0;bottom:calc(100% + .5cqw);min-width:28cqw;font:2.6cqw/1 Impact,'Arial Narrow',sans-serif;color:#ffba3c;text-transform:uppercase;background:#191920;padding:1.1cqw 2cqw}
+#caption.history{left:0}
+details{background:#22232b;margin-top:22px;padding:14px 20px}summary{cursor:pointer;color:#ffc356;font-weight:bold}
+details p{font-size:15px;color:#dedee6}details b{color:white}details details{padding:0;margin:6px 0 0}details details summary{font-size:15px}
+.hide{display:none!important}
+#guide{position:absolute;inset:0;display:grid;grid-template-columns:60% 40%;background:#1c1d24}
+#guide img{height:auto;align-self:center}
+#guide div{align-self:center;padding:2.3cqw;font:600 2cqw/1.38 'Segoe UI',sans-serif}
+h2{font:3.3cqw Impact,'Arial Narrow',sans-serif;color:#ffc356;margin:0 0 1cqw;text-transform:uppercase}
+p{border-top:1px solid #454651;margin:0;padding:1cqw 0}
+input{width:100%;accent-color:#ffba3c;cursor:pointer;margin:0 0 14px}
+#page{font-variant-numeric:tabular-nums;color:#ffc356;min-width:82px;text-align:center}
+#hint{color:#bbbcc6;font-size:14px}
+select{max-width:50vw} button:focus-visible{outline:2px solid white}
+@media(max-width:690px){header{justify-content:center;text-align:center}button,select{padding:8px 10px;font-size:14px}#hint{display:none}main{padding-top:10px}nav{justify-content:center}}
+</style>
+<main>
+<header><div><small>ENGLISH READER &nbsp; / &nbsp; PS VITA</small><h1>Kenka Bancho Otome</h1></div>
+<nav><button data-mode="0">Prologue</button><button data-mode="1">Menus</button><button data-mode="2">Manual</button></nav></header>
+<figure><img id="still" alt="Original Vita capture">
+<div id="caption"><span id="who"></span><span id="line"></span></div>
+<div id="guide"><img id="shot" alt="Vita interface"><div id="details"></div></div></figure>
+<input id="slider" type="range" min="1" aria-label="Page">
+<div class="controls"><button id="back">← Back</button><span id="page"></span><button id="next">Next →</button>
+<span id="hint">← / → Turn page &nbsp; · &nbsp; Space Show original</span>
+<select id="jump" aria-label="Jump to section"></select></div>
+<details id="trophies"><summary>Trophy guide</summary></details>
+</main>
+<script>
+const [story,menus,book,trophies]=__DATA__, q=id=>document.getElementById(id)
+const cards=q('trophies')
+const intro=document.createElement('p');intro.textContent=trophies.description;cards.append(intro)
+for(const r of trophies.rows){
+  const p=document.createElement('p'), b=document.createElement('b')
+  b.textContent=r.id+'  /  '+r.tier+'   •   '+r.title;p.append(b,document.createElement('br'),r.detail)
+  if(r.hidden){
+    const d=document.createElement('details'), label=document.createElement('summary')
+    label.textContent=r.id+'  /  '+r.tier+'   •   Reveal hidden trophy';d.append(label,p);cards.append(d)
+  }else cards.append(p)
+}
+const modes=[story.rows,menus,book], pos=[0,0,0], prefix='../ui/'+story.capture+'/'
+let mode=0,original=false
+function render(){
+ const i=pos[mode], a=modes[mode], r=a[i]
+ q('page').textContent=(i+1)+' / '+a.length
+ q('slider').max=a.length;q('slider').value=i+1
+ q('back').disabled=i===0;q('next').disabled=i===a.length-1
+ q('caption').className=(mode!==0||original?'hide':r.area?'history':'')
+ q('guide').className=mode===1&&!original?'':'hide'
+ q('still').src=mode===2?r.image:prefix+r.frame+(mode===1?'.png':'')
+ q('still').alt=mode===2?r.title:mode===1?r.title:r.id
+ if(mode===0){
+   q('who').textContent=r.speaker||'April 4 • AM'
+   q('line').textContent=r.en
+ }else if(mode===1){
+   q('shot').src=q('still').src
+   const title=document.createElement('h2');title.textContent=r.title
+   q('details').replaceChildren(title,...r.items.map(value=>{
+    const p=document.createElement('p');p.textContent=value.replace('{given}',r.given);return p
+   }))
+ }
+ q('jump').selectedIndex=i
+ q('hint').textContent=mode===2?'← / → Turn page':'← / → Turn page   ·   Space Show original'
+}
+function choose(n){
+ mode=n;original=false
+ document.querySelectorAll('nav button').forEach((b,i)=>b.className=i===n?'active':'')
+ q('jump').replaceChildren(...modes[n].map((r,i)=>new Option(n===0?(i+1)+'  '+(r.speaker||'Narration'):r.title,i)))
+ render()
+}
+function go(i){pos[mode]=Math.min(modes[mode].length-1,Math.max(0,i));original=false;render()}
+q('next').onclick=()=>go(pos[mode]+1); q('back').onclick=()=>go(pos[mode]-1)
+q('slider').oninput=e=>go(Number(e.target.value)-1);q('jump').onchange=e=>go(Number(e.target.value))
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>choose(+b.dataset.mode))
+document.querySelector('figure').onclick=()=>{if(mode===2)go(pos[mode]+1);else{original=!original;render()}}
+document.addEventListener('keydown',e=>{
+ if(e.target.tagName==='SELECT'||e.target.tagName==='INPUT')return
+ if(['ArrowRight','ArrowLeft',' '].includes(e.key))e.preventDefault()
+ if(e.key==='ArrowRight')go(pos[mode]+1)
+ if(e.key==='ArrowLeft')go(pos[mode]-1)
+ if(e.key===' '&&mode!==2){original=!original;render()}
+})
+choose(0)
+</script></html>

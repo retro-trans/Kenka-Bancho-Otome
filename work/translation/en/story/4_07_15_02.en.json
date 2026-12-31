@@ -1,0 +1,377 @@
+{
+  "name": "4_07_15_02.ks",
+  "offset": 92691,
+  "head": 439,
+  "size": 8738,
+  "count": 218,
+  "tag": "0x4ee7620babd0ff96",
+  "source_sha256": "450c8cbfff882ba4497a08c7722a89c2a7c3bc930b175d0c543ed74e17520d2c",
+  "labels": {
+    "197": "Minowa",
+    "199": "Konparu",
+    "195": "Mirako",
+    "192": "Kira"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 197,
+      "slot": 164,
+      "en": "Nothing beats lunch on the roof when the weather's this good.",
+      "flat": 165
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 199,
+      "slot": 128,
+      "en": "...Looks like someone's already here."
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 195,
+      "slot": 122,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 105,
+      "slot": 182,
+      "en": "Mirako-senpai."
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 195,
+      "slot": 122,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 105,
+      "slot": 174,
+      "en": "Senpai, um...!"
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 105,
+      "slot": 130,
+      "en": "Oh...!"
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 199,
+      "slot": 186,
+      "en": "He's gone."
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 197,
+      "slot": 166,
+      "en": "What's his deal? We couldn't get him to leave us alone before.",
+      "flat": 167
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 105,
+      "slot": 206,
+      "en": "(He wouldn't even look at me.)"
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 105,
+      "slot": 213,
+      "en": "(Is he upset about yesterday?)"
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 105,
+      "slot": 204,
+      "en": "(No, it was more like... he'd lost all interest in me.)",
+      "flat": 205
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 192,
+      "slot": 136,
+      "en": "You're wasting your time trying to talk to Mirako."
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 105,
+      "slot": 175,
+      "en": "Kira-senpai."
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 105,
+      "slot": 183,
+      "en": "What do you mean, wasting our time?"
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 192,
+      "slot": 133,
+      "en": "He hasn't changed a bit since middle school."
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 199,
+      "slot": 173,
+      "en": "You sound like you know something."
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 192,
+      "slot": 129,
+      "en": "...I can tell you what I know, if you want."
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 105,
+      "slot": 216,
+      "en": "(Maybe I'll find a clue to winning Mirako-senpai over.)",
+      "flat": 217
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 105,
+      "slot": 137,
+      "en": "Please, Kira-senpai. Tell us about Mirako-senpai.",
+      "flat": 138
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 192,
+      "slot": 123,
+      "en": "...All right."
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 192,
+      "slot": 162,
+      "en": "First, as a fighter... Mirako's in a league of his own. He was the top dog at his middle school, too.",
+      "flat": 163
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 192,
+      "slot": 146,
+      "en": "Even at a different school, I'd heard how strong he was. And I know firsthand. We fought a few times.",
+      "flat": 147
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 197,
+      "slot": 151,
+      "en": "Oh yeah, he's a kickboxer, right?",
+      "flat": 152
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 192,
+      "slot": 141,
+      "en": "But aside from his strength... he was a completely different person back then.",
+      "flat": 142
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 192,
+      "slot": 171,
+      "en": "In middle school... friendship between guys meant a lot to him.",
+      "flat": 172
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 105,
+      "slot": 135,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 192,
+      "slot": 176,
+      "en": "The guys around him looked up to him, and he was happy about it.",
+      "flat": 177
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 192,
+      "slot": 155,
+      "en": "But... one of his friends got jealous and betrayed him.",
+      "flat": 156
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 192,
+      "slot": 184,
+      "en": "Mirako, who'd never lost a fight, went down. Just like that, everyone turned their backs on him and disappeared.",
+      "flat": 185
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 192,
+      "slot": 157,
+      "en": "In other words, the only reason they'd put him on a pedestal was his strength.",
+      "flat": 158
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 105,
+      "slot": 150,
+      "en": "I had no idea..."
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 192,
+      "slot": 178,
+      "en": "The second you lose your strength, nobody gives you a second glance. What's the point of being on top, then?",
+      "flat": 179
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 192,
+      "slot": 144,
+      "en": "I think that's how Mirako saw it. He got sick of that whole world of men.",
+      "flat": 145
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 192,
+      "slot": 148,
+      "en": "Ever since, he's believed friendship between guys is a sham. He chose to have girls adore him instead.",
+      "flat": 149
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 199,
+      "slot": 160,
+      "en": "I see. So that's why he became an idol... It certainly is a different world.",
+      "flat": 161
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 197,
+      "slot": 139,
+      "en": "But hey, it looked to me like Mirako keeps his fans at arm's length, too.",
+      "flat": 140
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 192,
+      "slot": 131,
+      "en": "Yeah. In the end, he doesn't trust men or women. He won't let anyone in.",
+      "flat": 132
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 192,
+      "slot": 153,
+      "en": "That's probably why he was picking on Hikaru.",
+      "flat": 154
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 105,
+      "slot": 135,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 192,
+      "slot": 168,
+      "en": "Seeing you chase a title he thinks is pointless, seeing your bond... or as he'd put it, seeing you play best friends. It got under his skin.",
+      "flat": 169
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 105,
+      "slot": 143,
+      "en": "I see..."
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 105,
+      "slot": 214,
+      "en": "(I had no idea Mirako-senpai had been through all that.)",
+      "flat": 215
+    },
+    {
+      "id": "dummy1.044",
+      "speaker": 105,
+      "slot": 209,
+      "en": "(But then how do I get him to accept me?)",
+      "flat": 210
+    },
+    {
+      "id": "dummy1.045",
+      "speaker": 105,
+      "slot": 207,
+      "en": "(At this rate, I'll have a hard time even getting him to open up to me, let alone earning his respect...)",
+      "flat": 208
+    },
+    {
+      "id": "dummy1.046",
+      "speaker": 192,
+      "slot": 127,
+      "en": "...Hikaru."
+    },
+    {
+      "id": "dummy1.047",
+      "speaker": 105,
+      "slot": 159,
+      "en": "What is it?"
+    },
+    {
+      "id": "dummy1.048",
+      "speaker": 192,
+      "slot": 180,
+      "en": "That girl yesterday... your twin sister. Have you been together ever since you were little?",
+      "flat": 181
+    },
+    {
+      "id": "dummy1.049",
+      "speaker": 105,
+      "slot": 187,
+      "en": "!"
+    },
+    {
+      "id": "dummy1.050",
+      "speaker": 192,
+      "slot": 170,
+      "en": "Was she ever sent to live somewhere else for a while?"
+    },
+    {
+      "id": "dummy1.051",
+      "speaker": 105,
+      "slot": 202,
+      "en": "(Does he think she's $myname2();?)",
+      "flat": 203,
+      "flat_en": "(Does he think she's ${myname2()}?)"
+    },
+    {
+      "id": "dummy1.052",
+      "speaker": 105,
+      "slot": 124,
+      "en": "...No, my sister and I have always been together."
+    },
+    {
+      "id": "dummy1.053",
+      "speaker": 192,
+      "slot": 125,
+      "en": "...I see. Sorry for asking such a strange question...",
+      "flat": 126
+    },
+    {
+      "id": "dummy1.054",
+      "speaker": 105,
+      "slot": 134,
+      "en": "It's okay..."
+    },
+    {
+      "id": "dummy1.055",
+      "speaker": 105,
+      "slot": 211,
+      "en": "(I'm sorry, Kira-senpai... Someday I'll tell you the whole truth.)",
+      "flat": 212
+    }
+  ]
+}

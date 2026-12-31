@@ -1,0 +1,872 @@
+{
+  "name": "1_04_06_02.ks",
+  "offset": 282169,
+  "head": 1306,
+  "size": 31282,
+  "count": 651,
+  "tag": "0x233c430babf903d9",
+  "source_sha256": "1414f12a8d95984fedefa28da431c9c32adee64c3b7cb0222d694c4c40fa5584",
+  "labels": {
+    "623": "Minowa",
+    "649": "1st Year A",
+    "628": "Konparu",
+    "626": "Hebikawa",
+    "650": "???"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 623,
+      "slot": 544,
+      "en": "Konparu bailed you out?!"
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 377,
+      "slot": 552,
+      "en": "Some delinquents from another school were giving me trouble. Konparu-kun took care of it for me.",
+      "flat": 553
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 377,
+      "slot": 487,
+      "en": "He was amazing. One look from Konparu-kun and they ran off! He must have quite a reputation as a fighter.",
+      "flat": 488
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 623,
+      "slot": 535,
+      "en": "What the hell are you talking about?"
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 377,
+      "slot": 453,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 623,
+      "slot": 470,
+      "en": "What are you doing getting rescued by the guy you're supposed to fight? How're you gonna fight him now?",
+      "flat": 471
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 623,
+      "slot": 528,
+      "en": "You get it, right? Beating him's the only way anyone here is gonna take you seriously.",
+      "flat": 529
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 377,
+      "slot": 448,
+      "en": "Y-Yeah..."
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 377,
+      "slot": 636,
+      "en": "(I know that. But picking a fight with someone who helped me...)",
+      "flat": 637
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 377,
+      "slot": 570,
+      "en": "Totomaru-kun, um... Can we back up a bit? It's hard to fight someone when I don't have anything against him...",
+      "flat": 571
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 377,
+      "slot": 497,
+      "en": "Why do we have to fight?"
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 623,
+      "slot": 504,
+      "en": "What do you mean, why? So nobody thinks we're pushovers, obviously.",
+      "flat": 505
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 377,
+      "slot": 453,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 623,
+      "slot": 542,
+      "en": "Hell if I know whether Konparu's a good guy or a bad guy. I don't have a grudge against him either.",
+      "flat": 543
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 623,
+      "slot": 462,
+      "en": "But nobody's gonna respect you till you fight him. If you don't win, they'll walk all over you. So you've gotta fight, right?",
+      "flat": 463
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 623,
+      "slot": 503,
+      "en": "Why are we even going over this now? It's obvious."
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 377,
+      "slot": 530,
+      "en": "It's obvious?"
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 623,
+      "slot": 472,
+      "en": "It's a matter of pride for a delinquent. Hell, for any guy. You're a guy. You get it, right?",
+      "flat": 473
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 377,
+      "slot": 582,
+      "en": "Because I'm a guy?"
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 377,
+      "slot": 634,
+      "en": "(He says it like it's the most obvious thing in the world. Do all boys think that way?)",
+      "flat": 635
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 377,
+      "slot": 640,
+      "en": "(Oh no. I don't get it at all...)"
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 623,
+      "slot": 493,
+      "en": "Thing is, that bastard Konparu doesn't wanna fight. Guess that leaves us one option. It's a bit drastic, but...",
+      "flat": 494
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 377,
+      "slot": 531,
+      "en": "What option?"
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 623,
+      "slot": 578,
+      "en": "The oldest trick in the book! A lightning ambush!",
+      "flat": 579
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 377,
+      "slot": 647,
+      "en": "(I have a really bad feeling about this...)"
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 377,
+      "slot": 435,
+      "en": "Um, Totomaru-kun... Can I ask you something?"
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 623,
+      "slot": 507,
+      "en": "What?"
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 377,
+      "slot": 549,
+      "en": "When you say \"lightning ambush\"..."
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 623,
+      "slot": 467,
+      "en": "This is it. All right, you'd better get fired up too."
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 377,
+      "slot": 468,
+      "en": "This is Konparu-kun's classroom, isn't it? What am I getting fired up for?",
+      "flat": 469
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 623,
+      "slot": 580,
+      "en": "What do you think? There's two of us. Who knows how many they'll throw at us? We'll need all the guts we can muster.",
+      "flat": 581
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 377,
+      "slot": 521,
+      "en": "W-Wait, by \"lightning ambush,\" do you mean..."
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 377,
+      "slot": 484,
+      "en": "We're just barging in and starting a fight?!"
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 623,
+      "slot": 545,
+      "en": "Konparu! Totomaru Minowa's here to kick your ass in person! Get out here!",
+      "flat": 546
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 649,
+      "slot": 434,
+      "en": "Huh? Who the fuck are you?"
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 623,
+      "slot": 498,
+      "en": "Move it. I've got no business with small fry. Oh, there he is.",
+      "flat": 499
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 623,
+      "slot": 540,
+      "en": "Konparu, how long are you gonna keep running? It's about time we settled who's top dog among the first-years.",
+      "flat": 541
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 628,
+      "slot": 554,
+      "en": "What are you doing with my magazine?"
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 377,
+      "slot": 430,
+      "en": "Oh, I'm sorry... Totomaru-kun, don't you think you're going a little too far?",
+      "flat": 431
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 628,
+      "slot": 457,
+      "en": "You're the guy from this morning... You're a friend of Minowa's?",
+      "flat": 458
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 377,
+      "slot": 428,
+      "en": "Oh, yeah. Thanks again for this morning.",
+      "flat": 429
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 623,
+      "slot": 485,
+      "en": "What did I just tell you?! Don't get all buddy-buddy with him!",
+      "flat": 486
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 628,
+      "slot": 459,
+      "en": "Ridiculous. You want to fight me that badly?"
+    },
+    {
+      "id": "dummy1.044",
+      "speaker": 623,
+      "slot": 432,
+      "en": "Yeah, I sure do."
+    },
+    {
+      "id": "dummy1.045",
+      "speaker": 628,
+      "slot": 548,
+      "en": "So nobody walks all over you?"
+    },
+    {
+      "id": "dummy1.046",
+      "speaker": 623,
+      "slot": 433,
+      "en": "Yeah, so nobody walks all over me."
+    },
+    {
+      "id": "dummy1.047",
+      "speaker": 628,
+      "slot": 506,
+      "en": "Then I'd advise against it."
+    },
+    {
+      "id": "dummy1.048",
+      "speaker": 623,
+      "slot": 440,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.049",
+      "speaker": 628,
+      "slot": 455,
+      "en": "You're not good enough to beat me. Three seconds in, you'll be flat on your face, eating dirt.",
+      "flat": 456
+    },
+    {
+      "id": "dummy1.050",
+      "speaker": 628,
+      "slot": 526,
+      "en": "You'll never live it down."
+    },
+    {
+      "id": "dummy1.051",
+      "speaker": 623,
+      "slot": 500,
+      "en": "Wh-What did you say...?"
+    },
+    {
+      "id": "dummy1.052",
+      "speaker": 377,
+      "slot": 648,
+      "en": "(Wow, Konparu-kun's sure of himself.)"
+    },
+    {
+      "id": "dummy1.053",
+      "speaker": 626,
+      "slot": 574,
+      "en": "Well, well, Totomaru-kun. Storming in here for a fight? Full of energy as always, I see.",
+      "display": 650,
+      "flat": 575
+    },
+    {
+      "id": "dummy1.054",
+      "speaker": 623,
+      "slot": 520,
+      "en": "S-Snake..."
+    },
+    {
+      "id": "dummy1.055",
+      "speaker": 377,
+      "slot": 588,
+      "en": "Snake?"
+    },
+    {
+      "id": "dummy1.056",
+      "speaker": 623,
+      "slot": 532,
+      "en": "You're in Konparu's class...?"
+    },
+    {
+      "id": "dummy1.057",
+      "speaker": 626,
+      "slot": 538,
+      "en": "Heh heh. Surprised? That's right. Hiyodori Middle's number one and number two in the very same class. What a coincidence, huh?",
+      "flat": 539
+    },
+    {
+      "id": "dummy1.058",
+      "speaker": 377,
+      "slot": 518,
+      "en": "Hiyodori Middle's top two?! So he went to the same middle school as Konparu-kun...?",
+      "flat": 519
+    },
+    {
+      "id": "dummy1.059",
+      "speaker": 626,
+      "slot": 572,
+      "en": "Totomaru-kun, I hear you're trying to pick a fight with Konparu-kun. Good luck with that.",
+      "flat": 573
+    },
+    {
+      "id": "dummy1.060",
+      "speaker": 623,
+      "slot": 424,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.061",
+      "speaker": 626,
+      "slot": 557,
+      "en": "For days I've been telling Konparu-kun that as head of Wisteria Class, he really must make a play for the top spot in our year.",
+      "flat": 558
+    },
+    {
+      "id": "dummy1.062",
+      "speaker": 626,
+      "slot": 561,
+      "en": "And look at him. Not so much as a twitch."
+    },
+    {
+      "id": "dummy1.063",
+      "speaker": 628,
+      "slot": 424,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.064",
+      "speaker": 626,
+      "slot": 478,
+      "en": "I finally got fed up and said I'd do it in his place. All he said was, \"Suit yourself.\"",
+      "flat": 479
+    },
+    {
+      "id": "dummy1.065",
+      "speaker": 626,
+      "slot": 482,
+      "en": "Anyway, Totomaru-kun, is it true you lost to this little princess here?",
+      "flat": 483
+    },
+    {
+      "id": "dummy1.066",
+      "speaker": 628,
+      "slot": 555,
+      "en": "What...? You beat Minowa?",
+      "flat": 556
+    },
+    {
+      "id": "dummy1.067",
+      "speaker": 377,
+      "slot": 451,
+      "en": "Huh? Y-Yeah, I just got lucky..."
+    },
+    {
+      "id": "dummy1.068",
+      "speaker": 628,
+      "slot": 424,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.069",
+      "speaker": 626,
+      "slot": 576,
+      "en": "Official or not, nobody's ever lost the top spot this soon after winning it at the ceremony. Changes things a bit, doesn't it?",
+      "flat": 577
+    },
+    {
+      "id": "dummy1.070",
+      "speaker": 623,
+      "slot": 495,
+      "en": "What do you mean?"
+    },
+    {
+      "id": "dummy1.071",
+      "speaker": 626,
+      "slot": 596,
+      "en": "The race for the top's just getting started. I hear the leaders of all the other classes are itching for a fight too.",
+      "flat": 597
+    },
+    {
+      "id": "dummy1.072",
+      "speaker": 377,
+      "slot": 565,
+      "en": "The leaders of all the classes...?"
+    },
+    {
+      "id": "dummy1.073",
+      "speaker": 626,
+      "slot": 536,
+      "en": "Heh heh. Basically, we're back to square one. The real fight to rule the first-years starts now.",
+      "flat": 537
+    },
+    {
+      "id": "dummy1.074",
+      "speaker": 626,
+      "slot": 591,
+      "en": "Word is we've got ten days. Whoever's still standing then takes the top spot. He'll run the whole first year...",
+      "flat": 592
+    },
+    {
+      "id": "dummy1.075",
+      "speaker": 626,
+      "slot": 522,
+      "en": "A genuine battle royal. Every first-year class is sending its top fighter.",
+      "flat": 523
+    },
+    {
+      "id": "dummy1.076",
+      "speaker": 377,
+      "slot": 450,
+      "en": "What?!"
+    },
+    {
+      "id": "dummy1.077",
+      "speaker": 623,
+      "slot": 563,
+      "en": "Every class? So that's us in Violet, you guys in Wisteria, plus Plum, Peach and Camellia...",
+      "flat": 564
+    },
+    {
+      "id": "dummy1.078",
+      "speaker": 623,
+      "slot": 589,
+      "en": "You're saying the leaders of all five classes are gonna fight it out for ten days to see who's left standing?!",
+      "flat": 590
+    },
+    {
+      "id": "dummy1.079",
+      "speaker": 626,
+      "slot": 480,
+      "en": "Exactly. And I'll be entering as the leader of Wisteria Class.",
+      "flat": 481
+    },
+    {
+      "id": "dummy1.080",
+      "speaker": 626,
+      "slot": 524,
+      "en": "First, I'll crush the runt who beat Totomaru-kun. Violet Class's top dog!",
+      "flat": 525
+    },
+    {
+      "id": "dummy1.081",
+      "speaker": 377,
+      "slot": 595,
+      "en": "?!"
+    },
+    {
+      "id": "dummy1.082",
+      "speaker": 623,
+      "slot": 585,
+      "en": "Snake, you son of a..."
+    },
+    {
+      "id": "dummy1.083",
+      "speaker": 377,
+      "slot": 568,
+      "en": "Totomaru-kun, the way this is going, I'm the one who's going to have to fight him, aren't I...?",
+      "flat": 569
+    },
+    {
+      "id": "dummy1.084",
+      "speaker": 623,
+      "slot": 566,
+      "en": "Sorry... I didn't think this lot would be such a bunch of lowlifes... I got it all wrong.",
+      "flat": 567
+    },
+    {
+      "id": "dummy1.085",
+      "speaker": 626,
+      "slot": 474,
+      "en": "Well, shall we get this over with? All ready, little princess?",
+      "flat": 475
+    },
+    {
+      "id": "dummy1.086",
+      "speaker": 377,
+      "slot": 641,
+      "en": "(There's that \"little princess\" again...)"
+    },
+    {
+      "id": "dummy1.087",
+      "speaker": 377,
+      "slot": 643,
+      "en": "(I don't have a choice. If it comes to this, I've got to give it everything I have.)",
+      "flat": 644
+    },
+    {
+      "id": "dummy1.088",
+      "speaker": 377,
+      "slot": 645,
+      "en": "(If I'm going to keep them from finding out I'm a girl, then, like Totomaru-kun said--)",
+      "flat": 646
+    },
+    {
+      "id": "dummy1.089",
+      "speaker": 377,
+      "slot": 642,
+      "en": "(I can't let them walk all over me...!)"
+    },
+    {
+      "id": "dummy1.090",
+      "speaker": 626,
+      "slot": 442,
+      "en": "Here I come, princess! Try not to piss yourself!",
+      "flat": 443
+    },
+    {
+      "id": "dummy15.001",
+      "speaker": 626,
+      "slot": 461,
+      "en": "Gaaah!"
+    },
+    {
+      "id": "dummy15.002",
+      "speaker": 626,
+      "slot": 464,
+      "en": "Th-This guy... How can he be so strong...?"
+    },
+    {
+      "id": "dummy15.003",
+      "speaker": 377,
+      "slot": 510,
+      "en": "Hah... Hah..."
+    },
+    {
+      "id": "dummy15.004",
+      "speaker": 623,
+      "slot": 476,
+      "en": "Way to go, Hikaru! I knew I was right about you, man!",
+      "flat": 477
+    },
+    {
+      "id": "dummy15.005",
+      "speaker": 626,
+      "slot": 465,
+      "en": "I-I never knew Shishiku had anyone like you... What middle school...?",
+      "flat": 466
+    },
+    {
+      "id": "dummy15.006",
+      "speaker": 623,
+      "slot": 511,
+      "en": "Ha! Who gives a damn about middle school? Hikaru's a better man than me. That's all you need to know.",
+      "flat": 512
+    },
+    {
+      "id": "dummy15.007",
+      "speaker": 626,
+      "slot": 460,
+      "en": "Ghh..."
+    },
+    {
+      "id": "dummy15.008",
+      "speaker": 623,
+      "slot": 515,
+      "en": "Hikaru, you hurt?"
+    },
+    {
+      "id": "dummy15.009",
+      "speaker": 377,
+      "slot": 449,
+      "en": "No, I'm fine."
+    },
+    {
+      "id": "dummy15.010",
+      "speaker": 623,
+      "slot": 527,
+      "en": "Good. Let's go, then."
+    },
+    {
+      "id": "dummy15.011",
+      "speaker": 623,
+      "slot": 583,
+      "en": "Snake, you're out of the battle royal. Keep your head down from now on.",
+      "flat": 584
+    },
+    {
+      "id": "dummy15.012",
+      "speaker": 626,
+      "slot": 426,
+      "en": "...!"
+    },
+    {
+      "id": "dummy15.013",
+      "speaker": 626,
+      "slot": 508,
+      "en": "Why...? Just when I finally had a shot at the top...!",
+      "flat": 509
+    },
+    {
+      "id": "dummy15.014",
+      "speaker": 626,
+      "slot": 593,
+      "en": "Hikaru Onigashima... You'll pay for this."
+    },
+    {
+      "id": "dummy15.015",
+      "speaker": 623,
+      "slot": 516,
+      "en": "Hikaru, I'm sorry. If I hadn't suggested ambushing Konparu and picking a fight with him...",
+      "flat": 517
+    },
+    {
+      "id": "dummy15.016",
+      "speaker": 377,
+      "slot": 562,
+      "en": "It's not your fault, Totomaru-kun."
+    },
+    {
+      "id": "dummy15.017",
+      "speaker": 377,
+      "slot": 586,
+      "en": "If that guy Snake was right and there's a battle royal to decide who runs the first year,",
+      "flat": 587
+    },
+    {
+      "id": "dummy15.018",
+      "speaker": 377,
+      "slot": 444,
+      "en": "I'd have ended up in this situation anyway.",
+      "flat": 445
+    },
+    {
+      "id": "dummy15.019",
+      "speaker": 377,
+      "slot": 550,
+      "en": "Even if we hadn't gone to Konparu-kun's classroom today, I think Snake would've picked a fight with me sooner or later.",
+      "flat": 551
+    },
+    {
+      "id": "dummy15.020",
+      "speaker": 623,
+      "slot": 513,
+      "en": "Hikaru... I've got your back all the way!",
+      "flat": 514
+    },
+    {
+      "id": "dummy15.021",
+      "speaker": 623,
+      "slot": 501,
+      "en": "Whatever happens, I'll be there to help you out. You can count on that much.",
+      "flat": 502
+    },
+    {
+      "id": "dummy15.022",
+      "speaker": 377,
+      "slot": 446,
+      "en": "Y-Yeah... Thanks, Totomaru-kun.",
+      "flat": 447
+    },
+    {
+      "id": "dummy15.023",
+      "speaker": 623,
+      "slot": 533,
+      "en": "Hey, I've been meaning to ask you. What's with the \"-kun\"? Just call me Totomaru.",
+      "flat": 534
+    },
+    {
+      "id": "dummy15.024",
+      "speaker": 377,
+      "slot": 452,
+      "en": "Huh? Just your name?"
+    },
+    {
+      "id": "dummy15.025",
+      "speaker": 377,
+      "slot": 489,
+      "en": "B-But isn't that a little presumptuous...? I mean, isn't it too familiar...?",
+      "flat": 490
+    },
+    {
+      "id": "dummy15.026",
+      "speaker": 623,
+      "slot": 438,
+      "en": "Huh? That's the whole point! We're buddies, aren't we?",
+      "flat": 439
+    },
+    {
+      "id": "dummy15.027",
+      "speaker": 377,
+      "slot": 547,
+      "en": "Buddies?"
+    },
+    {
+      "id": "dummy15.028",
+      "speaker": 377,
+      "slot": 425,
+      "en": "...Do you mean we're friends?"
+    },
+    {
+      "id": "dummy15.029",
+      "speaker": 377,
+      "slot": 491,
+      "en": "Y-You want to be friends? Um... With me?",
+      "flat": 492
+    },
+    {
+      "id": "dummy15.030",
+      "speaker": 623,
+      "slot": 436,
+      "en": "Huh? What do you mean, want to be? I thought we were buddies already.",
+      "flat": 437
+    },
+    {
+      "id": "dummy15.031",
+      "speaker": 377,
+      "slot": 594,
+      "en": "!!"
+    },
+    {
+      "id": "dummy15.032",
+      "speaker": 377,
+      "slot": 427,
+      "en": "Th-Thank you!"
+    },
+    {
+      "id": "dummy15.033",
+      "speaker": 623,
+      "slot": 450,
+      "en": "What?!"
+    },
+    {
+      "id": "dummy15.034",
+      "speaker": 377,
+      "slot": 632,
+      "en": "(I've never made a single friend at school before...)",
+      "flat": 633
+    },
+    {
+      "id": "dummy15.035",
+      "speaker": 377,
+      "slot": 638,
+      "en": "(I can't believe it. Me, of all people... I finally made a friend!)",
+      "flat": 639
+    },
+    {
+      "id": "dummy15.036",
+      "speaker": 377,
+      "slot": 559,
+      "en": "I'm so happy. Thank you... Totomaru!",
+      "flat": 560
+    },
+    {
+      "id": "dummy15.037",
+      "speaker": 623,
+      "slot": 594,
+      "en": "!!"
+    },
+    {
+      "id": "dummy15.038",
+      "speaker": 623,
+      "slot": 454,
+      "en": "Y-You're making a big deal out of it!"
+    },
+    {
+      "id": "dummy15.039",
+      "speaker": 623,
+      "slot": 598,
+      "en": "Huh? Wh-Why'd my heart just skip a beat?",
+      "flat": 599
+    },
+    {
+      "id": "dummy15.040",
+      "speaker": 377,
+      "slot": 496,
+      "en": "What's wrong?"
+    },
+    {
+      "id": "dummy15.041",
+      "speaker": 623,
+      "slot": 441,
+      "en": "N-Nothing! It's nothing!"
+    }
+  ]
+}

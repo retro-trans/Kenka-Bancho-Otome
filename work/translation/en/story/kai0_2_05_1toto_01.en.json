@@ -1,0 +1,47 @@
+{
+  "name": "kai0_2_05_1toto_01.ks",
+  "offset": 68256,
+  "head": 688,
+  "size": 12633,
+  "count": 342,
+  "tag": "0x814505b0325974ce",
+  "source_sha256": "585170f4b8894fbad990c10b29e08e00f030d01da2e2f64077eb6fd175d02dfa",
+  "labels": {
+    "336": "Minowa"
+  },
+  "rows": [
+    {
+      "id": "repstart.001",
+      "speaker": 262,
+      "slot": 313,
+      "en": "What are you up to, Totomaru?"
+    },
+    {
+      "id": "repstart.002",
+      "speaker": 336,
+      "slot": 306,
+      "en": "Oh, Hikaru. Nothing much. Kinda bored, actually.",
+      "flat": 307
+    },
+    {
+      "id": "repstart.003",
+      "speaker": 336,
+      "slot": 309,
+      "en": "So if you're free, too, wanna shoot the breeze?",
+      "flat": 310
+    },
+    {
+      "id": "repstart.004",
+      "speaker": 336,
+      "slot": 311,
+      "en": "Ask me anything. I'm feeling generous today!",
+      "flat": 312
+    },
+    {
+      "id": "repstart.005",
+      "speaker": 262,
+      "slot": 308,
+      "en": "Ahaha, okay. Let's see..."
+    }
+  ]
+}

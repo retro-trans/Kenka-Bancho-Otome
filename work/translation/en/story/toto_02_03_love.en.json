@@ -1,0 +1,3244 @@
+{
+  "name": "toto_02_03_love.ks",
+  "offset": 905936,
+  "head": 3877,
+  "size": 80362,
+  "count": 1291,
+  "tag": "0xda782dd2d848fea8",
+  "source_sha256": "1efdbda4aa78ca5c03ec1e26bf3575d47238eae90482dce9455d81c2625ea0c5",
+  "labels": {
+    "1202": "Teacher",
+    "1217": "Konparu",
+    "1203": "Minowa's Mom",
+    "1290": "???",
+    "1212": "Mrs. Minowa",
+    "1214": "Minowa",
+    "1207": "Mirako",
+    "1192": "Kira",
+    "1204": "Minowa's Dad",
+    "1213": "Mr. Minowa",
+    "1220": "Hikaru",
+    "1193": "Sakaguchi",
+    "1283": "1st Year A",
+    "1284": "1st Year B",
+    "1285": "1st Year C",
+    "1288": "2nd Year A",
+    "1289": "2nd Year B",
+    "1216": "Hebikawa",
+    "1286": "1st Year D",
+    "1287": "1st Year E",
+    "1200": "Grade Head",
+    "1282": "First-Years"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": null,
+      "slot": 1181,
+      "en": "That Valentine's Day, Totomaru told me he'd find a way to convince his dad.",
+      "flat": 1182
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": null,
+      "slot": 1175,
+      "en": "He looked so determined, I believed he'd do it.",
+      "flat": 1176
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": null,
+      "slot": 1177,
+      "en": "But--"
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 1202,
+      "slot": 659,
+      "en": "Let's see... Minowa's the only one absent. All right, that's it for homeroom.",
+      "flat": 660
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 196,
+      "slot": 1227,
+      "en": "(It's been two weeks since then... Totomaru hasn't come to school once.)",
+      "flat": 1228
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 196,
+      "slot": 1257,
+      "en": "(The only text I've gotten back was a week ago. \"Don't worry.\" And my calls go straight to voicemail.)",
+      "flat": 1258
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 196,
+      "slot": 1250,
+      "en": "(Did something happen after all? I've never gone this long without being able to reach him.)",
+      "flat": 1251
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 196,
+      "slot": 1277,
+      "en": "(I can't shake this awful feeling...)"
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 1217,
+      "slot": 765,
+      "en": "So you've finally decided to go to Totomaru's house.",
+      "flat": 766
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 196,
+      "slot": 939,
+      "en": "I can't help worrying. Our teacher said all he could tell me was that it was a family matter...",
+      "flat": 940
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 1217,
+      "slot": 680,
+      "en": "So he probably hasn't sorted out the study abroad situation.",
+      "flat": 681
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 196,
+      "slot": 645,
+      "en": "Yeah. I want to find out about that, too. Thanks for coming with me.",
+      "flat": 646
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 1217,
+      "slot": 1100,
+      "en": "Don't mention it. I want to know, too."
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 196,
+      "slot": 1021,
+      "en": "Going by the address our teacher gave me, it should be around here somewhere...",
+      "flat": 1022
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 1217,
+      "slot": 703,
+      "en": "This it? It's bigger than I expected."
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 196,
+      "slot": 749,
+      "en": "It is..."
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 196,
+      "slot": 1239,
+      "en": "(I'm a little nervous. I hope Totomaru's home...)",
+      "flat": 1240
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 1203,
+      "slot": 1152,
+      "en": "Oh! Visitors on our doorstep. Can I ask who you are?",
+      "display": 1290,
+      "flat": 1153
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 196,
+      "slot": 1225,
+      "en": "(Oh, someone's just coming out.)"
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 196,
+      "slot": 602,
+      "en": "Um... I'm Onigashima. I'm in Totomaru-kun's class. We're here to see him.",
+      "flat": 603
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 1203,
+      "slot": 592,
+      "en": "Oh, you're a classmate of Totomaru's? Thank you for always looking out for my son.",
+      "display": 1290,
+      "flat": 593
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 1203,
+      "slot": 1140,
+      "en": "I'm glad you caught me before I left for the shops. I'll go get him. Just a moment, please.",
+      "display": 1212,
+      "flat": 1141
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 196,
+      "slot": 1272,
+      "en": "(Totomaru's mom seems so kind.)"
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 196,
+      "slot": 1264,
+      "en": "(So Totomaru's home. I hope he'll see us...)",
+      "flat": 1265
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 1214,
+      "slot": 548,
+      "en": "...What are you guys doing here?"
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 196,
+      "slot": 1060,
+      "en": "Totomaru, thank goodness. It doesn't look like you've got a cold or anything.",
+      "flat": 1061
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 1217,
+      "slot": 932,
+      "en": "Honestly, quit making us worry. If you don't get back to school soon, we'll never hear the end of it from the other first-years.",
+      "flat": 933
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 1214,
+      "slot": 756,
+      "en": "Oh..."
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 196,
+      "slot": 1087,
+      "en": "Totomaru? Are you all right? You look a little down...",
+      "flat": 1088
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 1214,
+      "slot": 627,
+      "en": "Nah, I'm fine. Same as always."
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 1214,
+      "slot": 791,
+      "en": "It's just... I'm not coming back to school."
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 196,
+      "slot": 529,
+      "en": "...What?"
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 1214,
+      "slot": 1107,
+      "en": "I'm going abroad to study. I know I said I'd talk him around... Sorry.",
+      "flat": 1108
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 196,
+      "slot": 1163,
+      "en": "!"
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 1214,
+      "slot": 795,
+      "en": "So you don't have to come here anymore. Tell the guys in class not to worry about me, either.",
+      "flat": 796
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 196,
+      "slot": 862,
+      "en": "Wh-What are you talking about? I don't understand.",
+      "flat": 863
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 1217,
+      "slot": 695,
+      "en": "Give us a proper explanation."
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 1214,
+      "slot": 1139,
+      "en": "What's there to explain? It's just like I said."
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 1214,
+      "slot": 966,
+      "en": "My old man and I talked it over, and we decided it'd be better for me to study abroad while I still can.",
+      "flat": 967
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 1214,
+      "slot": 989,
+      "en": "I'm taking time off school to get the paperwork done and everything ready.",
+      "flat": 990
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 1214,
+      "slot": 1025,
+      "en": "Nobody's forcing me to go. So there's no point trying to talk him around anymore.",
+      "flat": 1026
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 196,
+      "slot": 1056,
+      "en": "Totomaru..."
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 1217,
+      "slot": 572,
+      "en": "...I see. So you're going abroad of your own free will.",
+      "flat": 573
+    },
+    {
+      "id": "dummy1.044",
+      "speaker": 1214,
+      "slot": 586,
+      "en": "Yeah... That's right."
+    },
+    {
+      "id": "dummy1.045",
+      "speaker": 1217,
+      "slot": 880,
+      "en": "Then why do you look so miserable?"
+    },
+    {
+      "id": "dummy1.046",
+      "speaker": 1214,
+      "slot": 825,
+      "en": "It's none of your damn business! ...Just go home.",
+      "flat": 826
+    },
+    {
+      "id": "dummy1.047",
+      "speaker": 1203,
+      "slot": 1085,
+      "en": "Totomaru? Aren't you going to invite your friends in? I've made some tea...",
+      "display": 1212,
+      "flat": 1086
+    },
+    {
+      "id": "dummy1.048",
+      "speaker": 1214,
+      "slot": 615,
+      "en": "It's fine. We're done talking."
+    },
+    {
+      "id": "dummy1.049",
+      "speaker": 196,
+      "slot": 952,
+      "en": "You're kidding, right? You promised you'd settle things with him...",
+      "flat": 953
+    },
+    {
+      "id": "dummy1.050",
+      "speaker": 1214,
+      "slot": 747,
+      "en": "Yeah. I let you down.",
+      "flat": 748
+    },
+    {
+      "id": "dummy1.051",
+      "speaker": 1214,
+      "slot": 700,
+      "en": "But... I've made up my mind. I'm sorry.",
+      "flat": 701
+    },
+    {
+      "id": "dummy1.052",
+      "speaker": 196,
+      "slot": 1163,
+      "en": "!"
+    },
+    {
+      "id": "dummy1.053",
+      "speaker": 1214,
+      "slot": 726,
+      "en": "See ya."
+    },
+    {
+      "id": "dummy1.054",
+      "speaker": 196,
+      "slot": 585,
+      "en": "Oh, wait!"
+    },
+    {
+      "id": "dummy1.055",
+      "speaker": 1217,
+      "slot": 561,
+      "en": "...What the hell is Totomaru thinking?"
+    },
+    {
+      "id": "dummy1.056",
+      "speaker": 196,
+      "slot": 941,
+      "en": "I don't know... But it didn't sound like this was his decision.",
+      "flat": 942
+    },
+    {
+      "id": "dummy1.057",
+      "speaker": 196,
+      "slot": 869,
+      "en": "Why all of a sudden?"
+    },
+    {
+      "id": "dummy1.058",
+      "speaker": 196,
+      "slot": 1262,
+      "en": "(When Totomaru looked at me, he seemed so hurt.)",
+      "flat": 1263
+    },
+    {
+      "id": "dummy1.059",
+      "speaker": 196,
+      "slot": 1231,
+      "en": "(Something must have happened. But what...?)",
+      "flat": 1232
+    },
+    {
+      "id": "dummy1.060",
+      "speaker": 196,
+      "slot": 1056,
+      "en": "Totomaru..."
+    },
+    {
+      "id": "dummy1.061",
+      "speaker": 196,
+      "slot": 888,
+      "en": "Sigh..."
+    },
+    {
+      "id": "dummy1.062",
+      "speaker": 1207,
+      "slot": 865,
+      "en": "What's wrong? You've been sighing nonstop.",
+      "flat": 866
+    },
+    {
+      "id": "dummy1.063",
+      "speaker": 196,
+      "slot": 581,
+      "en": "Oh, sorry... I was just thinking about Totomaru.",
+      "flat": 582
+    },
+    {
+      "id": "dummy1.064",
+      "speaker": 1192,
+      "slot": 706,
+      "en": "I hear he's been out of school for a while."
+    },
+    {
+      "id": "dummy1.065",
+      "speaker": 1217,
+      "slot": 999,
+      "en": "His father's been after him to study abroad for some time. Apparently it's settled, so he's off getting ready.",
+      "flat": 1000
+    },
+    {
+      "id": "dummy1.066",
+      "speaker": 1192,
+      "slot": 1111,
+      "en": "Study abroad?"
+    },
+    {
+      "id": "dummy1.067",
+      "speaker": 1207,
+      "slot": 1069,
+      "en": "Totomaru? I can't picture it. Oh, but he's good at school, isn't he?",
+      "flat": 1070
+    },
+    {
+      "id": "dummy1.068",
+      "speaker": 196,
+      "slot": 1077,
+      "en": "He told me he wanted to stay at Shishiku, but when we went to his house the other day, he said he was going abroad...",
+      "flat": 1078
+    },
+    {
+      "id": "dummy1.069",
+      "speaker": 196,
+      "slot": 854,
+      "en": "He didn't look happy with the decision at all, though. I think there must be a reason.",
+      "flat": 855
+    },
+    {
+      "id": "dummy1.070",
+      "speaker": 1207,
+      "slot": 877,
+      "en": "You mean something happened that left him no choice but to do what he was told?",
+      "flat": 878
+    },
+    {
+      "id": "dummy1.071",
+      "speaker": 196,
+      "slot": 1135,
+      "en": "No choice but to do what he was told?"
+    },
+    {
+      "id": "dummy1.072",
+      "speaker": 1207,
+      "slot": 1007,
+      "en": "Well, say someone's got something on him?"
+    },
+    {
+      "id": "dummy1.073",
+      "speaker": 1217,
+      "slot": 1042,
+      "en": "Something on him? His bad behavior, for instance?"
+    },
+    {
+      "id": "dummy1.074",
+      "speaker": 196,
+      "slot": 1125,
+      "en": "Bad behavior? Would his own parents really use that against him, though?",
+      "flat": 1126
+    },
+    {
+      "id": "dummy1.075",
+      "speaker": 1207,
+      "slot": 575,
+      "en": "Oh... Speaking of behavior, I saw someone suspicious hanging around the school the other day.",
+      "flat": 576
+    },
+    {
+      "id": "dummy1.076",
+      "speaker": 196,
+      "slot": 672,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.077",
+      "speaker": 1207,
+      "slot": 1142,
+      "en": "I saw this woman going door to door around here. I listened in for a bit. She was asking what rumors people had heard about Shishiku.",
+      "flat": 1143
+    },
+    {
+      "id": "dummy1.078",
+      "speaker": 196,
+      "slot": 1165,
+      "en": "?!"
+    },
+    {
+      "id": "dummy1.079",
+      "speaker": 1207,
+      "slot": 924,
+      "en": "I mean, we're famous for our bad behavior. I wondered why anyone would bother asking now. Think there's a connection?",
+      "flat": 925
+    },
+    {
+      "id": "dummy1.080",
+      "speaker": 1192,
+      "slot": 870,
+      "en": "Hard to say... The worst trouble we've been in lately would be the war with Ushimata.",
+      "flat": 871
+    },
+    {
+      "id": "dummy1.081",
+      "speaker": 1192,
+      "slot": 757,
+      "en": "But we settled that more than two months ago. Nobody's made a fuss about it, so I doubt it's related.",
+      "flat": 758
+    },
+    {
+      "id": "dummy1.082",
+      "speaker": 196,
+      "slot": 1261,
+      "en": "(Totomaru... What really happened?)"
+    },
+    {
+      "id": "dummy1.083",
+      "speaker": 196,
+      "slot": 1276,
+      "en": "(I ended up coming back here after all...)"
+    },
+    {
+      "id": "dummy1.084",
+      "speaker": 196,
+      "slot": 1259,
+      "en": "(He hasn't texted or called. I won't be able to accept this until I hear it from him in person.)",
+      "flat": 1260
+    },
+    {
+      "id": "dummy1.085",
+      "speaker": 196,
+      "slot": 1234,
+      "en": "(Besides... I can't just leave him alone when he looks like he's hurting that much...)",
+      "flat": 1235
+    },
+    {
+      "id": "dummy1.086",
+      "speaker": 196,
+      "slot": 995,
+      "en": "I wonder if he's home today. He might not come out to see me, though...",
+      "flat": 996
+    },
+    {
+      "id": "dummy1.087",
+      "speaker": 1204,
+      "slot": 682,
+      "en": "Oh, you're...",
+      "display": 1213
+    },
+    {
+      "id": "dummy1.088",
+      "speaker": 196,
+      "slot": 1160,
+      "en": "Oh! Mr. Minowa. Are you... on your way home from work?",
+      "flat": 1161
+    },
+    {
+      "id": "dummy1.089",
+      "speaker": 1204,
+      "slot": 598,
+      "en": "Yes. Have you come to see Totomaru? He's rather busy preparing to go abroad.",
+      "display": 1213,
+      "flat": 599
+    },
+    {
+      "id": "dummy1.090",
+      "speaker": 196,
+      "slot": 817,
+      "en": "About that... I still can't believe it. Is Totomaru-kun really leaving?",
+      "flat": 818
+    },
+    {
+      "id": "dummy1.091",
+      "speaker": 1204,
+      "slot": 750,
+      "en": "Yes. He told me he'd given you the news himself the other day... Was I mistaken?",
+      "display": 1213,
+      "flat": 751
+    },
+    {
+      "id": "dummy1.092",
+      "speaker": 1204,
+      "slot": 618,
+      "en": "Either way, Totomaru's agreed to go. All that's left is to make sure the preparations go smoothly.",
+      "display": 1213,
+      "flat": 619
+    },
+    {
+      "id": "dummy1.093",
+      "speaker": 196,
+      "slot": 847,
+      "en": "But Totomaru-kun was against it until just the other day. How could he...?",
+      "flat": 848
+    },
+    {
+      "id": "dummy1.094",
+      "speaker": 1204,
+      "slot": 535,
+      "en": "...I see. So that's why you've turned up on our doorstep again.",
+      "display": 1213,
+      "flat": 536
+    },
+    {
+      "id": "dummy1.095",
+      "speaker": 196,
+      "slot": 672,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.096",
+      "speaker": 1204,
+      "slot": 707,
+      "en": "You look ready to stay here until you get an answer that satisfies you. Very well, I'll tell you.",
+      "display": 1213,
+      "flat": 708
+    },
+    {
+      "id": "dummy1.097",
+      "speaker": 1204,
+      "slot": 1075,
+      "en": "Totomaru accepted my terms and agreed to study abroad.",
+      "display": 1213,
+      "flat": 1076
+    },
+    {
+      "id": "dummy1.098",
+      "speaker": 196,
+      "slot": 1095,
+      "en": "Your... terms?"
+    },
+    {
+      "id": "dummy1.099",
+      "speaker": 1204,
+      "slot": 591,
+      "en": "Yes. And the condition was... you, Hikaru-kun.",
+      "display": 1213
+    },
+    {
+      "id": "dummy1.100",
+      "speaker": 196,
+      "slot": 1014,
+      "en": "Me...?"
+    },
+    {
+      "id": "dummy1.101",
+      "speaker": 1204,
+      "slot": 738,
+      "en": "That's right. I told my son that if he didn't want me to sue you, he'd have to go abroad.",
+      "display": 1213,
+      "flat": 739
+    },
+    {
+      "id": "dummy1.102",
+      "speaker": 196,
+      "slot": 1136,
+      "en": "Sue me?! Wh-What do you mean?"
+    },
+    {
+      "id": "dummy1.103",
+      "speaker": 1204,
+      "slot": 759,
+      "en": "It all started with the fighting at the end of last year. You know how Totomaru was coming home injured every day around then, don't you?",
+      "display": 1213,
+      "flat": 760
+    },
+    {
+      "id": "dummy1.104",
+      "speaker": 1204,
+      "slot": 997,
+      "en": "I'd long since had my fill of the violence at Shishiku. I decided I had no choice but to send him abroad.",
+      "display": 1213,
+      "flat": 998
+    },
+    {
+      "id": "dummy1.105",
+      "speaker": 196,
+      "slot": 856,
+      "en": "But Totomaru..."
+    },
+    {
+      "id": "dummy1.106",
+      "speaker": 1204,
+      "slot": 594,
+      "en": "Yes. He wouldn't listen to a word I said. He even defended those delinquents, saying how much his friends meant to him...",
+      "display": 1213,
+      "flat": 595
+    },
+    {
+      "id": "dummy1.107",
+      "speaker": 1204,
+      "slot": 803,
+      "en": "So I told him if he didn't go abroad, I'd sue that friend of his.",
+      "display": 1213,
+      "flat": 804
+    },
+    {
+      "id": "dummy1.108",
+      "speaker": 196,
+      "slot": 1165,
+      "en": "?!"
+    },
+    {
+      "id": "dummy1.109",
+      "speaker": 1204,
+      "slot": 1119,
+      "en": "An acquaintance of mine does a little detective work. I had them look into that incident at the end of the year and obtain a certain video for me.",
+      "display": 1213,
+      "flat": 1120
+    },
+    {
+      "id": "dummy1.110",
+      "speaker": 1204,
+      "slot": 605,
+      "en": "Security camera footage from that abandoned factory... It shows you boys fighting students from another school.",
+      "display": 1213,
+      "flat": 606
+    },
+    {
+      "id": "dummy1.111",
+      "speaker": 196,
+      "slot": 1238,
+      "en": "(No way! There were cameras in the factory?!)"
+    },
+    {
+      "id": "dummy1.112",
+      "speaker": 1204,
+      "slot": 1040,
+      "en": "The bancho holds tremendous power at school. He's been threatening my son, dragging him around almost daily and getting him hurt.",
+      "display": 1213,
+      "flat": 1041
+    },
+    {
+      "id": "dummy1.113",
+      "speaker": 1204,
+      "slot": 1117,
+      "en": "If I make that complaint to the proper authorities, there's no question you'll have to leave Shishiku... That's what I mean.",
+      "display": 1213,
+      "flat": 1118
+    },
+    {
+      "id": "dummy1.114",
+      "speaker": 196,
+      "slot": 1154,
+      "en": "Y-You'd do that...?"
+    },
+    {
+      "id": "dummy1.115",
+      "speaker": 1214,
+      "slot": 879,
+      "en": "What the hell are you talking about?!",
+      "display": 1290
+    },
+    {
+      "id": "dummy1.116",
+      "speaker": 196,
+      "slot": 1084,
+      "en": "Totomaru?!"
+    },
+    {
+      "id": "dummy1.117",
+      "speaker": 1204,
+      "slot": 872,
+      "en": "Have you been out somewhere?",
+      "display": 1213
+    },
+    {
+      "id": "dummy1.118",
+      "speaker": 1214,
+      "slot": 964,
+      "en": "You're the one who told me to go to city hall. I just got back.",
+      "flat": 965
+    },
+    {
+      "id": "dummy1.119",
+      "speaker": 1214,
+      "slot": 782,
+      "en": "Never mind that. What were you telling him just now? Don't tell me you told him about our deal.",
+      "flat": 783
+    },
+    {
+      "id": "dummy1.120",
+      "speaker": 1204,
+      "slot": 1123,
+      "en": "He wanted to know, so I told him. He'd have found out eventually. There's no reason to get so upset.",
+      "display": 1213,
+      "flat": 1124
+    },
+    {
+      "id": "dummy1.121",
+      "speaker": 1214,
+      "slot": 823,
+      "en": "Bullshit! They're the ones who picked that fight in the first place!",
+      "flat": 824
+    },
+    {
+      "id": "dummy1.122",
+      "speaker": 1214,
+      "slot": 974,
+      "en": "He didn't order us to do anything, and he's never once threatened me! How many times have I told you--",
+      "flat": 975
+    },
+    {
+      "id": "dummy1.123",
+      "speaker": 1204,
+      "slot": 778,
+      "en": "And I told you that doesn't matter. People who don't know you boys well, the public at large, will believe me.",
+      "display": 1213,
+      "flat": 779
+    },
+    {
+      "id": "dummy1.124",
+      "speaker": 1204,
+      "slot": 1133,
+      "en": "In court, a third party hands down the verdict. A concerned parent or the bancho of a school for delinquents... It's obvious who's in the right.",
+      "display": 1213,
+      "flat": 1134
+    },
+    {
+      "id": "dummy1.125",
+      "speaker": 1214,
+      "slot": 699,
+      "en": "Ghh..."
+    },
+    {
+      "id": "dummy1.126",
+      "speaker": 1204,
+      "slot": 1065,
+      "en": "That's why you started giving the idea of studying abroad serious thought after I told you, isn't it, Totomaru?",
+      "display": 1213,
+      "flat": 1066
+    },
+    {
+      "id": "dummy1.127",
+      "speaker": 1204,
+      "slot": 1096,
+      "en": "Next Friday, I'll take you to school to complete the paperwork. That will officially end your enrollment at Shishiku.",
+      "display": 1213,
+      "flat": 1097
+    },
+    {
+      "id": "dummy1.128",
+      "speaker": 196,
+      "slot": 732,
+      "en": "N-No..."
+    },
+    {
+      "id": "dummy1.129",
+      "speaker": 196,
+      "slot": 1268,
+      "en": "(I'm the reason Totomaru decided to go abroad...!)",
+      "flat": 1269
+    },
+    {
+      "id": "dummy2.001",
+      "speaker": 1214,
+      "slot": 908,
+      "en": "Hinako..."
+    },
+    {
+      "id": "name01_01.001",
+      "speaker": 1214,
+      "slot": 517,
+      "en": "$myname2();...",
+      "flat": 518,
+      "flat_en": "${myname2()}..."
+    },
+    {
+      "id": "name01_02.001",
+      "speaker": 1204,
+      "slot": 1101,
+      "en": "I know I'm not playing fair. But I'm doing this for Totomaru's sake.",
+      "display": 1213,
+      "flat": 1102
+    },
+    {
+      "id": "name01_02.002",
+      "speaker": 1204,
+      "slot": 1115,
+      "en": "I have nothing more to say. ...Since you're here, you might as well say your goodbyes.",
+      "display": 1213,
+      "flat": 1116
+    },
+    {
+      "id": "name01_02.003",
+      "speaker": 1214,
+      "slot": 523,
+      "en": "......"
+    },
+    {
+      "id": "name01_02.004",
+      "speaker": 196,
+      "slot": 1058,
+      "en": "Totomaru, I..."
+    },
+    {
+      "id": "name01_02.005",
+      "speaker": 1214,
+      "slot": 1137,
+      "en": "Bet the lawsuit thing came as a shock, huh? That's the kind of guy my dad is.",
+      "flat": 1138
+    },
+    {
+      "id": "name01_02.006",
+      "speaker": 196,
+      "slot": 531,
+      "en": "...Does your mom know about this?"
+    },
+    {
+      "id": "name01_02.007",
+      "speaker": 1214,
+      "slot": 624,
+      "en": "Nah. Even my old man had the decency to spare her that. ...Though I didn't want you to find out, either.",
+      "flat": 625
+    },
+    {
+      "id": "name01_02.008",
+      "speaker": 1214,
+      "slot": 921,
+      "en": "I mean, I knew you'd feel responsible. But you don't have to worry about--",
+      "flat": 922
+    },
+    {
+      "id": "name01_02.009",
+      "speaker": 196,
+      "slot": 821,
+      "en": "How can I not worry?! You're going abroad because of me!",
+      "flat": 822
+    },
+    {
+      "id": "name01_02.010",
+      "speaker": 196,
+      "slot": 558,
+      "en": "...If you wanted to go, that'd be fine. I'd miss you, but I know I could cheer you on.",
+      "flat": 559
+    },
+    {
+      "id": "name01_02.011",
+      "speaker": 196,
+      "slot": 849,
+      "en": "But this is wrong. And even though I know that... even though I know... I still have no idea what to do...",
+      "flat": 850
+    },
+    {
+      "id": "name01_02.012",
+      "speaker": 1214,
+      "slot": 616,
+      "en": "It's okay. Hearing you say that is enough for me.",
+      "flat": 617
+    },
+    {
+      "id": "name01_02.013",
+      "speaker": 1214,
+      "slot": 780,
+      "en": "What I really can't stand is seeing you cry because of me. ...So don't cry.",
+      "flat": 781
+    },
+    {
+      "id": "name01_02.014",
+      "speaker": 196,
+      "slot": 574,
+      "en": "Oh..."
+    },
+    {
+      "id": "name01_02.015",
+      "speaker": 196,
+      "slot": 1254,
+      "en": "(When did I start...? I can't stop the tears from coming...)",
+      "flat": 1255
+    },
+    {
+      "id": "name01_02.016",
+      "speaker": 1214,
+      "slot": 1051,
+      "en": "Sorry. All I ever do is cause you trouble."
+    },
+    {
+      "id": "name01_02.017",
+      "speaker": 1214,
+      "slot": 959,
+      "en": "I wanna protect you with my own two hands, but I keep screwing it up.",
+      "flat": 960
+    },
+    {
+      "id": "name01_02.018",
+      "speaker": 196,
+      "slot": 1056,
+      "en": "Totomaru..."
+    },
+    {
+      "id": "name01_02.019",
+      "speaker": 1214,
+      "slot": 972,
+      "en": "You know, I really did have fun every single day."
+    },
+    {
+      "id": "name01_02.020",
+      "speaker": 1214,
+      "slot": 968,
+      "en": "My old man's always hated Shishiku, but to me, it was the best school in the world.",
+      "flat": 969
+    },
+    {
+      "id": "name01_02.021",
+      "speaker": 1214,
+      "slot": 1043,
+      "en": "Getting into fights with tough guys, making friends, goofing off... I got so much out of every day.",
+      "flat": 1044
+    },
+    {
+      "id": "name01_02.022",
+      "speaker": 1214,
+      "slot": 846,
+      "en": "But... none of that works without you there."
+    },
+    {
+      "id": "name01_02.023",
+      "speaker": 196,
+      "slot": 672,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy3.001",
+      "speaker": 1214,
+      "slot": 956,
+      "en": "Without you, my life at Shishiku would've been completely different. Having you there made it the best, Hinako.",
+      "flat": 958
+    },
+    {
+      "id": "name02_01.001",
+      "speaker": 1214,
+      "slot": 955,
+      "en": "Without you, my life at Shishiku would've been completely different. Having you there made it the best, $myname2();.",
+      "flat": 957,
+      "flat_en": "Without you, my life at Shishiku would've been completely different. Having you there made it the best, ${myname2()}."
+    },
+    {
+      "id": "name02_02.001",
+      "speaker": 196,
+      "slot": 1055,
+      "en": "Toto...maru..."
+    },
+    {
+      "id": "name02_02.002",
+      "speaker": 1214,
+      "slot": 552,
+      "en": "...It'll be fine! It's not like we'll never see each other again!",
+      "flat": 553
+    },
+    {
+      "id": "name02_02.003",
+      "speaker": 1214,
+      "slot": 696,
+      "en": "I'm sure... someday, we'll..."
+    },
+    {
+      "id": "name02_02.004",
+      "speaker": 196,
+      "slot": 1163,
+      "en": "!"
+    },
+    {
+      "id": "name02_02.005",
+      "speaker": 1214,
+      "slot": 794,
+      "en": "So... goodbye."
+    },
+    {
+      "id": "name02_02.006",
+      "speaker": 196,
+      "slot": 1221,
+      "en": "(...If we'll see each other again someday, I wish he'd said \"See ya.\" \"Goodbye\" sounds like we're parting for good.)",
+      "flat": 1222
+    },
+    {
+      "id": "name02_02.007",
+      "speaker": 196,
+      "slot": 867,
+      "en": "What can I do...?"
+    },
+    {
+      "id": "name02_02.008",
+      "speaker": 196,
+      "slot": 1245,
+      "en": "(What am I going to do? At this rate, Totomaru's going to be forced to study abroad.)",
+      "flat": 1246
+    },
+    {
+      "id": "name02_02.009",
+      "speaker": 196,
+      "slot": 1256,
+      "en": "(All because his dad threatened to sue me...)"
+    },
+    {
+      "id": "name02_02.010",
+      "speaker": 1220,
+      "slot": 911,
+      "en": "Hm-hm-hmmm! White Day's next week!",
+      "flat": 912
+    },
+    {
+      "id": "name02_02.011",
+      "speaker": 1193,
+      "slot": 683,
+      "en": "Oh? You'll be looking forward to gifts this year, Young Master, instead of getting them ready?",
+      "flat": 684
+    },
+    {
+      "id": "name02_02.012",
+      "speaker": 1220,
+      "slot": 1045,
+      "en": "Of course. I worked hard on Valentine's Day. I'm going to sit back and enjoy this one. My friends said they'd do the same.",
+      "flat": 1046
+    },
+    {
+      "id": "name02_02.013",
+      "speaker": 1220,
+      "slot": 1033,
+      "en": "I'm expecting something good in return from you, too, Sakaguchi. Put some effort into it, okay?",
+      "flat": 1034
+    },
+    {
+      "id": "name02_02.014",
+      "speaker": 1193,
+      "slot": 662,
+      "en": "Of course! A hundred times what you gave me! Leave it to me!",
+      "flat": 663
+    },
+    {
+      "id": "name02_02.015",
+      "speaker": 196,
+      "slot": 523,
+      "en": "......"
+    },
+    {
+      "id": "name02_02.016",
+      "speaker": 1220,
+      "slot": 809,
+      "en": "Hey, we're trying to have a nice conversation here. Lose the long face, would you?",
+      "flat": 810
+    },
+    {
+      "id": "name02_02.017",
+      "speaker": 196,
+      "slot": 532,
+      "en": "...Sorry..."
+    },
+    {
+      "id": "name02_02.018",
+      "speaker": 1220,
+      "slot": 930,
+      "en": "Honestly... You've been staring at those things for days now. They can't be that interesting.",
+      "flat": 931
+    },
+    {
+      "id": "name02_02.019",
+      "speaker": 196,
+      "slot": 666,
+      "en": "Huh? Oh..."
+    },
+    {
+      "id": "name02_02.020",
+      "speaker": 196,
+      "slot": 1266,
+      "en": "(The charm and the hair clip Totomaru gave me. Lately, every time I look down, I find myself staring at them...)",
+      "flat": 1267
+    },
+    {
+      "id": "name02_02.021",
+      "speaker": 1220,
+      "slot": 562,
+      "en": "...You're still hung up on Totomaru going abroad?",
+      "flat": 563
+    },
+    {
+      "id": "name02_02.022",
+      "speaker": 196,
+      "slot": 653,
+      "en": "Yeah. I talked it over with Konparu-kun and the others, but... we couldn't find a solution.",
+      "flat": 654
+    },
+    {
+      "id": "name02_02.023",
+      "speaker": 196,
+      "slot": 1129,
+      "en": "I can't even get my thoughts straight. Right now, all I know is that I'm sad...",
+      "flat": 1130
+    },
+    {
+      "id": "name02_02.024",
+      "speaker": 1220,
+      "slot": 713,
+      "en": "Wow, you've got it bad. Well, keep brooding like that and of course you'll only come up with gloomy thoughts.",
+      "flat": 714
+    },
+    {
+      "id": "name02_02.025",
+      "speaker": 196,
+      "slot": 628,
+      "en": "Ugh... Well, do you have any bright ideas, Hikaru?",
+      "flat": 629
+    },
+    {
+      "id": "name02_02.026",
+      "speaker": 1220,
+      "slot": 1027,
+      "en": "Me? It's not my problem in the first place."
+    },
+    {
+      "id": "name02_02.027",
+      "speaker": 196,
+      "slot": 735,
+      "en": "Oh..."
+    },
+    {
+      "id": "name02_02.028",
+      "speaker": 1220,
+      "slot": 853,
+      "en": "But I'll give you a little advice."
+    },
+    {
+      "id": "name02_02.029",
+      "speaker": 196,
+      "slot": 672,
+      "en": "Huh?"
+    },
+    {
+      "id": "name02_02.030",
+      "speaker": 1220,
+      "slot": 1079,
+      "en": "You and Totomaru both try too hard to handle everything yourselves. Lean on other people more. Make a little trouble for them.",
+      "flat": 1080
+    },
+    {
+      "id": "name02_02.031",
+      "speaker": 196,
+      "slot": 1146,
+      "en": "Lean on them? Make trouble for them?"
+    },
+    {
+      "id": "name02_02.032",
+      "speaker": 1220,
+      "slot": 733,
+      "en": "Yep. Look at me. I've even got you taking over Shishiku for me. Life's a lot more fun when you're that shameless, you know?",
+      "flat": 734
+    },
+    {
+      "id": "name02_02.033",
+      "speaker": 196,
+      "slot": 631,
+      "en": "R-Right..."
+    },
+    {
+      "id": "name02_02.034",
+      "speaker": 1220,
+      "slot": 832,
+      "en": "Anyway, putting that aside. If you really don't want him to go abroad, I guess you'll just have to win him over.",
+      "flat": 833
+    },
+    {
+      "id": "name02_02.035",
+      "speaker": 196,
+      "slot": 764,
+      "en": "You mean Totomaru's dad?"
+    },
+    {
+      "id": "name02_02.036",
+      "speaker": 1220,
+      "slot": 641,
+      "en": "Yeah. With a stickler like that, the usual move is to offer an alternative that lets him save face, or appeal to his emotions. Right, Sakaguchi?",
+      "flat": 642
+    },
+    {
+      "id": "name02_02.037",
+      "speaker": 1193,
+      "slot": 754,
+      "en": "That's right. If the footage of the fight is his trump card, why don't we start by doing something about that?",
+      "flat": 755
+    },
+    {
+      "id": "name02_02.038",
+      "speaker": 196,
+      "slot": 851,
+      "en": "But if he sues me, it'll cause trouble for you and the Onigashima family...",
+      "flat": 852
+    },
+    {
+      "id": "name02_02.039",
+      "speaker": 1220,
+      "slot": 799,
+      "en": "See, that's exactly it. Knowing you, I thought that might be what was bothering you. Looks like I was right.",
+      "flat": 800
+    },
+    {
+      "id": "name02_02.040",
+      "speaker": 1220,
+      "slot": 771,
+      "en": "Well, you can stop worrying about that."
+    },
+    {
+      "id": "name02_02.041",
+      "speaker": 196,
+      "slot": 671,
+      "en": "Huh? What do you mean, stop worrying...?"
+    },
+    {
+      "id": "name02_02.042",
+      "speaker": 1220,
+      "slot": 704,
+      "en": "I'm not saying I'm paying you back for all your hard work, but I'm willing to give a little for your sake, too.",
+      "flat": 705
+    },
+    {
+      "id": "name02_02.043",
+      "speaker": 1220,
+      "slot": 609,
+      "en": "Do whatever you want, within reason. I'll at least back you up.",
+      "flat": 610
+    },
+    {
+      "id": "name02_02.044",
+      "speaker": 196,
+      "slot": 906,
+      "en": "Hikaru..."
+    },
+    {
+      "id": "name02_02.045",
+      "speaker": 1193,
+      "slot": 1131,
+      "en": "You did look so happy with the chocolate the Young Miss gave you, Young Master!",
+      "flat": 1132
+    },
+    {
+      "id": "name02_02.046",
+      "speaker": 1193,
+      "slot": 767,
+      "en": "And now you repay her with such kind words. How generous of you...!",
+      "flat": 768
+    },
+    {
+      "id": "name02_02.047",
+      "speaker": 1220,
+      "slot": 1032,
+      "en": "Sakaguchi, could you keep your little observations to yourself?"
+    },
+    {
+      "id": "name02_02.048",
+      "speaker": 196,
+      "slot": 524,
+      "en": "...Thank you. I feel like I've finally snapped out of it.",
+      "flat": 525
+    },
+    {
+      "id": "name02_02.049",
+      "speaker": 1220,
+      "slot": 894,
+      "en": "Whew, you're back to your old self at last. Now give it some real thought.",
+      "flat": 895
+    },
+    {
+      "id": "name02_02.050",
+      "speaker": 196,
+      "slot": 651,
+      "en": "Yeah. Totomaru's dad said he'd be at Shishiku next Friday. That's probably my last chance...",
+      "flat": 652
+    },
+    {
+      "id": "name02_02.051",
+      "speaker": 196,
+      "slot": 1236,
+      "en": "(I'll find a way by then. Wait for me, Totomaru...!)",
+      "flat": 1237
+    },
+    {
+      "id": "name02_02.052",
+      "speaker": 1217,
+      "slot": 835,
+      "en": "So today's the day Totomaru and his father come to school.",
+      "flat": 836
+    },
+    {
+      "id": "name02_02.053",
+      "speaker": 196,
+      "slot": 647,
+      "en": "Yeah. They should be here after school with the paperwork. ...Konparu-kun, I have a favor to ask you.",
+      "flat": 648
+    },
+    {
+      "id": "name02_02.054",
+      "speaker": 196,
+      "slot": 1053,
+      "en": "When classes end, I want you to get the whole student body together in the gym... Is that too much to ask?",
+      "flat": 1054
+    },
+    {
+      "id": "name02_02.055",
+      "speaker": 1217,
+      "slot": 622,
+      "en": "No, if I tell them it's you calling them together, it shouldn't be a problem... What are you planning?",
+      "flat": 623
+    },
+    {
+      "id": "name02_02.056",
+      "speaker": 196,
+      "slot": 1071,
+      "en": "I'm going head-to-head with Totomaru's dad."
+    },
+    {
+      "id": "name02_02.057",
+      "speaker": 1217,
+      "slot": 1112,
+      "en": "Head-to-head..."
+    },
+    {
+      "id": "name02_02.058",
+      "speaker": 196,
+      "slot": 736,
+      "en": "Yeah... I don't know if it'll work, but I'm going to settle this one way or another.",
+      "flat": 737
+    },
+    {
+      "id": "name02_02.059",
+      "speaker": 1217,
+      "slot": 740,
+      "en": "I see."
+    },
+    {
+      "id": "name02_02.060",
+      "speaker": 196,
+      "slot": 715,
+      "en": "Sorry to ask you to go to all that trouble. But you're the only one I can turn to about something like this...",
+      "flat": 716
+    },
+    {
+      "id": "name02_02.061",
+      "speaker": 1217,
+      "slot": 909,
+      "en": "Heh. My friend's made up his mind. Of course I'll help. Leave it to me.",
+      "flat": 910
+    },
+    {
+      "id": "name02_02.062",
+      "speaker": 1217,
+      "slot": 1012,
+      "en": "I'm part of Shishiku, too. I'll follow you all the way.",
+      "flat": 1013
+    },
+    {
+      "id": "name02_02.063",
+      "speaker": 196,
+      "slot": 640,
+      "en": "Thanks, Konparu-kun!"
+    },
+    {
+      "id": "name02_02.064",
+      "speaker": 196,
+      "slot": 1103,
+      "en": "I'm so glad I came to Shishiku... and got to meet all of you.",
+      "flat": 1104
+    },
+    {
+      "id": "name02_02.065",
+      "speaker": 1217,
+      "slot": 907,
+      "en": "Hikaru...?"
+    },
+    {
+      "id": "name02_02.066",
+      "speaker": 196,
+      "slot": 914,
+      "en": "Hee hee. It's nothing. I'm just a little nervous.",
+      "flat": 915
+    },
+    {
+      "id": "name02_02.067",
+      "speaker": 196,
+      "slot": 762,
+      "en": "Okay, I'm counting on you!"
+    },
+    {
+      "id": "name02_02.068",
+      "speaker": 1217,
+      "slot": 1001,
+      "en": "Glad you got to meet us, huh...?"
+    },
+    {
+      "id": "name02_02.069",
+      "speaker": 1204,
+      "slot": 719,
+      "en": "Well, today you say goodbye to this school. Make sure you give your teachers a proper farewell.",
+      "display": 1213,
+      "flat": 720
+    },
+    {
+      "id": "name02_02.070",
+      "speaker": 1214,
+      "slot": 944,
+      "en": "Yeah, I know..."
+    },
+    {
+      "id": "name02_02.071",
+      "speaker": 1204,
+      "slot": 892,
+      "en": "Sigh. What a surly answer. Never mind. Now, the faculty room is...",
+      "display": 1213,
+      "flat": 893
+    },
+    {
+      "id": "name02_02.072",
+      "speaker": 196,
+      "slot": 604,
+      "en": "Um, excuse me!"
+    },
+    {
+      "id": "name02_02.073",
+      "speaker": 1214,
+      "slot": 1157,
+      "en": "You...!"
+    },
+    {
+      "id": "name02_02.074",
+      "speaker": 196,
+      "slot": 991,
+      "en": "Today's the last day Totomaru will be at Shishiku, right?",
+      "flat": 992
+    },
+    {
+      "id": "name02_02.075",
+      "speaker": 196,
+      "slot": 769,
+      "en": "Then I'd like him to say a proper goodbye to everyone.",
+      "flat": 770
+    },
+    {
+      "id": "name02_02.076",
+      "speaker": 1204,
+      "slot": 1003,
+      "en": "What's that?",
+      "display": 1213
+    },
+    {
+      "id": "name02_02.077",
+      "speaker": 196,
+      "slot": 1023,
+      "en": "Everyone's in the gym, so it won't take long! Please come and watch, too, Mr. Minowa!",
+      "flat": 1024
+    },
+    {
+      "id": "name02_02.078",
+      "speaker": 196,
+      "slot": 923,
+      "en": "Come on, Totomaru, let's go!"
+    },
+    {
+      "id": "name02_02.079",
+      "speaker": 1214,
+      "slot": 580,
+      "en": "Hey, wait a sec...!"
+    },
+    {
+      "id": "name02_02.080",
+      "speaker": 1204,
+      "slot": 827,
+      "en": "Wait! Damn, all the paperwork's in Totomaru's bag...",
+      "display": 1213,
+      "flat": 828
+    },
+    {
+      "id": "name02_02.081",
+      "speaker": 1204,
+      "slot": 1049,
+      "en": "I said wait!",
+      "display": 1213
+    },
+    {
+      "id": "name02_02.082",
+      "speaker": 1283,
+      "slot": 954,
+      "en": "Hey, what's supposed to be happening in here?"
+    },
+    {
+      "id": "name02_02.083",
+      "speaker": 1284,
+      "slot": 1113,
+      "en": "Hell if I know. All they said was Hikaru-kun wanted us all here.",
+      "flat": 1114
+    },
+    {
+      "id": "name02_02.084",
+      "speaker": 1285,
+      "slot": 840,
+      "en": "If he's calling everyone together, it's gotta be something big, right? Like that war with Ushimata.",
+      "flat": 841
+    },
+    {
+      "id": "name02_02.085",
+      "speaker": 196,
+      "slot": 891,
+      "en": "Hah... Hah... Oh!"
+    },
+    {
+      "id": "name02_02.086",
+      "speaker": 196,
+      "slot": 1278,
+      "en": "(Snake-kun, the upperclassmen... The whole school's here!)",
+      "flat": 1279
+    },
+    {
+      "id": "name02_02.087",
+      "speaker": 1217,
+      "slot": 675,
+      "en": "Hey, Hikaru. Is this what you wanted?"
+    },
+    {
+      "id": "name02_02.088",
+      "speaker": 196,
+      "slot": 638,
+      "en": "Yeah, it's perfect! Thanks!"
+    },
+    {
+      "id": "name02_02.089",
+      "speaker": 1214,
+      "slot": 873,
+      "en": "Wh-What's all this...? Hey, Hikaru. What the hell are you up to?",
+      "flat": 874
+    },
+    {
+      "id": "name02_02.090",
+      "speaker": 1217,
+      "slot": 1047,
+      "en": "Quit squirming, Totomaru. Hikaru went to all this trouble. The least you can do is watch.",
+      "flat": 1048
+    },
+    {
+      "id": "name02_02.091",
+      "speaker": 1214,
+      "slot": 1159,
+      "en": "Konparu...!"
+    },
+    {
+      "id": "name02_02.092",
+      "speaker": 1217,
+      "slot": 860,
+      "en": "Though I don't know what's about to happen either. I'm counting on you, Hikaru.",
+      "flat": 861
+    },
+    {
+      "id": "name02_02.093",
+      "speaker": 196,
+      "slot": 639,
+      "en": "Yeah. I've got this."
+    },
+    {
+      "id": "name02_02.094",
+      "speaker": 196,
+      "slot": 1270,
+      "en": "(I've got the charm Totomaru gave me in my pocket, too. This is going to work... All I have to do is believe that and go for it!)",
+      "flat": 1271
+    },
+    {
+      "id": "name02_02.095",
+      "speaker": 1204,
+      "slot": 727,
+      "en": "Huff... Puff... Honestly, enough of this...",
+      "display": 1213,
+      "flat": 728
+    },
+    {
+      "id": "name02_02.096",
+      "speaker": 196,
+      "slot": 1280,
+      "en": "(Oh! Totomaru's dad came, too...)",
+      "flat": 1281
+    },
+    {
+      "id": "name02_02.097",
+      "speaker": 196,
+      "slot": 1063,
+      "en": "Totomaru. Everyone's here now. All that's left is to talk.",
+      "flat": 1064
+    },
+    {
+      "id": "name02_02.098",
+      "speaker": 1214,
+      "slot": 1169,
+      "en": "Huh? What are you talking about...?"
+    },
+    {
+      "id": "name02_02.099",
+      "speaker": 196,
+      "slot": 1036,
+      "en": "It's okay. I'm going to protect everything that matters to us. Just watch me!",
+      "flat": 1037
+    },
+    {
+      "id": "name02_02.100",
+      "speaker": 1283,
+      "slot": 583,
+      "en": "Hey, isn't that Hikaru-kun?"
+    },
+    {
+      "id": "name02_02.101",
+      "speaker": 1284,
+      "slot": 1035,
+      "en": "What's he doing up onstage?"
+    },
+    {
+      "id": "name02_02.102",
+      "speaker": 196,
+      "slot": 546,
+      "en": "...Thank you all for coming on such short notice.",
+      "flat": 547
+    },
+    {
+      "id": "name02_02.103",
+      "speaker": 196,
+      "slot": 993,
+      "en": "There's something I need to tell everyone at this school today. And something I need to apologize for.",
+      "flat": 994
+    },
+    {
+      "id": "name02_02.104",
+      "speaker": 1288,
+      "slot": 885,
+      "en": "What's going on? Something serious?"
+    },
+    {
+      "id": "name02_02.105",
+      "speaker": 1289,
+      "slot": 839,
+      "en": "What's he apologizing for?"
+    },
+    {
+      "id": "name02_02.106",
+      "speaker": 196,
+      "slot": 1166,
+      "en": "I've spent this whole year here with you at Shishiku, ever since April. But I'm not the real Hikaru Onigashima.",
+      "flat": 1167
+    },
+    {
+      "id": "name02_02.107",
+      "speaker": 1204,
+      "slot": 519,
+      "en": "You're not... Hikaru Onigashima? Totomaru, what on earth...?",
+      "display": 1213,
+      "flat": 520
+    },
+    {
+      "id": "name02_02.108",
+      "speaker": 1214,
+      "slot": 1164,
+      "en": "Wait, you're not going to...!"
+    },
+    {
+      "id": "dummy4.001",
+      "speaker": 196,
+      "slot": 1017,
+      "en": "My... My real name is Hinako Nakayama. We have different last names, but I'm Hikaru Onigashima's younger twin sister!",
+      "flat": 1018
+    },
+    {
+      "id": "name03_01.001",
+      "speaker": 196,
+      "slot": 1015,
+      "en": "My... My real name is $myname2(); Nakayama. We have different last names, but I'm Hikaru Onigashima's younger twin sister!",
+      "flat": 1016,
+      "flat_en": "My... My real name is ${myname2()} Nakayama. We have different last names, but I'm Hikaru Onigashima's younger twin sister!"
+    },
+    {
+      "id": "name03_02.001",
+      "speaker": 196,
+      "slot": 1019,
+      "en": "I've been lying to all of you since April, taking my brother's place. ...I'm so sorry!",
+      "flat": 1020
+    },
+    {
+      "id": "name03_02.002",
+      "speaker": 1217,
+      "slot": 887,
+      "en": "What?!"
+    },
+    {
+      "id": "name03_02.003",
+      "speaker": 1192,
+      "slot": 1028,
+      "en": "His twin sister...?!"
+    },
+    {
+      "id": "name03_02.004",
+      "speaker": 1207,
+      "slot": 919,
+      "en": "Huh... Seriously?"
+    },
+    {
+      "id": "name03_02.005",
+      "speaker": 1216,
+      "slot": 579,
+      "en": "Th-That strong... and you're a girl?"
+    },
+    {
+      "id": "name03_02.006",
+      "speaker": 1285,
+      "slot": 896,
+      "en": "Huh? What the hell are you talking about? How are we supposed to believe that?!",
+      "flat": 897
+    },
+    {
+      "id": "name03_02.007",
+      "speaker": 1286,
+      "slot": 702,
+      "en": "But that means you've been a fake this whole time?!"
+    },
+    {
+      "id": "name03_02.008",
+      "speaker": 196,
+      "slot": 1223,
+      "en": "(...I finally told them. There's no going back now.)",
+      "flat": 1224
+    },
+    {
+      "id": "name03_02.009",
+      "speaker": 196,
+      "slot": 1226,
+      "en": "(Now for the rest...!)"
+    },
+    {
+      "id": "name03_02.010",
+      "speaker": 196,
+      "slot": 1072,
+      "en": "Mr. Minowa!"
+    },
+    {
+      "id": "name03_02.011",
+      "speaker": 1204,
+      "slot": 1163,
+      "en": "!",
+      "display": 1213
+    },
+    {
+      "id": "name03_02.012",
+      "speaker": 196,
+      "slot": 549,
+      "en": "...Did you hear what I just said?"
+    },
+    {
+      "id": "name03_02.013",
+      "speaker": 1204,
+      "slot": 577,
+      "en": "Y-Yes, but what difference do you think that makes...?",
+      "display": 1213
+    },
+    {
+      "id": "name03_02.014",
+      "speaker": 196,
+      "slot": 611,
+      "en": "It does make a difference. The person you were going to sue no longer exists.",
+      "flat": 612
+    },
+    {
+      "id": "name03_02.015",
+      "speaker": 1204,
+      "slot": 1006,
+      "en": "What?",
+      "display": 1213
+    },
+    {
+      "id": "dummy5.001",
+      "speaker": 196,
+      "slot": 1149,
+      "en": "Hikaru Onigashima was really Hinako Nakayama. That means the \"Hikaru Onigashima of Shishiku\" you want to sue doesn't exist.",
+      "flat": 1150
+    },
+    {
+      "id": "name04_01.001",
+      "speaker": 196,
+      "slot": 1147,
+      "en": "Hikaru Onigashima was really $myname2(); Nakayama. That means the \"Hikaru Onigashima of Shishiku\" you want to sue doesn't exist.",
+      "flat": 1148,
+      "flat_en": "Hikaru Onigashima was really ${myname2()} Nakayama. That means the \"Hikaru Onigashima of Shishiku\" you want to sue doesn't exist."
+    },
+    {
+      "id": "name04_02.001",
+      "speaker": 196,
+      "slot": 881,
+      "en": "So there's no reason for Totomaru to make a sacrifice for someone who doesn't exist.",
+      "flat": 882
+    },
+    {
+      "id": "name04_02.002",
+      "speaker": 1214,
+      "slot": 1163,
+      "en": "!"
+    },
+    {
+      "id": "name04_02.003",
+      "speaker": 196,
+      "slot": 801,
+      "en": "Please, let Totomaru stay here as a student at Shishiku. I'm begging you!",
+      "flat": 802
+    },
+    {
+      "id": "name04_02.004",
+      "speaker": 1204,
+      "slot": 533,
+      "en": "...I see. I understand what you're saying.",
+      "display": 1213
+    },
+    {
+      "id": "name04_02.005",
+      "speaker": 1204,
+      "slot": 805,
+      "en": "But I haven't quite taken all this in yet. So let me make sure of one thing.",
+      "display": 1213,
+      "flat": 806
+    },
+    {
+      "id": "name04_02.006",
+      "speaker": 1204,
+      "slot": 1121,
+      "en": "What if I tell you I'll sue you even if you're not Hikaru Onigashima? Would you be all right with that?",
+      "display": 1213,
+      "flat": 1122
+    },
+    {
+      "id": "dummy6.001",
+      "speaker": 196,
+      "slot": 565,
+      "en": "...Yes. Sue Hinako Nakayama instead of Hikaru Onigashima. That's why I told you who I really am.",
+      "flat": 567
+    },
+    {
+      "id": "name05_01.001",
+      "speaker": 196,
+      "slot": 564,
+      "en": "...Yes. Sue $myname2(); Nakayama instead of Hikaru Onigashima. That's why I told you who I really am.",
+      "flat": 566,
+      "flat_en": "...Yes. Sue ${myname2()} Nakayama instead of Hikaru Onigashima. That's why I told you who I really am."
+    },
+    {
+      "id": "name05_02.001",
+      "speaker": 1214,
+      "slot": 1098,
+      "en": "What the hell do you mean, \"yes\"?! We already settled this!",
+      "flat": 1099
+    },
+    {
+      "id": "name05_02.002",
+      "speaker": 196,
+      "slot": 834,
+      "en": "No, we didn't... We haven't settled anything!"
+    },
+    {
+      "id": "name05_02.003",
+      "speaker": 1214,
+      "slot": 1165,
+      "en": "?!"
+    },
+    {
+      "id": "name05_02.004",
+      "speaker": 196,
+      "slot": 1093,
+      "en": "I'm not even supposed to be at Shishiku! When I first came here, it was only because Hikaru asked me and I had no choice!",
+      "flat": 1094
+    },
+    {
+      "id": "name05_02.005",
+      "speaker": 196,
+      "slot": 784,
+      "en": "How is it fair that I get to stay here while you have to go abroad when you love Shishiku so much?!",
+      "flat": 785
+    },
+    {
+      "id": "name05_02.006",
+      "speaker": 196,
+      "slot": 943,
+      "en": "I want you to stay at Shishiku, Totomaru."
+    },
+    {
+      "id": "name05_02.007",
+      "speaker": 1214,
+      "slot": 814,
+      "en": "...!"
+    },
+    {
+      "id": "name05_02.008",
+      "speaker": 196,
+      "slot": 1073,
+      "en": "You said I was the reason your time at Shishiku meant so much to you, but...",
+      "flat": 1074
+    },
+    {
+      "id": "name05_02.009",
+      "speaker": 196,
+      "slot": 776,
+      "en": "That's my line. You're the reason this place became so precious to me.",
+      "flat": 777
+    },
+    {
+      "id": "name05_02.010",
+      "speaker": 196,
+      "slot": 1091,
+      "en": "I was scared at first. I hated being here. You're the one who made it fun.",
+      "flat": 1092
+    },
+    {
+      "id": "dummy7.001",
+      "speaker": 1214,
+      "slot": 908,
+      "en": "Hinako..."
+    },
+    {
+      "id": "name06_01.001",
+      "speaker": 1214,
+      "slot": 517,
+      "en": "$myname2();...",
+      "flat": 518,
+      "flat_en": "${myname2()}..."
+    },
+    {
+      "id": "name06_02.001",
+      "speaker": 1283,
+      "slot": 898,
+      "en": "Huh? Totomaru's going abroad?! What's going on?!",
+      "flat": 899
+    },
+    {
+      "id": "name06_02.002",
+      "speaker": 1283,
+      "slot": 844,
+      "en": "I mean... Hikaru-kun's a girl, Totomaru's going abroad... What the hell is going on here?",
+      "flat": 845
+    },
+    {
+      "id": "name06_02.003",
+      "speaker": 1284,
+      "slot": 981,
+      "en": "Idiot, that's not Hikaru-kun."
+    },
+    {
+      "id": "name06_02.004",
+      "speaker": 1285,
+      "slot": 945,
+      "en": "Then who's gonna be on top? Can't be a girl, right? Hell, she can't even stay at Shishiku, can she?",
+      "flat": 946
+    },
+    {
+      "id": "name06_02.005",
+      "speaker": 1286,
+      "slot": 883,
+      "en": "And they're talking about suing her or something. She's in deep shit...",
+      "flat": 884
+    },
+    {
+      "id": "name06_02.006",
+      "speaker": 196,
+      "slot": 1248,
+      "en": "(Everyone's confused. Of course they are...)",
+      "flat": 1249
+    },
+    {
+      "id": "name06_02.007",
+      "speaker": 196,
+      "slot": 1241,
+      "en": "(But this is the only way to save Totomaru. Even if it costs me my friendship with everyone, I have to...)",
+      "flat": 1242
+    },
+    {
+      "id": "name06_02.008",
+      "speaker": 1217,
+      "slot": 689,
+      "en": "What are you guys talking about?"
+    },
+    {
+      "id": "name06_02.009",
+      "speaker": 196,
+      "slot": 1162,
+      "en": "Konparu-kun...?"
+    },
+    {
+      "id": "name06_02.010",
+      "speaker": 1217,
+      "slot": 685,
+      "en": "All this time, was it just the name \"Hikaru Onigashima\" you were following?",
+      "flat": 686
+    },
+    {
+      "id": "name06_02.011",
+      "speaker": 1283,
+      "slot": 864,
+      "en": "What's that supposed to mean?"
+    },
+    {
+      "id": "name06_02.012",
+      "speaker": 1217,
+      "slot": 789,
+      "en": "Yes, she lied to us. But the strength she showed us, the size of her heart... None of that was a lie, was it?",
+      "flat": 790
+    },
+    {
+      "id": "name06_02.013",
+      "speaker": 1288,
+      "slot": 1163,
+      "en": "!"
+    },
+    {
+      "id": "name06_02.014",
+      "speaker": 1289,
+      "slot": 731,
+      "en": "W-Well..."
+    },
+    {
+      "id": "name06_02.015",
+      "speaker": 1207,
+      "slot": 900,
+      "en": "Ha ha, true. She's the one who helped me. That's why I decided to follow her. I don't think it matters much whether she's a guy or a girl.",
+      "flat": 901
+    },
+    {
+      "id": "name06_02.016",
+      "speaker": 1192,
+      "slot": 1010,
+      "en": "Think again about who it is we call our leader.",
+      "flat": 1011
+    },
+    {
+      "id": "name06_02.017",
+      "speaker": 1283,
+      "slot": 973,
+      "en": "Who we call..."
+    },
+    {
+      "id": "name06_02.018",
+      "speaker": 1284,
+      "slot": 980,
+      "en": "Our leader..."
+    },
+    {
+      "id": "name06_02.019",
+      "speaker": 1285,
+      "slot": 568,
+      "en": "...Yeah, she's always been there for us. She's the one who put a stop to Ushimata's pin hunt and the whole war.",
+      "flat": 569
+    },
+    {
+      "id": "name06_02.020",
+      "speaker": 1288,
+      "slot": 741,
+      "en": "Damn right. She was always the first one into the fight. Hell, if she's that strong, who cares if she's a guy or a girl?",
+      "flat": 742
+    },
+    {
+      "id": "name06_02.021",
+      "speaker": 1289,
+      "slot": 807,
+      "en": "Yeah! She's got more balls than most guys out there. Actually, it's way better that she's a girl!",
+      "flat": 808
+    },
+    {
+      "id": "name06_02.022",
+      "speaker": 1286,
+      "slot": 788,
+      "en": "G-Good point!"
+    },
+    {
+      "id": "name06_02.023",
+      "speaker": 1285,
+      "slot": 1105,
+      "en": "Are we looking at the first girl bancho in Shishiku history?"
+    },
+    {
+      "id": "name06_02.024",
+      "speaker": 1284,
+      "slot": 761,
+      "en": "That'd be fucking awesome!"
+    },
+    {
+      "id": "name06_02.025",
+      "speaker": 1217,
+      "slot": 886,
+      "en": "What's with these guys? They turn on a dime."
+    },
+    {
+      "id": "name06_02.026",
+      "speaker": 1207,
+      "slot": 1106,
+      "en": "I think they're just simple creatures."
+    },
+    {
+      "id": "name06_02.027",
+      "speaker": 1192,
+      "slot": 600,
+      "en": "That's them all over."
+    },
+    {
+      "id": "name06_02.028",
+      "speaker": 196,
+      "slot": 934,
+      "en": "Everyone..."
+    },
+    {
+      "id": "name06_02.029",
+      "speaker": 1204,
+      "slot": 875,
+      "en": "Wh-What are you saying? You've all been deceived! And you're all right with that?",
+      "display": 1213,
+      "flat": 876
+    },
+    {
+      "id": "name06_02.030",
+      "speaker": 1285,
+      "slot": 947,
+      "en": "Who gives a damn about that?!"
+    },
+    {
+      "id": "name06_02.031",
+      "speaker": 1286,
+      "slot": 1039,
+      "en": "Girl or not, she's our leader!"
+    },
+    {
+      "id": "name06_02.032",
+      "speaker": 1283,
+      "slot": 1081,
+      "en": "Totomaru! And who the hell said you could just up and leave us?!",
+      "flat": 1082
+    },
+    {
+      "id": "name06_02.033",
+      "speaker": 1284,
+      "slot": 786,
+      "en": "Yeah, Totomaru! What's all this about going abroad?!",
+      "flat": 787
+    },
+    {
+      "id": "name06_02.034",
+      "speaker": 1285,
+      "slot": 725,
+      "en": "What the hell?! Nobody told us a thing!"
+    },
+    {
+      "id": "name06_02.035",
+      "speaker": 1288,
+      "slot": 717,
+      "en": "From the sound of it, your dad's trying to force you to go?",
+      "flat": 718
+    },
+    {
+      "id": "name06_02.036",
+      "speaker": 1289,
+      "slot": 950,
+      "en": "Is that him over there? Totomaru's dad? Wasn't he saying something about suing somebody?",
+      "flat": 951
+    },
+    {
+      "id": "name06_02.037",
+      "speaker": 1283,
+      "slot": 723,
+      "en": "Cut the crap, Papa-maru! Don't go forcing your kid to study abroad!",
+      "flat": 724
+    },
+    {
+      "id": "name06_02.038",
+      "speaker": 1204,
+      "slot": 534,
+      "en": "...!",
+      "display": 1213
+    },
+    {
+      "id": "name06_02.039",
+      "speaker": 196,
+      "slot": 935,
+      "en": "Guys...!"
+    },
+    {
+      "id": "name06_02.040",
+      "speaker": 196,
+      "slot": 1273,
+      "en": "(Totomaru's dad hates the violence at Shishiku. If they start a fight in here, it'll be a disaster!)",
+      "flat": 1274
+    },
+    {
+      "id": "name06_02.041",
+      "speaker": 196,
+      "slot": 936,
+      "en": "Everyone, wait!"
+    },
+    {
+      "id": "name06_02.042",
+      "speaker": 1284,
+      "slot": 1067,
+      "en": "If Totomaru goes, who's gonna be our arm wrestling champ?!",
+      "flat": 1068
+    },
+    {
+      "id": "name06_02.043",
+      "speaker": 196,
+      "slot": 658,
+      "en": "Huh?"
+    },
+    {
+      "id": "name06_02.044",
+      "speaker": 1285,
+      "slot": 752,
+      "en": "Yeah! What are we gonna do without the guy who's always first in line to do something stupid?!",
+      "flat": 753
+    },
+    {
+      "id": "name06_02.045",
+      "speaker": 1286,
+      "slot": 842,
+      "en": "Hell, if Totomaru's gone, who's gonna tutor us when we're really screwed?!",
+      "flat": 843
+    },
+    {
+      "id": "name06_02.046",
+      "speaker": 1284,
+      "slot": 743,
+      "en": "Yeah, Papa-maru! Come on, please don't send Totomaru away!",
+      "flat": 744
+    },
+    {
+      "id": "name06_02.047",
+      "speaker": 1283,
+      "slot": 983,
+      "en": "We're begging you! It's no fun without Totomaru!",
+      "flat": 984
+    },
+    {
+      "id": "name06_02.048",
+      "speaker": 1285,
+      "slot": 692,
+      "en": "Please! Please don't make him go!",
+      "flat": 693
+    },
+    {
+      "id": "name06_02.049",
+      "speaker": 1286,
+      "slot": 985,
+      "en": "Please, we mean it!"
+    },
+    {
+      "id": "name06_02.050",
+      "speaker": 1287,
+      "slot": 694,
+      "en": "Please!"
+    },
+    {
+      "id": "name06_02.051",
+      "speaker": 1214,
+      "slot": 962,
+      "en": "You guys..."
+    },
+    {
+      "id": "name06_02.052",
+      "speaker": 196,
+      "slot": 1229,
+      "en": "(They're always so quick to throw a punch, and here they are bowing their heads and begging him...)",
+      "flat": 1230
+    },
+    {
+      "id": "name06_02.053",
+      "speaker": 1204,
+      "slot": 537,
+      "en": "...Well, I see. I can't keep up with you people at all.",
+      "display": 1213,
+      "flat": 538
+    },
+    {
+      "id": "name06_02.054",
+      "speaker": 1204,
+      "slot": 1062,
+      "en": "Totomaru, listen to me.",
+      "display": 1213
+    },
+    {
+      "id": "name06_02.055",
+      "speaker": 1214,
+      "slot": 526,
+      "en": "...Huh? What is it?"
+    },
+    {
+      "id": "name06_02.056",
+      "speaker": 1204,
+      "slot": 1109,
+      "en": "When you were kicking up a fuss about going abroad, do you remember the terms you offered me?",
+      "display": 1213,
+      "flat": 1110
+    },
+    {
+      "id": "name06_02.057",
+      "speaker": 1204,
+      "slot": 550,
+      "en": "...Top hundred in every national mock exam. Any lower and you're going abroad immediately.",
+      "display": 1213,
+      "flat": 551
+    },
+    {
+      "id": "name06_02.058",
+      "speaker": 196,
+      "slot": 763,
+      "en": "Does that mean...?!"
+    },
+    {
+      "id": "name06_02.059",
+      "speaker": 1204,
+      "slot": 570,
+      "en": "...The Hikaru Onigashima I was going to sue doesn't exist. There are still a few things I can't quite accept, but I'll let it go this time.",
+      "display": 1213,
+      "flat": 571
+    },
+    {
+      "id": "name06_02.060",
+      "speaker": 1204,
+      "slot": 1029,
+      "en": "Your passion has won me over.",
+      "display": 1213
+    },
+    {
+      "id": "name06_02.061",
+      "speaker": 196,
+      "slot": 813,
+      "en": "...! Thank you so much!!"
+    },
+    {
+      "id": "name06_02.062",
+      "speaker": 1214,
+      "slot": 963,
+      "en": "Dad..."
+    },
+    {
+      "id": "name06_02.063",
+      "speaker": 1204,
+      "slot": 687,
+      "en": "I doubt there's another school in the world with this much need for a fool like you.",
+      "display": 1213,
+      "flat": 688
+    },
+    {
+      "id": "name06_02.064",
+      "speaker": 1204,
+      "slot": 709,
+      "en": "From now on, do your part and live up to the trust everyone here has placed in you... at this school.",
+      "display": 1213,
+      "flat": 710
+    },
+    {
+      "id": "name06_02.065",
+      "speaker": 1214,
+      "slot": 530,
+      "en": "...You got it!!"
+    },
+    {
+      "id": "name06_02.066",
+      "speaker": 1204,
+      "slot": 721,
+      "en": "Well, I'd best be on my way. It seems I have a few loose ends to tie up.",
+      "display": 1213,
+      "flat": 722
+    },
+    {
+      "id": "dummy8.001",
+      "speaker": 1204,
+      "slot": 541,
+      "en": "...Hinako-san, I'm sorry for everything. And thank you.",
+      "display": 1213,
+      "flat": 542
+    },
+    {
+      "id": "name07_01.001",
+      "speaker": 1204,
+      "slot": 521,
+      "en": "...$myname2();-san, I'm sorry for everything. And thank you.",
+      "display": 1213,
+      "flat": 522,
+      "flat_en": "...${myname2()}-san, I'm sorry for everything. And thank you."
+    },
+    {
+      "id": "name07_02.001",
+      "speaker": 196,
+      "slot": 578,
+      "en": "Th-Thank you so much...!"
+    },
+    {
+      "id": "name07_02.002",
+      "speaker": 196,
+      "slot": 1252,
+      "en": "(Thank goodness... Now Totomaru can stay at this school. It's all thanks to everyone being here.)",
+      "flat": 1253
+    },
+    {
+      "id": "name07_02.003",
+      "speaker": 196,
+      "slot": 1059,
+      "en": "Congratulations, Totomaru!"
+    },
+    {
+      "id": "name07_02.004",
+      "speaker": 1214,
+      "slot": 596,
+      "en": "Yeah. Thanks for putting yourself on the line for me.",
+      "flat": 597
+    },
+    {
+      "id": "name07_02.005",
+      "speaker": 1214,
+      "slot": 1127,
+      "en": "You ended up protecting me again, but... I guess looking that cool is just like you. You kinda blew me away.",
+      "flat": 1128
+    },
+    {
+      "id": "name07_02.006",
+      "speaker": 196,
+      "slot": 632,
+      "en": "No... You were protecting me, too. I was holding on tight to the charm you gave me the whole time.",
+      "flat": 633
+    },
+    {
+      "id": "name07_02.007",
+      "speaker": 1214,
+      "slot": 920,
+      "en": "Huh? Seriously?"
+    },
+    {
+      "id": "name07_02.008",
+      "speaker": 196,
+      "slot": 643,
+      "en": "Yeah. And you stuck your neck out to keep me from getting sued, so let's call it even.",
+      "flat": 644
+    },
+    {
+      "id": "name07_02.009",
+      "speaker": 1214,
+      "slot": 543,
+      "en": "...Pfft, yeah. Man, I really can't beat you, can I?",
+      "flat": 544
+    },
+    {
+      "id": "name07_02.010",
+      "speaker": 196,
+      "slot": 857,
+      "en": "But most of all, we owe it to everyone here."
+    },
+    {
+      "id": "name07_02.011",
+      "speaker": 1214,
+      "slot": 587,
+      "en": "Yeah, we do. Those guys really came through for us.",
+      "flat": 588
+    },
+    {
+      "id": "name07_02.012",
+      "speaker": 196,
+      "slot": 655,
+      "en": "Yeah."
+    },
+    {
+      "id": "name07_02.013",
+      "speaker": 196,
+      "slot": 1247,
+      "en": "(Thank you, everyone...)"
+    },
+    {
+      "id": "name07_02.014",
+      "speaker": null,
+      "slot": 1171,
+      "en": "And so the plan to send Totomaru abroad was scrapped. My own plan had worked.",
+      "flat": 1172
+    },
+    {
+      "id": "name07_02.015",
+      "speaker": null,
+      "slot": 1173,
+      "en": "But now that the whole school knew I wasn't Hikaru Onigashima, I couldn't go on living the way I had before,",
+      "flat": 1174
+    },
+    {
+      "id": "name07_02.016",
+      "speaker": null,
+      "slot": 1178,
+      "en": "and from that moment on, my future took a very different turn...",
+      "flat": 1179
+    },
+    {
+      "id": "name07_02.017",
+      "speaker": 1200,
+      "slot": 664,
+      "en": "Well, then, that concludes our end-of-year ceremony.",
+      "flat": 665
+    },
+    {
+      "id": "name07_02.018",
+      "speaker": 1200,
+      "slot": 1008,
+      "en": "Normally, this is when the place would erupt into one big, festive free-for-all, but...",
+      "flat": 1009
+    },
+    {
+      "id": "name07_02.019",
+      "speaker": 1283,
+      "slot": 630,
+      "en": "U-Ugh... Sniff..."
+    },
+    {
+      "id": "name07_02.020",
+      "speaker": 1284,
+      "slot": 903,
+      "en": "A ceremony without Hikaru-kun is no fun...",
+      "flat": 904
+    },
+    {
+      "id": "name07_02.021",
+      "speaker": 1285,
+      "slot": 976,
+      "en": "Who cares if the teachers found out? She could've stayed. Why'd she have to go off to some girls' school...?",
+      "flat": 977
+    },
+    {
+      "id": "name07_02.022",
+      "speaker": 1200,
+      "slot": 690,
+      "en": "You've all been quiet since last week. Is losing Onigashima... I mean, Nakayama... really such a blow?",
+      "flat": 691
+    },
+    {
+      "id": "name07_02.023",
+      "speaker": 1200,
+      "slot": 926,
+      "en": "Well, don't be too downhearted. It's all part of being young!",
+      "flat": 927
+    },
+    {
+      "id": "name07_02.024",
+      "speaker": 1283,
+      "slot": 635,
+      "en": "Shut up or I'll deck you!"
+    },
+    {
+      "id": "name07_02.025",
+      "speaker": 1284,
+      "slot": 745,
+      "en": "Yeah! What the hell do you know about how we feel?!",
+      "flat": 746
+    },
+    {
+      "id": "name07_02.026",
+      "speaker": 1285,
+      "slot": 697,
+      "en": "Dammit, I need to blow off some steam!",
+      "flat": 698
+    },
+    {
+      "id": "name07_02.027",
+      "speaker": 1286,
+      "slot": 678,
+      "en": "Yeah! While we're here, why don't we pick a new top dog?!",
+      "flat": 679
+    },
+    {
+      "id": "name07_02.028",
+      "speaker": 1283,
+      "slot": 634,
+      "en": "YEAHHHH!",
+      "display": 1282
+    },
+    {
+      "id": "name07_02.029",
+      "speaker": 1200,
+      "slot": 905,
+      "en": "Eek! So it comes to this after all...!"
+    },
+    {
+      "id": "name07_02.030",
+      "speaker": 1214,
+      "slot": 539,
+      "en": "...Man, where do they get the energy?"
+    },
+    {
+      "id": "name07_02.031",
+      "speaker": 1217,
+      "slot": 928,
+      "en": "Give them a break. This is Shishiku, after all.",
+      "flat": 929
+    },
+    {
+      "id": "name07_02.032",
+      "speaker": 1217,
+      "slot": 774,
+      "en": "Besides, they're still getting used to her being gone. Let them do what they want.",
+      "flat": 775
+    },
+    {
+      "id": "name07_02.033",
+      "speaker": 1214,
+      "slot": 589,
+      "en": "Yeah, you're right."
+    },
+    {
+      "id": "name07_02.034",
+      "speaker": 1217,
+      "slot": 858,
+      "en": "Actually, why don't you get in there, too? You'd have been right in the thick of it before.",
+      "flat": 859
+    },
+    {
+      "id": "name07_02.035",
+      "speaker": 1214,
+      "slot": 636,
+      "en": "Shut up. I'm just not in the mood today... Hm?",
+      "flat": 637
+    },
+    {
+      "id": "name07_02.036",
+      "speaker": 1217,
+      "slot": 868,
+      "en": "What is it?"
+    },
+    {
+      "id": "name07_02.037",
+      "speaker": 1214,
+      "slot": 626,
+      "en": "Oh, I got a text... Wait!"
+    },
+    {
+      "id": "name07_02.038",
+      "speaker": 1214,
+      "slot": 1052,
+      "en": "Sorry, I'm gonna run outside for a sec!"
+    },
+    {
+      "id": "name07_02.039",
+      "speaker": 1217,
+      "slot": 540,
+      "en": "...Sigh. Always in a hurry, that one."
+    },
+    {
+      "id": "name07_02.040",
+      "speaker": 1214,
+      "slot": 889,
+      "en": "Hah... Hah... Wh-Where are you?",
+      "flat": 890
+    },
+    {
+      "id": "dummy9.001",
+      "speaker": 1214,
+      "slot": 676,
+      "en": "Hey, Hinako! You're here, right?!"
+    },
+    {
+      "id": "name08_01.001",
+      "speaker": 1214,
+      "slot": 673,
+      "en": "Hey, $myname2();! You're here, right?!",
+      "flat": 674,
+      "flat_en": "Hey, ${myname2()}! You're here, right?!"
+    },
+    {
+      "id": "name08_02.001",
+      "speaker": 196,
+      "slot": 1275,
+      "en": "(He's here! Now to sneak up nice and quietly...)"
+    },
+    {
+      "id": "name08_02.002",
+      "speaker": 196,
+      "slot": 1083,
+      "en": "Totomaru!"
+    },
+    {
+      "id": "name08_02.003",
+      "speaker": 1214,
+      "slot": 1158,
+      "en": "Oh! You're behind me..."
+    },
+    {
+      "id": "name08_02.004",
+      "speaker": 196,
+      "slot": 584,
+      "en": "Oh, wait! Stay right there. Don't move."
+    },
+    {
+      "id": "name08_02.005",
+      "speaker": 1214,
+      "slot": 902,
+      "en": "Huh? Why?"
+    },
+    {
+      "id": "name08_02.006",
+      "speaker": 196,
+      "slot": 661,
+      "en": "Um... I'm a little embarrassed."
+    },
+    {
+      "id": "name08_02.007",
+      "speaker": 1214,
+      "slot": 1050,
+      "en": "Embarrassed? About what?"
+    },
+    {
+      "id": "name08_02.008",
+      "speaker": 196,
+      "slot": 667,
+      "en": "Huh? Well... I'm dressed differently now, so it takes a little courage to let you see me, Totomaru.",
+      "flat": 668
+    },
+    {
+      "id": "name08_02.009",
+      "speaker": 1214,
+      "slot": 1144,
+      "en": "Dressed differently? You're still you. It's not like I'm gonna be... surprised!",
+      "flat": 1145
+    },
+    {
+      "id": "name08_02.010",
+      "speaker": 196,
+      "slot": 601,
+      "en": "Ah!"
+    },
+    {
+      "id": "name08_02.011",
+      "speaker": 1214,
+      "slot": 1163,
+      "en": "!"
+    },
+    {
+      "id": "name08_02.012",
+      "speaker": 196,
+      "slot": 937,
+      "en": "Geez... I told you not to turn around. And look, you ARE surprised...",
+      "flat": 938
+    },
+    {
+      "id": "name08_02.013",
+      "speaker": 1214,
+      "slot": 1155,
+      "en": "Well, I didn't expect you to be in a girls' uniform!",
+      "flat": 1156
+    },
+    {
+      "id": "name08_02.014",
+      "speaker": 196,
+      "slot": 792,
+      "en": "R-Right... But it was ready yesterday, and I wanted you to be the first to see it...",
+      "flat": 793
+    },
+    {
+      "id": "name08_02.015",
+      "speaker": 1214,
+      "slot": 729,
+      "en": "O-Oh, yeah...? Hey! Wait, that clip in your hair...",
+      "flat": 730
+    },
+    {
+      "id": "name08_02.016",
+      "speaker": 196,
+      "slot": 649,
+      "en": "Yeah. It's the hair clip you gave me, Totomaru. It's my first time wearing it...",
+      "flat": 650
+    },
+    {
+      "id": "name08_02.017",
+      "speaker": 1214,
+      "slot": 1170,
+      "en": "...!"
+    },
+    {
+      "id": "name08_02.018",
+      "speaker": 196,
+      "slot": 1168,
+      "en": "Um, Totomaru?"
+    },
+    {
+      "id": "name08_02.019",
+      "speaker": 1214,
+      "slot": 1004,
+      "en": "It's nothing! I-I was just thinking how good it looks on you!",
+      "flat": 1005
+    },
+    {
+      "id": "name08_02.020",
+      "speaker": 196,
+      "slot": 1151,
+      "en": "Oh! Th-Thank you..."
+    },
+    {
+      "id": "name08_02.021",
+      "speaker": 196,
+      "slot": 1243,
+      "en": "(Oh gosh... All I've done is change uniforms, but I'm so embarrassed. Maybe I'm still not used to dressing like a girl.)",
+      "flat": 1244
+    },
+    {
+      "id": "name08_02.022",
+      "speaker": 1214,
+      "slot": 837,
+      "en": "Anyway, weren't we all gonna meet up after the closing ceremony? That text out of nowhere caught me by surprise.",
+      "flat": 838
+    },
+    {
+      "id": "name08_02.023",
+      "speaker": 196,
+      "slot": 607,
+      "en": "Ha ha! I figured it might. But Hikaru told me to hurry up and go show you.",
+      "flat": 608
+    },
+    {
+      "id": "name08_02.024",
+      "speaker": 196,
+      "slot": 772,
+      "en": "Besides... I couldn't wait to see you, either, Totomaru.",
+      "flat": 773
+    },
+    {
+      "id": "name08_02.025",
+      "speaker": 1214,
+      "slot": 1163,
+      "en": "!"
+    },
+    {
+      "id": "name08_02.026",
+      "speaker": 196,
+      "slot": 916,
+      "en": "Hee hee. Maybe I'm even more excited than I thought.",
+      "flat": 917
+    },
+    {
+      "id": "name08_02.027",
+      "speaker": 196,
+      "slot": 1030,
+      "en": "I did wonder if it'd be a pain for you to come out here, but-- Whoa!",
+      "flat": 1031
+    },
+    {
+      "id": "name08_02.028",
+      "speaker": 1214,
+      "slot": 830,
+      "en": "Jeez, don't even worry about that. I'm so damn happy right now!",
+      "flat": 831
+    },
+    {
+      "id": "name08_02.029",
+      "speaker": 196,
+      "slot": 669,
+      "en": "Huh? Wait, Totomaru! Put me down, this is embarrassing!",
+      "flat": 670
+    },
+    {
+      "id": "name08_02.030",
+      "speaker": 1214,
+      "slot": 978,
+      "en": "Nope. I wanna see your face up close. Stay right there.",
+      "flat": 979
+    },
+    {
+      "id": "name08_02.031",
+      "speaker": 196,
+      "slot": 1163,
+      "en": "!"
+    },
+    {
+      "id": "name08_02.032",
+      "speaker": 1214,
+      "slot": 1089,
+      "en": "Hearing you say you couldn't wait to see me... It sounded like I was the only thing on your mind. That made me so happy!",
+      "flat": 1090
+    },
+    {
+      "id": "name08_02.033",
+      "speaker": 1214,
+      "slot": 970,
+      "en": "I... I'm in love with you. And I wanna stay by your side forever.",
+      "flat": 971
+    },
+    {
+      "id": "name08_02.034",
+      "speaker": 196,
+      "slot": 1057,
+      "en": "Totomaru...!"
+    },
+    {
+      "id": "name08_02.035",
+      "speaker": 1214,
+      "slot": 620,
+      "en": "I was always watching you. At first, I figured it was 'cause you were my best friend.",
+      "flat": 621
+    },
+    {
+      "id": "name08_02.036",
+      "speaker": 1214,
+      "slot": 987,
+      "en": "But the more time we spent together, I guess I started falling for how kind you are, how girly you can be... before I even knew it.",
+      "flat": 988
+    },
+    {
+      "id": "name08_02.037",
+      "speaker": 1214,
+      "slot": 797,
+      "en": "So from now on, I wanna make you smile and keep you safe as the guy who fell for you, instead of just a friend.",
+      "flat": 798
+    },
+    {
+      "id": "name08_02.038",
+      "speaker": 1214,
+      "slot": 961,
+      "en": "That spot by your side is mine! Right?"
+    },
+    {
+      "id": "name08_02.039",
+      "speaker": 196,
+      "slot": 527,
+      "en": "...Yeah. I love you so much, too, Totomaru... I want you right here beside me.",
+      "flat": 528
+    },
+    {
+      "id": "name08_02.040",
+      "speaker": 196,
+      "slot": 712,
+      "en": "Let's stay together from now on."
+    },
+    {
+      "id": "name08_02.041",
+      "speaker": 1214,
+      "slot": 811,
+      "en": "...Thanks. Man, I'm so damn happy!",
+      "flat": 812
+    },
+    {
+      "id": "name08_02.042",
+      "speaker": 196,
+      "slot": 913,
+      "en": "Hee hee, me too."
+    },
+    {
+      "id": "name08_02.043",
+      "speaker": 1214,
+      "slot": 986,
+      "en": "I really love you. I love you so much."
+    },
+    {
+      "id": "name08_02.044",
+      "speaker": 196,
+      "slot": 655,
+      "en": "Yeah."
+    },
+    {
+      "id": "name08_02.045",
+      "speaker": 1214,
+      "slot": 948,
+      "en": "Mmm, I love you!"
+    },
+    {
+      "id": "name08_02.046",
+      "speaker": 196,
+      "slot": 949,
+      "en": "Hm? Yeah."
+    },
+    {
+      "id": "name08_02.047",
+      "speaker": 1214,
+      "slot": 1038,
+      "en": "I love youuuuu!"
+    },
+    {
+      "id": "name08_02.048",
+      "speaker": 196,
+      "slot": 829,
+      "en": "T-Totomaru! I get it already!"
+    },
+    {
+      "id": "name08_02.049",
+      "speaker": 1214,
+      "slot": 613,
+      "en": "Nah, it still doesn't feel like I've said it enough! I gotta make sure you know how I feel.",
+      "flat": 614
+    },
+    {
+      "id": "name08_02.050",
+      "speaker": 196,
+      "slot": 1002,
+      "en": "I do! I know how you feel!"
+    },
+    {
+      "id": "name08_02.051",
+      "speaker": 1214,
+      "slot": 982,
+      "en": "Really?"
+    },
+    {
+      "id": "name08_02.052",
+      "speaker": 196,
+      "slot": 656,
+      "en": "Yeah! Loud and clear!"
+    },
+    {
+      "id": "name08_02.053",
+      "speaker": 196,
+      "slot": 1233,
+      "en": "(My heart can't take any more of this!)"
+    },
+    {
+      "id": "name08_02.054",
+      "speaker": 1214,
+      "slot": 918,
+      "en": "Hmm, okay. Then all that's left is..."
+    },
+    {
+      "id": "name08_02.055",
+      "speaker": 196,
+      "slot": 1163,
+      "en": "!"
+    },
+    {
+      "id": "name08_02.056",
+      "speaker": 1214,
+      "slot": 545,
+      "en": "...Heh heh. We just kissed, huh?"
+    },
+    {
+      "id": "name08_02.057",
+      "speaker": 196,
+      "slot": 523,
+      "en": "......"
+    },
+    {
+      "id": "name08_02.058",
+      "speaker": 1214,
+      "slot": 677,
+      "en": "Hey, you okay? You're bright red."
+    },
+    {
+      "id": "name08_02.059",
+      "speaker": 196,
+      "slot": 560,
+      "en": "...You're bright red, too, Totomaru..."
+    },
+    {
+      "id": "name08_02.060",
+      "speaker": 1214,
+      "slot": 819,
+      "en": "Hey, don't point it out. I was a nervous wreck, you know.",
+      "flat": 820
+    },
+    {
+      "id": "name08_02.061",
+      "speaker": 196,
+      "slot": 815,
+      "en": "Pfft, ha ha ha! Then I guess we're even.",
+      "flat": 816
+    },
+    {
+      "id": "name08_02.062",
+      "speaker": 1214,
+      "slot": 590,
+      "en": "Yeah, we are!"
+    },
+    {
+      "id": "dummy10.001",
+      "speaker": 1214,
+      "slot": 556,
+      "en": "...I love you, Hinako. Even if we go to different schools, we'll always be together.",
+      "flat": 557
+    },
+    {
+      "id": "name09_01.001",
+      "speaker": 1214,
+      "slot": 554,
+      "en": "...I love you, $myname2();. Even if we go to different schools, we'll always be together.",
+      "flat": 555,
+      "flat_en": "...I love you, ${myname2()}. Even if we go to different schools, we'll always be together."
+    },
+    {
+      "id": "name09_02.001",
+      "speaker": 1214,
+      "slot": 711,
+      "en": "Here's to us."
+    },
+    {
+      "id": "name09_02.002",
+      "speaker": 196,
+      "slot": 657,
+      "en": "Yeah!"
+    }
+  ]
+}

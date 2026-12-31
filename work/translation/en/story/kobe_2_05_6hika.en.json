@@ -1,0 +1,400 @@
+{
+  "name": "kobe_2_05_6hika.ks",
+  "offset": 82078,
+  "head": 441,
+  "size": 8506,
+  "count": 219,
+  "tag": "0xb751fbd6f0cf572f",
+  "source_sha256": "71801fe689e1b2910aab1dd761b5ca1a35dbad75cae43e3c8c66319882b19737",
+  "labels": {
+    "200": "Schoolgirl",
+    "218": "???",
+    "204": "Hikaru"
+  },
+  "rows": [
+    {
+      "id": "dummy2.001",
+      "speaker": 200,
+      "slot": 142,
+      "en": "Hey! Hinako!!",
+      "display": 218
+    },
+    {
+      "id": "name01_01.001",
+      "speaker": 200,
+      "slot": 140,
+      "en": "Hey! $myname2();!!",
+      "display": 218,
+      "flat": 141,
+      "flat_en": "Hey! ${myname2()}!!"
+    },
+    {
+      "id": "name01_02.001",
+      "speaker": 109,
+      "slot": 139,
+      "en": "Huh?!"
+    },
+    {
+      "id": "name01_02.002",
+      "speaker": 204,
+      "slot": 156,
+      "en": "Hey, keep it down. I can hear you just fine.",
+      "flat": 157
+    },
+    {
+      "id": "name01_02.003",
+      "speaker": 109,
+      "slot": 212,
+      "en": "(Hikaru-kun!)"
+    },
+    {
+      "id": "name01_02.004",
+      "speaker": 109,
+      "slot": 213,
+      "en": "(That startled me. I heard my name out of nowhere and thought someone was calling me.)",
+      "flat": 214
+    },
+    {
+      "id": "name01_02.005",
+      "speaker": 109,
+      "slot": 205,
+      "en": "(That's right. Hikaru-kun's the one going by that name now.)"
+    },
+    {
+      "id": "name01_02.006",
+      "speaker": 109,
+      "slot": 216,
+      "en": "(It's so strange knowing someone else is living under my name.)",
+      "flat": 217
+    },
+    {
+      "id": "name01_02.007",
+      "speaker": 109,
+      "slot": 215,
+      "en": "(Even if I'm doing the same thing...)"
+    },
+    {
+      "id": "name01_02.008",
+      "speaker": 204,
+      "slot": 144,
+      "en": "See you later!"
+    },
+    {
+      "id": "dummy3.001",
+      "speaker": 200,
+      "slot": 179,
+      "en": "See you, Hinako!"
+    },
+    {
+      "id": "name02_01.001",
+      "speaker": 200,
+      "slot": 177,
+      "en": "See you, $myname2();!",
+      "display": 218,
+      "flat": 178,
+      "flat_en": "See you, ${myname2()}!"
+    },
+    {
+      "id": "name02_02.001",
+      "speaker": 109,
+      "slot": 135,
+      "en": "Hmm, it really does feel a little strange."
+    },
+    {
+      "id": "name02_02.002",
+      "speaker": 204,
+      "slot": 185,
+      "en": "What's strange? A little sister spying on her big brother like this?",
+      "flat": 186
+    },
+    {
+      "id": "name02_02.003",
+      "speaker": 109,
+      "slot": 167,
+      "en": "H-Hikaru-kun!"
+    },
+    {
+      "id": "name02_02.004",
+      "speaker": 109,
+      "slot": 194,
+      "en": "That's not it. I just stopped because I heard someone call my name.",
+      "flat": 195
+    },
+    {
+      "id": "dummy4.001",
+      "speaker": 204,
+      "slot": 189,
+      "en": "Your name? I'm the one living as Hinako right now, remember?",
+      "flat": 190
+    },
+    {
+      "id": "name03_01.001",
+      "speaker": 204,
+      "slot": 187,
+      "en": "Your name? I'm the one living as $myname2(); right now, remember?",
+      "flat": 188,
+      "flat_en": "Your name? I'm the one living as ${myname2()} right now, remember?"
+    },
+    {
+      "id": "name03_02.001",
+      "speaker": 109,
+      "slot": 145,
+      "en": "Of course I know that. It was just a reflex...",
+      "flat": 146
+    },
+    {
+      "id": "name03_02.002",
+      "speaker": 204,
+      "slot": 158,
+      "en": "A reflex, huh? Be careful. Don't go answering to your real name by mistake.",
+      "flat": 159
+    },
+    {
+      "id": "name03_02.003",
+      "speaker": 109,
+      "slot": 134,
+      "en": "Okay."
+    },
+    {
+      "id": "name03_02.004",
+      "speaker": 204,
+      "slot": 162,
+      "en": "Still, if I was going to be a high school girl, I wish I could've had a cuter name.",
+      "flat": 163
+    },
+    {
+      "id": "name03_02.005",
+      "speaker": 109,
+      "slot": 138,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy5.001",
+      "speaker": 204,
+      "slot": 154,
+      "en": "I mean, Hinako? It's kind of bland. Doesn't have much flair, does it?",
+      "flat": 155
+    },
+    {
+      "id": "name04_01.001",
+      "speaker": 204,
+      "slot": 152,
+      "en": "I mean, $myname2();? It's kind of bland. Doesn't have much flair, does it?",
+      "flat": 153,
+      "flat_en": "I mean, ${myname2()}? It's kind of bland. Doesn't have much flair, does it?"
+    },
+    {
+      "id": "name04_02.001",
+      "speaker": 109,
+      "slot": 184,
+      "en": "That's a pretty harsh thing to say about someone's name..."
+    },
+    {
+      "id": "name04_02.002",
+      "speaker": 204,
+      "slot": 173,
+      "en": "Well, that's just my personal opinion. I'm not too crazy about \"Hikaru,\" either.",
+      "flat": 174
+    },
+    {
+      "id": "name04_02.003",
+      "speaker": 109,
+      "slot": 148,
+      "en": "You'll get in trouble for saying that."
+    },
+    {
+      "id": "name04_02.004",
+      "speaker": 204,
+      "slot": 191,
+      "en": "With who? Our parents? Come to think of it, did our parents even name you?",
+      "flat": 192
+    },
+    {
+      "id": "name04_02.005",
+      "speaker": 109,
+      "slot": 136,
+      "en": "Huh? I-I don't know, but I think so...",
+      "flat": 137
+    },
+    {
+      "id": "name04_02.006",
+      "speaker": 204,
+      "slot": 149,
+      "en": "You think so?"
+    },
+    {
+      "id": "dummy6.001",
+      "speaker": 109,
+      "slot": 131,
+      "en": "Yeah. They told me the baby clothes I was wearing when they found me had \"Hinako\" on them.",
+      "flat": 133
+    },
+    {
+      "id": "name05_01.001",
+      "speaker": 109,
+      "slot": 130,
+      "en": "Yeah. They told me the baby clothes I was wearing when they found me had \"$myname2();\" on them.",
+      "flat": 132,
+      "flat_en": "Yeah. They told me the baby clothes I was wearing when they found me had \"${myname2()}\" on them."
+    },
+    {
+      "id": "name05_02.001",
+      "speaker": 204,
+      "slot": 171,
+      "en": "Hmm."
+    },
+    {
+      "id": "name05_02.002",
+      "speaker": 109,
+      "slot": 147,
+      "en": "That's all I know, though..."
+    },
+    {
+      "id": "name05_02.003",
+      "speaker": 109,
+      "slot": 150,
+      "en": "So I never even dreamed I had a family...",
+      "flat": 151
+    },
+    {
+      "id": "name05_02.004",
+      "speaker": 109,
+      "slot": 125,
+      "en": "..."
+    },
+    {
+      "id": "name05_02.005",
+      "speaker": 204,
+      "slot": 125,
+      "en": "..."
+    },
+    {
+      "id": "name05_02.006",
+      "speaker": 204,
+      "slot": 183,
+      "en": "Eww, what a downer!"
+    },
+    {
+      "id": "name05_02.007",
+      "speaker": 109,
+      "slot": 166,
+      "en": "Huh?"
+    },
+    {
+      "id": "name05_02.008",
+      "speaker": 204,
+      "slot": 180,
+      "en": "Come on, you're gloomy enough as it is. Don't get any gloomier.",
+      "flat": 181
+    },
+    {
+      "id": "name05_02.009",
+      "speaker": 204,
+      "slot": 143,
+      "en": "You'll get me down, too."
+    },
+    {
+      "id": "name05_02.010",
+      "speaker": 109,
+      "slot": 169,
+      "en": "You, Hikaru-kun? You don't look the least bit down.",
+      "flat": 170
+    },
+    {
+      "id": "name05_02.011",
+      "speaker": 204,
+      "slot": 127,
+      "en": "Oh, good point. I guess it doesn't really affect me how gloomy you get!",
+      "flat": 128
+    },
+    {
+      "id": "name05_02.012",
+      "speaker": 109,
+      "slot": 211,
+      "en": "(What's with him?)"
+    },
+    {
+      "id": "name05_02.013",
+      "speaker": 204,
+      "slot": 175,
+      "en": "Still, even a gloomy girl like you lucked out getting me for a big brother.",
+      "flat": 176
+    },
+    {
+      "id": "name05_02.014",
+      "speaker": 109,
+      "slot": 182,
+      "en": "A big brother who dresses up as a girl in my school uniform..."
+    },
+    {
+      "id": "name05_02.015",
+      "speaker": 204,
+      "slot": 193,
+      "en": "A super adorable big brother! Lucky you!"
+    },
+    {
+      "id": "name05_02.016",
+      "speaker": 109,
+      "slot": 125,
+      "en": "..."
+    },
+    {
+      "id": "name05_02.017",
+      "speaker": 204,
+      "slot": 160,
+      "en": "Wait, look at the time! All because I stopped to talk to you! You owe me a treat for this.",
+      "flat": 161
+    },
+    {
+      "id": "name05_02.018",
+      "speaker": 109,
+      "slot": 126,
+      "en": "...And super selfish, too."
+    },
+    {
+      "id": "name05_02.019",
+      "speaker": 204,
+      "slot": 164,
+      "en": "Oh, relax. I'm kidding. Sakaguchi's got dinner waiting for us. Let's hurry home.",
+      "flat": 165
+    },
+    {
+      "id": "name05_02.020",
+      "speaker": 109,
+      "slot": 168,
+      "en": "Hikaru-kun..."
+    },
+    {
+      "id": "name05_02.021",
+      "speaker": 204,
+      "slot": 172,
+      "en": "Come on, keep up or I'm leaving you behind."
+    },
+    {
+      "id": "name05_02.022",
+      "speaker": 109,
+      "slot": 129,
+      "en": "O-okay."
+    },
+    {
+      "id": "name05_02.023",
+      "speaker": 109,
+      "slot": 207,
+      "en": "(He's a pretty unusual big brother, but he's my family.)",
+      "flat": 208
+    },
+    {
+      "id": "name05_02.024",
+      "speaker": 109,
+      "slot": 209,
+      "en": "(I never could've imagined walking home with someone from my own family like this.)",
+      "flat": 210
+    },
+    {
+      "id": "name05_02.025",
+      "speaker": 109,
+      "slot": 206,
+      "en": "(I guess I have Hikaru-kun to thank for that.)"
+    }
+  ]
+}

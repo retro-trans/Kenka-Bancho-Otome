@@ -1,0 +1,91 @@
+{
+  "name": "kai1_3_06_2konn_01.ks",
+  "offset": 21274,
+  "head": 201,
+  "size": 2479,
+  "count": 99,
+  "tag": "0x1c26b26cc74a087c",
+  "source_sha256": "2e861d6d1bea117749660cf7d0afece0e83dcf19a5937667c61fd20b80dc8ede",
+  "labels": {
+    "96": "Konparu"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 61,
+      "slot": 87,
+      "en": "Konparu-kun, do you think I'm doing a good job leading the first-years?",
+      "flat": 88
+    },
+    {
+      "id": "start.002",
+      "speaker": 96,
+      "slot": 74,
+      "en": "Yeah. You can be a little shaky at times, but look at all the guys following you. There's your proof.",
+      "flat": 75
+    },
+    {
+      "id": "start.003",
+      "speaker": 96,
+      "slot": 79,
+      "en": "You've got more in you as a leader than I thought."
+    },
+    {
+      "id": "select01.001",
+      "speaker": 61,
+      "slot": 89,
+      "en": "Really?!"
+    },
+    {
+      "id": "select01.002",
+      "speaker": 96,
+      "slot": 86,
+      "en": "What would I gain by lying? Don't doubt me."
+    },
+    {
+      "id": "select01.003",
+      "speaker": 61,
+      "slot": 82,
+      "en": "S-sorry. I'm just happy to hear you compliment me."
+    },
+    {
+      "id": "select01.004",
+      "speaker": 96,
+      "slot": 73,
+      "en": "...It's hardly worth getting that excited about."
+    },
+    {
+      "id": "select02.001",
+      "speaker": 61,
+      "slot": 76,
+      "en": "Thanks, Konparu-kun. That gives me a real boost of confidence.",
+      "flat": 77
+    },
+    {
+      "id": "select02.002",
+      "speaker": 61,
+      "slot": 80,
+      "en": "I'll keep doing my best. I'd love it if you'd keep lending me a hand.",
+      "flat": 81
+    },
+    {
+      "id": "dummy1.001",
+      "speaker": 96,
+      "slot": 84,
+      "en": "I was planning to. No need to ask. If anything comes up, don't hesitate to talk to me.",
+      "flat": 85
+    },
+    {
+      "id": "select_end.001",
+      "speaker": 96,
+      "slot": 83,
+      "en": "Anyway, good luck taking over the second year."
+    },
+    {
+      "id": "select_end.002",
+      "speaker": 61,
+      "slot": 78,
+      "en": "Thanks!"
+    }
+  ]
+}

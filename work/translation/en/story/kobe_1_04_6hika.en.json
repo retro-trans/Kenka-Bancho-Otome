@@ -1,0 +1,395 @@
+{
+  "name": "kobe_1_04_6hika.ks",
+  "offset": 66091,
+  "head": 451,
+  "size": 11315,
+  "count": 224,
+  "tag": "0x921f6649ecf4edbe",
+  "source_sha256": "11c1ef4e8257073f2345741695e4b9fa1948f83178c3f95a957e5618171fcc9f",
+  "labels": {
+    "214": "Schoolgirl A",
+    "215": "Schoolgirl B",
+    "219": "Hikaru",
+    "223": "???"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 102,
+      "slot": 200,
+      "en": "Somehow I made it through another day... Having people pick on me all the time really wears me out.",
+      "flat": 201
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 102,
+      "slot": 204,
+      "en": "Totomaru always helps, but I know I'm making trouble for him...",
+      "flat": 205
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 102,
+      "slot": 143,
+      "en": "Can I really take over the first year like this...? Wait, huh?",
+      "flat": 144
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 102,
+      "slot": 125,
+      "en": "Is that Hikaru-kun over there? And those girls with him...",
+      "flat": 126
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 214,
+      "slot": 174,
+      "en": "Hey, you two! Let's stop at that cafe together!",
+      "flat": 175
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 215,
+      "slot": 121,
+      "en": "Oh, good idea! The one by the station we were talking about the other day?",
+      "flat": 122
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 214,
+      "slot": 129,
+      "en": "Yeah, that one! Everyone raves about their cake and drink combo!",
+      "flat": 130
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 219,
+      "slot": 170,
+      "en": "You say that, but aren't you really going for the guys who work there?",
+      "flat": 171
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 215,
+      "slot": 136,
+      "en": "What?! Seriously?"
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 214,
+      "slot": 127,
+      "en": "S-So what if I am?! I heard the waiters there are seriously hot!",
+      "flat": 128
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 214,
+      "slot": 160,
+      "en": "And the cake really is good, so what's the problem? Come on, let's go!",
+      "flat": 161
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 215,
+      "slot": 184,
+      "en": "Hmm, now I'm definitely interested. Oh, but I want that dress from the shop we went to the other day too.",
+      "flat": 185
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 214,
+      "slot": 149,
+      "en": "Then we'll go there after the cafe! You couldn't decide between the pink one and the white one, right?",
+      "flat": 150
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 219,
+      "slot": 123,
+      "en": "Oh, that one? Get the pink! It's so cute.",
+      "flat": 124
+    },
+    {
+      "id": "dummy2.001",
+      "speaker": 215,
+      "slot": 140,
+      "en": "But isn't it a little too cute? You'd look way better in pink, Hinako.",
+      "flat": 142
+    },
+    {
+      "id": "name01_01.001",
+      "speaker": 215,
+      "slot": 139,
+      "en": "But isn't it a little too cute? You'd look way better in pink, $myname2();.",
+      "flat": 141,
+      "flat_en": "But isn't it a little too cute? You'd look way better in pink, ${myname2()}."
+    },
+    {
+      "id": "name01_02.001",
+      "speaker": 214,
+      "slot": 162,
+      "en": "True. I hate to admit it, but you'd look adorable! Why don't you both try it on?",
+      "flat": 163
+    },
+    {
+      "id": "name01_02.002",
+      "speaker": 219,
+      "slot": 134,
+      "en": "Hmm, maybe I will... Oh."
+    },
+    {
+      "id": "name01_02.003",
+      "speaker": 219,
+      "slot": 145,
+      "en": "Sorry! I totally forgot I've got something to do! I'm gonna head home.",
+      "flat": 146
+    },
+    {
+      "id": "name01_02.004",
+      "speaker": 214,
+      "slot": 135,
+      "en": "What? You're kidding!"
+    },
+    {
+      "id": "name01_02.005",
+      "speaker": 219,
+      "slot": 197,
+      "en": "Sorry! I forgot someone asked me to pick up a few things!"
+    },
+    {
+      "id": "name01_02.006",
+      "speaker": 219,
+      "slot": 166,
+      "en": "You two have fun today, okay? I'll definitely come to the cafe next time!",
+      "flat": 167
+    },
+    {
+      "id": "name01_02.007",
+      "speaker": 214,
+      "slot": 192,
+      "en": "Oh, fine, if you have to..."
+    },
+    {
+      "id": "name01_02.008",
+      "speaker": 215,
+      "slot": 180,
+      "en": "Hehe! Then I'll eat enough for both of us! And if I buy the dress, I'll show you!",
+      "flat": 181
+    },
+    {
+      "id": "name01_02.009",
+      "speaker": 219,
+      "slot": 133,
+      "en": "Okay! Bye-bye!"
+    },
+    {
+      "id": "name01_02.010",
+      "speaker": 102,
+      "slot": 176,
+      "en": "Hikaru-kun's really good at pretending to be a girl. A little too good at fitting in, actually.",
+      "flat": 177
+    },
+    {
+      "id": "name01_02.011",
+      "speaker": 102,
+      "slot": 202,
+      "en": "A cafe and shopping after school... That should've been me standing there.",
+      "flat": 203
+    },
+    {
+      "id": "name01_02.012",
+      "speaker": 102,
+      "slot": 178,
+      "en": "I envy Hikaru-kun... No, maybe I resent him.",
+      "flat": 179
+    },
+    {
+      "id": "name01_02.013",
+      "speaker": 219,
+      "slot": 209,
+      "en": "Who do you resent?",
+      "display": 223
+    },
+    {
+      "id": "name01_02.014",
+      "speaker": 102,
+      "slot": 137,
+      "en": "Huh? Oh, Hikaru-kun!"
+    },
+    {
+      "id": "name01_02.015",
+      "speaker": 219,
+      "slot": 190,
+      "en": "Honestly... I thought I felt someone watching me. Spying on people? How tacky.",
+      "flat": 191
+    },
+    {
+      "id": "name01_02.016",
+      "speaker": 102,
+      "slot": 164,
+      "en": "N-No! I just happened to see you, and I guess I kept watching.",
+      "flat": 165
+    },
+    {
+      "id": "name01_02.017",
+      "speaker": 219,
+      "slot": 182,
+      "en": "Oh? And now you resent me. I suppose that little chat was just what you pictured life at a girls' school would be like.",
+      "flat": 183
+    },
+    {
+      "id": "name01_02.018",
+      "speaker": 102,
+      "slot": 156,
+      "en": "It was. Laughing and talking with friends like that has always been my dream...",
+      "flat": 157
+    },
+    {
+      "id": "name01_02.019",
+      "speaker": 219,
+      "slot": 193,
+      "en": "Really? I think throwing yourself into a school club would suit you better.",
+      "flat": 194
+    },
+    {
+      "id": "name01_02.020",
+      "speaker": 102,
+      "slot": 199,
+      "en": "I've been in the go-straight-home club since middle school..."
+    },
+    {
+      "id": "name01_02.021",
+      "speaker": 219,
+      "slot": 158,
+      "en": "Have you? But you were in a karate or judo tournament, weren't you?",
+      "flat": 159
+    },
+    {
+      "id": "name01_02.022",
+      "speaker": 102,
+      "slot": 208,
+      "en": "A karate or judo tournament?"
+    },
+    {
+      "id": "name01_02.023",
+      "speaker": 102,
+      "slot": 220,
+      "en": "(I don't remember entering anything like that...)"
+    },
+    {
+      "id": "name01_02.024",
+      "speaker": 102,
+      "slot": 117,
+      "en": "...Oh!"
+    },
+    {
+      "id": "name01_02.025",
+      "speaker": 102,
+      "slot": 154,
+      "en": "Come to think of it, I did compete once in middle school. The taekwondo coach asked me to.",
+      "flat": 155
+    },
+    {
+      "id": "name01_02.026",
+      "speaker": 219,
+      "slot": 198,
+      "en": "The taekwondo club?"
+    },
+    {
+      "id": "name01_02.027",
+      "speaker": 102,
+      "slot": 131,
+      "en": "Yeah. They had almost no members left. They were about to lose the club, and nobody else knew taekwondo...",
+      "flat": 132
+    },
+    {
+      "id": "name01_02.028",
+      "speaker": 219,
+      "slot": 188,
+      "en": "Well, most people don't. Wait, you can do that too?",
+      "flat": 189
+    },
+    {
+      "id": "name01_02.029",
+      "speaker": 102,
+      "slot": 206,
+      "en": "Time was the one thing I had plenty of, so I tried all kinds of martial arts.",
+      "flat": 207
+    },
+    {
+      "id": "name01_02.030",
+      "speaker": 102,
+      "slot": 168,
+      "en": "Hold on. You looked into my past so thoroughly you even dug up a tournament I'd forgotten about?!",
+      "flat": 169
+    },
+    {
+      "id": "name01_02.031",
+      "speaker": 219,
+      "slot": 120,
+      "en": "...Well, naturally."
+    },
+    {
+      "id": "name01_02.032",
+      "speaker": 219,
+      "slot": 172,
+      "en": "Anyway, the sooner you take over Shishiku, the sooner you can live out your girls' school dream. So get to it!",
+      "flat": 173
+    },
+    {
+      "id": "name01_02.033",
+      "speaker": 102,
+      "slot": 151,
+      "en": "If I could do it that quickly, I wouldn't be having so much trouble..."
+    },
+    {
+      "id": "name01_02.034",
+      "speaker": 219,
+      "slot": 186,
+      "en": "Well, as you can see, I'm doing just fine. I could live like this forever.",
+      "flat": 187
+    },
+    {
+      "id": "name01_02.035",
+      "speaker": 102,
+      "slot": 221,
+      "en": "(I can't believe Hikaru-kun can just come right out and say that...)",
+      "flat": 222
+    },
+    {
+      "id": "name01_02.036",
+      "speaker": 219,
+      "slot": 147,
+      "en": "Now then, going straight home would be boring. I think I'll stop by the nail salon first.",
+      "flat": 148
+    },
+    {
+      "id": "name01_02.037",
+      "speaker": 102,
+      "slot": 138,
+      "en": "Huh? The nail salon?!"
+    },
+    {
+      "id": "name01_02.038",
+      "speaker": 219,
+      "slot": 152,
+      "en": "Yep. Nothing flashy, of course, but a girl's got to keep her nails neat or she might as well hand in her girl card.",
+      "flat": 153
+    },
+    {
+      "id": "name01_02.039",
+      "speaker": 219,
+      "slot": 195,
+      "en": "You run along home and lift some weights or something. Bye!",
+      "flat": 196
+    },
+    {
+      "id": "name01_02.040",
+      "speaker": 102,
+      "slot": 118,
+      "en": "...Why does Hikaru-kun get to have so much fun? Ugh, I really do resent him!",
+      "flat": 119
+    }
+  ]
+}

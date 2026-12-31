@@ -1,0 +1,58 @@
+{
+  "name": "kai0_4_07_1toto_01.ks",
+  "offset": 68435,
+  "head": 684,
+  "size": 12385,
+  "count": 340,
+  "tag": "0xd7c537e273accf6b",
+  "source_sha256": "cedcff07e9a20ab135e4db707b1a5f5d35a11ef998e66d9eb5e3595301cb3ed7",
+  "labels": {
+    "332": "Minowa"
+  },
+  "rows": [
+    {
+      "id": "repstart.001",
+      "speaker": 332,
+      "slot": 307,
+      "en": "Yo, Hikaru!"
+    },
+    {
+      "id": "repstart.002",
+      "speaker": 258,
+      "slot": 306,
+      "en": "You look happy, Totomaru."
+    },
+    {
+      "id": "repstart.003",
+      "speaker": 332,
+      "slot": 303,
+      "en": "Summer's almost here! Don't you get pumped when it starts getting hot out?",
+      "flat": 304
+    },
+    {
+      "id": "repstart.004",
+      "speaker": 258,
+      "slot": 337,
+      "en": "(Do I?)"
+    },
+    {
+      "id": "repstart.005",
+      "speaker": 258,
+      "slot": 308,
+      "en": "It's better than being cold."
+    },
+    {
+      "id": "repstart.006",
+      "speaker": 332,
+      "slot": 305,
+      "en": "Right?"
+    },
+    {
+      "id": "repstart.007",
+      "speaker": 258,
+      "slot": 338,
+      "en": "(Talking to Totomaru's fun. I'll ask him something else.)",
+      "flat": 339
+    }
+  ]
+}

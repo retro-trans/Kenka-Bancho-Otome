@@ -1,0 +1,974 @@
+{
+  "set": 6,
+  "rows": [
+    {
+      "index": 0,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            1407,
+            634,
+            1216
+          ],
+          "parts": [
+            "My heart",
+            "won't stop",
+            "pounding."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            469,
+            350,
+            311
+          ],
+          "parts": [
+            "Actually,",
+            "I love",
+            "that roar."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            633,
+            667,
+            245
+          ],
+          "parts": [
+            "My pound",
+            "is hearting",
+            "so hard!"
+          ]
+        },
+        {
+          "score": 2,
+          "slots": [
+            25,
+            426,
+            61
+          ],
+          "parts": [
+            "Ari, ori,",
+            "haberi,",
+            "imasokari."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            189,
+            1222,
+            1125
+          ],
+          "parts": [
+            "Tell me",
+            "what I'm",
+            "feeling."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            188,
+            1225,
+            1120
+          ],
+          "parts": [
+            "I'll show you",
+            "the power",
+            "of justice."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            186,
+            1696,
+            448
+          ],
+          "parts": [
+            "I still",
+            "don't get",
+            "the appeal."
+          ]
+        },
+        {
+          "score": 2,
+          "slots": [
+            24,
+            1115,
+            1114
+          ],
+          "parts": [
+            "Shoot me",
+            "if you can,",
+            "you idiot!"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            299,
+            1464,
+            1058
+          ],
+          "parts": [
+            "You make me",
+            "blush when",
+            "you stare."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            292,
+            1463,
+            427
+          ],
+          "parts": [
+            "Once found,",
+            "it sticks",
+            "out."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            261,
+            1327,
+            931
+          ],
+          "parts": [
+            "I spotted",
+            "it way",
+            "off course."
+          ]
+        },
+        {
+          "score": 2,
+          "slots": [
+            1393,
+            1319,
+            896
+          ],
+          "parts": [
+            "Love works",
+            "in mysterious",
+            "ways."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            404,
+            1035,
+            11
+          ],
+          "parts": [
+            "Somehow",
+            "my heart",
+            "feels warm."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            407,
+            1059,
+            29
+          ],
+          "parts": [
+            "I think",
+            "I'm still",
+            "breathing."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            393,
+            1422,
+            1152
+          ],
+          "parts": [
+            "Something",
+            "heated up",
+            "the core."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            394,
+            1061,
+            969
+          ],
+          "parts": [
+            "Nothing's",
+            "colder than",
+            "that sore spot."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            1527,
+            314,
+            952
+          ],
+          "parts": [
+            "Just talking",
+            "to you makes",
+            "me happy."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1532,
+            485,
+            1199
+          ],
+          "parts": [
+            "Talk all day,",
+            "but is it",
+            "fun?"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1529,
+            422,
+            907
+          ],
+          "parts": [
+            "Did admitting",
+            "it make you",
+            "glad?"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1540,
+            347,
+            951
+          ],
+          "parts": [
+            "Look it up",
+            "and jump",
+            "for joy."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            891,
+            773,
+            949
+          ],
+          "parts": [
+            "Do you",
+            "hate",
+            "me?"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1543,
+            666,
+            583
+          ],
+          "parts": [
+            "Am I",
+            "pretty,",
+            "everyone?"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            893,
+            19,
+            1213
+          ],
+          "parts": [
+            "Is the gent",
+            "upset about",
+            "that?"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            892,
+            1146,
+            950
+          ],
+          "parts": [
+            "Is the king",
+            "picking on",
+            "me again?"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            887,
+            1656,
+            624
+          ],
+          "parts": [
+            "It hurts",
+            "too much",
+            "to fight you."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            135,
+            871,
+            623
+          ],
+          "parts": [
+            "I bet",
+            "I'll win",
+            "by a draw!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            134,
+            305,
+            622
+          ],
+          "parts": [
+            "Folding",
+            "so neatly",
+            "is lucky!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            825,
+            306,
+            742
+          ],
+          "parts": [
+            "Cut it",
+            "and you'll",
+            "be cursed!"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            201,
+            477,
+            632
+          ],
+          "parts": [
+            "Could this",
+            "be my heart",
+            "fluttering?!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            561,
+            444,
+            1008
+          ],
+          "parts": [
+            "Am I",
+            "being ignored",
+            "again?!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1139,
+            1652,
+            358
+          ],
+          "parts": [
+            "Did I mix up",
+            "the dates",
+            "and panic?!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            911,
+            478,
+            362
+          ],
+          "parts": [
+            "Hello?",
+            "Who is",
+            "this?!"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            1224,
+            1246,
+            741
+          ],
+          "parts": [
+            "I want to",
+            "tell you",
+            "how I feel."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1226,
+            827,
+            1331
+          ],
+          "parts": [
+            "I'm heading",
+            "for the ticket",
+            "booth."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1223,
+            918,
+            1197
+          ],
+          "parts": [
+            "I'll master",
+            "the basics",
+            "of squares."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1220,
+            1313,
+            1249
+          ],
+          "parts": [
+            "I'm looking",
+            "for true",
+            "sincerity."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            138,
+            1347,
+            1065
+          ],
+          "parts": [
+            "That glare",
+            "of yours",
+            "hurts."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            580,
+            333,
+            1067
+          ],
+          "parts": [
+            "A fox",
+            "tricked me.",
+            "How awful!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            579,
+            116,
+            1322
+          ],
+          "parts": [
+            "A woodpecker",
+            "bit me.",
+            "Ouch!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            909,
+            486,
+            943
+          ],
+          "parts": [
+            "A massage",
+            "in a smoke room",
+            "feels odd."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            178,
+            1654,
+            1386
+          ],
+          "parts": [
+            "We can't",
+            "leave things",
+            "like this!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            662,
+            1589,
+            1089
+          ],
+          "parts": [
+            "Mom's",
+            "too tall",
+            "to bend!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            941,
+            745,
+            1601
+          ],
+          "parts": [
+            "My type?",
+            "I won't",
+            "give chase!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1166,
+            903,
+            382
+          ],
+          "parts": [
+            "This isn't",
+            "about the",
+            "leaves!"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            482,
+            1596,
+            302
+          ],
+          "parts": [
+            "I want to",
+            "get closer",
+            "to you!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            136,
+            766,
+            382
+          ],
+          "parts": [
+            "I'm sure",
+            "that won't",
+            "hurt!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            506,
+            1597,
+            1186
+          ],
+          "parts": [
+            "Come on,",
+            "get over",
+            "here!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            487,
+            1598,
+            1325
+          ],
+          "parts": [
+            "It's blurry",
+            "up close.",
+            "Ow!"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            1070,
+            1594,
+            1078
+          ],
+          "parts": [
+            "I'll fight",
+            "with all",
+            "my heart!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1636,
+            326,
+            491
+          ],
+          "parts": [
+            "Put some",
+            "weights",
+            "on me!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1045,
+            1526,
+            1214
+          ],
+          "parts": [
+            "Tell me",
+            "a story and",
+            "I'll sing!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1661,
+            1570,
+            1373
+          ],
+          "parts": [
+            "Once it's",
+            "beyond funny,",
+            "I'll laugh!"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            775,
+            651,
+            545
+          ],
+          "parts": [
+            "Do you really",
+            "know how",
+            "I feel?"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1592,
+            665,
+            1678
+          ],
+          "parts": [
+            "Just chewing",
+            "on a",
+            "mint."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1248,
+            629,
+            194
+          ],
+          "parts": [
+            "I'm sulking",
+            "inside my",
+            "tent."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1690,
+            664,
+            1346
+          ],
+          "parts": [
+            "A cape",
+            "for an",
+            "elopement?"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            800,
+            387,
+            1181
+          ],
+          "parts": [
+            "No joke.",
+            "I mean",
+            "every word."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1275,
+            218,
+            1172
+          ],
+          "parts": [
+            "He's only",
+            "here for",
+            "the comedy."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1339,
+            463,
+            1179
+          ],
+          "parts": [
+            "Turns out",
+            "you're not",
+            "serious."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1377,
+            224,
+            1171
+          ],
+          "parts": [
+            "We write",
+            "notes, then",
+            "a book."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            891,
+            772,
+            1295
+          ],
+          "parts": [
+            "You're",
+            "special",
+            "to me!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            724,
+            890,
+            1312
+          ],
+          "parts": [
+            "I'm your",
+            "student",
+            "now!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1144,
+            16,
+            783
+          ],
+          "parts": [
+            "I was your",
+            "teacher",
+            "once!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            836,
+            1712,
+            1492
+          ],
+          "parts": [
+            "I used to",
+            "be your",
+            "parent!"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            135,
+            202,
+            1624
+          ],
+          "parts": [
+            "I'm sure",
+            "this is",
+            "fate."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            481,
+            163,
+            1625
+          ],
+          "parts": [
+            "Here it",
+            "all comes down",
+            "to luck."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            505,
+            156,
+            1626
+          ],
+          "parts": [
+            "At last,",
+            "he's a",
+            "driver."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            256,
+            168,
+            1623
+          ],
+          "parts": [
+            "This side",
+            "has always been",
+            "a playground."
+          ]
+        }
+      ]
+    }
+  ]
+}

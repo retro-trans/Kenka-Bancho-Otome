@@ -1,0 +1,485 @@
+{
+  "name": "konp_01_12_fren.ks",
+  "offset": 58263,
+  "head": 455,
+  "size": 14837,
+  "count": 226,
+  "tag": "0x2b3956142a88ebbb",
+  "source_sha256": "84e92e1b3320a347e2fc10be0f1e52b55507c1222b9f01819e2444506e85f31a",
+  "labels": {
+    "178": "Konparu"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": null,
+      "slot": 171,
+      "en": "I might live with Hikaru and Sakaguchi-san, but this was my first time spending the night at a boy's house.",
+      "flat": 172
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": null,
+      "slot": 179,
+      "en": "I was still a bundle of nerves after the lights went out. Only when I burrowed under the covers did I finally start to relax.",
+      "flat": 180
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 82,
+      "slot": 199,
+      "en": "(Come to think of it, I've never stayed over at a friend's house either. I mean, I didn't have any friends...)",
+      "flat": 200
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 82,
+      "slot": 218,
+      "en": "(Friends, huh... If I'm staying at his house, we're definitely friends. Maybe even best friends?!)",
+      "flat": 219
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 82,
+      "slot": 203,
+      "en": "(That'd be embarrassing if I was the only one who thought so...)",
+      "flat": 204
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 82,
+      "slot": 116,
+      "en": "Whoa?!"
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 178,
+      "slot": 150,
+      "en": "Hm? You're still awake?"
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 82,
+      "slot": 169,
+      "en": "So are you, Konparu-kun."
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 178,
+      "slot": 148,
+      "en": "Good timing, then. Sorry, but mind if I sleep in here? The kids are all over the place in their sleep.",
+      "flat": 149
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 82,
+      "slot": 191,
+      "en": "(Whaaaat?! I know Konparu-kun thinks I'm a guy, so it's fine for him...)",
+      "flat": 192
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 82,
+      "slot": 210,
+      "en": "(But having a boy sleeping right next to me is a problem! A BIG problem!!)",
+      "flat": 211
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 82,
+      "slot": 205,
+      "en": "(And of course I can't tell him that. What do I do? What do I do...?!)",
+      "flat": 206
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 82,
+      "slot": 119,
+      "en": "Um, uh...!"
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 178,
+      "slot": 112,
+      "en": "Oh, I'll sleep over on this side."
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 82,
+      "slot": 186,
+      "en": "(Oh, that's farther away than I thought... But we're still in the same room!)",
+      "flat": 187
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 178,
+      "slot": 123,
+      "en": "You're not tired yet? You really do have stamina.",
+      "flat": 124
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 82,
+      "slot": 128,
+      "en": "Th-That's not quite it...!"
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 82,
+      "slot": 188,
+      "en": "(Oh, well... I guess I'll just have to brace myself...)"
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 178,
+      "slot": 170,
+      "en": "Hm? Something wrong?"
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 82,
+      "slot": 101,
+      "en": "...No... Um, I was just thinking about how much fun I had today. I guess I'm too excited to sleep...",
+      "flat": 102
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 178,
+      "slot": 158,
+      "en": "You're like a little kid. ...Come to think of it, didn't you say you'd never celebrated Christmas with your family?",
+      "flat": 159
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 82,
+      "slot": 117,
+      "en": "Yeah. I'd seen it on TV and in books, and I always wanted to try doing something like that.",
+      "flat": 118
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 82,
+      "slot": 142,
+      "en": "So, honestly, I did want to do it for Minoru-kun, but maybe I wanted it for myself too... Sorry.",
+      "flat": 143
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 178,
+      "slot": 131,
+      "en": "I see. Well, Minoru had a good time either way. What's wrong with that?",
+      "flat": 132
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 82,
+      "slot": 113,
+      "en": "Ahaha... You think so?"
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 82,
+      "slot": 224,
+      "en": "(Konparu-kun and his family are so kind. Maybe I let them spoil me a little.)",
+      "flat": 225
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 82,
+      "slot": 212,
+      "en": "(When I'm with them, I feel like part of the family, even if it's only for a moment. It's so warm.)",
+      "flat": 213
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 178,
+      "slot": 97,
+      "en": "...Three years ago, when my father died in a traffic accident..."
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 178,
+      "slot": 114,
+      "en": "It was so sudden, all I felt was shock. Mom and the kids cried all the time. Nobody smiled anymore.",
+      "flat": 115
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 82,
+      "slot": 109,
+      "en": "...!"
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 178,
+      "slot": 151,
+      "en": "We didn't have it in us to celebrate Christmas or New Year's... For birthdays, we went through the motions. That was all.",
+      "flat": 152
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 178,
+      "slot": 154,
+      "en": "It wasn't until this year that we had some breathing room. I got my job in the spring, and that took some of the strain off us, money and otherwise.",
+      "flat": 155
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 178,
+      "slot": 135,
+      "en": "After that, the kids started getting back to their old selves. We could smile again without forcing it... I think all we needed was a little push.",
+      "flat": 136
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 178,
+      "slot": 140,
+      "en": "So I'm glad you suggested we celebrate Christmas. We almost missed an important chance.",
+      "flat": 141
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 178,
+      "slot": 162,
+      "en": "A chance for our family to be the way we used to be..."
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 82,
+      "slot": 98,
+      "en": "......"
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 82,
+      "slot": 193,
+      "en": "(I knew his father had passed away, but I had no idea they'd been through all that...)",
+      "flat": 194
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 178,
+      "slot": 144,
+      "en": "So you have nothing to apologize for. I don't know how many times I'd have to thank you for it to be enough.",
+      "flat": 145
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 178,
+      "slot": 167,
+      "en": "I only went to Shishiku because Mom insisted I at least finish high school. I didn't think I'd have time to make friends.",
+      "flat": 168
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 178,
+      "slot": 121,
+      "en": "Part of me thought if you got Shishiku under control, I could stay out of fights.",
+      "flat": 122
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 178,
+      "slot": 153,
+      "en": "Looking back, that was pretty selfish of me."
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 82,
+      "slot": 129,
+      "en": "N-No, it wasn't! I had my own selfish reasons for deciding to take over Shishiku...",
+      "flat": 130
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 82,
+      "slot": 207,
+      "en": "(Well, Hikaru's reasons, actually.)"
+    },
+    {
+      "id": "dummy1.044",
+      "speaker": 178,
+      "slot": 103,
+      "en": "...Well, I've only made it this far thanks to the friends I never expected to make. I'm grateful to you. To everyone.",
+      "flat": 104
+    },
+    {
+      "id": "dummy1.045",
+      "speaker": 178,
+      "slot": 160,
+      "en": "When Minoru had his accident, it brought back the day Dad died, and...",
+      "flat": 161
+    },
+    {
+      "id": "dummy1.046",
+      "speaker": 82,
+      "slot": 185,
+      "en": "(Oh...)"
+    },
+    {
+      "id": "dummy1.047",
+      "speaker": 178,
+      "slot": 165,
+      "en": "I was out of my mind with worry. All I wanted was to save Minoru. I'd made up my mind I was going to protect my family.",
+      "flat": 166
+    },
+    {
+      "id": "dummy1.048",
+      "speaker": 178,
+      "slot": 163,
+      "en": "I thought nothing mattered to me outside my family...",
+      "flat": 164
+    },
+    {
+      "id": "dummy1.049",
+      "speaker": 178,
+      "slot": 137,
+      "en": "But you still helped me. So did the others. And you're the one who brought us all together.",
+      "flat": 138
+    },
+    {
+      "id": "dummy1.050",
+      "speaker": 178,
+      "slot": 156,
+      "en": "If our positions were reversed, I could never have done what you did. I really do think you're incredible.",
+      "flat": 157
+    },
+    {
+      "id": "dummy1.051",
+      "speaker": 82,
+      "slot": 139,
+      "en": "I'm... really not..."
+    },
+    {
+      "id": "dummy1.052",
+      "speaker": 82,
+      "slot": 216,
+      "en": "(I had no idea... Behind Konparu-kun's drive to protect his family were those painful memories and a promise he was determined to keep.)",
+      "flat": 217
+    },
+    {
+      "id": "dummy1.053",
+      "speaker": 82,
+      "slot": 214,
+      "en": "(Now I know he meant it when he said he'd give up his dream of being world champion. He really would've done it for his family.)",
+      "flat": 215
+    },
+    {
+      "id": "dummy1.054",
+      "speaker": 82,
+      "slot": 105,
+      "en": "...I'm sorry I said all those things without knowing any of this...",
+      "flat": 106
+    },
+    {
+      "id": "dummy1.055",
+      "speaker": 178,
+      "slot": 125,
+      "en": "You really like apologizing, don't you? After all that, the least you can do is take the compliment.",
+      "flat": 126
+    },
+    {
+      "id": "dummy1.056",
+      "speaker": 82,
+      "slot": 110,
+      "en": "Oh, um, right... Okay. Thank you.",
+      "flat": 111
+    },
+    {
+      "id": "dummy1.057",
+      "speaker": 82,
+      "slot": 146,
+      "en": "But I've been wanting to thank you too. I have so much fun with your family, Konparu-kun. It makes me think, \"So this is what a family feels like.\"",
+      "flat": 147
+    },
+    {
+      "id": "dummy1.058",
+      "speaker": 178,
+      "slot": 133,
+      "en": "I see. Then come over anytime and play with the kids. I know they'd love that.",
+      "flat": 134
+    },
+    {
+      "id": "dummy1.059",
+      "speaker": 82,
+      "slot": 99,
+      "en": "...Yeah. I will.",
+      "flat": 100
+    },
+    {
+      "id": "dummy1.060",
+      "speaker": 178,
+      "slot": 107,
+      "en": "...Sorry I kept you up. I wanted to thank you properly.",
+      "flat": 108
+    },
+    {
+      "id": "dummy1.061",
+      "speaker": 178,
+      "slot": 127,
+      "en": "Well, it's been a long day. Good night."
+    },
+    {
+      "id": "dummy1.062",
+      "speaker": 82,
+      "slot": 120,
+      "en": "Good night..."
+    },
+    {
+      "id": "dummy1.063",
+      "speaker": 82,
+      "slot": 183,
+      "en": "(How many more times in my life will I meet a friend who'll say things like that to me?)",
+      "flat": 184
+    },
+    {
+      "id": "dummy1.064",
+      "speaker": 82,
+      "slot": 189,
+      "en": "(Maybe never again. I'm not the only one who feels this way. I could hear it in every word Konparu-kun said.)",
+      "flat": 190
+    },
+    {
+      "id": "dummy1.065",
+      "speaker": 82,
+      "slot": 195,
+      "en": "(He told me things he'd kept to himself all this time. Things he wouldn't want to talk about with anyone outside his family.)",
+      "flat": 196
+    },
+    {
+      "id": "dummy1.066",
+      "speaker": 82,
+      "slot": 222,
+      "en": "(He really thinks of me as a friend, and he's grateful to me from the bottom of his heart.)",
+      "flat": 223
+    },
+    {
+      "id": "dummy1.067",
+      "speaker": 82,
+      "slot": 197,
+      "en": "(And hearing how much he means it... makes me want to give him just as much in return.)",
+      "flat": 198
+    },
+    {
+      "id": "dummy1.068",
+      "speaker": 82,
+      "slot": 201,
+      "en": "(Maybe this is what it feels like to be best friends.)",
+      "flat": 202
+    },
+    {
+      "id": "dummy1.069",
+      "speaker": 82,
+      "slot": 208,
+      "en": "(No matter what happens, I can trust Konparu-kun. And I know he'll trust me too.)",
+      "flat": 209
+    },
+    {
+      "id": "dummy1.070",
+      "speaker": 82,
+      "slot": 220,
+      "en": "(So this is what it means to be true friends... For the first time, I understand.)",
+      "flat": 221
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "name": "kai0_2_05_3kira_02.ks",
+  "offset": 67667,
+  "head": 688,
+  "size": 12544,
+  "count": 342,
+  "tag": "0xef3e44cccfd002bd",
+  "source_sha256": "0d81887002a3f21690438d6098757a22f8f04919ce95a592ad4e7db881fdfcb1",
+  "labels": {
+    "322": "Kira"
+  },
+  "rows": [
+    {
+      "id": "repstart.001",
+      "speaker": 322,
+      "slot": 304,
+      "en": "..."
+    },
+    {
+      "id": "repstart.002",
+      "speaker": 261,
+      "slot": 338,
+      "en": "(Kira-senpai's looking at me. I wonder why...)",
+      "flat": 339
+    },
+    {
+      "id": "repstart.003",
+      "speaker": 261,
+      "slot": 340,
+      "en": "(I doubt I'd get much of an answer if I asked. He hardly says a word...)",
+      "flat": 341
+    },
+    {
+      "id": "repstart.004",
+      "speaker": 322,
+      "slot": 306,
+      "en": "You're frowning."
+    },
+    {
+      "id": "repstart.005",
+      "speaker": 261,
+      "slot": 305,
+      "en": "Huh?! Oh, um..."
+    },
+    {
+      "id": "repstart.006",
+      "speaker": 261,
+      "slot": 336,
+      "en": "(Maybe I'll strike up a conversation and see what I can find out.)",
+      "flat": 337
+    }
+  ]
+}

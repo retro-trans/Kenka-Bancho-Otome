@@ -1,0 +1,74 @@
+{
+  "name": "kai1_3_06_1toto_01.ks",
+  "offset": 13694,
+  "head": 177,
+  "size": 2286,
+  "count": 87,
+  "tag": "0xf5e3f11db3c03688",
+  "source_sha256": "4d5bd83b116fcc0cf7a169a666b1fb13286ad8cbf4513dce04810041aa8edd50",
+  "labels": {
+    "83": "Minowa"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 50,
+      "slot": 76,
+      "en": "It's been two months since we met, Totomaru. We've been through a lot. Have I been a good friend to you?",
+      "flat": 77
+    },
+    {
+      "id": "start.002",
+      "speaker": 83,
+      "slot": 72,
+      "en": "Of course you have! I'm seriously grateful to you.",
+      "flat": 73
+    },
+    {
+      "id": "start.003",
+      "speaker": 50,
+      "slot": 74,
+      "en": "Grateful?"
+    },
+    {
+      "id": "start.004",
+      "speaker": 83,
+      "slot": 65,
+      "en": "Yeah. We only got things sorted out with Tatsuo because you and Konparu helped me.",
+      "flat": 66
+    },
+    {
+      "id": "start.005",
+      "speaker": 83,
+      "slot": 71,
+      "en": "I owe you big time, man."
+    },
+    {
+      "id": "start.006",
+      "speaker": 50,
+      "slot": 75,
+      "en": "Totomaru..."
+    },
+    {
+      "id": "start.007",
+      "speaker": 83,
+      "slot": 78,
+      "en": "Things didn't work out with Tatsuo, but I want 'em to work out with you... No, I know they will.",
+      "flat": 79
+    },
+    {
+      "id": "start.008",
+      "speaker": 83,
+      "slot": 69,
+      "en": "So, Hikaru. I'm counting on you to stick with me.",
+      "flat": 70
+    },
+    {
+      "id": "start.009",
+      "speaker": 50,
+      "slot": 67,
+      "en": "Of course! And I'm counting on you, too!",
+      "flat": 68
+    }
+  ]
+}

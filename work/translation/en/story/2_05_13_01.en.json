@@ -1,0 +1,260 @@
+{
+  "name": "2_05_13_01.ks",
+  "offset": 69763,
+  "head": 391,
+  "size": 6400,
+  "count": 194,
+  "tag": "0x31798433a8ca9eaa",
+  "source_sha256": "baf26cabf3da4e21c6692d4d228abc9b36e5634d45359c25c8e71b30b8b61d08",
+  "labels": {
+    "182": "Konparu",
+    "179": "Minowa",
+    "191": "1st Year A",
+    "192": "1st Year B",
+    "181": "Hebikawa",
+    "193": "???"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 100,
+      "slot": 137,
+      "en": "Morning, Totomaru, Konparu-kun."
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 182,
+      "slot": 160,
+      "en": "Yesterday was rough. Still, I'm glad we put an end to the pin hunt.",
+      "flat": 161
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 100,
+      "slot": 129,
+      "en": "Yeah, now I can take my exams in peace. ...Even if I did cram everything into one night.",
+      "flat": 130
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 179,
+      "slot": 151,
+      "en": "Ah, we'll be fine! Remember that handout? They said half the questions would come straight off it.",
+      "flat": 152
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 182,
+      "slot": 119,
+      "en": "...That's Shishiku for you."
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 100,
+      "slot": 146,
+      "en": "Haha, it sure is."
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 179,
+      "slot": 149,
+      "en": "And hey, if you still gotta take a makeup exam, I'll tutor you!",
+      "flat": 150
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 100,
+      "slot": 132,
+      "en": "Huh? That's not helping!"
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 191,
+      "slot": 167,
+      "en": "H-hey, it's Hikaru Onigashima!"
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 192,
+      "slot": 126,
+      "en": "Whoa, seriously?!"
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 100,
+      "slot": 190,
+      "en": "(It's those guys who picked a fight with us the other day!)"
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 179,
+      "slot": 124,
+      "en": "What? Hikaru stepped up as our leader and put a stop to the pin hunt.",
+      "flat": 125
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 182,
+      "slot": 157,
+      "en": "Still got a problem with him?"
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 191,
+      "slot": 141,
+      "en": "N-no! Word's gotten around that Onigashima protected Shishiku!",
+      "flat": 142
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 192,
+      "slot": 158,
+      "en": "Heard he took down the ringleader, too. We were just saying we gotta give him his due.",
+      "flat": 159
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 191,
+      "slot": 135,
+      "en": "Yeah! He might not look like much, but the guy's got a hell of a punch! We're with you, Hikaru-kun!",
+      "flat": 136
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 100,
+      "slot": 147,
+      "en": "H-Hikaru-kun...?"
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 179,
+      "slot": 143,
+      "en": "Man, these guys sure change their tune fast."
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 181,
+      "slot": 148,
+      "en": "Well, well. All three of you walking to school together today?",
+      "display": 193
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 179,
+      "slot": 163,
+      "en": "Snake...!"
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 100,
+      "slot": 165,
+      "en": "Snake-kun. I took care of it, just like I promised. Here's your pin back.",
+      "flat": 166
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 181,
+      "slot": 120,
+      "en": "Aw, too bad. I was gonna take your place once you fell from grace.",
+      "flat": 121
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 181,
+      "slot": 155,
+      "en": "Well, if you've sorted it out, I guess I have to admit it.",
+      "flat": 156
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 100,
+      "slot": 133,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 181,
+      "slot": 122,
+      "en": "Fact is, you protected Shishiku. So I guess it's official. You're the top first-year in my book, too.",
+      "flat": 123
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 182,
+      "slot": 162,
+      "en": "You mean it?"
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 181,
+      "slot": 153,
+      "en": "Can't promise I'll stay in line forever, though.",
+      "flat": 154
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 100,
+      "slot": 131,
+      "en": "What?"
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 181,
+      "slot": 144,
+      "en": "Kidding. If anyone tries to start a rebellion, I'll be the one to crush 'em this time.",
+      "flat": 145
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 100,
+      "slot": 164,
+      "en": "Thanks, Snake-kun."
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 181,
+      "slot": 134,
+      "en": "Yeah. See ya."
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 179,
+      "slot": 127,
+      "en": "Whoa... Was that really Snake? It's kinda freaky how different he is.",
+      "flat": 128
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 182,
+      "slot": 140,
+      "en": "Yeah..."
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 100,
+      "slot": 186,
+      "en": "(So I guess I've won the first-years over at last, right?)",
+      "flat": 187
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 179,
+      "slot": 138,
+      "en": "All right! Just the exams left! Let's go, guys!",
+      "flat": 139
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 100,
+      "slot": 188,
+      "en": "(Totomaru's acting like his usual self. Is he over what happened with Tatsuo-kun?)",
+      "flat": 189
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 100,
+      "slot": 185,
+      "en": "(I get the feeling he's forcing it a little, though...)"
+    }
+  ]
+}

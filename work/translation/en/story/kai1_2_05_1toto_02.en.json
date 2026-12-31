@@ -1,0 +1,152 @@
+{
+  "name": "kai1_2_05_1toto_02.ks",
+  "offset": 32899,
+  "head": 233,
+  "size": 3279,
+  "count": 115,
+  "tag": "0x81ce546dc0722a60",
+  "source_sha256": "4506f6d41539e29755795690405264a3e925ea0a7b2f41f527783215fc2a448a",
+  "labels": {
+    "110": "Minowa"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 63,
+      "slot": 103,
+      "en": "What's your family like, Totomaru?"
+    },
+    {
+      "id": "start.002",
+      "speaker": 110,
+      "slot": 101,
+      "en": "My family? Hmm, pretty normal."
+    },
+    {
+      "id": "start.003",
+      "speaker": 110,
+      "slot": 97,
+      "en": "We get along... okay, I guess. Yeah, we're good."
+    },
+    {
+      "id": "start.004",
+      "speaker": 63,
+      "slot": 104,
+      "en": "Totomaru?"
+    },
+    {
+      "id": "start.005",
+      "speaker": 110,
+      "slot": 82,
+      "en": "Nah, it's nothing. I'm not going through some rebellious phase, but everyone clashes with their folks sometimes, right?",
+      "flat": 83
+    },
+    {
+      "id": "start.006",
+      "speaker": 63,
+      "slot": 100,
+      "en": "Rebellious phase? Oh, you mean like..."
+    },
+    {
+      "id": "select01.001",
+      "speaker": 63,
+      "slot": 102,
+      "en": "When you just want them to leave you alone?"
+    },
+    {
+      "id": "select01.002",
+      "speaker": 110,
+      "slot": 87,
+      "en": "Yeah, exactly! Happens to you too, right?"
+    },
+    {
+      "id": "select01.003",
+      "speaker": 63,
+      "slot": 99,
+      "en": "Me? I don't think so."
+    },
+    {
+      "id": "select01.004",
+      "speaker": 110,
+      "slot": 95,
+      "en": "Seriously?"
+    },
+    {
+      "id": "select01.005",
+      "speaker": 63,
+      "slot": 114,
+      "en": "(I never had parents to clash with in the first place.)"
+    },
+    {
+      "id": "select01.006",
+      "speaker": 63,
+      "slot": 90,
+      "en": "I'm a little jealous..."
+    },
+    {
+      "id": "select01.007",
+      "speaker": 110,
+      "slot": 93,
+      "en": "Huh? What's with that look? Something bothering you after all?",
+      "flat": 94
+    },
+    {
+      "id": "select01.008",
+      "speaker": 63,
+      "slot": 78,
+      "en": "Oh, no, nothing like that."
+    },
+    {
+      "id": "select02.001",
+      "speaker": 63,
+      "slot": 96,
+      "en": "When you don't want your underwear washed with theirs?"
+    },
+    {
+      "id": "dummy1.001",
+      "speaker": 110,
+      "slot": 91,
+      "en": "Huh? Isn't that something girls say to their dads?",
+      "flat": 92
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 63,
+      "slot": 81,
+      "en": "Oh! Is it?"
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 63,
+      "slot": 98,
+      "en": "It's just an example! I don't say that myself!"
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 110,
+      "slot": 79,
+      "en": "Oh, okay. For a second there I was worried you were a lot more sensitive than you look.",
+      "flat": 80
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 63,
+      "slot": 88,
+      "en": "No way! I don't have a care in the world!",
+      "flat": 89
+    },
+    {
+      "id": "select_end.001",
+      "speaker": 110,
+      "slot": 85,
+      "en": "Yeah? Well, if anything's bothering you, come talk to me right away.",
+      "flat": 86
+    },
+    {
+      "id": "select_end.002",
+      "speaker": 63,
+      "slot": 84,
+      "en": "Okay. I'll take you up on that if I need to."
+    }
+  ]
+}

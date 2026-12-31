@@ -1,0 +1,974 @@
+{
+  "set": 1,
+  "rows": [
+    {
+      "index": 0,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            184,
+            793,
+            111
+          ],
+          "parts": [
+            "I stake",
+            "it all",
+            "on this fist!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            191,
+            1639,
+            110
+          ],
+          "parts": [
+            "I won't",
+            "bet money",
+            "on fate."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            681,
+            756,
+            738
+          ],
+          "parts": [
+            "I'll leave",
+            "my insurance",
+            "to cramming."
+          ]
+        },
+        {
+          "score": 2,
+          "slots": [
+            1699,
+            559,
+            1004
+          ],
+          "parts": [
+            "Warblers",
+            "sing in",
+            "Heian-kyo."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            468,
+            767,
+            959
+          ],
+          "parts": [
+            "I'll",
+            "protect",
+            "everyone!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            17,
+            1195,
+            958
+          ],
+          "parts": [
+            "You'll",
+            "be saved by",
+            "a stick!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1170,
+            884,
+            954
+          ],
+          "parts": [
+            "You can",
+            "babysit",
+            "the future!"
+          ]
+        },
+        {
+          "score": 2,
+          "slots": [
+            1245,
+            1245,
+            1245
+          ],
+          "parts": [
+            "Guts!",
+            "Guts!",
+            "Guts!"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            686,
+            1708,
+            581
+          ],
+          "parts": [
+            "One punch",
+            "and you're",
+            "out cold!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            860,
+            1709,
+            900
+          ],
+          "parts": [
+            "I'll call",
+            "in an",
+            "old grad!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            820,
+            1711,
+            1401
+          ],
+          "parts": [
+            "I'll ask",
+            "if we're",
+            "good to go!"
+          ]
+        },
+        {
+          "score": 2,
+          "slots": [
+            919,
+            1392,
+            826
+          ],
+          "parts": [
+            "That's",
+            "the last",
+            "straw!"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            175,
+            1098,
+            870
+          ],
+          "parts": [
+            "Try",
+            "taking",
+            "this punch!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            36,
+            1106,
+            227
+          ],
+          "parts": [
+            "Oh!",
+            "My hand",
+            "is up!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            655,
+            1105,
+            6
+          ],
+          "parts": [
+            "Seriously,",
+            "go get",
+            "married!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            433,
+            1633,
+            519
+          ],
+          "parts": [
+            "Heh,",
+            "I'll see this",
+            "election out!"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            197,
+            1175,
+            1095
+          ],
+          "parts": [
+            "Now THIS",
+            "is a real",
+            "fist!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            676,
+            962,
+            1082
+          ],
+          "parts": [
+            "Turns out",
+            "I'm a",
+            "palm!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1076,
+            435,
+            1495
+          ],
+          "parts": [
+            "Honestly,",
+            "we're a",
+            "thumb!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1075,
+            932,
+            878
+          ],
+          "parts": [
+            "I'm",
+            "probably a",
+            "right hand!"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            276,
+            794,
+            1557
+          ],
+          "parts": [
+            "I'll take",
+            "that fight",
+            "at full power!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            20,
+            1278,
+            1559
+          ],
+          "parts": [
+            "I'll",
+            "buy that racket",
+            "for nothing."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            368,
+            1244,
+            1555
+          ],
+          "parts": [
+            "Which",
+            "Chinese dish",
+            "do we buy?"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            181,
+            795,
+            927
+          ],
+          "parts": [
+            "Sell",
+            "the bamboo",
+            "all at once?"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            165,
+            1218,
+            453
+          ],
+          "parts": [
+            "I'll",
+            "put a stop",
+            "to this!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            164,
+            1672,
+            1571
+          ],
+          "parts": [
+            "I bet",
+            "I can jump",
+            "over this!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            161,
+            1369,
+            470
+          ],
+          "parts": [
+            "I can",
+            "stand here",
+            "and choke!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            166,
+            1594,
+            1268
+          ],
+          "parts": [
+            "With high",
+            "hopes I can",
+            "erase it!"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            1342,
+            855,
+            869
+          ],
+          "parts": [
+            "A fair",
+            "fight?",
+            "You're on!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            84,
+            1371,
+            1108
+          ],
+          "parts": [
+            "Race",
+            "across town?",
+            "Be my guest!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            449,
+            1254,
+            1118
+          ],
+          "parts": [
+            "A straight",
+            "finish?",
+            "Attack!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            659,
+            984,
+            959
+          ],
+          "parts": [
+            "A rice wine",
+            "contest?",
+            "Defend!"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            467,
+            312,
+            1549
+          ],
+          "parts": [
+            "They're",
+            "counting on me.",
+            "I can't lose!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1363,
+            613,
+            442
+          ],
+          "parts": [
+            "My casual",
+            "speech is",
+            "a disaster."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            21,
+            1196,
+            30
+          ],
+          "parts": [
+            "It's on",
+            "the shelf",
+            "over there."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            192,
+            648,
+            1548
+          ],
+          "parts": [
+            "I keep",
+            "losing to",
+            "the pros."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            79,
+            1337,
+            768
+          ],
+          "parts": [
+            "Your",
+            "fight is",
+            "with me!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            858,
+            1109,
+            1621
+          ],
+          "parts": [
+            "I'll be late",
+            "for morning",
+            "class!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            837,
+            1356,
+            774
+          ],
+          "parts": [
+            "I'll check",
+            "front and",
+            "back!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            94,
+            798,
+            885
+          ],
+          "parts": [
+            "You can",
+            "examine",
+            "my stomach!"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            1062,
+            845,
+            492
+          ],
+          "parts": [
+            "Sorry,",
+            "but I'm",
+            "taking the win!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1055,
+            1157,
+            7
+          ],
+          "parts": [
+            "Excuse me,",
+            "let them",
+            "write it?"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            248,
+            1023,
+            38
+          ],
+          "parts": [
+            "Pardon me,",
+            "can you",
+            "wait a bit?"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1064,
+            1099,
+            531
+          ],
+          "parts": [
+            "Playing tough",
+            "paid off",
+            "in the end!"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            182,
+            771,
+            1665
+          ],
+          "parts": [
+            "Leave",
+            "this match",
+            "to me."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            187,
+            1389,
+            739
+          ],
+          "parts": [
+            "I must",
+            "meet this",
+            "warlord."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            183,
+            888,
+            881
+          ],
+          "parts": [
+            "I'd love",
+            "to match",
+            "your outfit."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            193,
+            1140,
+            946
+          ],
+          "parts": [
+            "Let's",
+            "start this club",
+            "tomorrow."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            1298,
+            679,
+            804
+          ],
+          "parts": [
+            "I won't let",
+            "a single one",
+            "get hurt!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1291,
+            684,
+            1308
+          ],
+          "parts": [
+            "Not one",
+            "blade of grass",
+            "will grow!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1293,
+            690,
+            1533
+          ],
+          "parts": [
+            "I can't",
+            "tell a single",
+            "story!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1296,
+            680,
+            382
+          ],
+          "parts": [
+            "There's",
+            "never anything",
+            "special!"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            849,
+            1318,
+            882
+          ],
+          "parts": [
+            "I'll win!",
+            "I swear it",
+            "as bancho!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            779,
+            983,
+            1703
+          ],
+          "parts": [
+            "Champion!",
+            "Rub it in",
+            "the ref's face!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            689,
+            1316,
+            1446
+          ],
+          "parts": [
+            "First prize!",
+            "I just saw",
+            "the mayor!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1640,
+            1317,
+            1241
+          ],
+          "parts": [
+            "Gold medal!",
+            "Mind your",
+            "number!"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            776,
+            48,
+            488
+          ],
+          "parts": [
+            "Time for me",
+            "to get serious",
+            "too."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            993,
+            883,
+            239
+          ],
+          "parts": [
+            "I got nervous",
+            "and made him",
+            "throw up."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1321,
+            971,
+            528
+          ],
+          "parts": [
+            "You're sick.",
+            "I'll let you",
+            "sleep."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1243,
+            737,
+            462
+          ],
+          "parts": [
+            "He's moody,",
+            "but let's",
+            "trust him."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            851,
+            354,
+            1519
+          ],
+          "parts": [
+            "Think you",
+            "can win?",
+            "Try me!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1471,
+            356,
+            1523
+          ],
+          "parts": [
+            "Is he looking?",
+            "Oh no!",
+            "It's an exam!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            671,
+            357,
+            98
+          ],
+          "parts": [
+            "Am I popular?",
+            "Who knows?",
+            "Let's find out."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1026,
+            355,
+            1521
+          ],
+          "parts": [
+            "Can't wait?",
+            "That's nuts!",
+            "Test run!"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            1550,
+            856,
+            236
+          ],
+          "parts": [
+            "I never",
+            "pick a fight",
+            "I can't win."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            670,
+            1314,
+            731
+          ],
+          "parts": [
+            "Popular",
+            "guys can't",
+            "help it."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            850,
+            586,
+            1034
+          ],
+          "parts": [
+            "I'm good at",
+            "fights I",
+            "can win."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            856,
+            1149,
+            1638
+          ],
+          "parts": [
+            "Victory",
+            "takes luck",
+            "and cash."
+          ]
+        }
+      ]
+    }
+  ]
+}

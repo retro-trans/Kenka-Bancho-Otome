@@ -1,0 +1,631 @@
+{
+  "name": "3_06_06_01.ks",
+  "offset": 176256,
+  "head": 640,
+  "size": 12977,
+  "count": 318,
+  "tag": "0x8498bafa76d68677",
+  "source_sha256": "896280e3798b64749adb09b66b3368f1a0706976b63dae2a5d7bf1eba89530c0",
+  "labels": {
+    "314": "2nd Year A",
+    "315": "2nd Year B",
+    "279": "Minowa",
+    "283": "Konparu",
+    "316": "3rd Year A",
+    "317": "3rd Year B",
+    "313": "1st Year A",
+    "262": "Students",
+    "286": "Houoh",
+    "281": "Kikukawa",
+    "282": "Kikukawa",
+    "267": "Maekawa",
+    "268": "Maekawa",
+    "272": "Kudo",
+    "273": "Kudo"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 143,
+      "slot": 306,
+      "en": "(Two days until the sports festival. We just have to make it through these last two days of the Death Parade.)",
+      "flat": 307
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 143,
+      "slot": 232,
+      "en": "All right! Let's give it our best again today!"
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 143,
+      "slot": 167,
+      "en": "...Wait, huh? Doesn't something feel different this morning?",
+      "flat": 168
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 314,
+      "slot": 165,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 315,
+      "slot": 165,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 143,
+      "slot": 311,
+      "en": "(The second-years are here, but nobody's attacking the first-years. In fact, they're all lined up in silence.)",
+      "flat": 312
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 143,
+      "slot": 305,
+      "en": "(What's going on?)"
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 279,
+      "slot": 186,
+      "en": "Hey, Hikaru!"
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 143,
+      "slot": 251,
+      "en": "Totomaru, Konparu-kun, what's going on? Why are the second-years all lined up?",
+      "flat": 252
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 283,
+      "slot": 172,
+      "en": "Look over there."
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 316,
+      "slot": 165,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 317,
+      "slot": 165,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 143,
+      "slot": 170,
+      "en": "Are those... third-years?!"
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 279,
+      "slot": 196,
+      "en": "Yeah. You hardly ever see a third-year here this early. And that's practically all of 'em.",
+      "flat": 197
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 143,
+      "slot": 301,
+      "en": "(This might be my first good look at the third-years. Even they're all lined up.)",
+      "flat": 302
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 283,
+      "slot": 225,
+      "en": "Standing in formation without a word. Almost like they're waiting for something.",
+      "flat": 226
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 143,
+      "slot": 173,
+      "en": "What in the world...?"
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 316,
+      "slot": 253,
+      "en": "He's here!"
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 317,
+      "slot": 187,
+      "en": "Hey, you guys bow, too!"
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 143,
+      "slot": 178,
+      "en": "Huh? Oh, right...!"
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 313,
+      "slot": 258,
+      "en": "Welcome back, Houoh-san!!",
+      "display": 262
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 143,
+      "slot": 289,
+      "en": "(Wait, Houoh?!)"
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 286,
+      "slot": 184,
+      "en": "Hey, what's gotten into you all? That's quite a reception.",
+      "flat": 185
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 279,
+      "slot": 171,
+      "en": "That's the top third-year, Houoh Onigashima!"
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 283,
+      "slot": 245,
+      "en": "The legend who took over Shishiku less than a month after he got here?",
+      "flat": 246
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 143,
+      "slot": 310,
+      "en": "(Houoh Onigashima... Hikaru-kun's older brother.)"
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 143,
+      "slot": 299,
+      "en": "(And if he's Hikaru-kun's older brother, I guess he's mine, too.)",
+      "flat": 300
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 143,
+      "slot": 291,
+      "en": "(A big brother, huh...)"
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 316,
+      "slot": 257,
+      "en": "Houoh-san, it's been ages!"
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 317,
+      "slot": 189,
+      "en": "Glad you're out, sir!"
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 143,
+      "slot": 290,
+      "en": "(Out?! As in, out of prison?!)"
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 286,
+      "slot": 182,
+      "en": "Hey, hey, what's this about getting out? Watch what you say. People'll get the wrong idea.",
+      "flat": 183
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 286,
+      "slot": 241,
+      "en": "I just went traveling for a bit, you know? Though thanks to that, I'm stuck doing another year at Shishiku.",
+      "flat": 242
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 286,
+      "slot": 203,
+      "en": "So how's school? Same as ever? It's about time for the Fight Festival, isn't it?",
+      "flat": 204
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 316,
+      "slot": 206,
+      "en": "Yes, sir. Doesn't concern us third-years, but it's that time before the sports festival when the second-years crush the first-years.",
+      "flat": 207
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 286,
+      "slot": 213,
+      "en": "Haha, the Death Parade. Brings back memories. Hey, second-years! How's the new crop?",
+      "flat": 214
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 281,
+      "slot": 208,
+      "en": "They're a cocky bunch this year, sir! Gotta stay on our toes. Makes crushing 'em all the more satisfying.",
+      "display": 282,
+      "flat": 209
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 286,
+      "slot": 194,
+      "en": "Yeah? Glad we've got some spirited kids this year. Though that makes me worry about my little brother even more.",
+      "flat": 195
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 286,
+      "slot": 233,
+      "en": "He's always been hopeless in a fight.",
+      "flat": 234
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 267,
+      "slot": 230,
+      "en": "Aw, come on, what are you talking about? He's your little brother, all right. He's the top first-year now!",
+      "display": 268,
+      "flat": 231
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 286,
+      "slot": 240,
+      "en": "What?"
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 143,
+      "slot": 259,
+      "en": "!"
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 281,
+      "slot": 190,
+      "en": "He took down the toughest guys in his year and even beat a rival school that picked a fight with Shishiku.",
+      "display": 282,
+      "flat": 191
+    },
+    {
+      "id": "dummy1.044",
+      "speaker": 286,
+      "slot": 198,
+      "en": "Is that true?"
+    },
+    {
+      "id": "dummy1.045",
+      "speaker": 272,
+      "slot": 174,
+      "en": "Sure is. He's the top first-year in every sense of the word.",
+      "display": 273
+    },
+    {
+      "id": "dummy1.046",
+      "speaker": 286,
+      "slot": 169,
+      "en": "Our Hikaru...?"
+    },
+    {
+      "id": "dummy1.047",
+      "speaker": 143,
+      "slot": 287,
+      "en": "(Oh no! He might figure out I'm a fake...!)",
+      "flat": 288
+    },
+    {
+      "id": "dummy1.048",
+      "speaker": 143,
+      "slot": 292,
+      "en": "(I'd better get out of here before he sees me.)"
+    },
+    {
+      "id": "dummy1.049",
+      "speaker": 267,
+      "slot": 227,
+      "en": "Look, there he is now.",
+      "display": 268
+    },
+    {
+      "id": "dummy1.050",
+      "speaker": 143,
+      "slot": 259,
+      "en": "!"
+    },
+    {
+      "id": "dummy1.051",
+      "speaker": 286,
+      "slot": 224,
+      "en": "Hikaru."
+    },
+    {
+      "id": "dummy1.052",
+      "speaker": 143,
+      "slot": 296,
+      "en": "(What do I do? There's no way out!)"
+    },
+    {
+      "id": "dummy1.053",
+      "speaker": 286,
+      "slot": 220,
+      "en": "Hikaru, is that true? You're the top first-year?",
+      "flat": 221
+    },
+    {
+      "id": "dummy1.054",
+      "speaker": 143,
+      "slot": 179,
+      "en": "Um, well..."
+    },
+    {
+      "id": "dummy1.055",
+      "speaker": 143,
+      "slot": 303,
+      "en": "(If I lie in front of all these people, he'll find out right away. I have to tell the truth.)",
+      "flat": 304
+    },
+    {
+      "id": "dummy1.056",
+      "speaker": 143,
+      "slot": 193,
+      "en": "Y-yeah, I am... Big Bro."
+    },
+    {
+      "id": "dummy1.057",
+      "speaker": 286,
+      "slot": 260,
+      "en": "!!"
+    },
+    {
+      "id": "dummy1.058",
+      "speaker": 143,
+      "slot": 293,
+      "en": "(He's so shocked! Does he suspect me after all?!)"
+    },
+    {
+      "id": "dummy1.059",
+      "speaker": 286,
+      "slot": 235,
+      "en": "What did you just say...?"
+    },
+    {
+      "id": "dummy1.060",
+      "speaker": 143,
+      "slot": 180,
+      "en": "Huh? Um, I said, \"Yeah, I am\"...",
+      "flat": 181
+    },
+    {
+      "id": "dummy1.061",
+      "speaker": 286,
+      "slot": 254,
+      "en": "No! After that!"
+    },
+    {
+      "id": "dummy1.062",
+      "speaker": 143,
+      "slot": 176,
+      "en": "What?! I-I said, \"Yeah, I am, Big Bro\"!",
+      "flat": 177
+    },
+    {
+      "id": "dummy1.063",
+      "speaker": 286,
+      "slot": 166,
+      "en": "...!"
+    },
+    {
+      "id": "dummy1.064",
+      "speaker": 143,
+      "slot": 308,
+      "en": "(What? Did I say something wrong?!)"
+    },
+    {
+      "id": "dummy1.065",
+      "speaker": 286,
+      "slot": 217,
+      "en": "Hikaru..."
+    },
+    {
+      "id": "dummy1.066",
+      "speaker": 143,
+      "slot": 205,
+      "en": "Y-yes."
+    },
+    {
+      "id": "dummy1.067",
+      "speaker": 286,
+      "slot": 228,
+      "en": "Never thought I'd see the day... you'd call me \"Big Bro.\"",
+      "flat": 229
+    },
+    {
+      "id": "dummy1.068",
+      "speaker": 143,
+      "slot": 210,
+      "en": "Sorry?"
+    },
+    {
+      "id": "dummy1.069",
+      "speaker": 286,
+      "slot": 237,
+      "en": "We haven't spent much time together, but whenever you saw me, all I got was \"I hate you,\" \"You're in my way,\" or \"Get lost\"...",
+      "flat": 238
+    },
+    {
+      "id": "dummy1.070",
+      "speaker": 279,
+      "slot": 236,
+      "en": "Man, you're pretty cruel."
+    },
+    {
+      "id": "dummy1.071",
+      "speaker": 283,
+      "slot": 244,
+      "en": "What a way to talk to your big brother..."
+    },
+    {
+      "id": "dummy1.072",
+      "speaker": 143,
+      "slot": 175,
+      "en": "What?!"
+    },
+    {
+      "id": "dummy1.073",
+      "speaker": 143,
+      "slot": 309,
+      "en": "(I'm getting blamed for something I didn't do!)"
+    },
+    {
+      "id": "dummy1.074",
+      "speaker": 143,
+      "slot": 294,
+      "en": "(Though I can just picture Hikaru-kun saying all that...)",
+      "flat": 295
+    },
+    {
+      "id": "dummy1.075",
+      "speaker": 286,
+      "slot": 222,
+      "en": "Hikaru. I'll say it again. Whenever you need anything, you can count on me. I'm your big bro, after all.",
+      "flat": 223
+    },
+    {
+      "id": "dummy1.076",
+      "speaker": 143,
+      "slot": 243,
+      "en": "Big Bro...?"
+    },
+    {
+      "id": "dummy1.077",
+      "speaker": 286,
+      "slot": 188,
+      "en": "That's right!"
+    },
+    {
+      "id": "dummy1.078",
+      "speaker": 143,
+      "slot": 259,
+      "en": "!"
+    },
+    {
+      "id": "dummy1.079",
+      "speaker": 143,
+      "slot": 297,
+      "en": "(What is this? My chest feels so warm. Is this what it feels like to have a family?)",
+      "flat": 298
+    },
+    {
+      "id": "dummy1.080",
+      "speaker": 286,
+      "slot": 199,
+      "en": "But listen, Hikaru. Even as your big brother, I can't interfere with Shishiku tradition.",
+      "flat": 200
+    },
+    {
+      "id": "dummy1.081",
+      "speaker": 286,
+      "slot": 239,
+      "en": "When two men fight, they stake their pride on it."
+    },
+    {
+      "id": "dummy1.082",
+      "speaker": 286,
+      "slot": 201,
+      "en": "So listen up, all of you! Hikaru's my little brother, but he gets no special treatment. Don't you dare hold back!",
+      "flat": 202
+    },
+    {
+      "id": "dummy1.083",
+      "speaker": 272,
+      "slot": 250,
+      "en": "Of course, sir!",
+      "display": 273
+    },
+    {
+      "id": "dummy1.084",
+      "speaker": 267,
+      "slot": 247,
+      "en": "No way we're losing the Fight Festival to the first-years!",
+      "display": 268,
+      "flat": 248
+    },
+    {
+      "id": "dummy1.085",
+      "speaker": 279,
+      "slot": 211,
+      "en": "Ha! We ain't planning on losing, either! I don't care whose little brother Hikaru is!",
+      "flat": 212
+    },
+    {
+      "id": "dummy1.086",
+      "speaker": 283,
+      "slot": 249,
+      "en": "Of course. We'll win on our own merits."
+    },
+    {
+      "id": "dummy1.087",
+      "speaker": 286,
+      "slot": 215,
+      "en": "Hahaha! Just like you said, this year's first-years have plenty of spirit.",
+      "flat": 216
+    },
+    {
+      "id": "dummy1.088",
+      "speaker": 286,
+      "slot": 218,
+      "en": "Hikaru, we'll be at the same school from now on. Come see me anytime you need something.",
+      "flat": 219
+    },
+    {
+      "id": "dummy1.089",
+      "speaker": 286,
+      "slot": 255,
+      "en": "Give it your best. Can't wait to see what you do here at Shishiku.",
+      "flat": 256
+    },
+    {
+      "id": "dummy1.090",
+      "speaker": 143,
+      "slot": 205,
+      "en": "Y-yes."
+    },
+    {
+      "id": "dummy1.091",
+      "speaker": 286,
+      "slot": 192,
+      "en": "See you around!"
+    },
+    {
+      "id": "dummy1.092",
+      "speaker": 143,
+      "slot": 165,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.093",
+      "speaker": 143,
+      "slot": 291,
+      "en": "(A big brother, huh...)"
+    }
+  ]
+}

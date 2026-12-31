@@ -1,0 +1,368 @@
+{
+  "name": "4_07_06_01.ks",
+  "offset": 73327,
+  "head": 429,
+  "size": 9205,
+  "count": 213,
+  "tag": "0x65ff0dbf9556dfb4",
+  "source_sha256": "7d2fcd871f36f4b59741ad36b82d265cb323c761800ea7244a2cc8e24c82d500",
+  "labels": {
+    "204": "Mirako",
+    "200": "Kira"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 204,
+      "slot": 123,
+      "en": "Oh."
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 105,
+      "slot": 183,
+      "en": "Whoa, Mirako-senpai!"
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 204,
+      "slot": 185,
+      "en": "Isn't it a little rude to scream at the sight of an upperclassman?",
+      "flat": 186
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 204,
+      "slot": 180,
+      "en": "Well, I'm used to girls screaming when they see me, so I don't really mind.",
+      "flat": 181
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 105,
+      "slot": 132,
+      "en": "Sorry... But how many times do I have to tell you I'm a guy?",
+      "flat": 133
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 204,
+      "slot": 157,
+      "en": "You can say that all you like. Anyway, a frown like that ruins that cute face of yours.",
+      "flat": 158
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 105,
+      "slot": 189,
+      "en": "I'm not cute!"
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 204,
+      "slot": 174,
+      "en": "Haha, now that's a suspicious reaction. I was right about you being a girl, wasn't I?",
+      "flat": 175
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 105,
+      "slot": 209,
+      "en": "(Ugh... This is going nowhere. Time to ask him straight out!)",
+      "flat": 210
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 105,
+      "slot": 143,
+      "en": "If you're so sure, will you fight me?",
+      "flat": 144
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 204,
+      "slot": 188,
+      "en": "Fight? You want to take me on one-on-one?"
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 105,
+      "slot": 141,
+      "en": "Yes. I was going to challenge you for the top spot anyway, and I think it's the best way to prove I'm a guy.",
+      "flat": 142
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 204,
+      "slot": 173,
+      "en": "I see. I'll pass, though."
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 105,
+      "slot": 172,
+      "en": "Why?"
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 204,
+      "slot": 145,
+      "en": "I'm not interested, and there's nothing in it for me. Besides, your name's Hikaru Onigashima, right?",
+      "flat": 146
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 105,
+      "slot": 128,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 204,
+      "slot": 191,
+      "en": "Are you related to Houoh-san or something? Onigashima's not exactly a common name.",
+      "flat": 192
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 204,
+      "slot": 159,
+      "en": "No thanks to picking a fight with someone like that. I hate trouble. Get it, Hikaru Onigashima-chan?",
+      "flat": 160
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 105,
+      "slot": 155,
+      "en": "But..."
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 204,
+      "slot": 153,
+      "en": "Anyway, wouldn't it be a lot quicker if you just took your clothes off?",
+      "flat": 154
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 105,
+      "slot": 196,
+      "en": "What?! You want me to undress right here?"
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 204,
+      "slot": 139,
+      "en": "Yeah. If you're a guy, what's there to be embarrassed about?",
+      "flat": 140
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 105,
+      "slot": 182,
+      "en": "N-no way! Not in front of all these people..."
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 204,
+      "slot": 168,
+      "en": "Man, you're a handful, little first-year. ...Oh, how about the pool, then?",
+      "flat": 169
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 105,
+      "slot": 128,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 204,
+      "slot": 163,
+      "en": "Swimming lessons have started, right? I'll come watch your class.",
+      "flat": 164
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 105,
+      "slot": 195,
+      "en": "!"
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 105,
+      "slot": 211,
+      "en": "(What do I do...? If he finds out I've been skipping swimming, he'll be even more suspicious.)",
+      "flat": 212
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 204,
+      "slot": 187,
+      "en": "What's with that face? Is that a problem?"
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 105,
+      "slot": 135,
+      "en": "It's not that... But it's weird for an upperclassman to sneak a peek at a first-year gym class.",
+      "flat": 136
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 204,
+      "slot": 177,
+      "en": "Hmm. So you'll take your clothes off here?"
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 105,
+      "slot": 167,
+      "en": "I will not! Excuse me!"
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 204,
+      "slot": 126,
+      "en": "Aw, got away again. Too much trouble to give chase. Oh well.",
+      "flat": 127
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 204,
+      "slot": 151,
+      "en": "Still, all that fuss just makes me even more curious.",
+      "flat": 152
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 200,
+      "slot": 190,
+      "en": "Mirako."
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 204,
+      "slot": 193,
+      "en": "Rintaro, long time no see. It's rare for you to come talk to me.",
+      "flat": 194
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 204,
+      "slot": 170,
+      "en": "What's up? Don't tell me you want to celebrate our reunion.",
+      "flat": 171
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 204,
+      "slot": 147,
+      "en": "We were both top dogs at our middle schools. Time to reaffirm our special bond! Something like that?",
+      "flat": 148
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 200,
+      "slot": 156,
+      "en": "Nothing that stupid."
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 204,
+      "slot": 176,
+      "en": "Haha, figured."
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 200,
+      "slot": 165,
+      "en": "Just quit messing with him.",
+      "flat": 166
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 204,
+      "slot": 124,
+      "en": "Him? ...You mean Hikaru Onigashima?",
+      "flat": 125
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 200,
+      "slot": 137,
+      "en": "Right. He's a man, through and through. I've fought him myself. I can vouch for his strength.",
+      "flat": 138
+    },
+    {
+      "id": "dummy1.044",
+      "speaker": 204,
+      "slot": 178,
+      "en": "Huh. So it's true he earned your respect, Rintaro. Now I'm even more intrigued.",
+      "flat": 179
+    },
+    {
+      "id": "dummy1.045",
+      "speaker": 200,
+      "slot": 122,
+      "en": "...Mirako."
+    },
+    {
+      "id": "dummy1.046",
+      "speaker": 204,
+      "slot": 161,
+      "en": "Don't glare at me like that. Just thought it was unusual for you to care so much.",
+      "flat": 162
+    },
+    {
+      "id": "dummy1.047",
+      "speaker": 204,
+      "slot": 149,
+      "en": "Or have you changed since I last saw you? That'd be interesting, too.",
+      "flat": 150
+    },
+    {
+      "id": "dummy1.048",
+      "speaker": 200,
+      "slot": 129,
+      "en": "You haven't changed."
+    },
+    {
+      "id": "dummy1.049",
+      "speaker": 204,
+      "slot": 128,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.050",
+      "speaker": 200,
+      "slot": 130,
+      "en": "You haven't changed at all. ...You're still hung up on the past.",
+      "flat": 131
+    },
+    {
+      "id": "dummy1.051",
+      "speaker": 204,
+      "slot": 121,
+      "en": "...Don't come out with weird stuff like that out of nowhere."
+    },
+    {
+      "id": "dummy1.052",
+      "speaker": 200,
+      "slot": 134,
+      "en": "I see."
+    },
+    {
+      "id": "dummy1.053",
+      "speaker": 204,
+      "slot": 120,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.054",
+      "speaker": 204,
+      "slot": 184,
+      "en": "That's got... nothing to do with this."
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "name": "2_05_13_03.ks",
+  "offset": 31076,
+  "head": 257,
+  "size": 3573,
+  "count": 127,
+  "tag": "0x8cc199c04d7aa1f6",
+  "source_sha256": "de2dc95a7e9421f20b8a35aece15d9097cde355883b9f68ba54aeb6fa3de015a",
+  "labels": {
+    "104": "Kira"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 69,
+      "slot": 116,
+      "en": "(Whew, I made it through day one... I'd better study over the weekend.)",
+      "flat": 117
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 69,
+      "slot": 123,
+      "en": "(Totomaru went straight home. I guess he's still feeling down...)",
+      "flat": 124
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 69,
+      "slot": 88,
+      "en": "Oh, that's... Kira-senpai."
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 69,
+      "slot": 112,
+      "en": "(Come to think of it, Kira-senpai gave me some advice.)",
+      "flat": 113
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 69,
+      "slot": 125,
+      "en": "(Now that I've won over the first-years, I should let him know and thank him properly.)",
+      "flat": 126
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 69,
+      "slot": 98,
+      "en": "Kira-senpai!"
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 104,
+      "slot": 85,
+      "en": "...Oh, it's you. What is it?"
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 69,
+      "slot": 94,
+      "en": "Um... I just wanted to say thank you."
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 104,
+      "slot": 99,
+      "en": "For what?"
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 69,
+      "slot": 95,
+      "en": "For helping me with the first-years. I think I've finally managed to win them over, thanks to you...",
+      "flat": 96
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 69,
+      "slot": 89,
+      "en": "Thank you so much for the advice you gave me that day.",
+      "flat": 90
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 104,
+      "slot": 93,
+      "en": "I see. Good for you."
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 69,
+      "slot": 97,
+      "en": "Yeah."
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 104,
+      "slot": 87,
+      "en": "...So?"
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 69,
+      "slot": 91,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 104,
+      "slot": 92,
+      "en": "How long do you plan to keep this up?"
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 69,
+      "slot": 100,
+      "en": "?!"
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 104,
+      "slot": 84,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 69,
+      "slot": 120,
+      "en": "(That look in Kira-senpai's eyes... It's so sharp.)"
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 69,
+      "slot": 86,
+      "en": "...E-excuse me!"
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 69,
+      "slot": 121,
+      "en": "(I ran off without thinking. Does he still suspect I'm not who I say I am?)",
+      "flat": 122
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 69,
+      "slot": 110,
+      "en": "(Those eyes scare me. It's like he can see right through me...)",
+      "flat": 111
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 69,
+      "slot": 118,
+      "en": "(Like Hikaru-kun said, I'll have to fight him if I want to take over Shishiku.)",
+      "flat": 119
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 69,
+      "slot": 114,
+      "en": "(What do I do...? Can I really face Kira-senpai?)",
+      "flat": 115
+    }
+  ]
+}

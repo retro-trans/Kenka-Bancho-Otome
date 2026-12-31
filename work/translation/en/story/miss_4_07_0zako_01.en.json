@@ -1,0 +1,78 @@
+{
+  "name": "miss_4_07_0zako_01.ks",
+  "offset": 60853,
+  "head": 626,
+  "size": 11555,
+  "count": 311,
+  "tag": "0xffe682b367591664",
+  "source_sha256": "b277a55f7205c1ce1430d3f82d72bb7114bf98af5e7a3fe837956b8ff0eb0363",
+  "labels": {
+    "310": "3rd Year A"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 235,
+      "slot": 309,
+      "en": "(If I want to show everyone my manly spirit, I'll have to win a fight!)"
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 235,
+      "slot": 288,
+      "en": "Excuse me, Senpai!"
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 310,
+      "slot": 284,
+      "en": "Hm? Hey, it's Onigashima-san's little brother. What's up?",
+      "flat": 285
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 235,
+      "slot": 283,
+      "en": "Would you mind fighting me?"
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 310,
+      "slot": 276,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 235,
+      "slot": 286,
+      "en": "I want to get stronger, and I'd like to learn from you!",
+      "flat": 287
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 310,
+      "slot": 280,
+      "en": "Well, when you put it that way, how can I say no? All right, come at me!!",
+      "flat": 281
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 235,
+      "slot": 279,
+      "en": "Here I come!!"
+    },
+    {
+      "id": "dummy15.001",
+      "speaker": 310,
+      "slot": 282,
+      "en": "Y-you're strong as hell...!"
+    },
+    {
+      "id": "dummy15.002",
+      "speaker": 235,
+      "slot": 277,
+      "en": "Thank you! Let's do it again sometime, Senpai!",
+      "flat": 278
+    }
+  ]
+}

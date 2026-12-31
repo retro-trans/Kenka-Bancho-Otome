@@ -1,0 +1,24 @@
+{
+  "name": "4_07_02_01.ks",
+  "offset": 6686,
+  "head": 151,
+  "size": 911,
+  "count": 74,
+  "tag": "0xe894d6b157b5ca66",
+  "source_sha256": "3f49de7f98cc8002d1cfa44e47bd75e114cd00ea96dd271c796173b0e2cb98e6",
+  "labels": {},
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 55,
+      "slot": 67,
+      "en": "Another beautiful day."
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 55,
+      "slot": 66,
+      "en": "It's the weekend. I should go out somewhere."
+    }
+  ]
+}

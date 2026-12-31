@@ -1,0 +1,52 @@
+{
+  "name": "kai0_2_05_3kira_01.ks",
+  "offset": 69237,
+  "head": 684,
+  "size": 12455,
+  "count": 340,
+  "tag": "0x49238431ec6a5f0a",
+  "source_sha256": "993fe7d85f40959aa3a7bb20bb832d78bb053f0085e9e5cb859381833726c697",
+  "labels": {
+    "321": "Kira"
+  },
+  "rows": [
+    {
+      "id": "repstart.001",
+      "speaker": 261,
+      "slot": 335,
+      "en": "(Oh! It's Kira-senpai.)"
+    },
+    {
+      "id": "talk.001",
+      "speaker": 321,
+      "slot": 304,
+      "en": "..."
+    },
+    {
+      "id": "talk.002",
+      "speaker": 261,
+      "slot": 336,
+      "en": "(I still can't tell what he's thinking. But it'd be rude to just ignore an upperclassman, right?)",
+      "flat": 337
+    },
+    {
+      "id": "talk.003",
+      "speaker": 261,
+      "slot": 306,
+      "en": "Um... Hi."
+    },
+    {
+      "id": "talk.004",
+      "speaker": 321,
+      "slot": 305,
+      "en": "...Hey."
+    },
+    {
+      "id": "talk.005",
+      "speaker": 261,
+      "slot": 338,
+      "en": "(Okay, he said hi back. I'll try asking him something.)",
+      "flat": 339
+    }
+  ]
+}

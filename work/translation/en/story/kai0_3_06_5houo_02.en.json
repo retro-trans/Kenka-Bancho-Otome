@@ -1,0 +1,74 @@
+{
+  "name": "kai0_3_06_5houo_02.ks",
+  "offset": 72719,
+  "head": 708,
+  "size": 13213,
+  "count": 352,
+  "tag": "0x755868b697dd9556",
+  "source_sha256": "705dc1975e71dd5a386830ed91b136aa82c35741e0a0eb111ce3dc66069a2d28",
+  "labels": {
+    "349": "Houoh"
+  },
+  "rows": [
+    {
+      "id": "repstart.001",
+      "speaker": 265,
+      "slot": 317,
+      "en": "Houoh-san, huh... Hikaru-kun seems to hate him, but he didn't seem like a bad person.",
+      "flat": 318
+    },
+    {
+      "id": "repstart.002",
+      "speaker": 265,
+      "slot": 315,
+      "en": "I'd like to talk to him if I can. Might be hard since he's a third-year, though.",
+      "flat": 316
+    },
+    {
+      "id": "talk.001",
+      "speaker": 349,
+      "slot": 312,
+      "en": "Hey, Hikaru!"
+    },
+    {
+      "id": "talk.002",
+      "speaker": 265,
+      "slot": 309,
+      "en": "Oh, Big Bro!"
+    },
+    {
+      "id": "talk.003",
+      "speaker": 265,
+      "slot": 350,
+      "en": "(I was just thinking about him and here he is! Might as well take this chance to talk a little.)",
+      "flat": 351
+    },
+    {
+      "id": "talk.004",
+      "speaker": 265,
+      "slot": 310,
+      "en": "Um, if you have time, could we talk for a bit?",
+      "flat": 311
+    },
+    {
+      "id": "talk.005",
+      "speaker": 349,
+      "slot": 319,
+      "en": "First you call me Big Bro, and now you want to talk to me...?!",
+      "flat": 320
+    },
+    {
+      "id": "talk.006",
+      "speaker": 349,
+      "slot": 313,
+      "en": "Of course! Go ahead, ask me anything!",
+      "flat": 314
+    },
+    {
+      "id": "talk.007",
+      "speaker": 265,
+      "slot": 308,
+      "en": "Oh, um, okay..."
+    }
+  ]
+}

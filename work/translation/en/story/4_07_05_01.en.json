@@ -1,0 +1,86 @@
+{
+  "name": "4_07_05_01.ks",
+  "offset": 16788,
+  "head": 205,
+  "size": 2406,
+  "count": 101,
+  "tag": "0xa26aa841a5750478",
+  "source_sha256": "45298e337a1258d31b6f6a26bfc187ca9327e45b94b604afdf5635d6cc3277ec",
+  "labels": {
+    "91": "Minowa"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 91,
+      "slot": 82,
+      "en": "Mornin', Hikaru! Swimming starts today! And we're doubling up with another class. I'm pumped!",
+      "flat": 83
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 60,
+      "slot": 85,
+      "en": "We're with Konparu-kun's class, right?"
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 91,
+      "slot": 79,
+      "en": "Yeah! Let's have a three-way race!"
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 60,
+      "slot": 96,
+      "en": "(I bet Konparu-kun would say it's a pain and sit it out...)",
+      "flat": 97
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 60,
+      "slot": 77,
+      "en": "Um... Sorry, Totomaru. I'm sitting out swimming today.",
+      "flat": 78
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 91,
+      "slot": 84,
+      "en": "S-seriously?!"
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 60,
+      "slot": 75,
+      "en": "Yeah, I'm not feeling too well. I'll rest in the nurse's office during gym.",
+      "flat": 76
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 91,
+      "slot": 80,
+      "en": "Oh... Well, if you're sick, I guess you can't help it.",
+      "flat": 81
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 60,
+      "slot": 95,
+      "en": "(Wow, he looks crushed.)"
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 60,
+      "slot": 99,
+      "en": "(Was he really looking forward to playing in the pool together that much?)",
+      "flat": 100
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 60,
+      "slot": 98,
+      "en": "(Sorry, Totomaru...)"
+    }
+  ]
+}

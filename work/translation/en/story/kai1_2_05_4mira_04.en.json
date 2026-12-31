@@ -1,0 +1,96 @@
+{
+  "name": "kai1_2_05_4mira_04.ks",
+  "offset": 16728,
+  "head": 191,
+  "size": 2927,
+  "count": 94,
+  "tag": "0x2a08b7a0ee314277",
+  "source_sha256": "2a37202a5fcc549204fbdaa228241b414f5446602e8307a529263163ee9453fc",
+  "labels": {
+    "89": "Mirako",
+    "86": "Flirt"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 54,
+      "slot": 68,
+      "en": "Hmm... Is there anything you can't handle?"
+    },
+    {
+      "id": "start.002",
+      "speaker": 89,
+      "slot": 83,
+      "en": "Why? Hoping to find out my weakness so you can use it against me?",
+      "display": 86,
+      "flat": 84
+    },
+    {
+      "id": "start.003",
+      "speaker": 54,
+      "slot": 69,
+      "en": "Huh?! No, I wasn't..."
+    },
+    {
+      "id": "start.004",
+      "speaker": 89,
+      "slot": 77,
+      "en": "Hehe, kidding. Something I can't handle... Oh, I'm kind of a picky eater.",
+      "display": 86,
+      "flat": 78
+    },
+    {
+      "id": "start.005",
+      "speaker": 89,
+      "slot": 79,
+      "en": "Cheese, liver, that kind of thing. I can't handle strong flavors.",
+      "display": 86,
+      "flat": 80
+    },
+    {
+      "id": "start.006",
+      "speaker": 89,
+      "slot": 81,
+      "en": "Everyone tells me to eat a balanced diet. If I could do that, I wouldn't be picky, would I? They ask too much.",
+      "display": 86,
+      "flat": 82
+    },
+    {
+      "id": "start.007",
+      "speaker": 54,
+      "slot": 72,
+      "en": "I guess it does take time to get used to foods you don't like.",
+      "flat": 73
+    },
+    {
+      "id": "start.008",
+      "speaker": 89,
+      "slot": 74,
+      "en": "Right? Glad you get it.",
+      "display": 86
+    },
+    {
+      "id": "start.009",
+      "speaker": 89,
+      "slot": 75,
+      "en": "So, how about we go grab something good to eat? I know plenty of places even a picky eater like me can enjoy.",
+      "display": 86,
+      "flat": 76
+    },
+    {
+      "id": "start.010",
+      "speaker": 54,
+      "slot": 70,
+      "en": "Huh? N-no, thank you! I'm in a hurry. Excuse me!",
+      "flat": 71
+    },
+    {
+      "id": "start.011",
+      "speaker": 89,
+      "slot": 66,
+      "en": "Aw, there she goes. ...Well, I'm sure we'll meet again.",
+      "display": 86,
+      "flat": 67
+    }
+  ]
+}

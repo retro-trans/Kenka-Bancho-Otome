@@ -1,0 +1,55 @@
+{
+  "name": "3_06_09_01.ks",
+  "offset": 10759,
+  "head": 187,
+  "size": 2199,
+  "count": 92,
+  "tag": "0xa2ad7ad13410dc90",
+  "source_sha256": "5ddc4ce4d20b69e3f22828e519aeacf89be060ef403d92459ca50b4db0ef089f",
+  "labels": {
+    "84": "Sakaguchi"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 58,
+      "slot": 72,
+      "en": "...Sigh. I spent all night thinking and I still have no idea how to get Kira-senpai to fight me...",
+      "flat": 73
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 58,
+      "slot": 81,
+      "en": "I tried my hardest at the sports festival and that didn't work. I probably need to try a different approach, but...",
+      "flat": 82
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 58,
+      "slot": 79,
+      "en": "Ugh, I can't think straight! ...Maybe I'll get some fresh air.",
+      "flat": 80
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 84,
+      "slot": 74,
+      "en": "Oh, Young Miss. I thought you had today off to make up for the sports festival... Are you going somewhere?",
+      "flat": 75
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 58,
+      "slot": 77,
+      "en": "Yes. I'm going out for a bit to clear my head.",
+      "flat": 78
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 84,
+      "slot": 76,
+      "en": "I see. Take care."
+    }
+  ]
+}

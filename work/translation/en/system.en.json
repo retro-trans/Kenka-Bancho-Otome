@@ -1,0 +1,43 @@
+{
+  "name": "config008",
+  "offset": 1847,
+  "head": 47,
+  "size": 462,
+  "count": 22,
+  "tag": "0xebbb17f35daedef3",
+  "source_sha256": "72659f3e61068bd2749bf573b54a1f330685f2c4f9dc72fd94b880267ff3fdc0",
+  "rows": [
+    {
+      "slot": 14,
+      "en": "System Data"
+    },
+    {
+      "slot": 15,
+      "en": "Save Data"
+    },
+    {
+      "slot": 16,
+      "en": "Kenka Bancho Otome"
+    },
+    {
+      "slot": 17,
+      "en": "Kenka Bancho Otome - System Data"
+    },
+    {
+      "slot": 18,
+      "en": "Kenka Bancho Otome - Screenshot"
+    },
+    {
+      "slot": 19,
+      "en": "Kenka Bancho Otome - Save Data"
+    },
+    {
+      "slot": 20,
+      "en": "System data for Kenka Bancho Otome."
+    },
+    {
+      "slot": 21,
+      "en": "Save data for Kenka Bancho Otome."
+    }
+  ]
+}

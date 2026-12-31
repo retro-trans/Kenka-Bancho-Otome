@@ -1,0 +1,304 @@
+{
+  "name": "2_05_06_02.ks",
+  "offset": 110647,
+  "head": 491,
+  "size": 7650,
+  "count": 244,
+  "tag": "0x3c6d26de0387d73a",
+  "source_sha256": "267816d21ee03859ad8ea40dceceed19f0007dbc3b3396aff73cc7a94d3aece8",
+  "labels": {
+    "233": "Minowa",
+    "240": "1st Year A",
+    "241": "1st Year B",
+    "242": "1st Year C",
+    "228": "Ushimata A",
+    "243": "???",
+    "229": "Ushimata B"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 233,
+      "slot": 194,
+      "en": "Hikaru! Let's hit the arcade on the way home!",
+      "flat": 195
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 132,
+      "slot": 159,
+      "en": "Oh, right! We talked about going before Golden Week.",
+      "flat": 160
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 233,
+      "slot": 177,
+      "en": "Yeah! Besides, you've had something on your mind all day, huh? You could use a break.",
+      "flat": 178
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 132,
+      "slot": 239,
+      "en": "(Totomaru noticed...)"
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 132,
+      "slot": 172,
+      "en": "Yeah, thanks. Let's go."
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 233,
+      "slot": 187,
+      "en": "All right! Fighting games first! Loser buys ice cream.",
+      "flat": 188
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 132,
+      "slot": 173,
+      "en": "Huh? When did we decide that?"
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 233,
+      "slot": 204,
+      "en": "Just now! C'mon, it's more fun when there's something on the line, right?",
+      "flat": 205
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 132,
+      "slot": 163,
+      "en": "Ahaha, I guess so."
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 132,
+      "slot": 237,
+      "en": "(Playing for ice cream, huh? This is the kind of thing friends do. It's fun.)",
+      "flat": 238
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 240,
+      "slot": 164,
+      "en": "Well, well, well. If it isn't the great Onigashima and his pal. What brings you two to a place like this?",
+      "flat": 165
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 233,
+      "slot": 200,
+      "en": "What do you think? It's an arcade. We're here to play games.",
+      "flat": 201
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 241,
+      "slot": 197,
+      "en": "Oh yeah? Then how 'bout taking me on? Maybe I can't beat you in a fight, but I might stand a chance here.",
+      "flat": 198
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 240,
+      "slot": 174,
+      "en": "Ooh, you gonna do it? Bet you could take him in a fight, too.",
+      "flat": 175
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 241,
+      "slot": 168,
+      "en": "I mean, look at him. Who's gonna believe he's the top first-year?",
+      "flat": 169
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 233,
+      "slot": 156,
+      "en": "...The hell did you say? How long are you assholes gonna keep talking shit about Hikaru?",
+      "flat": 157
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 132,
+      "slot": 209,
+      "en": "Wait, Totomaru! Let's just go home."
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 233,
+      "slot": 213,
+      "en": "What?! You're gonna let that slide?"
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 132,
+      "slot": 206,
+      "en": "We're all Shishiku students. Fighting each other still feels wrong to me. There has to be another way to earn their respect...",
+      "flat": 207
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 233,
+      "slot": 192,
+      "en": "Hikaru... Yeah. You're right.",
+      "flat": 193
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 240,
+      "slot": 166,
+      "en": "What's this? Running away 'cause you're scared you'll lose?",
+      "flat": 167
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 233,
+      "slot": 185,
+      "en": "Nah. Just figured you guys are a waste of time. Later.",
+      "flat": 186
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 240,
+      "slot": 191,
+      "en": "Ha! Running away after all. Gutless little shit."
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 241,
+      "slot": 189,
+      "en": "See the looks on their faces? That's what you get for trying to take the top spot when you can't back it up.",
+      "flat": 190
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 242,
+      "slot": 211,
+      "en": "It's all about hearts and minds, man. You gotta win 'em over if you wanna rule 'em. He just doesn't get it.",
+      "flat": 212
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 228,
+      "slot": 176,
+      "en": "Hey.",
+      "display": 243
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 240,
+      "slot": 162,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 241,
+      "slot": 199,
+      "en": "Still want something, boys?"
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 228,
+      "slot": 202,
+      "en": "You punks go to Shishiku, right?",
+      "display": 243
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 240,
+      "slot": 161,
+      "en": "Yeah? What of it?"
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 228,
+      "slot": 203,
+      "en": "Heh heh. Shishiku, huh?",
+      "display": 243
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 240,
+      "slot": 184,
+      "en": "I said, what of--"
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 228,
+      "slot": 180,
+      "en": "Take that!!",
+      "display": 243
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 240,
+      "slot": 182,
+      "en": "Gah!"
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 241,
+      "slot": 210,
+      "en": "What the hell was that for...?!"
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 229,
+      "slot": 171,
+      "en": "Shut up and die, asshole!",
+      "display": 243
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 241,
+      "slot": 179,
+      "en": "Oof!"
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 240,
+      "slot": 170,
+      "en": "Ugh... Uhhh..."
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 228,
+      "slot": 208,
+      "en": "Think I'll take this as a souvenir.",
+      "display": 243
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 229,
+      "slot": 196,
+      "en": "Huh. Shishiku's school pins are pretty damn cheap.",
+      "display": 243
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 240,
+      "slot": 158,
+      "en": "...!"
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 228,
+      "slot": 183,
+      "en": "See ya.",
+      "display": 243
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 240,
+      "slot": 181,
+      "en": "Gaaah!!"
+    }
+  ]
+}

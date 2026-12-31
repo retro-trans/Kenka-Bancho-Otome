@@ -1,0 +1,105 @@
+{
+  "name": "2_05_12_01be.ks",
+  "offset": 8748,
+  "head": 147,
+  "size": 2743,
+  "count": 72,
+  "tag": "0x1d8fc473932ad6e9",
+  "source_sha256": "184ef4efc05fcf98ead4d65ab156dc99edf549e1c8acac20cd6e28963a536efc",
+  "labels": {},
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": null,
+      "slot": 45,
+      "en": "No matter how hard we looked, we never found Tatsuo-kun."
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": null,
+      "slot": 50,
+      "en": "Ushimata kept hunting Shishiku students for their pins,",
+      "flat": 51
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": null,
+      "slot": 57,
+      "en": "and I never did win the respect of the other first-years.",
+      "flat": 58
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": null,
+      "slot": 48,
+      "en": "Eventually, Hikaru-kun found out.",
+      "flat": 49
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": null,
+      "slot": 60,
+      "en": "I'd failed to truly take charge of the first-years. He gave up on me, and I had to move out.",
+      "flat": 61
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 36,
+      "slot": 70,
+      "en": "(What am I supposed to do now...?)"
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": null,
+      "slot": 55,
+      "en": "If I'd been a little more assertive, could I have won the first-years over?",
+      "flat": 56
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": null,
+      "slot": 53,
+      "en": "If only I'd had the courage to rally everyone and say, \"Let's take down Ushimata together...\"",
+      "flat": 54
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": null,
+      "slot": 66,
+      "en": "One pointless thought after another drifted through my head.",
+      "flat": 67
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 36,
+      "slot": 71,
+      "en": "(Maybe I'll head south...)"
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": null,
+      "slot": 62,
+      "en": "I've heard a mild climate makes people cheerful. Maybe even I could brighten up a little.",
+      "flat": 63
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": null,
+      "slot": 52,
+      "en": "Or maybe I should just go straight to Osaka."
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": null,
+      "slot": 46,
+      "en": "And so my days at an all-boys school came to an end. West or south? My thoughts turned to places I'd never been.",
+      "flat": 47
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": null,
+      "slot": 65,
+      "en": "The End"
+    }
+  ]
+}

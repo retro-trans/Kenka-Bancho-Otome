@@ -1,0 +1,178 @@
+[
+  {
+    "page": 2,
+    "title": "Contents",
+    "note": "Quick Save & Quick Load",
+    "body": "Press L to quicksave and R to quickload. You can’t save during Trash Talk, Brawls or certain other scenes. Your quicksave is deleted when you quit the game."
+  },
+  {
+    "page": 3,
+    "title": "Introduction",
+    "body": "Our heroine has lived in a children’s home for as long as she can remember. She’s never seen her parents’ faces, and she finished middle school without making a single friend.\n\nNow she’s off to the girls’ school of her dreams. Then a boy named Hikaru turns up. He says he’s her long-lost twin brother, the older of the two. And he has a favor to ask.",
+    "quote": "“Could you go to high school in my place?”",
+    "tail": "She can hardly believe her ears. His school is for boys only, and it’s got the toughest delinquents in the prefecture."
+  },
+  {
+    "page": 4,
+    "title": "Controls",
+    "items": [
+      [
+        "L",
+        "Quick Save"
+      ],
+      [
+        "R",
+        "Quick Load"
+      ],
+      [
+        "Left / Right",
+        "Move the cursor or select an item"
+      ],
+      [
+        "Up / Down",
+        "Show dialogue history"
+      ],
+      [
+        "Square",
+        "Show basic controls"
+      ],
+      [
+        "Triangle",
+        "Open the menu"
+      ],
+      [
+        "Circle",
+        "Advance text"
+      ],
+      [
+        "Cross",
+        "Hide the text window"
+      ],
+      [
+        "SELECT",
+        "Start or stop skipping"
+      ],
+      [
+        "START",
+        "Turn Auto on or off"
+      ],
+      [
+        "PS + START",
+        "Take a screenshot"
+      ]
+    ],
+    "body": "Use the buttons to play. You can also tap the icons on the screen for some actions."
+  },
+  {
+    "page": 5,
+    "title": "Getting Started",
+    "body": "The opening movie plays when you launch the game. At the title screen, press START to open the title menu.",
+    "items": [
+      [
+        "New Game",
+        "Start from the beginning. You can change the heroine’s name."
+      ],
+      [
+        "Continue",
+        "Choose a save file and pick up where you left off."
+      ],
+      [
+        "Extras",
+        "View character illustrations, event scenes and more. You’ll unlock more as you play."
+      ],
+      [
+        "Options",
+        "Adjust the volume and other system settings."
+      ]
+    ]
+  },
+  {
+    "page": 6,
+    "title": "How to Play",
+    "body": "You play as Hinako. Get to know your classmates as you go about your school day. Most of the story unfolds through conversations.",
+    "tail": "Sometimes a conversation turns into a fight. Once the fight ends, the conversation resumes. The outcome can change how the story unfolds.",
+    "steps": [
+      "Staredown",
+      "Trash Talk",
+      "Brawl"
+    ]
+  },
+  {
+    "page": 7,
+    "title": "School Life",
+    "body": "Use the map to get around town and Shishiku Academy. Choose a destination and press Circle to go there.",
+    "tail": "A character icon next to a location tells you who’s there.",
+    "items": [
+      [
+        "Rooftop",
+        "On top of the school"
+      ],
+      [
+        "Classroom",
+        "Totomaru’s icon"
+      ],
+      [
+        "Gym",
+        "By the main building"
+      ],
+      [
+        "School Entrance",
+        "Takayuki’s icon"
+      ]
+    ]
+  },
+  {
+    "page": 8,
+    "title": "Encounters",
+    "body": "When you run into someone, you can choose Talk or Stare Him Down. Pick Talk to start a conversation. If you’re given a choice, pick the reply you like to move the story along.",
+    "tail": "Meet certain conditions to unlock a Character Event and grow closer to that person.",
+    "note": "Manliness & Femininity",
+    "detail": "These stats show how masculine or feminine you come across. Your choices in the story and during conversations can raise either stat. Winning a fight also raises Manliness. Which stat is higher affects the ending."
+  },
+  {
+    "page": 9,
+    "title": "Trash Talk",
+    "body": "Choose Stare Him Down to start a fight. You’ll go from a Staredown to Trash Talk, then straight into a Brawl.",
+    "left": "Pick a glare from the random selection. Your expression changes the words in the taunt, but it won’t affect Manliness or Femininity. Choose Throw a Punch to skip Trash Talk and go straight to the Brawl.",
+    "right": "Memorize the taunt. Press the buttons for its parts in order before time runs out. For “Don’t you dare talk down to me!” pick “Don’t you dare” → “talk down” → “to me!” A mistake gives your opponent the advantage when the Brawl starts."
+  },
+  {
+    "page": 10,
+    "title": "Brawl",
+    "body": "After Trash Talk, it’s time to trade blows. Watch the button symbols scroll down the middle of the screen.",
+    "tail": "The moment a symbol overlaps the flame at the bottom, press the matching button to attack.",
+    "note": "Watch your health",
+    "detail": "If you keep hitting the wrong buttons or missing the timing, your opponent will hit you. The fight ends when either of you runs out of health."
+  },
+  {
+    "page": 11,
+    "title": "Options",
+    "body": "Open the menu to save, load, adjust the volume or change other system settings.",
+    "items": [
+      [
+        "Save",
+        "Save your progress."
+      ],
+      [
+        "Load",
+        "Choose a save file to resume your game."
+      ],
+      [
+        "Settings",
+        "Adjust the volume and change system settings."
+      ],
+      [
+        "Title Screen",
+        "Return to the title screen."
+      ]
+    ]
+  },
+  {
+    "page": 12,
+    "title": "Customer Support",
+    "note": "Spike Chunsoft User Support",
+    "body": "Akasaka Tameike Tower, 2-17-7 Akasaka\nMinato-ku, Tokyo 107-0052, Japan\nTel. 03-5575-5679\nMonday to Friday, 10 am to 6 pm, excluding public holidays\nhttp://www.spike-chunsoft.co.jp",
+    "survey": "Please take our online survey.\nhttp://www.spike-chunsoft.co.jp/survey/",
+    "legal": "©Spike Chunsoft Co., Ltd. All Rights Reserved.\nThe PlayStation logo, PlayStation, PS Vita and LiveArea are registered trademarks or trademarks of Sony Interactive Entertainment Inc. Sony Entertainment Network is a trademark of Sony Corporation. Library programs ©Sony Computer Entertainment Inc.\nThis software uses DynaFont, a registered trademark of DynaComware Taiwan Inc. It also uses fonts adapted from Fontworks Inc. fonts to suit the design of this software. The Fontworks company name and font names are trademarks or registered trademarks of Fontworks Inc."
+  }
+]

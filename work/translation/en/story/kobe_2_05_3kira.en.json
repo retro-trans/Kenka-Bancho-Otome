@@ -1,0 +1,443 @@
+{
+  "name": "kobe_2_05_3kira.ks",
+  "offset": 88594,
+  "head": 491,
+  "size": 11271,
+  "count": 244,
+  "tag": "0x31398ad000d9dadb",
+  "source_sha256": "44e2efab3e7efc291bacb1984b54f60eaf2003abcf6ba4ce4cc35968018b7d65",
+  "labels": {
+    "204": "Kira",
+    "206": "Customer A",
+    "207": "Customer B",
+    "208": "Customer C"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 112,
+      "slot": 175,
+      "en": "Whew, all that walking made me a little hungry. Is there anywhere around here to eat?",
+      "flat": 176
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 112,
+      "slot": 215,
+      "en": "(...Oh, that place looks nice. A proper little cafe.)",
+      "flat": 216
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 112,
+      "slot": 233,
+      "en": "(I've hardly ever been to a cafe, but this one looks relaxing. Let's give it a try.)",
+      "flat": 234
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 204,
+      "slot": 146,
+      "en": "Welco--!"
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 112,
+      "slot": 153,
+      "en": "Huh?! K-Kira-senpai?!"
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 204,
+      "slot": 129,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 112,
+      "slot": 225,
+      "en": "(I never expected to see him here! Wh-what do I do...?)",
+      "flat": 226
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 204,
+      "slot": 130,
+      "en": "...Table for one?"
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 112,
+      "slot": 156,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 204,
+      "slot": 157,
+      "en": "Table for one?"
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 112,
+      "slot": 141,
+      "en": "Oh, yes... Just me."
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 204,
+      "slot": 166,
+      "en": "Right this way, then. I'll show you to the counter."
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 112,
+      "slot": 221,
+      "en": "(Huh? He just showed me to my seat like any other customer. That is Kira-senpai, right?)",
+      "flat": 222
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 112,
+      "slot": 227,
+      "en": "(He hasn't said anything, though. Maybe it's someone else? ...No, no way.)",
+      "flat": 228
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 112,
+      "slot": 235,
+      "en": "(Does he work here part-time?)"
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 112,
+      "slot": 143,
+      "en": "Um..."
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 204,
+      "slot": 180,
+      "en": "Here's our menu. You'll find drinks on this page and everything else on the other.",
+      "flat": 181
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 112,
+      "slot": 172,
+      "en": "R-right. Um... Senpai, it's a little unnerving hearing you talk so formally. Could you talk to me like you usually do?",
+      "flat": 173
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 204,
+      "slot": 134,
+      "en": "...All right. I will."
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 112,
+      "slot": 219,
+      "en": "(Huh? Even now that he's talking like usual, there's something different about him here. I wonder what it is.)",
+      "flat": 220
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 206,
+      "slot": 170,
+      "en": "Hey, hey! Isn't that waiter absolutely gorgeous?",
+      "flat": 171
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 207,
+      "slot": 149,
+      "en": "Yeah! So fresh and clean-cut! The rumors about the hot waiter were true!",
+      "flat": 150
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 208,
+      "slot": 193,
+      "en": "I never come in here, so I had no idea. I hope he comes over to take our order!",
+      "flat": 194
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 112,
+      "slot": 242,
+      "en": "(Oh, that's it! He's usually a little intimidating, but right now he doesn't give off that vibe at all.)",
+      "flat": 243
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 112,
+      "slot": 229,
+      "en": "(His expression's the same as ever, though. Maybe it's the different uniform that makes him look so clean-cut.)",
+      "flat": 230
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 204,
+      "slot": 135,
+      "en": "...Why are you staring at me?"
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 112,
+      "slot": 156,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 204,
+      "slot": 183,
+      "en": "If you have time to stare at me, look at the menu."
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 112,
+      "slot": 162,
+      "en": "R-right. But..."
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 204,
+      "slot": 169,
+      "en": "What?"
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 112,
+      "slot": 187,
+      "en": "You're staring at me, too, Kira-senpai. Is there something on my face?",
+      "flat": 188
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 204,
+      "slot": 145,
+      "en": "No, it's not that. But those clothes..."
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 112,
+      "slot": 156,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 112,
+      "slot": 217,
+      "en": "(Oh... Do I look like a girl?! But I'm wearing pretty boyish clothes. I should be fine, right?)",
+      "flat": 218
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 112,
+      "slot": 231,
+      "en": "(It's not strange for a boy to come to a cafe alone, either... Maybe I can throw him off if I change the subject.)",
+      "flat": 232
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 112,
+      "slot": 177,
+      "en": "I-I was staring because I thought you looked really cool, Kira-senpai.",
+      "flat": 178
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 204,
+      "slot": 179,
+      "en": "Cool?"
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 112,
+      "slot": 174,
+      "en": "Yes! I mean..."
+    },
+    {
+      "id": "select01.001",
+      "speaker": 112,
+      "slot": 189,
+      "en": "The other customers are saying it, too. You're pretty popular, Senpai.",
+      "flat": 190
+    },
+    {
+      "id": "select01.002",
+      "speaker": 204,
+      "slot": 160,
+      "en": "Who knows? I don't pay attention to that stuff. I just work here part-time.",
+      "flat": 161
+    },
+    {
+      "id": "select01.003",
+      "speaker": 204,
+      "slot": 164,
+      "en": "Anyway, look at the menu. I'd appreciate it if you'd order soon.",
+      "flat": 165
+    },
+    {
+      "id": "select01.004",
+      "speaker": 112,
+      "slot": 223,
+      "en": "(Well, I think I changed the subject. Kira-senpai really does things at his own pace...)",
+      "flat": 224
+    },
+    {
+      "id": "select02.001",
+      "speaker": 112,
+      "slot": 191,
+      "en": "You look more grown-up than usual. Like you really know what you're doing.",
+      "flat": 192
+    },
+    {
+      "id": "dummy2.001",
+      "speaker": 204,
+      "slot": 131,
+      "en": "...That's probably just because I'm older than you. Now hurry up and decide what you want.",
+      "flat": 132
+    },
+    {
+      "id": "dummy2.002",
+      "speaker": 112,
+      "slot": 142,
+      "en": "Oh, right."
+    },
+    {
+      "id": "dummy2.003",
+      "speaker": 112,
+      "slot": 236,
+      "en": "(Was he talking a little faster just now? Maybe he liked hearing that. As if...)",
+      "flat": 237
+    },
+    {
+      "id": "select_end.001",
+      "speaker": 112,
+      "slot": 151,
+      "en": "Um... Actually, it's my first time here. I'd like something to eat. What would you recommend?",
+      "flat": 152
+    },
+    {
+      "id": "select_end.002",
+      "speaker": 204,
+      "slot": 133,
+      "en": "...In that case, this cake."
+    },
+    {
+      "id": "select_end.003",
+      "speaker": 112,
+      "slot": 182,
+      "en": "The no-bake cheesecake?"
+    },
+    {
+      "id": "select_end.004",
+      "speaker": 204,
+      "slot": 147,
+      "en": "Our cream cheese blend's a little different. We don't use gelatin, either, so it has a unique texture.",
+      "flat": 148
+    },
+    {
+      "id": "select_end.005",
+      "speaker": 112,
+      "slot": 184,
+      "en": "You know a lot about it, Senpai. Do you help out in the kitchen, too?",
+      "flat": 185
+    },
+    {
+      "id": "select_end.006",
+      "speaker": 204,
+      "slot": 195,
+      "en": "I can handle the basics. I do prep work when I'm on the early shift.",
+      "flat": 196
+    },
+    {
+      "id": "select_end.007",
+      "speaker": 112,
+      "slot": 238,
+      "en": "(So Kira-senpai can cook. I wonder if he's good with his hands.)",
+      "flat": 239
+    },
+    {
+      "id": "select_end.008",
+      "speaker": 112,
+      "slot": 158,
+      "en": "Do you work here because you like cooking?",
+      "flat": 159
+    },
+    {
+      "id": "select_end.009",
+      "speaker": 204,
+      "slot": 186,
+      "en": "No. They offered me a good deal."
+    },
+    {
+      "id": "select_end.010",
+      "speaker": 112,
+      "slot": 197,
+      "en": "A good deal?"
+    },
+    {
+      "id": "select_end.011",
+      "speaker": 204,
+      "slot": 198,
+      "en": "It's how I get by. Living alone costs money."
+    },
+    {
+      "id": "select_end.012",
+      "speaker": 112,
+      "slot": 240,
+      "en": "(He lives alone? I wonder if he pays all his own bills.)",
+      "flat": 241
+    },
+    {
+      "id": "select_end.013",
+      "speaker": 204,
+      "slot": 163,
+      "en": "So what'll it be?"
+    },
+    {
+      "id": "select_end.014",
+      "speaker": 112,
+      "slot": 140,
+      "en": "Oh, um, I'll have the cake, please."
+    },
+    {
+      "id": "select_end.015",
+      "speaker": 204,
+      "slot": 138,
+      "en": "...You didn't hesitate much for a guy. Though I did recommend it.",
+      "flat": 139
+    },
+    {
+      "id": "select_end.016",
+      "speaker": 112,
+      "slot": 154,
+      "en": "Huh?! I-I have a sweet tooth! So it's not...",
+      "flat": 155
+    },
+    {
+      "id": "select_end.017",
+      "speaker": 204,
+      "slot": 144,
+      "en": "Fine. One slice of cake, then. Sit tight."
+    },
+    {
+      "id": "select_end.018",
+      "speaker": 112,
+      "slot": 136,
+      "en": "...Talking to Kira-senpai is bad for my heart.",
+      "flat": 137
+    },
+    {
+      "id": "select_end.019",
+      "speaker": 112,
+      "slot": 167,
+      "en": "Still, I think I'm happy I got to know him a little better.",
+      "flat": 168
+    }
+  ]
+}

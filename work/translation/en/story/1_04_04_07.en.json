@@ -1,0 +1,584 @@
+{
+  "name": "1_04_04_07.ks",
+  "offset": 116745,
+  "head": 602,
+  "size": 14376,
+  "count": 299,
+  "tag": "0x81d0ca3012ca3e13",
+  "source_sha256": "52e9d6bb2baeb24d539023a36eeb5035a1bc97f9e62ee871dfdf3dc8ed1d8385",
+  "labels": {
+    "294": "1st Year A",
+    "295": "1st Year B",
+    "243": "Minowa",
+    "296": "1st Year C",
+    "297": "1st Year D",
+    "245": "Konparu",
+    "298": "1st Year E"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 124,
+      "slot": 254,
+      "en": "(Oh, the sign says \"Entrance Ceremony.\" I guess this is the place.)",
+      "flat": 255
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 124,
+      "slot": 267,
+      "en": "(It's so loud in here, though. Aren't the teachers going to tell them to quiet down?)",
+      "flat": 268
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 124,
+      "slot": 157,
+      "en": "Whoa! What's going on?!"
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 294,
+      "slot": 171,
+      "en": "Hey! Shibuki from Kahoku just went down! One punch and he was out!",
+      "flat": 172
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 295,
+      "slot": 212,
+      "en": "No shit?! Who did it? Konparu?!",
+      "flat": 213
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 294,
+      "slot": 155,
+      "en": "Nah, it was Minowa from Samejima!"
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 243,
+      "slot": 185,
+      "en": "Hell yeah! Piece of cake! You thought you could take the top spot like that? Dream on!",
+      "flat": 186
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 124,
+      "slot": 250,
+      "en": "(Oh, it's that boy I saw earlier. What's he doing?)",
+      "flat": 251
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 243,
+      "slot": 173,
+      "en": "All right, who's next? Whoever wants to get their ass kicked first, come and get it!!",
+      "flat": 174
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 124,
+      "slot": 264,
+      "en": "(Huh? \"Come and get it\"? What about the entrance ceremony??)"
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 124,
+      "slot": 147,
+      "en": "Um, e-excuse me. Could you tell me what everyone's doing...?",
+      "flat": 148
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 294,
+      "slot": 151,
+      "en": "Huh? The hell are you talking about?"
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 295,
+      "slot": 232,
+      "en": "We're fighting one-on-one to see who comes out on top of the first-years! What else?!",
+      "flat": 233
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 124,
+      "slot": 210,
+      "en": "O-One-on-one?! Isn't this the entrance ceremony...?",
+      "flat": 211
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 294,
+      "slot": 180,
+      "en": "Yeah, it's the entrance ceremony! What the hell do you think I just said?!",
+      "flat": 181
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 124,
+      "slot": 163,
+      "en": "Wait. What? THIS is the entrance ceremony??"
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 124,
+      "slot": 281,
+      "en": "(This isn't like any entrance ceremony I've ever been to...)"
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 296,
+      "slot": 223,
+      "en": "Minowa! I owe you one for middle school! Let's settle this once and for all! Which of us has what it takes to run Shishiku?!",
+      "flat": 224
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 243,
+      "slot": 159,
+      "en": "Uh, sorry. Who are you? What middle school'd you go to? I don't exactly keep track of every no-name punk I meet.",
+      "flat": 160
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 296,
+      "slot": 203,
+      "en": "What'd you say?!"
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 243,
+      "slot": 189,
+      "en": "Man, you're all losers who waited till high school to play tough! The weakest dogs always bark the loudest.",
+      "flat": 190
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 296,
+      "slot": 178,
+      "en": "Wh-Who're you calling a wannabe, asshole?! They called me Mad Dog back in middle school!",
+      "flat": 179
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 124,
+      "slot": 265,
+      "en": "(M-Mad Dog...)"
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 296,
+      "slot": 216,
+      "en": "You wanna see if I only started fighting in high school?!",
+      "flat": 217
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 243,
+      "slot": 197,
+      "en": "Ha! I already know the answer. But what the hell, I'll make it quick. Come on!",
+      "flat": 198
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 296,
+      "slot": 215,
+      "en": "You're on... I'm gonna fucking kill you!"
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 243,
+      "slot": 196,
+      "en": "Hah!!"
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 296,
+      "slot": 156,
+      "en": "Guh!"
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 295,
+      "slot": 192,
+      "en": "Th-This guy's a monster..."
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 297,
+      "slot": 214,
+      "en": "It was over in a flash..."
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 124,
+      "slot": 288,
+      "en": "(One straight punch... He practices karate.)",
+      "flat": 289
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 243,
+      "slot": 187,
+      "en": "Man, where's the challenge? You guys thought you had a shot at being top dog in Shishiku's first year? Get real.",
+      "flat": 188
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 243,
+      "slot": 199,
+      "en": "Well, that settles it. Those two were the only ones worth fighting from the start.",
+      "flat": 200
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 124,
+      "slot": 258,
+      "en": "(Those two?)"
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 243,
+      "slot": 201,
+      "en": "First on my list! Takayuki Konparu from Hiyodori Middle! You're next! Quit hiding and get your ass out here!",
+      "flat": 202
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 124,
+      "slot": 290,
+      "en": "(Takayuki Konparu...? Isn't that the boy I saw... Oh!)",
+      "flat": 291
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 245,
+      "slot": 146,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 298,
+      "slot": 166,
+      "en": "H-Hey, Konparu. He's calling you.",
+      "flat": 167
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 245,
+      "slot": 218,
+      "en": "Picking the top first-year at the entrance ceremony... What a stupid tradition.",
+      "flat": 219
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 298,
+      "slot": 191,
+      "en": "Hey, where are you going?"
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 245,
+      "slot": 222,
+      "en": "This is a waste of time. I'm going home."
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 243,
+      "slot": 209,
+      "en": "Konparu! You chicken?!"
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 243,
+      "slot": 182,
+      "en": "Tch. Just like they said. He won't take the bait... Fine! I'll just have to draw the other guy out!",
+      "flat": 183
+    },
+    {
+      "id": "dummy1.044",
+      "speaker": 124,
+      "slot": 276,
+      "en": "(The other guy?)"
+    },
+    {
+      "id": "dummy1.045",
+      "speaker": 243,
+      "slot": 228,
+      "en": "Hikaru Onigashima! You're up next!"
+    },
+    {
+      "id": "dummy1.046",
+      "speaker": 124,
+      "slot": 158,
+      "en": "What?!"
+    },
+    {
+      "id": "dummy1.047",
+      "speaker": 124,
+      "slot": 292,
+      "en": "(Did he just say Hikaru Onigashima? He means me?! Well, I'm not really him, but...)",
+      "flat": 293
+    },
+    {
+      "id": "dummy1.048",
+      "speaker": 243,
+      "slot": 225,
+      "en": "Hikaru Onigashima! Get out here!!"
+    },
+    {
+      "id": "dummy1.049",
+      "speaker": 124,
+      "slot": 284,
+      "en": "(He can yell all he wants, but... I'm just filling in for Hikaru-kun. I can't go out there and...)",
+      "flat": 285
+    },
+    {
+      "id": "dummy1.050",
+      "speaker": 124,
+      "slot": 266,
+      "en": "(I'd better slip out before he spots me.)"
+    },
+    {
+      "id": "dummy1.051",
+      "speaker": 124,
+      "slot": 271,
+      "en": "(Hikaru-kun didn't look like a delinquent. Is he really strong enough to get called out by name?)",
+      "flat": 272
+    },
+    {
+      "id": "dummy1.052",
+      "speaker": 243,
+      "slot": 226,
+      "en": "Hikaru Onigashima! I don't give a damn if you're heir to a yakuza family! We're settling this once and for all!!",
+      "flat": 227
+    },
+    {
+      "id": "dummy1.053",
+      "speaker": 124,
+      "slot": 229,
+      "en": "!!"
+    },
+    {
+      "id": "dummy1.054",
+      "speaker": 124,
+      "slot": 262,
+      "en": "(W-Wait a minute! Heir to a yakuza family?! Hikaru-kun's dad is in the yakuza?!)",
+      "flat": 263
+    },
+    {
+      "id": "dummy1.055",
+      "speaker": 124,
+      "slot": 280,
+      "en": "(And I'm the one who got him hurt?)"
+    },
+    {
+      "id": "dummy1.056",
+      "speaker": 124,
+      "slot": 279,
+      "en": "(Am I in serious trouble here...?)"
+    },
+    {
+      "id": "dummy1.057",
+      "speaker": 295,
+      "slot": 204,
+      "en": "What the hell? Onigashima's a no-show too?!"
+    },
+    {
+      "id": "dummy1.058",
+      "speaker": 294,
+      "slot": 169,
+      "en": "Hey, Minowa! Nobody's gonna call you top dog if Konparu and Onigashima aren't even here!",
+      "flat": 170
+    },
+    {
+      "id": "dummy1.059",
+      "speaker": 295,
+      "slot": 176,
+      "en": "Damn right! You want the top spot, you've gotta beat both of them fair and square!",
+      "flat": 177
+    },
+    {
+      "id": "dummy1.060",
+      "speaker": 243,
+      "slot": 184,
+      "en": "Tch! So now I've gotta wait?! Son of a bitch!"
+    },
+    {
+      "id": "dummy1.061",
+      "speaker": 124,
+      "slot": 252,
+      "en": "(Oh, everyone's leaving the gym. I guess that means it's over...?)",
+      "flat": 253
+    },
+    {
+      "id": "dummy1.062",
+      "speaker": 124,
+      "slot": 282,
+      "en": "(That's it for the entrance ceremony, right? So is it okay for me to go home now...?)",
+      "flat": 283
+    },
+    {
+      "id": "dummy1.063",
+      "speaker": 124,
+      "slot": 273,
+      "en": "(Hikaru-kun said he'd get expelled if he missed the entrance ceremony.)",
+      "flat": 274
+    },
+    {
+      "id": "dummy1.064",
+      "speaker": 124,
+      "slot": 256,
+      "en": "(Oh, but what if there's an orientation in our classroom after this? Do I need to go to that too?)",
+      "flat": 257
+    },
+    {
+      "id": "dummy1.065",
+      "speaker": 124,
+      "slot": 269,
+      "en": "(If Hikaru-kun's dad really is in the yakuza, I'm scared to think what'll happen if I mess this up...)",
+      "flat": 270
+    },
+    {
+      "id": "dummy1.066",
+      "speaker": 124,
+      "slot": 261,
+      "en": "(Ugh, what am I supposed to do?)"
+    },
+    {
+      "id": "dummy1.067",
+      "speaker": 243,
+      "slot": 168,
+      "en": "Hey, you."
+    },
+    {
+      "id": "dummy1.068",
+      "speaker": 124,
+      "slot": 161,
+      "en": "Huh? Ah! Totomaru Minowa?!",
+      "flat": 162
+    },
+    {
+      "id": "dummy1.069",
+      "speaker": 243,
+      "slot": 152,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.070",
+      "speaker": 124,
+      "slot": 275,
+      "en": "(He found me?! What do I do?!)"
+    },
+    {
+      "id": "dummy1.071",
+      "speaker": 243,
+      "slot": 205,
+      "en": "You've been spacing out for a while now. You okay? You're a first-year too, right?",
+      "flat": 206
+    },
+    {
+      "id": "dummy1.072",
+      "speaker": 124,
+      "slot": 165,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.073",
+      "speaker": 124,
+      "slot": 277,
+      "en": "(Wait, he doesn't know I'm \"Hikaru Onigashima\"? Maybe he doesn't know what Hikaru-kun looks like...?)",
+      "flat": 278
+    },
+    {
+      "id": "dummy1.074",
+      "speaker": 124,
+      "slot": 149,
+      "en": "Oh, s-sorry... Um, that fight just took me by surprise, that's all...",
+      "flat": 150
+    },
+    {
+      "id": "dummy1.075",
+      "speaker": 243,
+      "slot": 153,
+      "en": "Oh. Never mind that. Are you gonna be okay?"
+    },
+    {
+      "id": "dummy1.076",
+      "speaker": 124,
+      "slot": 164,
+      "en": "Huh? What do you mean?"
+    },
+    {
+      "id": "dummy1.077",
+      "speaker": 243,
+      "slot": 194,
+      "en": "Look... If you saw that fight, you know what kind of school this is, right?",
+      "flat": 195
+    },
+    {
+      "id": "dummy1.078",
+      "speaker": 243,
+      "slot": 207,
+      "en": "You look like a pushover, and you're off in your own little world. You'll be the first one they go after.",
+      "flat": 208
+    },
+    {
+      "id": "dummy1.079",
+      "speaker": 124,
+      "slot": 230,
+      "en": "What?! You went out of your way to warn me?",
+      "flat": 231
+    },
+    {
+      "id": "dummy1.080",
+      "speaker": 243,
+      "slot": 154,
+      "en": "Huh? Yeah, it is."
+    },
+    {
+      "id": "dummy1.081",
+      "speaker": 124,
+      "slot": 286,
+      "en": "(I didn't expect that... Maybe he's not such a bad guy after all.)",
+      "flat": 287
+    },
+    {
+      "id": "dummy1.082",
+      "speaker": 124,
+      "slot": 248,
+      "en": "(...But he does want to fight \"Hikaru Onigashima.\")",
+      "flat": 249
+    },
+    {
+      "id": "dummy1.083",
+      "speaker": 124,
+      "slot": 259,
+      "en": "(He seems nice, but I'd better keep my distance...)",
+      "flat": 260
+    },
+    {
+      "id": "dummy1.084",
+      "speaker": 124,
+      "slot": 220,
+      "en": "Thanks for looking out for me! I'll be fine, though!",
+      "flat": 221
+    },
+    {
+      "id": "dummy1.085",
+      "speaker": 124,
+      "slot": 175,
+      "en": "Bye!!"
+    },
+    {
+      "id": "dummy1.086",
+      "speaker": 243,
+      "slot": 193,
+      "en": "What's with that guy?"
+    }
+  ]
+}

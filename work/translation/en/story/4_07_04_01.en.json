@@ -1,0 +1,479 @@
+{
+  "name": "4_07_04_01.ks",
+  "offset": 100751,
+  "head": 507,
+  "size": 10569,
+  "count": 252,
+  "tag": "0x2362def8ee6ea589",
+  "source_sha256": "2cfe99a94fcf19f627a1fad8beacb22e5568bd7c42a2b5d511aa9db46d387c05",
+  "labels": {
+    "216": "Girl A",
+    "210": "Fan A",
+    "217": "Girl B",
+    "211": "Fan B",
+    "218": "Girl C",
+    "212": "Fan C",
+    "222": "Mirako",
+    "251": "???",
+    "223": "Mirako Fan A",
+    "224": "Mirako Fan B",
+    "227": "Konparu",
+    "225": "Minowa"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 112,
+      "slot": 247,
+      "en": "(I heard Mirako-senpai's coming to school soon. I wonder when.)",
+      "flat": 248
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 216,
+      "slot": 152,
+      "en": "Eeeee! He looked this way!",
+      "display": 210
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 217,
+      "slot": 193,
+      "en": "What are you talking about?! He was looking at me!",
+      "display": 211
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 218,
+      "slot": 137,
+      "en": "Ahhh, he's gorgeous every time I see him...!",
+      "display": 212
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 112,
+      "slot": 234,
+      "en": "(Huh? Girls outside our gates? What's bringing them to a school full of delinquents?)",
+      "flat": 235
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 222,
+      "slot": 176,
+      "en": "Hey, if you hang around here much longer, won't you all be late for school?",
+      "display": 251,
+      "flat": 177
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 112,
+      "slot": 230,
+      "en": "(Oh, it's that guy they're crowding around. ...Hm?)",
+      "flat": 231
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 112,
+      "slot": 136,
+      "en": "Oh! It's you!"
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 222,
+      "slot": 206,
+      "en": "Hey, you're...",
+      "display": 251
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 112,
+      "slot": 249,
+      "en": "(What's the guy who hit on me in town doing here?)",
+      "flat": 250
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 222,
+      "slot": 154,
+      "en": "Fancy running into you here. Or are you following me around, too?",
+      "display": 251,
+      "flat": 155
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 112,
+      "slot": 205,
+      "en": "Following you? No, of course not."
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 112,
+      "slot": 237,
+      "en": "(Oh, right, he's an idol. These girls must be fans who follow him around.)",
+      "flat": 238
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 222,
+      "slot": 203,
+      "en": "Really? You don't have to lie.",
+      "display": 251
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 112,
+      "slot": 199,
+      "en": "I'm not lying."
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 222,
+      "slot": 173,
+      "en": "Hmm. Well, whatever. Since we're both here, let's have some fun.",
+      "display": 251,
+      "flat": 174
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 112,
+      "slot": 183,
+      "en": "Whoa! Please don't come any closer!"
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 222,
+      "slot": 167,
+      "en": "Why? You're just my type. Cute, and there's something so innocent about you that I can't resist teasing you.",
+      "display": 251,
+      "flat": 168
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 216,
+      "slot": 143,
+      "en": "Hey! Forget her and look over here!",
+      "display": 210,
+      "flat": 144
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 217,
+      "slot": 162,
+      "en": "Just who is she to you, Mirako-kun?!",
+      "display": 211,
+      "flat": 163
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 112,
+      "slot": 148,
+      "en": "Huh? Did you just say Mirako...? Oh!"
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 112,
+      "slot": 178,
+      "en": "Are you... Mirako-senpai?!"
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 222,
+      "slot": 142,
+      "en": "Hm? Didn't I introduce myself?"
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 112,
+      "slot": 198,
+      "en": "You did not!"
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 112,
+      "slot": 244,
+      "en": "(This idol who keeps hitting on me is Mirako-senpai?!)",
+      "flat": 245
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 222,
+      "slot": 156,
+      "en": "Didn't I? Oh well. So what if I am Yuta Mirako? Will you hang out with me?",
+      "flat": 157
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 112,
+      "slot": 140,
+      "en": "If you're Mirako-senpai, please fight me!",
+      "flat": 141
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 222,
+      "slot": 170,
+      "en": "Huh? Fight?"
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 223,
+      "slot": 200,
+      "en": "Mirako-kun! Why are you only talking to her?!",
+      "display": 210,
+      "flat": 201
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 224,
+      "slot": 164,
+      "en": "Wait, isn't that a guy?!",
+      "display": 211
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 222,
+      "slot": 204,
+      "en": "A guy?"
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 112,
+      "slot": 184,
+      "en": "Whoa!"
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 222,
+      "slot": 129,
+      "en": "...You're right. Why are you wearing a Shishiku uniform?",
+      "flat": 130
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 112,
+      "slot": 146,
+      "en": "Huh? Well, because I'm a guy and I go to Shishiku...",
+      "flat": 147
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 222,
+      "slot": 133,
+      "en": "...No way. That's weird... Me, of all people, mistaking a guy for a girl?",
+      "flat": 134
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 112,
+      "slot": 241,
+      "en": "(Oh no! He must have a lot of experience with girls.)",
+      "flat": 242
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 112,
+      "slot": 246,
+      "en": "(I need to throw him off the scent.)"
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 112,
+      "slot": 179,
+      "en": "I-I get that a lot! Sure, I'm short and I don't have much muscle, but I'm all man!",
+      "flat": 180
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 222,
+      "slot": 175,
+      "en": "Oh, really?"
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 112,
+      "slot": 236,
+      "en": "(Yikes... He doesn't believe me at all.)"
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 227,
+      "slot": 192,
+      "en": "Why are there so many girls here...?"
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 225,
+      "slot": 166,
+      "en": "What's with the crowd...? Wait, Mirako?!"
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 112,
+      "slot": 135,
+      "en": "Oh, you guys!"
+    },
+    {
+      "id": "dummy1.044",
+      "speaker": 222,
+      "slot": 190,
+      "en": "What, are these guys friends of yours or something? So you really do go to Shishiku.",
+      "flat": 191
+    },
+    {
+      "id": "dummy1.045",
+      "speaker": 222,
+      "slot": 165,
+      "en": "But you're a girl, right??"
+    },
+    {
+      "id": "dummy1.046",
+      "speaker": 112,
+      "slot": 145,
+      "en": "No! I keep telling you I'm not!"
+    },
+    {
+      "id": "dummy1.047",
+      "speaker": 225,
+      "slot": 169,
+      "en": "Huh? A girl? What're you talking about?"
+    },
+    {
+      "id": "dummy1.048",
+      "speaker": 227,
+      "slot": 171,
+      "en": "Hikaru, did you get mistaken for a girl again? That's hardly fitting for the top first-year.",
+      "flat": 172
+    },
+    {
+      "id": "dummy1.049",
+      "speaker": 222,
+      "slot": 208,
+      "en": "Top first-year? Who? This kid?"
+    },
+    {
+      "id": "dummy1.050",
+      "speaker": 225,
+      "slot": 150,
+      "en": "Hell yeah! And he even beat Kira the other day, so now he's one win away from taking over the second year, too!",
+      "flat": 151
+    },
+    {
+      "id": "dummy1.051",
+      "speaker": 222,
+      "slot": 207,
+      "en": "He beat... Rintaro?"
+    },
+    {
+      "id": "dummy1.052",
+      "speaker": 112,
+      "slot": 138,
+      "en": "All I have to do now is beat you, Mirako-senpai, and I'll have the second year under my belt. Will you fight me one-on-one?",
+      "flat": 139
+    },
+    {
+      "id": "dummy1.053",
+      "speaker": 222,
+      "slot": 160,
+      "en": "So you can take the top spot? What a joke.",
+      "flat": 161
+    },
+    {
+      "id": "dummy1.054",
+      "speaker": 112,
+      "slot": 149,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.055",
+      "speaker": 222,
+      "slot": 196,
+      "en": "If you want it, take it. Do whatever you like with it.",
+      "flat": 197
+    },
+    {
+      "id": "dummy1.056",
+      "speaker": 112,
+      "slot": 202,
+      "en": "Mirako-senpai?"
+    },
+    {
+      "id": "dummy1.057",
+      "speaker": 112,
+      "slot": 232,
+      "en": "(He handed it over just like that. Is that okay? Does that really count as taking over the second year?)",
+      "flat": 233
+    },
+    {
+      "id": "dummy1.058",
+      "speaker": 112,
+      "slot": 243,
+      "en": "(I'd be happy to skip the fight, but...)"
+    },
+    {
+      "id": "dummy1.059",
+      "speaker": 225,
+      "slot": 187,
+      "en": "You're not even gonna fight him?"
+    },
+    {
+      "id": "dummy1.060",
+      "speaker": 222,
+      "slot": 194,
+      "en": "What's the problem? That's easiest for you guys, too, right?",
+      "flat": 195
+    },
+    {
+      "id": "dummy1.061",
+      "speaker": 225,
+      "slot": 185,
+      "en": "That's not the point! I'm asking if you've got any pride as a man--",
+      "flat": 186
+    },
+    {
+      "id": "dummy1.062",
+      "speaker": 112,
+      "slot": 181,
+      "en": "O-okay! Let's leave it at that!",
+      "flat": 182
+    },
+    {
+      "id": "dummy1.063",
+      "speaker": 112,
+      "slot": 153,
+      "en": "We'll bother people if we make a scene here. That's enough for today."
+    },
+    {
+      "id": "dummy1.064",
+      "speaker": 112,
+      "slot": 239,
+      "en": "(Besides, any longer and he might figure out I'm a girl.)",
+      "flat": 240
+    },
+    {
+      "id": "dummy1.065",
+      "speaker": 227,
+      "slot": 158,
+      "en": "Right. With all these girls who have nothing to do with this, it's too much trouble here. Let's go, Totomaru.",
+      "flat": 159
+    },
+    {
+      "id": "dummy1.066",
+      "speaker": 225,
+      "slot": 132,
+      "en": "...Fine."
+    },
+    {
+      "id": "dummy1.067",
+      "speaker": 222,
+      "slot": 131,
+      "en": "...Jeez, there goes my morning."
+    },
+    {
+      "id": "dummy1.068",
+      "speaker": 222,
+      "slot": 188,
+      "en": "The top spot... It's worthless. The whole thing's a joke.",
+      "flat": 189
+    }
+  ]
+}

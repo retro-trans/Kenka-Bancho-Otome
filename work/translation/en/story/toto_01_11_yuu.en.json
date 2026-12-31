@@ -1,0 +1,762 @@
+{
+  "name": "toto_01_11_yuu.ks",
+  "offset": 297621,
+  "head": 812,
+  "size": 18320,
+  "count": 404,
+  "tag": "0x7c5d5e0edd1727f7",
+  "source_sha256": "cbdc309c3cf38b73bb25b448e433733a51faff274cd8565e6909e6b35a9717d1",
+  "labels": {
+    "364": "Yamamoto",
+    "369": "Ushimata A",
+    "370": "Ushimata B",
+    "381": "Minowa",
+    "371": "Ushimata C",
+    "372": "Ushimata D",
+    "373": "Ushimata E",
+    "374": "Ushimata F",
+    "375": "Ushimata G",
+    "355": "Doctor",
+    "361": "Sakaguchi",
+    "386": "Hikaru"
+  },
+  "rows": [
+    {
+      "id": "normal.001",
+      "speaker": 364,
+      "slot": 312,
+      "en": "Get 'em, you bastards!"
+    },
+    {
+      "id": "normal.002",
+      "speaker": 369,
+      "slot": 231,
+      "en": "Raaah!"
+    },
+    {
+      "id": "normal.003",
+      "speaker": 370,
+      "slot": 309,
+      "en": "Crush 'em!"
+    },
+    {
+      "id": "normal.004",
+      "speaker": 381,
+      "slot": 251,
+      "en": "Shit, they've got us surrounded... Hikaru! Back to back!",
+      "flat": 252
+    },
+    {
+      "id": "normal.005",
+      "speaker": 166,
+      "slot": 234,
+      "en": "Right! Just focus on taking out the ones in front of us!",
+      "flat": 235
+    },
+    {
+      "id": "normal.006",
+      "speaker": 371,
+      "slot": 334,
+      "en": "Don't chicken out! All they did was put up their fists! Hyaaah!",
+      "flat": 335
+    },
+    {
+      "id": "normal.007",
+      "speaker": 381,
+      "slot": 302,
+      "en": "Hah!"
+    },
+    {
+      "id": "normal.008",
+      "speaker": 166,
+      "slot": 311,
+      "en": "Yah!"
+    },
+    {
+      "id": "normal.009",
+      "speaker": 372,
+      "slot": 322,
+      "en": "Don't split up! All at-- Gah!"
+    },
+    {
+      "id": "normal.010",
+      "speaker": 381,
+      "slot": 315,
+      "en": "Come on, come on! I'm not done yet!"
+    },
+    {
+      "id": "normal.011",
+      "speaker": 373,
+      "slot": 249,
+      "en": "Shit, just get around 'em and... Oof!"
+    },
+    {
+      "id": "normal.012",
+      "speaker": 166,
+      "slot": 254,
+      "en": "Don't forget about me!"
+    },
+    {
+      "id": "normal.013",
+      "speaker": 364,
+      "slot": 246,
+      "en": "No way... Are you serious?"
+    },
+    {
+      "id": "normal.014",
+      "speaker": 374,
+      "slot": 316,
+      "en": "How the hell are they this strong?!"
+    },
+    {
+      "id": "normal.015",
+      "speaker": 381,
+      "slot": 307,
+      "en": "Hah! You can come at us all at once, but if that's all you've got, you'll never beat us!",
+      "flat": 308
+    },
+    {
+      "id": "normal.016",
+      "speaker": 166,
+      "slot": 248,
+      "en": "Please! Just stop!"
+    },
+    {
+      "id": "normal.017",
+      "speaker": 364,
+      "slot": 320,
+      "en": "Quit talking shit. I'm sick of you looking down on us! Hey!",
+      "flat": 321
+    },
+    {
+      "id": "normal.018",
+      "speaker": 375,
+      "slot": 230,
+      "en": "Right!"
+    },
+    {
+      "id": "normal.019",
+      "speaker": 381,
+      "slot": 277,
+      "en": "A knife?! Hikaru, dodge!"
+    },
+    {
+      "id": "normal.020",
+      "speaker": 166,
+      "slot": 242,
+      "en": "What?!"
+    },
+    {
+      "id": "normal.021",
+      "speaker": 375,
+      "slot": 255,
+      "en": "It's all over for youuuu!"
+    },
+    {
+      "id": "normal.022",
+      "speaker": 381,
+      "slot": 250,
+      "en": "Like hell it is!"
+    },
+    {
+      "id": "normal.023",
+      "speaker": 364,
+      "slot": 299,
+      "en": "Wh-- Totomaru?!"
+    },
+    {
+      "id": "normal.024",
+      "speaker": 381,
+      "slot": 253,
+      "en": "Aaargh...!"
+    },
+    {
+      "id": "normal.025",
+      "speaker": 166,
+      "slot": 343,
+      "en": "Totomaru!!"
+    },
+    {
+      "id": "normal.026",
+      "speaker": 166,
+      "slot": 391,
+      "en": "(N-No! Totomaru got stabbed!)"
+    },
+    {
+      "id": "normal.027",
+      "speaker": 369,
+      "slot": 298,
+      "en": "What the... That guy pulled a knife..."
+    },
+    {
+      "id": "normal.028",
+      "speaker": 370,
+      "slot": 256,
+      "en": "I-Isn't this going too far? I know the guys up top told us to crush Shishiku, but still...",
+      "flat": 257
+    },
+    {
+      "id": "normal.029",
+      "speaker": 166,
+      "slot": 392,
+      "en": "(What?!)"
+    },
+    {
+      "id": "normal.030",
+      "speaker": 371,
+      "slot": 295,
+      "en": "Let's just get the hell out of here while we can!"
+    },
+    {
+      "id": "normal.031",
+      "speaker": 372,
+      "slot": 221,
+      "en": "Yeah!"
+    },
+    {
+      "id": "normal.032",
+      "speaker": 364,
+      "slot": 212,
+      "en": "Hey, wait! ...Whatever. At least we wounded one of 'em, just like Sakuragi-san said...",
+      "flat": 213
+    },
+    {
+      "id": "normal.033",
+      "speaker": 166,
+      "slot": 341,
+      "en": "Totomaru! Totomaru, stay with me!",
+      "flat": 342
+    },
+    {
+      "id": "normal.034",
+      "speaker": 381,
+      "slot": 226,
+      "en": "Ugh... I'm fine. It's just... a scratch...",
+      "flat": 227
+    },
+    {
+      "id": "normal.035",
+      "speaker": 166,
+      "slot": 273,
+      "en": "No, it isn't! There's so much blood coming from your side...!",
+      "flat": 274
+    },
+    {
+      "id": "normal.036",
+      "speaker": 166,
+      "slot": 397,
+      "en": "(I've got to call someone!)"
+    },
+    {
+      "id": "normal.037",
+      "speaker": 355,
+      "slot": 327,
+      "en": "Luckily, for a stab wound, it wasn't very deep.",
+      "flat": 328
+    },
+    {
+      "id": "normal.038",
+      "speaker": 166,
+      "slot": 344,
+      "en": "Really...?!"
+    },
+    {
+      "id": "normal.039",
+      "speaker": 355,
+      "slot": 305,
+      "en": "Yes. It looks as if this took some of the force of the blow. It was in his pocket.",
+      "flat": 306
+    },
+    {
+      "id": "normal.040",
+      "speaker": 166,
+      "slot": 349,
+      "en": "This did...?"
+    },
+    {
+      "id": "normal.041",
+      "speaker": 355,
+      "slot": 238,
+      "en": "Yes, he was lucky. It's still an injury, though. If he develops a fever, give him this to bring it down.",
+      "flat": 239
+    },
+    {
+      "id": "normal.042",
+      "speaker": 166,
+      "slot": 303,
+      "en": "I will. Thank you very much."
+    },
+    {
+      "id": "normal.043",
+      "speaker": 361,
+      "slot": 260,
+      "en": "Sorry to drag you out here on such short notice, old man."
+    },
+    {
+      "id": "normal.044",
+      "speaker": 355,
+      "slot": 224,
+      "en": "Oh, not at all. The Onigashima family has always been very good to me.",
+      "flat": 225
+    },
+    {
+      "id": "normal.045",
+      "speaker": 355,
+      "slot": 271,
+      "en": "Now, you said the other boys were from Ushimata High? I hear it used to be a good college prep school. It seems that's changed.",
+      "flat": 272
+    },
+    {
+      "id": "normal.046",
+      "speaker": 386,
+      "slot": 326,
+      "en": "Do you know something, Doctor?"
+    },
+    {
+      "id": "normal.047",
+      "speaker": 355,
+      "slot": 222,
+      "en": "One of my patients told me several Ushimata students have ties to members of a local yakuza family.",
+      "flat": 223
+    },
+    {
+      "id": "normal.048",
+      "speaker": 355,
+      "slot": 345,
+      "en": "Apparently a few of them join that family every year. Lately they've been using those connections to throw their weight around.",
+      "flat": 346
+    },
+    {
+      "id": "normal.049",
+      "speaker": 166,
+      "slot": 350,
+      "en": "Really?!"
+    },
+    {
+      "id": "normal.050",
+      "speaker": 386,
+      "slot": 207,
+      "en": "...This might turn into a bigger deal than I thought. Ugh, what a pain. A gang war.",
+      "flat": 208
+    },
+    {
+      "id": "normal.051",
+      "speaker": 361,
+      "slot": 288,
+      "en": "But if they have ties to a family, that'll make them a lot easier to look into. I'll put out some feelers.",
+      "flat": 289
+    },
+    {
+      "id": "normal.052",
+      "speaker": 166,
+      "slot": 247,
+      "en": "Please do."
+    },
+    {
+      "id": "normal.053",
+      "speaker": 355,
+      "slot": 290,
+      "en": "Well, I'll be on my way."
+    },
+    {
+      "id": "normal.054",
+      "speaker": 386,
+      "slot": 261,
+      "en": "I'll see you out, then. Sakaguchi, bring the doctor's fee and a little something for him to take home.",
+      "flat": 262
+    },
+    {
+      "id": "normal.055",
+      "speaker": 361,
+      "slot": 304,
+      "en": "Yes, right away!"
+    },
+    {
+      "id": "normal.056",
+      "speaker": 166,
+      "slot": 398,
+      "en": "(I never thought a fight between high school kids would have anything to do with the yakuza...)",
+      "flat": 399
+    },
+    {
+      "id": "normal.057",
+      "speaker": 381,
+      "slot": 211,
+      "en": "...Mmm..."
+    },
+    {
+      "id": "normal.058",
+      "speaker": 166,
+      "slot": 278,
+      "en": "Totomaru?!"
+    },
+    {
+      "id": "normal.059",
+      "speaker": 381,
+      "slot": 203,
+      "en": "...Huh? What am I...?"
+    },
+    {
+      "id": "normal.060",
+      "speaker": 166,
+      "slot": 333,
+      "en": "Are you okay? Does anything hurt?"
+    },
+    {
+      "id": "normal.061",
+      "speaker": 166,
+      "slot": 336,
+      "en": "I thought about calling an ambulance, but I was worried about getting the police involved, so I had you brought to my house for now...",
+      "flat": 337
+    },
+    {
+      "id": "normal.062",
+      "speaker": 166,
+      "slot": 215,
+      "en": "Oh, but don't worry, a real doctor treated you. He said you should be all healed up in about two weeks.",
+      "flat": 216
+    },
+    {
+      "id": "normal.063",
+      "speaker": 381,
+      "slot": 206,
+      "en": "...Oh, right. That guy from Ushimata stabbed me..."
+    },
+    {
+      "id": "normal.064",
+      "speaker": 381,
+      "slot": 281,
+      "en": "Wait, are YOU okay?! That guy came at you with a knife-- Ow, ow, ow!",
+      "flat": 282
+    },
+    {
+      "id": "normal.065",
+      "speaker": 166,
+      "slot": 317,
+      "en": "Don't move so suddenly! You'll open the wound!"
+    },
+    {
+      "id": "normal.066",
+      "speaker": 166,
+      "slot": 324,
+      "en": "I'm fine. You shielded me, Totomaru. And they all ran off after that.",
+      "flat": 325
+    },
+    {
+      "id": "normal.067",
+      "speaker": 381,
+      "slot": 270,
+      "en": "Yeah...?"
+    },
+    {
+      "id": "normal.068",
+      "speaker": 166,
+      "slot": 339,
+      "en": "The doctor said your wound wasn't that deep, either. You got a few stitches, but you'll be okay with a few days' rest.",
+      "flat": 340
+    },
+    {
+      "id": "normal.069",
+      "speaker": 381,
+      "slot": 219,
+      "en": "Okay, got it. ...Thanks for getting me patched up.",
+      "flat": 220
+    },
+    {
+      "id": "normal.070",
+      "speaker": 166,
+      "slot": 228,
+      "en": "No, thank you for protecting me.",
+      "flat": 229
+    },
+    {
+      "id": "normal.071",
+      "speaker": 166,
+      "slot": 323,
+      "en": "I'm so glad it wasn't worse..."
+    },
+    {
+      "id": "normal.072",
+      "speaker": 166,
+      "slot": 329,
+      "en": "When I saw you get stabbed, I felt the blood drain from my face... If it hadn't been for this, it could've been so much worse.",
+      "flat": 330
+    },
+    {
+      "id": "normal.073",
+      "speaker": 381,
+      "slot": 314,
+      "en": "Hm? Oh, that's..."
+    },
+    {
+      "id": "normal.074",
+      "speaker": 166,
+      "slot": 232,
+      "en": "Yeah, the charm from our field trip. The doctor said having it in your pocket kept you from getting badly hurt.",
+      "flat": 233
+    },
+    {
+      "id": "normal.075",
+      "speaker": 381,
+      "slot": 263,
+      "en": "So it really did protect me. ...Maybe that's your blessing at work?",
+      "flat": 264
+    },
+    {
+      "id": "normal.076",
+      "speaker": 166,
+      "slot": 244,
+      "en": "Huh? Mine?"
+    },
+    {
+      "id": "normal.077",
+      "speaker": 381,
+      "slot": 275,
+      "en": "You're the one who gave it to me, right? The shrine might have something to do with it, but I get the feeling there's a little bit of you in there, too.",
+      "flat": 276
+    },
+    {
+      "id": "normal.078",
+      "speaker": 166,
+      "slot": 265,
+      "en": "Then let's go with that. ...It's pretty torn up, though.",
+      "flat": 266
+    },
+    {
+      "id": "normal.079",
+      "speaker": 381,
+      "slot": 347,
+      "en": "Just stitch it up. Now that we know it works, I've gotta keep it on me at all times.",
+      "flat": 348
+    },
+    {
+      "id": "normal.080",
+      "speaker": 166,
+      "slot": 236,
+      "en": "Huh? Really?"
+    },
+    {
+      "id": "normal.081",
+      "speaker": 381,
+      "slot": 279,
+      "en": "Of course. ...You got it for me. I can't just throw it away.",
+      "flat": 280
+    },
+    {
+      "id": "normal.082",
+      "speaker": 166,
+      "slot": 204,
+      "en": "...Yeah. Thank you."
+    },
+    {
+      "id": "normal.083",
+      "speaker": 166,
+      "slot": 402,
+      "en": "(Totomaru's completely back to his old self. It's strange to think how worried I was just a minute ago.)",
+      "flat": 403
+    },
+    {
+      "id": "normal.084",
+      "speaker": 166,
+      "slot": 293,
+      "en": "But even so, don't ever do something that reckless again. You really scared me when you got stabbed.",
+      "flat": 294
+    },
+    {
+      "id": "normal.085",
+      "speaker": 381,
+      "slot": 313,
+      "en": "Hmm. Can't promise you that."
+    },
+    {
+      "id": "normal.086",
+      "speaker": 166,
+      "slot": 352,
+      "en": "Totomaru...!"
+    },
+    {
+      "id": "normal.087",
+      "speaker": 381,
+      "slot": 209,
+      "en": "...I know what you're getting at, Hikaru. But I'm glad I was fighting by your side.",
+      "flat": 210
+    },
+    {
+      "id": "normal.088",
+      "speaker": 166,
+      "slot": 245,
+      "en": "Huh?"
+    },
+    {
+      "id": "normal.089",
+      "speaker": 381,
+      "slot": 318,
+      "en": "The second I saw that knife, my body moved on its own. When I got stabbed, the relief was stronger than the pain.",
+      "flat": 319
+    },
+    {
+      "id": "normal.090",
+      "speaker": 381,
+      "slot": 331,
+      "en": "If the same thing happened again, I'd probably jump in front of you again.",
+      "flat": 332
+    },
+    {
+      "id": "normal.091",
+      "speaker": 166,
+      "slot": 338,
+      "en": "Totomaru..."
+    },
+    {
+      "id": "normal.092",
+      "speaker": 381,
+      "slot": 291,
+      "en": "But you'd do the same thing, right? When a friend's in trouble, you do everything in your power to save 'em.",
+      "flat": 292
+    },
+    {
+      "id": "normal.093",
+      "speaker": 166,
+      "slot": 353,
+      "en": "!"
+    },
+    {
+      "id": "normal.094",
+      "speaker": 381,
+      "slot": 283,
+      "en": "So quit worrying about it, okay? I'll be back on my feet in no time.",
+      "flat": 284
+    },
+    {
+      "id": "normal.095",
+      "speaker": 166,
+      "slot": 205,
+      "en": "...Okay. I understand."
+    },
+    {
+      "id": "normal.096",
+      "speaker": 381,
+      "slot": 300,
+      "en": "Sigh... Still, no way I'm gonna hide this when I get home.",
+      "flat": 301
+    },
+    {
+      "id": "normal.097",
+      "speaker": 166,
+      "slot": 217,
+      "en": "Oh, your parents are going to worry, aren't they? What should we do...?",
+      "flat": 218
+    },
+    {
+      "id": "normal.098",
+      "speaker": 381,
+      "slot": 296,
+      "en": "For now I'll call and tell 'em I'm staying at a friend's place for a while. But... I can't really stay at your place.",
+      "flat": 297
+    },
+    {
+      "id": "normal.099",
+      "speaker": 166,
+      "slot": 214,
+      "en": "Oh, um..."
+    },
+    {
+      "id": "normal.100",
+      "speaker": 166,
+      "slot": 400,
+      "en": "(He got hurt protecting me. I'd love to tell him he can stay here.)",
+      "flat": 401
+    },
+    {
+      "id": "normal.101",
+      "speaker": 166,
+      "slot": 395,
+      "en": "(But if I slip up and he finds out I'm a girl, I'll be in trouble...)",
+      "flat": 396
+    },
+    {
+      "id": "normal.102",
+      "speaker": 386,
+      "slot": 267,
+      "en": "Want me to get you into a hospital, then?"
+    },
+    {
+      "id": "normal.103",
+      "speaker": 381,
+      "slot": 310,
+      "en": "Huh?!"
+    },
+    {
+      "id": "normal.104",
+      "speaker": 166,
+      "slot": 351,
+      "en": "Where did you just come from...?!"
+    },
+    {
+      "id": "normal.105",
+      "speaker": 386,
+      "slot": 258,
+      "en": "I've been here a while. I kept quiet and watched you two have your little teen drama moment.",
+      "flat": 259
+    },
+    {
+      "id": "normal.106",
+      "speaker": 166,
+      "slot": 390,
+      "en": "(Th-That's in pretty poor taste...)"
+    },
+    {
+      "id": "normal.107",
+      "speaker": 386,
+      "slot": 286,
+      "en": "So, what'll it be? I can get you a bed for free at that doctor's hospital.",
+      "flat": 287
+    },
+    {
+      "id": "normal.108",
+      "speaker": 166,
+      "slot": 243,
+      "en": "Huh? Would that really be okay...?"
+    },
+    {
+      "id": "normal.109",
+      "speaker": 381,
+      "slot": 285,
+      "en": "I mean, I'm not hurt badly enough to be in the hospital."
+    },
+    {
+      "id": "normal.110",
+      "speaker": 386,
+      "slot": 268,
+      "en": "Why don't you talk it over with the doctor? We've been on good terms with that hospital for years. I'm sure they can be flexible.",
+      "flat": 269
+    },
+    {
+      "id": "normal.111",
+      "speaker": 381,
+      "slot": 237,
+      "en": "Whoa, that's one sinister smile...! Girls really are scary!"
+    },
+    {
+      "id": "normal.112",
+      "speaker": 386,
+      "slot": 240,
+      "en": "Aww, what are you saying, Totomaru-kun? How could I be scary when I'm this cute?",
+      "flat": 241
+    },
+    {
+      "id": "normal.113",
+      "speaker": 166,
+      "slot": 388,
+      "en": "(...At least Totomaru can get some rest now. But I never thought they'd pull a knife.)",
+      "flat": 389
+    },
+    {
+      "id": "normal.114",
+      "speaker": 166,
+      "slot": 393,
+      "en": "(At this rate, everyone else will be in danger, too. We have to end this, fast...!)",
+      "flat": 394
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "name": "kai1_1_04_1toto_04.ks",
+  "offset": 12476,
+  "head": 165,
+  "size": 1861,
+  "count": 81,
+  "tag": "0xdddd0a3866f7ba7a",
+  "source_sha256": "2effe4c51a061e1ef1668b13e758996a7c77eac2a2dbae0eb932631de468e418",
+  "labels": {
+    "77": "Minowa"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 50,
+      "slot": 71,
+      "en": "Totomaru, is there anything you always make a point of doing in a fight?"
+    },
+    {
+      "id": "start.002",
+      "speaker": 77,
+      "slot": 65,
+      "en": "Let's see... Once it's on, I make sure I strike first."
+    },
+    {
+      "id": "start.003",
+      "speaker": 77,
+      "slot": 72,
+      "en": "Waiting for an opening takes too damn long. I'd rather go all out from the start and set the pace myself.",
+      "flat": 73
+    },
+    {
+      "id": "start.004",
+      "speaker": 50,
+      "slot": 68,
+      "en": "I see. That sounds like you, Totomaru."
+    },
+    {
+      "id": "start.005",
+      "speaker": 77,
+      "slot": 66,
+      "en": "Right? Oh, and I do karate, so I guess most of my moves are based on the forms I learned.",
+      "flat": 67
+    },
+    {
+      "id": "start.006",
+      "speaker": 77,
+      "slot": 69,
+      "en": "Come find me again sometime. I'll teach you a few moves!",
+      "flat": 70
+    },
+    {
+      "id": "start.007",
+      "speaker": 50,
+      "slot": 64,
+      "en": "Thanks! I'll take you up on that."
+    },
+    {
+      "id": "start.008",
+      "speaker": 77,
+      "slot": 63,
+      "en": "Yeah, leave it to me!"
+    }
+  ]
+}

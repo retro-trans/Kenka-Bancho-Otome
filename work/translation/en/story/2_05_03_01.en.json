@@ -1,0 +1,991 @@
+{
+  "name": "2_05_03_01.ks",
+  "offset": 246624,
+  "head": 938,
+  "size": 22405,
+  "count": 467,
+  "tag": "0x14d178be386ed858",
+  "source_sha256": "1bd3b34d23e2faf158ce2b4a7cab363ed3716ae068019b5c2baf4e8bdfda3ff0",
+  "labels": {
+    "431": "Sakaguchi",
+    "443": "Minowa",
+    "445": "Konparu"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 201,
+      "slot": 406,
+      "en": "Cleaning, done! Drinks, check! Snacks, check! Th-That should do it, right, Sakaguchi-san?",
+      "flat": 407
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 431,
+      "slot": 293,
+      "en": "Young Miss! You've forgotten the most important thing! Your schoolbooks!"
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 201,
+      "slot": 232,
+      "en": "Oh, right! Notebook, textbooks... There! Perfect!",
+      "flat": 233
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 431,
+      "slot": 336,
+      "en": "Then you're all set."
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 431,
+      "slot": 415,
+      "en": "I was surprised when you told me, but seeing you this happy, Young Miss, I'm starting to get excited myself.",
+      "flat": 416
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 201,
+      "slot": 327,
+      "en": "Am I that giddy?"
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 431,
+      "slot": 267,
+      "en": "Enough that if the young master were here, he'd tease you mercilessly.",
+      "flat": 268
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 201,
+      "slot": 457,
+      "en": "(Thank goodness Hikaru-kun's out!)"
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 431,
+      "slot": 384,
+      "en": "If anything comes up, I'll take care of it. You just enjoy your studies and make the most of your youth, Young Miss!",
+      "flat": 385
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 201,
+      "slot": 350,
+      "en": "I will! Thank you!"
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 431,
+      "slot": 339,
+      "en": "Still, they're teenage boys. If they try anything funny with the young miss, they'll answer to me.",
+      "flat": 340
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 201,
+      "slot": 341,
+      "en": "Is something wrong?"
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 431,
+      "slot": 251,
+      "en": "No! Nothing at all!"
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 201,
+      "slot": 409,
+      "en": "They're here!"
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 201,
+      "slot": 420,
+      "en": "Oh no... Why am I suddenly so nervous?!",
+      "flat": 421
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 431,
+      "slot": 291,
+      "en": "Just be yourself, Young Miss! Go on, go greet your guests.",
+      "flat": 292
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 201,
+      "slot": 349,
+      "en": "R-Right!"
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 201,
+      "slot": 284,
+      "en": "S-S-S-Sorry to keep you waiting! W-W-W-Welcome!!",
+      "flat": 285
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 443,
+      "slot": 373,
+      "en": "Yo! Man, you're stuttering like crazy. You okay?",
+      "flat": 374
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 445,
+      "slot": 405,
+      "en": "You're acting suspicious."
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 201,
+      "slot": 324,
+      "en": "No, I'm not! Come on in, come on in!",
+      "flat": 326
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 201,
+      "slot": 389,
+      "en": "My room's a little small, so let's study in the living room! Sit down, sit down!",
+      "flat": 390
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 443,
+      "slot": 242,
+      "en": "Oh, man! B3! You never told me you had this fighting game!",
+      "flat": 243
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 201,
+      "slot": 458,
+      "en": "(Is that Hikaru-kun's game? I guess Totomaru does love the arcade.)",
+      "flat": 459
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 201,
+      "slot": 231,
+      "en": "Oh, yeah. It's not mine, though."
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 443,
+      "slot": 357,
+      "en": "No way, you've even got an arcade stick! I'm so jealous. Can I play? Just for a minute?",
+      "flat": 358
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 445,
+      "slot": 286,
+      "en": "Hey, weren't we going to study?"
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 201,
+      "slot": 313,
+      "en": "That's right, Totomaru. We've got studying to do.",
+      "flat": 314
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 201,
+      "slot": 234,
+      "en": "Oh, drinks first! What would you two like? I've got tea, juice, water... Or would you rather have energy drinks?!",
+      "flat": 235
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 201,
+      "slot": 246,
+      "en": "I bought all kinds of snacks too! Rice crackers, chocolate, ice cream... Oh, and cake...!",
+      "flat": 247
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 443,
+      "slot": 334,
+      "en": "H-Hold on a minute!"
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 201,
+      "slot": 282,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 445,
+      "slot": 342,
+      "en": "What's going on, Hikaru? You're going to extraordinary lengths to entertain us.",
+      "flat": 343
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 201,
+      "slot": 323,
+      "en": "No, I'm not! Th-This is how you normally welcome guests, right?",
+      "flat": 325
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 443,
+      "slot": 255,
+      "en": "Welcome guests? This is more like rolling out the red carpet. Who do you think we are, royalty?",
+      "flat": 256
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 201,
+      "slot": 258,
+      "en": "Oh... Was it that weird?"
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 201,
+      "slot": 462,
+      "en": "(I've never had friends over before. I have no idea how much is too much...)",
+      "flat": 463
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 431,
+      "slot": 257,
+      "en": "Welcome."
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 201,
+      "slot": 396,
+      "en": "Sakaguchi-san."
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 431,
+      "slot": 418,
+      "en": "No need to worry about the drinks. I've taken care of them. Tea should be a good start if you're going to study.",
+      "flat": 419
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 431,
+      "slot": 294,
+      "en": "I'll bring snacks and juice when you take a break. Just say the word.",
+      "flat": 295
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 201,
+      "slot": 230,
+      "en": "Oh... Thank you."
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 431,
+      "slot": 250,
+      "en": "Not at all. It's my duty."
+    },
+    {
+      "id": "dummy1.044",
+      "speaker": 445,
+      "slot": 404,
+      "en": "Your duty?"
+    },
+    {
+      "id": "dummy1.045",
+      "speaker": 431,
+      "slot": 413,
+      "en": "My name is Sakaguchi. I attend to the young master's daily needs. A pleasure to make your acquaintance.",
+      "flat": 414
+    },
+    {
+      "id": "dummy1.046",
+      "speaker": 443,
+      "slot": 283,
+      "en": "Uh, hey. Wait, did you say you're his attendant...?"
+    },
+    {
+      "id": "dummy1.047",
+      "speaker": 445,
+      "slot": 309,
+      "en": "Come to think of it, Hikaru is an Onigashima. I suppose it makes sense.",
+      "flat": 310
+    },
+    {
+      "id": "dummy1.048",
+      "speaker": 431,
+      "slot": 269,
+      "en": "Indeed. Any friend of the young master can expect the very best hospitality I can offer.",
+      "flat": 270
+    },
+    {
+      "id": "dummy1.049",
+      "speaker": 431,
+      "slot": 226,
+      "en": "...And of course, the reverse also holds true. Try anything funny with the young master and you'll have me to deal with.",
+      "flat": 227
+    },
+    {
+      "id": "dummy1.050",
+      "speaker": 201,
+      "slot": 278,
+      "en": "What?!"
+    },
+    {
+      "id": "dummy1.051",
+      "speaker": 443,
+      "slot": 248,
+      "en": "Huh? He's our buddy. Why the hell would we try anything funny?",
+      "flat": 249
+    },
+    {
+      "id": "dummy1.052",
+      "speaker": 445,
+      "slot": 359,
+      "en": "Attendant or not, we can't concentrate on studying with you hovering over us.",
+      "flat": 360
+    },
+    {
+      "id": "dummy1.053",
+      "speaker": 431,
+      "slot": 289,
+      "en": "Oh dear. That would be a problem."
+    },
+    {
+      "id": "dummy1.054",
+      "speaker": 201,
+      "slot": 448,
+      "en": "(Huh? Why did the mood suddenly get so tense...?)"
+    },
+    {
+      "id": "dummy1.055",
+      "speaker": 201,
+      "slot": 453,
+      "en": "(Wait, why are all three of them glaring at each other?!)",
+      "flat": 454
+    },
+    {
+      "id": "dummy1.056",
+      "speaker": 201,
+      "slot": 274,
+      "en": "Um, thank you, Sakaguchi-san! I'll let you know if we need anything else!",
+      "flat": 275
+    },
+    {
+      "id": "dummy1.057",
+      "speaker": 431,
+      "slot": 281,
+      "en": "Are you sure you'll be all right on your own, Young Master?"
+    },
+    {
+      "id": "dummy1.058",
+      "speaker": 201,
+      "slot": 330,
+      "en": "Y-Yes! We're going to start studying now.",
+      "flat": 331
+    },
+    {
+      "id": "dummy1.059",
+      "speaker": 431,
+      "slot": 315,
+      "en": "I see... I'll be in the other room, then. Call me at once if you need anything.",
+      "flat": 316
+    },
+    {
+      "id": "dummy1.060",
+      "speaker": 201,
+      "slot": 460,
+      "en": "(Whew... That should do it.)"
+    },
+    {
+      "id": "dummy1.061",
+      "speaker": 201,
+      "slot": 305,
+      "en": "S-Sorry, you two. Sakaguchi-san was a little scary, wasn't he?",
+      "flat": 306
+    },
+    {
+      "id": "dummy1.062",
+      "speaker": 445,
+      "slot": 254,
+      "en": "No, that glare of his... Impressive."
+    },
+    {
+      "id": "dummy1.063",
+      "speaker": 443,
+      "slot": 241,
+      "en": "Yeah. That's the real deal."
+    },
+    {
+      "id": "dummy1.064",
+      "speaker": 201,
+      "slot": 278,
+      "en": "What?!"
+    },
+    {
+      "id": "dummy1.065",
+      "speaker": 201,
+      "slot": 225,
+      "en": "...Is that how it works?"
+    },
+    {
+      "id": "dummy1.066",
+      "speaker": 443,
+      "slot": 311,
+      "en": "Exactly! If you ask me, you're the one who needs work.",
+      "flat": 312
+    },
+    {
+      "id": "dummy1.067",
+      "speaker": 201,
+      "slot": 391,
+      "en": "Me?"
+    },
+    {
+      "id": "dummy1.068",
+      "speaker": 443,
+      "slot": 394,
+      "en": "I've been thinking it for a while. You really don't act like a delinquent.",
+      "flat": 395
+    },
+    {
+      "id": "dummy1.069",
+      "speaker": 445,
+      "slot": 321,
+      "en": "I agree. It's less obvious in uniform, but dressed like that, it's hard to tell if you're a boy or a girl.",
+      "flat": 322
+    },
+    {
+      "id": "dummy1.070",
+      "speaker": 201,
+      "slot": 375,
+      "en": "Gulp!"
+    },
+    {
+      "id": "dummy1.071",
+      "speaker": 443,
+      "slot": 238,
+      "en": "See, Konparu thinks so too! And the way you fussed over us earlier wasn't exactly manly.",
+      "flat": 239
+    },
+    {
+      "id": "dummy1.072",
+      "speaker": 443,
+      "slot": 361,
+      "en": "Okay! Before we study, let's practice acting like a delinquent.",
+      "flat": 362
+    },
+    {
+      "id": "dummy1.073",
+      "speaker": 201,
+      "slot": 382,
+      "en": "Like a delinquent?"
+    },
+    {
+      "id": "dummy1.074",
+      "speaker": 443,
+      "slot": 423,
+      "en": "If you're gonna lead the first-years, you've gotta carry yourself like a boss! That's why guys keep defying you.",
+      "flat": 424
+    },
+    {
+      "id": "dummy1.075",
+      "speaker": 445,
+      "slot": 319,
+      "en": "He's got a point. If you acted a little more like a man, they might see you differently.",
+      "flat": 320
+    },
+    {
+      "id": "dummy1.076",
+      "speaker": 201,
+      "slot": 271,
+      "en": "But we got together to study..."
+    },
+    {
+      "id": "dummy1.077",
+      "speaker": 443,
+      "slot": 328,
+      "en": "That can wait! Getting some street cred is way more important! First up... the delinquent squat!",
+      "flat": 329
+    },
+    {
+      "id": "dummy1.078",
+      "speaker": 201,
+      "slot": 383,
+      "en": "The delinquent squat?"
+    },
+    {
+      "id": "dummy1.079",
+      "speaker": 443,
+      "slot": 307,
+      "en": "Yep! This is as basic as it gets. Squat down like this... Spread your legs and drape your arms over your knees!",
+      "flat": 308
+    },
+    {
+      "id": "dummy1.080",
+      "speaker": 201,
+      "slot": 449,
+      "en": "(Th-That's exactly what the punks hanging around outside convenience stores look like!)",
+      "flat": 450
+    },
+    {
+      "id": "dummy1.081",
+      "speaker": 443,
+      "slot": 369,
+      "en": "Then if anybody stares, tilt your head up and glare at 'em from below. Like this.",
+      "flat": 370
+    },
+    {
+      "id": "dummy1.082",
+      "speaker": 201,
+      "slot": 461,
+      "en": "(Yikes! Scary!)"
+    },
+    {
+      "id": "dummy1.083",
+      "speaker": 443,
+      "slot": 303,
+      "en": "Easy, right? Go on, try it.",
+      "flat": 304
+    },
+    {
+      "id": "dummy1.084",
+      "speaker": 201,
+      "slot": 259,
+      "en": "O-Okay..."
+    },
+    {
+      "id": "dummy1.085",
+      "speaker": 443,
+      "slot": 236,
+      "en": "Nah, that's wrong. Hunch your back and lean forward!",
+      "flat": 237
+    },
+    {
+      "id": "dummy1.086",
+      "speaker": 201,
+      "slot": 273,
+      "en": "Um..."
+    },
+    {
+      "id": "dummy1.087",
+      "speaker": 443,
+      "slot": 264,
+      "en": "Hmm. Spread your legs more. Now glare like you wanna kill somebody!",
+      "flat": 265
+    },
+    {
+      "id": "dummy1.088",
+      "speaker": 201,
+      "slot": 302,
+      "en": "Like this?"
+    },
+    {
+      "id": "dummy1.089",
+      "speaker": 445,
+      "slot": 376,
+      "en": "No. You look like a little kid studying ants.",
+      "flat": 377
+    },
+    {
+      "id": "dummy1.090",
+      "speaker": 201,
+      "slot": 372,
+      "en": "Studying ants?!"
+    },
+    {
+      "id": "dummy1.091",
+      "speaker": 443,
+      "slot": 356,
+      "en": "Pfft! Hahaha! You do!"
+    },
+    {
+      "id": "dummy1.092",
+      "speaker": 201,
+      "slot": 276,
+      "en": "Aw... Am I really that bad?"
+    },
+    {
+      "id": "dummy1.093",
+      "speaker": 445,
+      "slot": 392,
+      "en": "You've got a long way to go. Still, practice every day and you'll get used to it little by little.",
+      "flat": 393
+    },
+    {
+      "id": "dummy1.094",
+      "speaker": 445,
+      "slot": 387,
+      "en": "People used to underestimate me because of my size too. Now I can usually run them off with a look.",
+      "flat": 388
+    },
+    {
+      "id": "dummy1.095",
+      "speaker": 201,
+      "slot": 363,
+      "en": "Wow, that's amazing."
+    },
+    {
+      "id": "dummy1.096",
+      "speaker": 445,
+      "slot": 317,
+      "en": "If they still come at me, I don't go easy. Once we're on the ground, I can put eight out of ten to sleep, no matter how big.",
+      "flat": 318
+    },
+    {
+      "id": "dummy1.097",
+      "speaker": 443,
+      "slot": 337,
+      "en": "But jiu-jitsu's no good in a street fight. Take a hit before you get 'em down and it's over. Karate's the way to go.",
+      "flat": 338
+    },
+    {
+      "id": "dummy1.098",
+      "speaker": 445,
+      "slot": 351,
+      "en": "What? Don't be stupid. In karate, get taken down and it's all over. You can't do a thing on the ground.",
+      "flat": 352
+    },
+    {
+      "id": "dummy1.099",
+      "speaker": 443,
+      "slot": 244,
+      "en": "Huh? That's why you land a hit first! Taking a guy down's not that easy.",
+      "flat": 245
+    },
+    {
+      "id": "dummy1.100",
+      "speaker": 201,
+      "slot": 335,
+      "en": "H-Hey, you two..."
+    },
+    {
+      "id": "dummy1.101",
+      "speaker": 445,
+      "slot": 378,
+      "en": "You think I can't do anything without a takedown?",
+      "flat": 379
+    },
+    {
+      "id": "dummy1.102",
+      "speaker": 445,
+      "slot": 412,
+      "en": "Don't underestimate me...!"
+    },
+    {
+      "id": "dummy1.103",
+      "speaker": 443,
+      "slot": 366,
+      "en": "Whoa!"
+    },
+    {
+      "id": "dummy1.104",
+      "speaker": 201,
+      "slot": 240,
+      "en": "Oh, a standing armlock!"
+    },
+    {
+      "id": "dummy1.105",
+      "speaker": 443,
+      "slot": 252,
+      "en": "Ow, ow, ow! Don't just slap a joint lock on me out of nowhere!",
+      "flat": 253
+    },
+    {
+      "id": "dummy1.106",
+      "speaker": 445,
+      "slot": 410,
+      "en": "Your fault for letting your guard down."
+    },
+    {
+      "id": "dummy1.107",
+      "speaker": 443,
+      "slot": 367,
+      "en": "What'd you say?! Fine, my turn!",
+      "flat": 368
+    },
+    {
+      "id": "dummy1.108",
+      "speaker": 445,
+      "slot": 346,
+      "en": "What?! I thought you couldn't grapple...!",
+      "flat": 347
+    },
+    {
+      "id": "dummy1.109",
+      "speaker": 443,
+      "slot": 417,
+      "en": "Who cares?! I'm throwing you anyway!"
+    },
+    {
+      "id": "dummy1.110",
+      "speaker": 445,
+      "slot": 411,
+      "en": "That's ridiculous!"
+    },
+    {
+      "id": "dummy1.111",
+      "speaker": 443,
+      "slot": 263,
+      "en": "Hyaaaaah!!"
+    },
+    {
+      "id": "dummy1.112",
+      "speaker": 445,
+      "slot": 260,
+      "en": "Wh-Whoaa!!"
+    },
+    {
+      "id": "dummy1.113",
+      "speaker": 201,
+      "slot": 288,
+      "en": "Oh, wow! A front suplex!"
+    },
+    {
+      "id": "dummy1.114",
+      "speaker": 201,
+      "slot": 451,
+      "en": "(Wait, this is no time to get excited. I-I'd better get the tea out of the way, at least!)",
+      "flat": 452
+    },
+    {
+      "id": "dummy1.115",
+      "speaker": 445,
+      "slot": 345,
+      "en": "Not bad..."
+    },
+    {
+      "id": "dummy1.116",
+      "speaker": 443,
+      "slot": 380,
+      "en": "Hehe, right? Okay, Hikaru, get in here!",
+      "flat": 381
+    },
+    {
+      "id": "dummy1.117",
+      "speaker": 201,
+      "slot": 278,
+      "en": "What?!"
+    },
+    {
+      "id": "dummy1.118",
+      "speaker": 445,
+      "slot": 290,
+      "en": "You thought you could just sit back and watch?"
+    },
+    {
+      "id": "dummy1.119",
+      "speaker": 201,
+      "slot": 272,
+      "en": "Whaaat?!"
+    },
+    {
+      "id": "dummy1.120",
+      "speaker": 445,
+      "slot": 353,
+      "en": "Hikaru, you're up!"
+    },
+    {
+      "id": "dummy1.121",
+      "speaker": 201,
+      "slot": 364,
+      "en": "Whoa, wait... Aah!"
+    },
+    {
+      "id": "dummy1.122",
+      "speaker": 445,
+      "slot": 401,
+      "en": "I'm not losing on the ground."
+    },
+    {
+      "id": "dummy1.123",
+      "speaker": 201,
+      "slot": 422,
+      "en": "?!"
+    },
+    {
+      "id": "dummy1.124",
+      "speaker": 201,
+      "slot": 465,
+      "en": "(Konparu-kun's got his full weight on top of me! He's going to find out I'm a girl!)",
+      "flat": 466
+    },
+    {
+      "id": "dummy1.125",
+      "speaker": 201,
+      "slot": 455,
+      "en": "(And his face is so close! Wh-What do I do...?)",
+      "flat": 456
+    },
+    {
+      "id": "dummy1.126",
+      "speaker": 443,
+      "slot": 287,
+      "en": "Whoa! Is that an armlock?!"
+    },
+    {
+      "id": "dummy1.127",
+      "speaker": 445,
+      "slot": 402,
+      "en": "How about putting up a little resistance? Or I'll lock it in.",
+      "flat": 403
+    },
+    {
+      "id": "dummy1.128",
+      "speaker": 201,
+      "slot": 266,
+      "en": "Huh...? B-But..."
+    },
+    {
+      "id": "dummy1.129",
+      "speaker": 201,
+      "slot": 464,
+      "en": "(I can't move! I'm too aware of how close Konparu-kun is!)"
+    },
+    {
+      "id": "dummy1.130",
+      "speaker": 445,
+      "slot": 371,
+      "en": "Hm? ...Hey, Hikaru."
+    },
+    {
+      "id": "dummy1.131",
+      "speaker": 201,
+      "slot": 344,
+      "en": "Wh-What?"
+    },
+    {
+      "id": "dummy1.132",
+      "speaker": 445,
+      "slot": 348,
+      "en": "Why's your face so red?"
+    },
+    {
+      "id": "dummy1.133",
+      "speaker": 201,
+      "slot": 279,
+      "en": "Huh? B-Because you pressed up against me all of a sudden, Konparu-kun...",
+      "flat": 280
+    },
+    {
+      "id": "dummy1.134",
+      "speaker": 445,
+      "slot": 422,
+      "en": "?!"
+    },
+    {
+      "id": "dummy1.135",
+      "speaker": 445,
+      "slot": 228,
+      "en": "...Don't put it like that! I'm just applying a hold!",
+      "flat": 229
+    },
+    {
+      "id": "dummy1.136",
+      "speaker": 443,
+      "slot": 354,
+      "en": "Hikaru! I'll save you!"
+    },
+    {
+      "id": "dummy1.137",
+      "speaker": 201,
+      "slot": 282,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.138",
+      "speaker": 443,
+      "slot": 296,
+      "en": "Take this! Diving body press!! Raaaaagh!!",
+      "flat": 297
+    },
+    {
+      "id": "dummy1.139",
+      "speaker": 445,
+      "slot": 386,
+      "en": "What?!"
+    },
+    {
+      "id": "dummy1.140",
+      "speaker": 201,
+      "slot": 277,
+      "en": "Huh?! Aaaaaah!"
+    },
+    {
+      "id": "dummy1.141",
+      "speaker": 445,
+      "slot": 300,
+      "en": "Y-You... idiot! Get off me, now!!",
+      "flat": 301
+    },
+    {
+      "id": "dummy1.142",
+      "speaker": 201,
+      "slot": 261,
+      "en": "Ugh... You're heavy. Both of you, get off...!",
+      "flat": 262
+    },
+    {
+      "id": "dummy1.143",
+      "speaker": 431,
+      "slot": 399,
+      "en": "Are you all right?! What on earth was that noise... WHAAAT?!",
+      "flat": 400
+    },
+    {
+      "id": "dummy1.144",
+      "speaker": 201,
+      "slot": 397,
+      "en": "Sakaguchi-san! I-It's not what it looks like!",
+      "flat": 398
+    },
+    {
+      "id": "dummy1.145",
+      "speaker": 431,
+      "slot": 298,
+      "en": "Y-You little shits...! What the hell are you doing to our precious young mi-- young master?!",
+      "flat": 299
+    },
+    {
+      "id": "dummy1.146",
+      "speaker": 431,
+      "slot": 355,
+      "en": "I'll fucking kill you!!"
+    },
+    {
+      "id": "dummy1.147",
+      "speaker": 443,
+      "slot": 365,
+      "en": "Whoa! What the hell?!"
+    },
+    {
+      "id": "dummy1.148",
+      "speaker": 445,
+      "slot": 408,
+      "en": "He means it."
+    },
+    {
+      "id": "dummy1.149",
+      "speaker": 201,
+      "slot": 332,
+      "en": "W-Wait, Sakaguchi-san! Please stop!!",
+      "flat": 333
+    },
+    {
+      "id": "dummy1.150",
+      "speaker": null,
+      "slot": 425,
+      "en": "And so my very first study session ended without a single minute of studying...",
+      "flat": 426
+    }
+  ]
+}

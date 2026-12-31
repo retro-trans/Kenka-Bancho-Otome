@@ -1,0 +1,147 @@
+{
+  "name": "kai1_3_06_1toto_03.ks",
+  "offset": 31735,
+  "head": 247,
+  "size": 4393,
+  "count": 122,
+  "tag": "0x1b53530de3c34176",
+  "source_sha256": "cc7dabc7585c3d06d2278f71194d54f572a154ca51e7509333148a425cf63b35",
+  "labels": {
+    "115": "Minowa"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 64,
+      "slot": 92,
+      "en": "By the way, Totomaru, do you have a type when it comes to girls?",
+      "flat": 93
+    },
+    {
+      "id": "start.002",
+      "speaker": 115,
+      "slot": 87,
+      "en": "Huh?! You're asking me that?!"
+    },
+    {
+      "id": "start.003",
+      "speaker": 64,
+      "slot": 82,
+      "en": "Oh, you don't have to tell me! It just popped into my head...",
+      "flat": 83
+    },
+    {
+      "id": "start.004",
+      "speaker": 115,
+      "slot": 101,
+      "en": "I-I don't mind telling you..."
+    },
+    {
+      "id": "start.005",
+      "speaker": 115,
+      "slot": 102,
+      "en": "I guess I like girly girls. You know, the kind who've got this cute air about 'em.",
+      "flat": 103
+    },
+    {
+      "id": "start.006",
+      "speaker": 115,
+      "slot": 98,
+      "en": "Man, this is embarrassing! What about you?",
+      "flat": 99
+    },
+    {
+      "id": "start.007",
+      "speaker": 64,
+      "slot": 120,
+      "en": "(My type, huh? It's kind of hard to picture...)",
+      "flat": 121
+    },
+    {
+      "id": "select01.001",
+      "speaker": 64,
+      "slot": 108,
+      "en": "I'd like someone kind. No matter how good-looking someone is, it's what's inside that counts if you're going to be together for a long time.",
+      "flat": 109
+    },
+    {
+      "id": "select01.002",
+      "speaker": 115,
+      "slot": 80,
+      "en": "...Huh? Aren't cute girls all nice, too?",
+      "flat": 81
+    },
+    {
+      "id": "select01.003",
+      "speaker": 64,
+      "slot": 96,
+      "en": "Depends on the person. There are all kinds of girls out there.",
+      "flat": 97
+    },
+    {
+      "id": "select01.004",
+      "speaker": 115,
+      "slot": 84,
+      "en": "Nope! Cute girls are cute on the inside, too! That's what I believe!",
+      "flat": 85
+    },
+    {
+      "id": "select01.005",
+      "speaker": 64,
+      "slot": 91,
+      "en": "O-oh, okay..."
+    },
+    {
+      "id": "select02.001",
+      "speaker": 64,
+      "slot": 104,
+      "en": "I don't really know yet. Isn't that something you figure out as you get to know different people?",
+      "flat": 105
+    },
+    {
+      "id": "select02.002",
+      "speaker": 64,
+      "slot": 106,
+      "en": "I never had friends before... I'd like to give myself a little more time to figure that out.",
+      "flat": 107
+    },
+    {
+      "id": "dummy1.001",
+      "speaker": 115,
+      "slot": 100,
+      "en": "Hikaru... Man, you're cool!"
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 64,
+      "slot": 88,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 115,
+      "slot": 94,
+      "en": "I didn't know you put that much thought into friends and girlfriends... I'm kinda touched!",
+      "flat": 95
+    },
+    {
+      "id": "select_end.001",
+      "speaker": 115,
+      "slot": 89,
+      "en": "All right! Let's both get girlfriends before we finish high school!",
+      "flat": 90
+    },
+    {
+      "id": "select_end.002",
+      "speaker": 64,
+      "slot": 86,
+      "en": "Y-yeah..."
+    },
+    {
+      "id": "select_end.003",
+      "speaker": 64,
+      "slot": 119,
+      "en": "(I think I got him fired up about the wrong thing.)"
+    }
+  ]
+}

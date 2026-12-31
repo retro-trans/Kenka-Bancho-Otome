@@ -1,0 +1,52 @@
+{
+  "name": "kai1_1_04_2konn_03.ks",
+  "offset": 10414,
+  "head": 165,
+  "size": 1430,
+  "count": 81,
+  "tag": "0x3c8aed50239179d3",
+  "source_sha256": "7cd9c57905a9b30764396fa92ab557b8ef98e7900c2bd311292f87365bd4d66c",
+  "labels": {
+    "78": "Konparu"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 54,
+      "slot": 72,
+      "en": "I heard you practice martial arts, Konparu-kun. Is that your hobby?",
+      "flat": 73
+    },
+    {
+      "id": "start.002",
+      "speaker": 78,
+      "slot": 67,
+      "en": "What would you do with that information? There's no point in us getting to know each other.",
+      "flat": 68
+    },
+    {
+      "id": "start.003",
+      "speaker": 54,
+      "slot": 69,
+      "en": "You don't have to put it like that..."
+    },
+    {
+      "id": "start.004",
+      "speaker": 78,
+      "slot": 71,
+      "en": "It's the truth. I have no interest in you whatsoever."
+    },
+    {
+      "id": "start.005",
+      "speaker": 78,
+      "slot": 70,
+      "en": "Anyway, don't talk to me again."
+    },
+    {
+      "id": "start.006",
+      "speaker": 54,
+      "slot": 66,
+      "en": "...He's gone."
+    }
+  ]
+}

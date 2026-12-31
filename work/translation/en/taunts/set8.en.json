@@ -1,0 +1,974 @@
+{
+  "set": 7,
+  "rows": [
+    {
+      "index": 0,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            917,
+            420,
+            152
+          ],
+          "parts": [
+            "Get down",
+            "in the",
+            "dirt!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1577,
+            646,
+            151
+          ],
+          "parts": [
+            "I'll hand",
+            "out these",
+            "flyers."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1497,
+            1397,
+            150
+          ],
+          "parts": [
+            "No pity",
+            "chocolates",
+            "for Dad."
+          ]
+        },
+        {
+          "score": 2,
+          "slots": [
+            243,
+            539,
+            440
+          ],
+          "parts": [
+            "H, He,",
+            "Li, Be,",
+            "B, C, N, O."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            79,
+            1260,
+            1457
+          ],
+          "parts": [
+            "I'd love",
+            "to see you",
+            "cry."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            73,
+            982,
+            137
+          ],
+          "parts": [
+            "Mom's face",
+            "looks scary",
+            "asleep."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1191,
+            1169,
+            1470
+          ],
+          "parts": [
+            "The principal",
+            "has a grim",
+            "future."
+          ]
+        },
+        {
+          "score": 2,
+          "slots": [
+            758,
+            862,
+            1569
+          ],
+          "parts": [
+            "My friend's",
+            "friend's pal",
+            "is a punk!"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            570,
+            750,
+            483
+          ],
+          "parts": [
+            "How long",
+            "can you last",
+            "against me?"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            278,
+            747,
+            1442
+          ],
+          "parts": [
+            "What did",
+            "you read",
+            "in my palm?"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1334,
+            746,
+            39
+          ],
+          "parts": [
+            "We might",
+            "actually",
+            "be a match."
+          ]
+        },
+        {
+          "score": 2,
+          "slots": [
+            1367,
+            13,
+            790
+          ],
+          "parts": [
+            "Got a hole",
+            "I can crawl",
+            "into?"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            1182,
+            172,
+            1053
+          ],
+          "parts": [
+            "Get serious",
+            "or you'll",
+            "get hurt."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1344,
+            1016,
+            1620
+          ],
+          "parts": [
+            "Get sleepy",
+            "and you'll",
+            "be late."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1242,
+            929,
+            1273
+          ],
+          "parts": [
+            "Change it up",
+            "or get",
+            "the blues."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            525,
+            807,
+            1041
+          ],
+          "parts": [
+            "No drive?",
+            "Then you'll",
+            "forget."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            1012,
+            674,
+            532
+          ],
+          "parts": [
+            "The weakest",
+            "dogs bark",
+            "the loudest."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1018,
+            1405,
+            536
+          ],
+          "parts": [
+            "Strong",
+            "stomachs eat",
+            "the most."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            124,
+            1631,
+            534
+          ],
+          "parts": [
+            "I see",
+            "faint howls",
+            "all the time."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1320,
+            1107,
+            533
+          ],
+          "parts": [
+            "Faking",
+            "sickness helps",
+            "me sleep."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            602,
+            1104,
+            510
+          ],
+          "parts": [
+            "Spare me",
+            "the lame",
+            "taunts."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            603,
+            864,
+            507
+          ],
+          "parts": [
+            "Aw, man.",
+            "I'm done",
+            "fighting back."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            601,
+            1068,
+            511
+          ],
+          "parts": [
+            "I'll pass",
+            "on shocking",
+            "news."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            598,
+            1261,
+            508
+          ],
+          "parts": [
+            "No more",
+            "fancy",
+            "orders."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            1603,
+            214,
+            104
+          ],
+          "parts": [
+            "Quit running",
+            "and come",
+            "at me."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1604,
+            363,
+            102
+          ],
+          "parts": [
+            "I ran off",
+            "and they all",
+            "came at me."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1607,
+            10,
+            1558
+          ],
+          "parts": [
+            "On the run,",
+            "I bought it",
+            "easily."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1609,
+            221,
+            1554
+          ],
+          "parts": [
+            "We eloped",
+            "and a buyer",
+            "showed up."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            597,
+            625,
+            1454
+          ],
+          "parts": [
+            "Lose",
+            "that sorry",
+            "look."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1546,
+            334,
+            1480
+          ],
+          "parts": [
+            "I see",
+            "the pain",
+            "of defeat!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1266,
+            626,
+            1448
+          ],
+          "parts": [
+            "I'll show you",
+            "the tree",
+            "I erased."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            599,
+            1641,
+            1481
+          ],
+          "parts": [
+            "I watched",
+            "the end",
+            "of the catch."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            565,
+            1577,
+            430
+          ],
+          "parts": [
+            "Bow down",
+            "at my",
+            "feet."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1697,
+            1686,
+            1091
+          ],
+          "parts": [
+            "Hug",
+            "a bird's",
+            "neck."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1302,
+            1398,
+            209
+          ],
+          "parts": [
+            "Whisper",
+            "in a cat's",
+            "ear."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1299,
+            1080,
+            712
+          ],
+          "parts": [
+            "Hop on",
+            "a dog's",
+            "paw."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            564,
+            405,
+            799
+          ],
+          "parts": [
+            "You,",
+            "beat me?",
+            "Good one."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            563,
+            406,
+            1180
+          ],
+          "parts": [
+            "Pick me?",
+            "You're",
+            "serious."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            889,
+            351,
+            1632
+          ],
+          "parts": [
+            "I'll ask you.",
+            "You might",
+            "wing it."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            966,
+            352,
+            1350
+          ],
+          "parts": [
+            "Stop by?",
+            "I wouldn't",
+            "know."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            728,
+            1259,
+            1516
+          ],
+          "parts": [
+            "It's too late",
+            "for tears",
+            "to save you."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            171,
+            1673,
+            1593
+          ],
+          "parts": [
+            "Even if",
+            "I fly,",
+            "I won't quit."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            384,
+            1400,
+            1451
+          ],
+          "parts": [
+            "Ask again.",
+            "I won't",
+            "show you."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            886,
+            899,
+            1380
+          ],
+          "parts": [
+            "Even you",
+            "can't get",
+            "an answer."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            1151,
+            1365,
+            398
+          ],
+          "parts": [
+            "You might",
+            "help me",
+            "kill time."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            206,
+            797,
+            1326
+          ],
+          "parts": [
+            "Freeloading",
+            "can get",
+            "addictive."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1332,
+            438,
+            816
+          ],
+          "parts": [
+            "I can",
+            "at least",
+            "poke eyes."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            428,
+            1329,
+            484
+          ],
+          "parts": [
+            "It's like",
+            "grilled eel",
+            "on rice."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            594,
+            214,
+            1627
+          ],
+          "parts": [
+            "Small fry,",
+            "get out of",
+            "my way."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            595,
+            213,
+            1651
+          ],
+          "parts": [
+            "Bunk down",
+            "but leave",
+            "some room."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            596,
+            364,
+            765
+          ],
+          "parts": [
+            "Which sieve",
+            "needs a",
+            "price hike?"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            593,
+            14,
+            925
+          ],
+          "parts": [
+            "The monkey",
+            "yelled",
+            "over there."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            839,
+            1232,
+            345
+          ],
+          "parts": [
+            "It's obvious",
+            "who's stronger,",
+            "right?"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1590,
+            1415,
+            26
+          ],
+          "parts": [
+            "Height gaps",
+            "are only",
+            "natural."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            190,
+            1231,
+            117
+          ],
+          "parts": [
+            "This error",
+            "could be",
+            "historic."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            997,
+            938,
+            346
+          ],
+          "parts": [
+            "That gift",
+            "isn't",
+            "wild caught."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            1235,
+            677,
+            792
+          ],
+          "parts": [
+            "Apologize",
+            "with your",
+            "life!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1622,
+            592,
+            926
+          ],
+          "parts": [
+            "Go play",
+            "and sell",
+            "rust!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1560,
+            591,
+            1553
+          ],
+          "parts": [
+            "Run out",
+            "and buy",
+            "a ruler!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1256,
+            607,
+            1674
+          ],
+          "parts": [
+            "Stay over",
+            "and eat",
+            "sushi!"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            1572,
+            1660,
+            383
+          ],
+          "parts": [
+            "Are your",
+            "legs",
+            "shaking?"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1403,
+            610,
+            41
+          ],
+          "parts": [
+            "Your skin",
+            "is so",
+            "smooth!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1582,
+            1658,
+            540
+          ],
+          "parts": [
+            "We're",
+            "drifting",
+            "apart."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1585,
+            1586,
+            385
+          ],
+          "parts": [
+            "You couldn't",
+            "quite",
+            "dance."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            645,
+            541,
+            512
+          ],
+          "parts": [
+            "Scared?",
+            "Wanna",
+            "call it off?"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            620,
+            55,
+            507
+          ],
+          "parts": [
+            "I snitched,",
+            "but I wanna",
+            "stop."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            647,
+            542,
+            513
+          ],
+          "parts": [
+            "Play hooky?",
+            "Is it time",
+            "to quit?"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            600,
+            458,
+            509
+          ],
+          "parts": [
+            "Try it",
+            "once, then",
+            "give it up."
+          ]
+        }
+      ]
+    }
+  ]
+}

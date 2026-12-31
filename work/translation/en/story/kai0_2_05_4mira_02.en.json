@@ -1,0 +1,63 @@
+{
+  "name": "kai0_2_05_4mira_02.ks",
+  "offset": 70155,
+  "head": 700,
+  "size": 12889,
+  "count": 348,
+  "tag": "0x667edf9c3f1cb66f",
+  "source_sha256": "6760d75475c9894529a67a0bc499d361ab2aa18311a8b05b7c93783a4f53e267",
+  "labels": {
+    "336": "Mirako",
+    "318": "Flirt"
+  },
+  "rows": [
+    {
+      "id": "repstart.001",
+      "speaker": 336,
+      "slot": 307,
+      "en": "Oh, it's you! From the other day.",
+      "display": 318
+    },
+    {
+      "id": "repstart.002",
+      "speaker": 264,
+      "slot": 313,
+      "en": "Oh! You're..."
+    },
+    {
+      "id": "repstart.003",
+      "speaker": 336,
+      "slot": 311,
+      "en": "Heh, you remembered me. How about we hang out to celebrate our little reunion?",
+      "display": 318,
+      "flat": 312
+    },
+    {
+      "id": "repstart.004",
+      "speaker": 264,
+      "slot": 308,
+      "en": "What?! No, thank you!"
+    },
+    {
+      "id": "repstart.005",
+      "speaker": 336,
+      "slot": 309,
+      "en": "So cold. Okay, then, let's just talk for a bit. I'll let you off with that for today.",
+      "display": 318,
+      "flat": 310
+    },
+    {
+      "id": "repstart.006",
+      "speaker": 264,
+      "slot": 345,
+      "en": "(Ugh... He really doesn't look like he's going to let me go. I'd better play along.)",
+      "flat": 346
+    },
+    {
+      "id": "repstart.007",
+      "speaker": 264,
+      "slot": 347,
+      "en": "(What should we talk about?)"
+    }
+  ]
+}

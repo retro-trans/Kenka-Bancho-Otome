@@ -1,0 +1,510 @@
+{
+  "name": "kobe_3_06_3kira.ks",
+  "offset": 137464,
+  "head": 572,
+  "size": 9798,
+  "count": 284,
+  "tag": "0x8aa697d7d1e9a522",
+  "source_sha256": "8e3fa0e9e7d2cec4167707efbfe3e10d32e054978d8ee7e646ec82c1af815c57",
+  "labels": {
+    "280": "2nd Year A",
+    "281": "2nd Year B",
+    "279": "1st Year A",
+    "282": "2nd Year C",
+    "283": "2nd Year D",
+    "240": "Kira"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 280,
+      "slot": 189,
+      "en": "Well, well, time for another fun-filled day of Death Parade!",
+      "flat": 190
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 281,
+      "slot": 230,
+      "en": "Brace yourself, little first-year."
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 279,
+      "slot": 184,
+      "en": "Damn it, four on one?! This is a lynching!"
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 282,
+      "slot": 210,
+      "en": "Relax. Leave it to your upperclassmen and everything'll be just fine.",
+      "flat": 211
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 283,
+      "slot": 191,
+      "en": "Yeah, all you gotta do is take your beatin--"
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 136,
+      "slot": 223,
+      "en": "Stop!"
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 280,
+      "slot": 167,
+      "en": "Huh? Oh, it's Onigashima."
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 281,
+      "slot": 207,
+      "en": "Whew! Here comes our hero to save the day!"
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 136,
+      "slot": 275,
+      "en": "(I'm glad I was making the rounds. I've got to help him, quick!)",
+      "flat": 276
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 136,
+      "slot": 186,
+      "en": "Leave the first-years alone!"
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 282,
+      "slot": 208,
+      "en": "Pfft, real cool. You think we're gonna stop just 'cause you said so?",
+      "flat": 209
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 283,
+      "slot": 228,
+      "en": "Don't get cocky just 'cause you're on top of your year!",
+      "flat": 229
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 136,
+      "slot": 195,
+      "en": "In that case... Hah!"
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 283,
+      "slot": 185,
+      "en": "Gah!"
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 280,
+      "slot": 214,
+      "en": "Damn! Guess he earned that top spot after all."
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 281,
+      "slot": 179,
+      "en": "Now we're talking! Let's go!"
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 282,
+      "slot": 225,
+      "en": "Get ready!"
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 136,
+      "slot": 264,
+      "en": "(They're coming at me from three sides at once?!)"
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 279,
+      "slot": 200,
+      "en": "Hikaru-kun! I'll fight, too!"
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 136,
+      "slot": 177,
+      "en": "Okay! Two against three, we can--"
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 280,
+      "slot": 206,
+      "en": "Ha! Think again!"
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 136,
+      "slot": 261,
+      "en": "(He's fast! He's going to hit me...!)"
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 280,
+      "slot": 176,
+      "en": "Whoa!"
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 136,
+      "slot": 178,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 240,
+      "slot": 212,
+      "en": "Stop."
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 136,
+      "slot": 219,
+      "en": "Kira-senpai!"
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 280,
+      "slot": 213,
+      "en": "What the hell, Kira?! You're stopping us?!"
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 281,
+      "slot": 215,
+      "en": "First you sit out the sports festival, now you're siding with the first-years?!",
+      "flat": 216
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 240,
+      "slot": 180,
+      "en": "I've got no interest in your fights. Do as you please.",
+      "flat": 181
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 240,
+      "slot": 197,
+      "en": "But keep it off the roof. ...You're interrupting my reading.",
+      "flat": 198
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 280,
+      "slot": 201,
+      "en": "?!"
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 136,
+      "slot": 265,
+      "en": "(Wow, Kira-senpai's amazing. He shut them up in an instant.)",
+      "flat": 266
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 281,
+      "slot": 162,
+      "en": "...Tch. Fine. Let's go."
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 282,
+      "slot": 164,
+      "en": "Y-yeah."
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 240,
+      "slot": 227,
+      "en": "First-year. You go, too."
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 279,
+      "slot": 199,
+      "en": "Y-yes, sir!"
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 240,
+      "slot": 160,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 136,
+      "slot": 253,
+      "en": "(Ugh... Is he staring at me? I missed my chance to leave.)",
+      "flat": 254
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 240,
+      "slot": 221,
+      "en": "You all right?"
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 136,
+      "slot": 178,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 240,
+      "slot": 222,
+      "en": "Are you all right?"
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 136,
+      "slot": 166,
+      "en": "Oh, yes. I'm fine."
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 136,
+      "slot": 267,
+      "en": "(Hm? I feel like we've had this conversation before...)",
+      "flat": 268
+    },
+    {
+      "id": "dummy1.044",
+      "speaker": 136,
+      "slot": 259,
+      "en": "(That's right! When he saved me in that fight with Snake-kun.)",
+      "flat": 260
+    },
+    {
+      "id": "dummy1.045",
+      "speaker": 136,
+      "slot": 251,
+      "en": "(He shut everyone up in an instant then, too, and asked if I was all right.)",
+      "flat": 252
+    },
+    {
+      "id": "dummy1.046",
+      "speaker": 136,
+      "slot": 250,
+      "en": "(...Just like Big Brother when we were little.)"
+    },
+    {
+      "id": "dummy1.047",
+      "speaker": 136,
+      "slot": 255,
+      "en": "(Maybe it's because I was thinking about him at Suzukaze the other day. I feel like they even look a little alike...)",
+      "flat": 256
+    },
+    {
+      "id": "dummy1.048",
+      "speaker": 240,
+      "slot": 217,
+      "en": "What's on your mind?"
+    },
+    {
+      "id": "dummy1.049",
+      "speaker": 136,
+      "slot": 165,
+      "en": "Oh, sorry. Nothing."
+    },
+    {
+      "id": "dummy1.050",
+      "speaker": 136,
+      "slot": 262,
+      "en": "(Come to think of it, he's a second-year. Shouldn't he be on the other side? I can't figure him out...)",
+      "flat": 263
+    },
+    {
+      "id": "select01.001",
+      "speaker": 136,
+      "slot": 168,
+      "en": "Um, why did you help me? You're a second-year, too...",
+      "flat": 169
+    },
+    {
+      "id": "select01.002",
+      "speaker": 240,
+      "slot": 187,
+      "en": "Like I said, the fighting was a nuisance.",
+      "flat": 188
+    },
+    {
+      "id": "select01.003",
+      "speaker": 240,
+      "slot": 196,
+      "en": "Besides..."
+    },
+    {
+      "id": "select01.004",
+      "speaker": 136,
+      "slot": 231,
+      "en": "What is it?"
+    },
+    {
+      "id": "select01.005",
+      "speaker": 240,
+      "slot": 175,
+      "en": "No, nothing. Forget it."
+    },
+    {
+      "id": "select01.006",
+      "speaker": 136,
+      "slot": 192,
+      "en": "I see... Well, thank you.",
+      "flat": 193
+    },
+    {
+      "id": "select01.007",
+      "speaker": 136,
+      "slot": 273,
+      "en": "(Same old Kira-senpai. He really has no interest in fighting.)",
+      "flat": 274
+    },
+    {
+      "id": "select01.008",
+      "speaker": 136,
+      "slot": 257,
+      "en": "(Oh, right! While he's here, I should try to talk him into taking part in the sports festival!)",
+      "flat": 258
+    },
+    {
+      "id": "select01.009",
+      "speaker": 136,
+      "slot": 170,
+      "en": "Um, Kira-senpai..."
+    },
+    {
+      "id": "select02.001",
+      "speaker": 136,
+      "slot": 171,
+      "en": "Thank you for always coming to my rescue.",
+      "flat": 172
+    },
+    {
+      "id": "select02.002",
+      "speaker": 240,
+      "slot": 161,
+      "en": "...Always?"
+    },
+    {
+      "id": "select02.003",
+      "speaker": 136,
+      "slot": 204,
+      "en": "Yes. You helped me back in April, too. ...It's kind of cool. You're like a big brother I can count on.",
+      "flat": 205
+    },
+    {
+      "id": "dummy2.001",
+      "speaker": 240,
+      "slot": 226,
+      "en": "?!"
+    },
+    {
+      "id": "dummy2.002",
+      "speaker": 136,
+      "slot": 220,
+      "en": "Kira-senpai?"
+    },
+    {
+      "id": "dummy2.003",
+      "speaker": 240,
+      "slot": 173,
+      "en": "No... It's nothing. I just chased them off because they were in the way.",
+      "flat": 174
+    },
+    {
+      "id": "dummy2.004",
+      "speaker": 136,
+      "slot": 194,
+      "en": "I see."
+    },
+    {
+      "id": "dummy2.005",
+      "speaker": 136,
+      "slot": 269,
+      "en": "(Did I surprise him? Did I say something strange?)",
+      "flat": 270
+    },
+    {
+      "id": "dummy2.006",
+      "speaker": 136,
+      "slot": 257,
+      "en": "(Oh, right! While he's here, I should try to talk him into taking part in the sports festival!)",
+      "flat": 258
+    },
+    {
+      "id": "dummy2.007",
+      "speaker": 136,
+      "slot": 170,
+      "en": "Um, Kira-senpai..."
+    },
+    {
+      "id": "select_end.001",
+      "speaker": 240,
+      "slot": 163,
+      "en": "...I'm not taking part in the sports festival."
+    },
+    {
+      "id": "select_end.002",
+      "speaker": 136,
+      "slot": 277,
+      "en": "(He beat me to it! Was it written all over my face?)",
+      "flat": 278
+    },
+    {
+      "id": "select_end.003",
+      "speaker": 240,
+      "slot": 218,
+      "en": "You can ask as many times as you like. I'm not doing it. Give up."
+    },
+    {
+      "id": "select_end.004",
+      "speaker": 136,
+      "slot": 202,
+      "en": "But if I don't fight you, Kira-senpai, I can't take over the second year.",
+      "flat": 203
+    },
+    {
+      "id": "select_end.005",
+      "speaker": 136,
+      "slot": 182,
+      "en": "Please! Even if you just show up for a little while...",
+      "flat": 183
+    },
+    {
+      "id": "select_end.006",
+      "speaker": 240,
+      "slot": 160,
+      "en": "..."
+    },
+    {
+      "id": "select_end.007",
+      "speaker": 136,
+      "slot": 224,
+      "en": "He's gone..."
+    },
+    {
+      "id": "select_end.008",
+      "speaker": 136,
+      "slot": 271,
+      "en": "(I really can't figure Kira-senpai out.)",
+      "flat": 272
+    }
+  ]
+}

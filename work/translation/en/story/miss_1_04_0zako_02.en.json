@@ -1,0 +1,63 @@
+{
+  "name": "miss_1_04_0zako_02.ks",
+  "offset": 64398,
+  "head": 636,
+  "size": 11621,
+  "count": 316,
+  "tag": "0xcfd7ee95a25b7c4e",
+  "source_sha256": "d8cda541174b277e48ca6244279e3202078ff4ce1e7ceccfc032dadaa23e4193",
+  "labels": {
+    "303": "Peach Punk A",
+    "305": "Plum Punk A",
+    "304": "Peach Punk B"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 303,
+      "slot": 281,
+      "en": "You're Onigashima, top dog in Violet Class?"
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 303,
+      "slot": 283,
+      "en": "Hehehe. You look weak as shit. Today's my lucky day. Just roll over and die!",
+      "flat": 284
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 239,
+      "slot": 314,
+      "en": "(He's got his gang with him, but I only need to take down the leader of Peach Class. Here goes!)",
+      "flat": 315
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 239,
+      "slot": 287,
+      "en": "I'm not going down without a fight!"
+    },
+    {
+      "id": "dummy15.001",
+      "speaker": 303,
+      "slot": 282,
+      "en": "Gaaah!!"
+    },
+    {
+      "id": "dummy15.002",
+      "speaker": 305,
+      "slot": 285,
+      "en": "Th-This guy's seriously tough! What the hell?!",
+      "display": 304,
+      "flat": 286
+    },
+    {
+      "id": "dummy15.003",
+      "speaker": 239,
+      "slot": 312,
+      "en": "(I'm glad I won. I bet Konparu-kun's even stronger.)",
+      "flat": 313
+    }
+  ]
+}

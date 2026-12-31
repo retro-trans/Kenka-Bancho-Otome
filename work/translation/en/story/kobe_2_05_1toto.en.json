@@ -1,0 +1,404 @@
+{
+  "name": "kobe_2_05_1toto.ks",
+  "offset": 88443,
+  "head": 493,
+  "size": 12283,
+  "count": 245,
+  "tag": "0xa31ea455b2a741bb",
+  "source_sha256": "df1d9b3c2cfc80ebf3acf3fc5c0bb797cd861a91fe97424a800c2d3bc746b097",
+  "labels": {
+    "236": "Minowa",
+    "244": "???"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 113,
+      "slot": 191,
+      "en": "Wow, the shopping street's pretty crowded on a day off. Maybe I'll just have a quick look around and head home.",
+      "flat": 192
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 113,
+      "slot": 240,
+      "en": "(Oh! That magazine outside the bookstore has Totomaru's favorite manga on the cover.)",
+      "flat": 241
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 113,
+      "slot": 242,
+      "en": "(So this is where it runs. I wonder what other manga they have in here.)",
+      "flat": 243
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 236,
+      "slot": 155,
+      "en": "Hey, Hikaru!",
+      "display": 244
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 113,
+      "slot": 220,
+      "en": "Totomaru! What a coincidence."
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 236,
+      "slot": 158,
+      "en": "Yeah! What are you up to? Wait, that magazine! I forgot the new issue came out today!",
+      "flat": 159
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 113,
+      "slot": 206,
+      "en": "I was just flipping through it. It looks pretty good.",
+      "flat": 207
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 236,
+      "slot": 175,
+      "en": "Right? It's got a ton of great manga. I totally recommend it.",
+      "flat": 176
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 236,
+      "slot": 156,
+      "en": "Oh, they've got an interview in this issue, too. Hey...! This artist's got the same birthday as me! How cool is that?",
+      "flat": 157
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 113,
+      "slot": 149,
+      "en": "Oh, really?"
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 236,
+      "slot": 189,
+      "en": "See? April 20th, right there! Man, that's way more exciting than I thought it'd be!",
+      "flat": 190
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 113,
+      "slot": 168,
+      "en": "Oh, so you were born in April, Totomaru... Wait a minute!",
+      "flat": 169
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 113,
+      "slot": 216,
+      "en": "Your birthday's already passed! I didn't do anything for you!",
+      "flat": 217
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 236,
+      "slot": 222,
+      "en": "Don't sweat it. We'd just met and April was crazy. Happens all the time when you're born in April.",
+      "flat": 223
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 113,
+      "slot": 174,
+      "en": "That's no excuse! I mean..."
+    },
+    {
+      "id": "select01.001",
+      "speaker": 113,
+      "slot": 218,
+      "en": "You're my very first friend, Totomaru, and you mean a lot to me. I want to celebrate properly.",
+      "flat": 219
+    },
+    {
+      "id": "dummy2.001",
+      "speaker": 236,
+      "slot": 225,
+      "en": "Man... How do you say something that embarrassing with a straight face?"
+    },
+    {
+      "id": "dummy2.002",
+      "speaker": 113,
+      "slot": 154,
+      "en": "Huh? Embarrassing?"
+    },
+    {
+      "id": "dummy2.003",
+      "speaker": 236,
+      "slot": 141,
+      "en": "I mean... I'm happy, though. It's nice knowing you care that much about me.",
+      "flat": 142
+    },
+    {
+      "id": "dummy2.004",
+      "speaker": 236,
+      "slot": 170,
+      "en": "That's more than enough for me! Thanks, Hikaru.",
+      "flat": 171
+    },
+    {
+      "id": "select02.001",
+      "speaker": 113,
+      "slot": 204,
+      "en": "Of course you celebrate a friend's birthday, right? Being busy or not knowing when it was is no excuse.",
+      "flat": 205
+    },
+    {
+      "id": "select02.002",
+      "speaker": 236,
+      "slot": 182,
+      "en": "Haha, yeah? That's just like you. Always looking out for your friends.",
+      "flat": 183
+    },
+    {
+      "id": "select02.003",
+      "speaker": 113,
+      "slot": 150,
+      "en": "Oh! Now you're making me blush!",
+      "flat": 151
+    },
+    {
+      "id": "select02.004",
+      "speaker": 236,
+      "slot": 179,
+      "en": "Why? It's true, isn't it?"
+    },
+    {
+      "id": "select02.005",
+      "speaker": 236,
+      "slot": 177,
+      "en": "Anyway, just hearing that is enough for me. You don't meet many guys who care about their friends like you do.",
+      "flat": 178
+    },
+    {
+      "id": "select_end.001",
+      "speaker": 113,
+      "slot": 147,
+      "en": "Hmm... I know you say that, but I still want to do something... Is there anything you want?",
+      "flat": 148
+    },
+    {
+      "id": "select_end.002",
+      "speaker": 236,
+      "slot": 208,
+      "en": "Kinda putting me on the spot here. How about that manga magazine?",
+      "flat": 209
+    },
+    {
+      "id": "select_end.003",
+      "speaker": 113,
+      "slot": 145,
+      "en": "Okay, I'll get you this! But that alone isn't enough. What else... Oh!",
+      "flat": 146
+    },
+    {
+      "id": "select_end.004",
+      "speaker": 113,
+      "slot": 164,
+      "en": "Can I get you a wristband, too?"
+    },
+    {
+      "id": "select_end.005",
+      "speaker": 236,
+      "slot": 201,
+      "en": "A wristband?"
+    },
+    {
+      "id": "select_end.006",
+      "speaker": 113,
+      "slot": 212,
+      "en": "You're always wearing a headband, Totomaru. I thought it'd look cool if you had a wristband to match.",
+      "flat": 213
+    },
+    {
+      "id": "select_end.007",
+      "speaker": 236,
+      "slot": 180,
+      "en": "I see... You've got a good eye for that kinda stuff. Could be nice.",
+      "flat": 181
+    },
+    {
+      "id": "select_end.008",
+      "speaker": 236,
+      "slot": 162,
+      "en": "All right, pick me out one that looks awesome on me! I know a good place nearby. Let's go.",
+      "flat": 163
+    },
+    {
+      "id": "select_end.009",
+      "speaker": 113,
+      "slot": 152,
+      "en": "Huh? Is the birthday boy supposed to help pick his own present?",
+      "flat": 153
+    },
+    {
+      "id": "select_end.010",
+      "speaker": 236,
+      "slot": 202,
+      "en": "Who cares? I wanna pick it out with you, Hikaru. C'mon, let's go!",
+      "flat": 203
+    },
+    {
+      "id": "select_end.011",
+      "speaker": 113,
+      "slot": 165,
+      "en": "Okay, Totomaru. Here you go!"
+    },
+    {
+      "id": "select_end.012",
+      "speaker": 236,
+      "slot": 187,
+      "en": "Hehe, thanks! You didn't have to get it wrapped, though.",
+      "flat": 188
+    },
+    {
+      "id": "select_end.013",
+      "speaker": 113,
+      "slot": 143,
+      "en": "Of course I did. Getting it wrapped up all nice is part of how you show someone you want to celebrate.",
+      "flat": 144
+    },
+    {
+      "id": "select_end.014",
+      "speaker": 236,
+      "slot": 186,
+      "en": "Yeah? Well, let's open it up, then..."
+    },
+    {
+      "id": "select_end.015",
+      "speaker": 236,
+      "slot": 136,
+      "en": "...!"
+    },
+    {
+      "id": "select_end.016",
+      "speaker": 113,
+      "slot": 221,
+      "en": "Totomaru? What is it?"
+    },
+    {
+      "id": "select_end.017",
+      "speaker": 236,
+      "slot": 134,
+      "en": "...Man, gift wrap's amazing. Even when you know what's inside, opening it's still a rush!",
+      "flat": 135
+    },
+    {
+      "id": "select_end.018",
+      "speaker": 113,
+      "slot": 138,
+      "en": "Ahaha, I'm glad you like it. Now for one more present.",
+      "flat": 139
+    },
+    {
+      "id": "select_end.019",
+      "speaker": 236,
+      "slot": 140,
+      "en": "Hey! That's..."
+    },
+    {
+      "id": "select_end.020",
+      "speaker": 113,
+      "slot": 210,
+      "en": "You like Lifeguard, right? I got us some from a vending machine nearby.",
+      "flat": 211
+    },
+    {
+      "id": "select_end.021",
+      "speaker": 113,
+      "slot": 195,
+      "en": "I wish I could've gotten a cake and everything, but I figured we could at least make a toast.",
+      "flat": 196
+    },
+    {
+      "id": "select_end.022",
+      "speaker": 236,
+      "slot": 199,
+      "en": "So that's where you went while they were wrapping it. Man, you really are the best friend a guy could ask for!",
+      "flat": 200
+    },
+    {
+      "id": "select_end.023",
+      "speaker": 113,
+      "slot": 166,
+      "en": "Y-you think so? Ready for that toast, then?",
+      "flat": 167
+    },
+    {
+      "id": "select_end.024",
+      "speaker": 236,
+      "slot": 160,
+      "en": "Yeah! Let's do it! One, two... Cheers!",
+      "flat": 161
+    },
+    {
+      "id": "select_end.025",
+      "speaker": 113,
+      "slot": 185,
+      "en": "Hehe, cheers!"
+    },
+    {
+      "id": "select_end.026",
+      "speaker": 113,
+      "slot": 224,
+      "en": "Happy birthday, Totomaru!"
+    },
+    {
+      "id": "select_end.027",
+      "speaker": 236,
+      "slot": 137,
+      "en": "Thanks! Man, this makes me so happy!"
+    },
+    {
+      "id": "select_end.028",
+      "speaker": 113,
+      "slot": 197,
+      "en": "Really? It's a little late, though. I wish we could've celebrated on your actual birthday.",
+      "flat": 198
+    },
+    {
+      "id": "select_end.029",
+      "speaker": 236,
+      "slot": 172,
+      "en": "Don't worry about that. It's the thought that counts, right?",
+      "flat": 173
+    },
+    {
+      "id": "select_end.030",
+      "speaker": 236,
+      "slot": 193,
+      "en": "Doesn't matter when or where. What matters is you wanted to celebrate with me!",
+      "flat": 194
+    },
+    {
+      "id": "select_end.031",
+      "speaker": 113,
+      "slot": 132,
+      "en": "...Yeah, I guess so. But next year, let me celebrate with you on the day, okay?",
+      "flat": 133
+    },
+    {
+      "id": "select_end.032",
+      "speaker": 113,
+      "slot": 214,
+      "en": "I'll do my best to make it a birthday you'll love!",
+      "flat": 215
+    },
+    {
+      "id": "select_end.033",
+      "speaker": 236,
+      "slot": 184,
+      "en": "Haha! I'll be looking forward to it!"
+    }
+  ]
+}

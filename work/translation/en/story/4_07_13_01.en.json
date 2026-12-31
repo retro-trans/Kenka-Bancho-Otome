@@ -1,0 +1,248 @@
+{
+  "name": "4_07_13_01.ks",
+  "offset": 87021,
+  "head": 373,
+  "size": 5076,
+  "count": 185,
+  "tag": "0x873f4d84f87967c1",
+  "source_sha256": "7488e5bb70d02e154d4ad0173155a653bb88c66d424585a7106caa72ee94013c",
+  "labels": {
+    "178": "Minowa",
+    "180": "Konparu",
+    "183": "1st Year E",
+    "184": "1st Year F",
+    "173": "Mirako",
+    "167": "Kira"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": null,
+      "slot": 174,
+      "en": "A day had passed since I'd given everyone more reason to doubt me. By now the rumor must have spread through the whole school.",
+      "flat": 175
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": null,
+      "slot": 169,
+      "en": "I was sure they'd demand answers the moment I arrived. Still, I set out for school...",
+      "flat": 170
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 100,
+      "slot": 124,
+      "en": "Oh, Totomaru, Konparu-kun. Morning."
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 178,
+      "slot": 130,
+      "en": "Hey."
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 180,
+      "slot": 122,
+      "en": "...You all right?"
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 100,
+      "slot": 156,
+      "en": "Sorry I made you worry. I'm okay."
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 180,
+      "slot": 136,
+      "en": "The whole school's buzzing over that rumor. It's gotten pretty ugly.",
+      "flat": 137
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 178,
+      "slot": 143,
+      "en": "Bet some guys are gonna get in your face and demand an explanation.",
+      "flat": 144
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 183,
+      "slot": 158,
+      "en": "There you are, Onigashima."
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 180,
+      "slot": 161,
+      "en": "You guys...!"
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 184,
+      "slot": 140,
+      "en": "Come with us a minute."
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 183,
+      "slot": 154,
+      "en": "You know what this is about, right?"
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 100,
+      "slot": 125,
+      "en": "Yeah..."
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 178,
+      "slot": 153,
+      "en": "Tch... Me and my big mouth."
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 173,
+      "slot": 149,
+      "en": "Haha, looks like everyone's dying to know more about you.",
+      "flat": 150
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 100,
+      "slot": 162,
+      "en": "Mirako-senpai!"
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 173,
+      "slot": 134,
+      "en": "I told you. You should've put a stop to this right away.",
+      "flat": 135
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 100,
+      "slot": 119,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 173,
+      "slot": 159,
+      "en": "You sat out swimming again yesterday. How do you plan to prove it now?",
+      "flat": 160
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 100,
+      "slot": 155,
+      "en": "Don't worry. Tomorrow, I'll..."
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 100,
+      "slot": 157,
+      "en": "Tomorrow, I'm taking part in swimming class!!"
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 173,
+      "slot": 129,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 178,
+      "slot": 151,
+      "en": "Hikaru!"
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 180,
+      "slot": 163,
+      "en": "!"
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 100,
+      "slot": 131,
+      "en": "I'll prove I'm a guy then. Will that do?",
+      "flat": 132
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 183,
+      "slot": 152,
+      "en": "Heh, sounds good to me!"
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 184,
+      "slot": 133,
+      "en": "You'd better not go back on your word!"
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 100,
+      "slot": 146,
+      "en": "I won't."
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 100,
+      "slot": 141,
+      "en": "So, Mirako-senpai, will that be enough to convince you, too?",
+      "flat": 142
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 173,
+      "slot": 120,
+      "en": "...Oh, really? Well, sounds like fun. Why not give it a shot?",
+      "flat": 121
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 178,
+      "slot": 147,
+      "en": "Haha, finally, Hikaru! Making a big declaration in front of everyone! That was cool!",
+      "flat": 148
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 100,
+      "slot": 127,
+      "en": "Huh? Oh, I didn't mean it like that.",
+      "flat": 128
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 180,
+      "slot": 138,
+      "en": "Still, this'll clear up any doubts. Tomorrow's the big day.",
+      "flat": 139
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 100,
+      "slot": 126,
+      "en": "Yeah...!"
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 167,
+      "slot": 123,
+      "en": "...So they'll settle it tomorrow."
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 167,
+      "slot": 145,
+      "en": "I wonder how it'll turn out..."
+    }
+  ]
+}

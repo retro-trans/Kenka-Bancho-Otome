@@ -1,0 +1,725 @@
+{
+  "name": "konp_01_11.ks",
+  "offset": 194282,
+  "head": 766,
+  "size": 19012,
+  "count": 381,
+  "tag": "0x3784e507a010466",
+  "source_sha256": "1e7a0840e62e02f065978debe4b0c0afae741884eac89c45f30edbb8ff29c27a",
+  "labels": {
+    "379": "1st Year A",
+    "380": "1st Year B",
+    "338": "Minowa",
+    "340": "Konparu",
+    "326": "Customer A",
+    "327": "Customer B",
+    "343": "Hikaru",
+    "331": "Regular A",
+    "332": "Regular B",
+    "333": "Regular C",
+    "336": "Mirako"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 379,
+      "slot": 206,
+      "en": "Oh, h-hey, Hikaru-kun! Good work today...!!",
+      "flat": 207
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 380,
+      "slot": 236,
+      "en": "Yeah, good work...!! Good luck at the cafe today too!",
+      "flat": 237
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 160,
+      "slot": 233,
+      "en": "Huh? Oh, uh, thanks..."
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 338,
+      "slot": 188,
+      "en": "...Even the way they treat you at school is starting to change.",
+      "flat": 189
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 160,
+      "slot": 257,
+      "en": "I'm not sure how I feel about that..."
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 338,
+      "slot": 214,
+      "en": "Can't blame 'em when you look that good in it! Put it on your list of special skills.",
+      "flat": 215
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 160,
+      "slot": 258,
+      "en": "I don't know about that..."
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 160,
+      "slot": 370,
+      "en": "(Of course I look good in it. I'm a girl. What's strange is that nobody even suspects Hikaru's a boy...)",
+      "flat": 371
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 160,
+      "slot": 194,
+      "en": "Oh, but they said they're interviewing someone today. If all goes well, we should have another boy in a dress on staff.",
+      "flat": 195,
+      "reading": 196
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 338,
+      "slot": 247,
+      "en": "Really?! Well, I doubt he'll pull it off as well as you do!",
+      "flat": 248
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 160,
+      "slot": 191,
+      "en": "Uh, thanks...?"
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 338,
+      "slot": 273,
+      "en": "Okay, let's head off to work agai-- Hey.",
+      "flat": 274
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 160,
+      "slot": 311,
+      "en": "Konparu-kun. You're here."
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 340,
+      "slot": 202,
+      "en": "Yeah. I'm about to head home, though."
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 338,
+      "slot": 192,
+      "en": "Oh, right, how'd you do? Any makeups? Don't tell me you bombed all your exams after all that studying.",
+      "flat": 193
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 340,
+      "slot": 310,
+      "en": "No makeups... You really saved me there."
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 338,
+      "slot": 271,
+      "en": "Hehe, good. Guess that study boot camp paid off.",
+      "flat": 272
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 340,
+      "slot": 199,
+      "en": "Yeah... Did you guys get part-time jobs too?"
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 338,
+      "slot": 269,
+      "en": "Huh?! Oh, uh, well, a little work here and there! Right, Hikaru?!",
+      "flat": 270
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 160,
+      "slot": 223,
+      "en": "Y-Yeah. Just a little. Here and there."
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 340,
+      "slot": 190,
+      "en": "...? Okay. Good luck. See you."
+    },
+    {
+      "id": "select01_01.001",
+      "speaker": 160,
+      "slot": 364,
+      "en": "(What was it? Something seemed a little different...)"
+    },
+    {
+      "id": "select01_01.002",
+      "speaker": 160,
+      "slot": 180,
+      "en": "...Oh."
+    },
+    {
+      "id": "select01_01.003",
+      "speaker": 338,
+      "slot": 224,
+      "en": "Gah! Was I acting that suspicious?",
+      "flat": 225
+    },
+    {
+      "id": "select01_01.004",
+      "speaker": 160,
+      "slot": 219,
+      "en": "No, it's just... There's something funny about the way Konparu-kun's walking.",
+      "flat": 220
+    },
+    {
+      "id": "select01_01.005",
+      "speaker": 338,
+      "slot": 288,
+      "en": "Hm, you're right. Wonder if he got hurt.",
+      "flat": 289
+    },
+    {
+      "id": "select01_01.006",
+      "speaker": 160,
+      "slot": 183,
+      "en": "......"
+    },
+    {
+      "id": "select01_01.007",
+      "speaker": 160,
+      "slot": 366,
+      "en": "(Did he get hurt in another match? I hope it's nothing serious.)",
+      "flat": 367
+    },
+    {
+      "id": "select01_01.008",
+      "speaker": 338,
+      "slot": 210,
+      "en": "Looks like he twisted something at most. He'll be fine, right? Nothing to worry about.",
+      "flat": 211
+    },
+    {
+      "id": "select01_01.009",
+      "speaker": 160,
+      "slot": 226,
+      "en": "Oof!"
+    },
+    {
+      "id": "select01_01.010",
+      "speaker": 338,
+      "slot": 287,
+      "en": "Sorry, too hard?"
+    },
+    {
+      "id": "select01_01.011",
+      "speaker": 160,
+      "slot": 216,
+      "en": "N-No, I'm fine."
+    },
+    {
+      "id": "select01_01.012",
+      "speaker": 160,
+      "slot": 373,
+      "en": "(It's nice of him to give me an encouraging slap on the back, but he thinks we're both guys, so he puts a little too much into it...)",
+      "flat": 374
+    },
+    {
+      "id": "select01_01.013",
+      "speaker": 338,
+      "slot": 238,
+      "en": "Anyway, we can't let Konparu find out about that job. No way.",
+      "flat": 239
+    },
+    {
+      "id": "select01_01.014",
+      "speaker": 160,
+      "slot": 302,
+      "en": "Seriously... The last thing I want is for Konparu-kun to see me working in that outfit.",
+      "flat": 303
+    },
+    {
+      "id": "select01_01.015",
+      "speaker": 338,
+      "slot": 249,
+      "en": "THAT'S what you're worried about? I meant it'd be bad if he found out we're doing it for him.",
+      "flat": 250
+    },
+    {
+      "id": "select01_01.016",
+      "speaker": 160,
+      "slot": 245,
+      "en": "W-Well, that too!"
+    },
+    {
+      "id": "select01_01.017",
+      "speaker": 160,
+      "slot": 344,
+      "en": "(...I'll give it everything I've got so we can borrow that money soon. Every little bit counts. Even one day sooner...)",
+      "flat": 345
+    },
+    {
+      "id": "select01_02.001",
+      "speaker": 160,
+      "slot": 372,
+      "en": "(I'm glad he seems to be doing well.)"
+    },
+    {
+      "id": "select01_02.002",
+      "speaker": 160,
+      "slot": 375,
+      "en": "(No makeup exams either. That's just like Konparu-kun, pulling through in the end.)",
+      "flat": 376
+    },
+    {
+      "id": "select01_02.003",
+      "speaker": 338,
+      "slot": 282,
+      "en": "Oh, crap. Did I say anything weird? We're good, right?",
+      "flat": 283
+    },
+    {
+      "id": "select01_02.004",
+      "speaker": 160,
+      "slot": 296,
+      "en": "You were acting pretty suspicious, but I think we're okay..."
+    },
+    {
+      "id": "select01_02.005",
+      "speaker": 160,
+      "slot": 377,
+      "en": "(If he knew we were working so we could get a loan for him, I'm sure he'd try to stop us.)",
+      "flat": 378
+    },
+    {
+      "id": "select01_02.006",
+      "speaker": 160,
+      "slot": 368,
+      "en": "(More than anything, I'd be so embarrassed if Konparu-kun saw me in that outfit at the cafe...! I'm definitely keeping quiet.)",
+      "flat": 369
+    },
+    {
+      "id": "select01_02.007",
+      "speaker": 338,
+      "slot": 181,
+      "en": "...Hey, did he hurt his leg? He's walking kinda funny.",
+      "flat": 182
+    },
+    {
+      "id": "select01_02.008",
+      "speaker": 160,
+      "slot": 301,
+      "en": "You're right..."
+    },
+    {
+      "id": "select01_02.009",
+      "speaker": 160,
+      "slot": 366,
+      "en": "(Did he get hurt in another match? I hope it's nothing serious.)",
+      "flat": 367
+    },
+    {
+      "id": "select01_02.010",
+      "speaker": 160,
+      "slot": 344,
+      "en": "(...I'll give it everything I've got so we can borrow that money soon. Every little bit counts. Even one day sooner...)",
+      "flat": 345
+    },
+    {
+      "id": "select01_end.001",
+      "speaker": 160,
+      "slot": 221,
+      "en": "Welcome! Oh, hi, Mie-san, Kana-san. Thanks for coming in again!",
+      "flat": 222
+    },
+    {
+      "id": "select01_end.002",
+      "speaker": 326,
+      "slot": 264,
+      "en": "It's Hikaru-kun! Cute as ever!"
+    },
+    {
+      "id": "select01_end.003",
+      "speaker": 327,
+      "slot": 284,
+      "en": "Hey, Hikaru-kun! The new kids are cute too, but you're still my number one!",
+      "flat": 285
+    },
+    {
+      "id": "select01_end.004",
+      "speaker": 160,
+      "slot": 295,
+      "en": "Number one? That makes me really happy."
+    },
+    {
+      "id": "select01_end.005",
+      "speaker": 160,
+      "slot": 350,
+      "en": "(Ugh, I feel so guilty about actually being a girl...)"
+    },
+    {
+      "id": "select02_01.001",
+      "speaker": 160,
+      "slot": 348,
+      "en": "(No, I might as well become a guy on the inside too...! I'm a boy in a dress...!!)",
+      "flat": 349
+    },
+    {
+      "id": "select02_01.002",
+      "speaker": 326,
+      "slot": 265,
+      "en": "What I like about you, Hikaru-kun, is you're more than just cute. You're cool without even trying!",
+      "flat": 266
+    },
+    {
+      "id": "select02_01.003",
+      "speaker": 327,
+      "slot": 278,
+      "en": "I love those little glimpses of the boy underneath it all!",
+      "flat": 279
+    },
+    {
+      "id": "select02_01.004",
+      "speaker": 160,
+      "slot": 290,
+      "en": "Hm?! Uh, um..."
+    },
+    {
+      "id": "select02_01.005",
+      "speaker": 160,
+      "slot": 346,
+      "en": "(Wait, that doesn't make sense. What could possibly look boyish about me in girls' clothes...?)",
+      "flat": 347
+    },
+    {
+      "id": "select02_01.006",
+      "speaker": 326,
+      "slot": 308,
+      "en": "Like how strong your arms are! You'd never guess!"
+    },
+    {
+      "id": "select02_01.007",
+      "speaker": 327,
+      "slot": 260,
+      "en": "Right?!"
+    },
+    {
+      "id": "select02_01.008",
+      "speaker": 160,
+      "slot": 353,
+      "en": "(H-Have I been working out too much? Should I lose a little muscle?!)",
+      "flat": 354
+    },
+    {
+      "id": "select02_01.009",
+      "speaker": 160,
+      "slot": 358,
+      "en": "(Wait, I just decided to go all in on being a guy! I can't think like that...!)",
+      "flat": 359
+    },
+    {
+      "id": "select02_01.010",
+      "speaker": 160,
+      "slot": 309,
+      "en": "I've been working hard on my push-ups and pull-ups!"
+    },
+    {
+      "id": "select02_01.011",
+      "speaker": 326,
+      "slot": 241,
+      "en": "Wow!"
+    },
+    {
+      "id": "select02_01.012",
+      "speaker": 327,
+      "slot": 259,
+      "en": "Hey, flex for us a little!"
+    },
+    {
+      "id": "select02_01.013",
+      "speaker": 160,
+      "slot": 365,
+      "en": "(I have such mixed feelings about this...!!)"
+    },
+    {
+      "id": "select02_02.001",
+      "speaker": 160,
+      "slot": 362,
+      "en": "(Well, there's nothing I can do for now... At least Hikaru really is a boy in a dress. It's not all a lie.)",
+      "flat": 363
+    },
+    {
+      "id": "select02_02.002",
+      "speaker": 160,
+      "slot": 297,
+      "en": "Our two new hires are working hard too, so please give them a chance.",
+      "flat": 298
+    },
+    {
+      "id": "select02_02.003",
+      "speaker": 327,
+      "slot": 227,
+      "en": "Sure! If you vouch for them, Hikaru-kun, that's good enough for me. We will!",
+      "flat": 228
+    },
+    {
+      "id": "select02_02.004",
+      "speaker": 160,
+      "slot": 212,
+      "en": "Thank you. I'll show you to your seats, then. Right this way.",
+      "flat": 213
+    },
+    {
+      "id": "select02_02.005",
+      "speaker": 326,
+      "slot": 263,
+      "en": "Okay!"
+    },
+    {
+      "id": "select02_02.006",
+      "speaker": 160,
+      "slot": 355,
+      "en": "(The least I can do is put my heart into serving them. They seem to really like the cafe too...!)",
+      "flat": 356
+    },
+    {
+      "id": "select02_end.001",
+      "speaker": 343,
+      "slot": 217,
+      "en": "Looking good, looking good! Another full house. The new kids are doing great too. Keep this up and we'll turn a profit pretty soon!",
+      "flat": 218
+    },
+    {
+      "id": "select02_end.002",
+      "speaker": 338,
+      "slot": 276,
+      "en": "We did it! Putting yourself out there really paid off, Hikaru. The customers love you.",
+      "flat": 277
+    },
+    {
+      "id": "select02_end.003",
+      "speaker": 160,
+      "slot": 197,
+      "en": "Hey, could you give me a hand? Can you go take their order?",
+      "flat": 198
+    },
+    {
+      "id": "select02_end.004",
+      "speaker": 343,
+      "slot": 261,
+      "en": "Suuure. You're really giving this your all, huh...",
+      "flat": 262
+    },
+    {
+      "id": "select02_end.005",
+      "speaker": 343,
+      "slot": 234,
+      "en": "Thank you for waiting. Are you ready to order?",
+      "flat": 235
+    },
+    {
+      "id": "select02_end.006",
+      "speaker": 331,
+      "slot": 229,
+      "en": "Huh...? I called Hikaru-kun. What are you doing here?",
+      "flat": 230
+    },
+    {
+      "id": "select02_end.007",
+      "speaker": 343,
+      "slot": 186,
+      "en": "...Um, Hikaru will be along later. May I take your order in the meantime?",
+      "flat": 187
+    },
+    {
+      "id": "select02_end.008",
+      "speaker": 332,
+      "slot": 304,
+      "en": "What's the point if Hikaru-kun's not the one taking our order?",
+      "flat": 305
+    },
+    {
+      "id": "select02_end.009",
+      "speaker": 333,
+      "slot": 246,
+      "en": "Yeah. Go get Hikaru-kun."
+    },
+    {
+      "id": "select02_end.010",
+      "speaker": 343,
+      "slot": 184,
+      "en": "...Of course! Just a moment, please!",
+      "flat": 185
+    },
+    {
+      "id": "select02_end.011",
+      "speaker": 343,
+      "slot": 268,
+      "en": "Hikaruuu! Come here a sec!"
+    },
+    {
+      "id": "select02_end.012",
+      "speaker": 160,
+      "slot": 291,
+      "en": "Hm? What's up?"
+    },
+    {
+      "id": "select02_end.013",
+      "speaker": 343,
+      "slot": 203,
+      "en": "That woman over there is seriously pissing me off. Can I slap her?",
+      "flat": 204
+    },
+    {
+      "id": "select02_end.014",
+      "speaker": 160,
+      "slot": 294,
+      "en": "Of course you can't. What are you talking about?"
+    },
+    {
+      "id": "select02_end.015",
+      "speaker": 343,
+      "slot": 255,
+      "en": "Thought so! That table's all yours. Apparently nobody but \"Hikaru\" will do.",
+      "flat": 256
+    },
+    {
+      "id": "select02_end.016",
+      "speaker": 160,
+      "slot": 242,
+      "en": "R-Really? Okay."
+    },
+    {
+      "id": "select02_end.017",
+      "speaker": 343,
+      "slot": 275,
+      "en": "I've said \"Hikaru\" so many times it's stopped sounding like a name..."
+    },
+    {
+      "id": "select02_end.018",
+      "speaker": 336,
+      "slot": 306,
+      "en": "Hey, little sis. It's not like you to look so down. What's up?",
+      "flat": 307
+    },
+    {
+      "id": "select02_end.019",
+      "speaker": 343,
+      "slot": 299,
+      "en": "Mirako-kun! I'm great! Just feeling a teensy bit murderous, that's all!",
+      "flat": 300
+    },
+    {
+      "id": "select02_end.020",
+      "speaker": 336,
+      "slot": 243,
+      "en": "O-Oh, really? All these extra customers must be keeping you busy. It's gotten easier for me with more hands in the kitchen.",
+      "flat": 244
+    },
+    {
+      "id": "select02_end.021",
+      "speaker": 343,
+      "slot": 292,
+      "en": "Hmm, out here it's mostly Hikaru who's got it rough...",
+      "flat": 293
+    },
+    {
+      "id": "select02_end.022",
+      "speaker": 336,
+      "slot": 200,
+      "en": "Oh, right, I hear he's the big draw. And some of the customers are pretty persistent... Can't blame them when he's that cute, though. Hehe.",
+      "flat": 201
+    },
+    {
+      "id": "select02_end.023",
+      "speaker": 343,
+      "slot": 205,
+      "en": "I'm cute too, right?!"
+    },
+    {
+      "id": "select02_end.024",
+      "speaker": 336,
+      "slot": 251,
+      "en": "Of course. I only left you out because it goes without saying.",
+      "flat": 252
+    },
+    {
+      "id": "select02_end.025",
+      "speaker": 343,
+      "slot": 286,
+      "en": "Whew! I was starting to lose confidence in myself..."
+    },
+    {
+      "id": "select02_end.026",
+      "speaker": 331,
+      "slot": 253,
+      "en": "Come on, Hikaru-kun! Which one of us is most your type?",
+      "flat": 254
+    },
+    {
+      "id": "select02_end.027",
+      "speaker": 332,
+      "slot": 208,
+      "en": "Oh, I can cook! You like girls who are good around the house, right?",
+      "flat": 209
+    },
+    {
+      "id": "select02_end.028",
+      "speaker": 333,
+      "slot": 280,
+      "en": "You want a girl who shares your interests, right? What are your hobbies, Hikaru-kun?",
+      "flat": 281
+    },
+    {
+      "id": "select02_end.029",
+      "speaker": 160,
+      "slot": 351,
+      "en": "(Aaah... Why am I getting asked things like this? Is this really part of a server's job?!)",
+      "flat": 352
+    },
+    {
+      "id": "select02_end.030",
+      "speaker": 160,
+      "slot": 360,
+      "en": "(Also, I'm sorry, but... I'm a girl. I'm so, so sorry...!)",
+      "flat": 361
+    },
+    {
+      "id": "select02_end.031",
+      "speaker": 160,
+      "slot": 240,
+      "en": "M-My hobbies...? Martial arts, I guess..."
+    },
+    {
+      "id": "select02_end.032",
+      "speaker": 333,
+      "slot": 231,
+      "en": "What, martial arts?! Ohhh, that's why you're so slim but you've got all those muscles!",
+      "flat": 232
+    },
+    {
+      "id": "select02_end.033",
+      "speaker": 332,
+      "slot": 267,
+      "en": "You're so cool, Hikaru-kun!"
+    },
+    {
+      "id": "select02_end.034",
+      "speaker": 160,
+      "slot": 357,
+      "en": "(S-Somebody help me...!!)"
+    }
+  ]
+}

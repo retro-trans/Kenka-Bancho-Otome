@@ -1,0 +1,248 @@
+{
+  "name": "1_04_05_01.ks",
+  "offset": 51531,
+  "head": 355,
+  "size": 6200,
+  "count": 176,
+  "tag": "0x4f05b99482624805",
+  "source_sha256": "c51e1455edbc2a6c65ed8fad2a6196d7f5cc94405f8026a4153c2b099f6c6846",
+  "labels": {
+    "162": "Minowa",
+    "175": "???"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": null,
+      "slot": 155,
+      "en": "And that's how I ended up going back to Shishiku Academy...",
+      "flat": 156
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 96,
+      "slot": 172,
+      "en": "(I never thought I'd set foot in this school again...)"
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 96,
+      "slot": 168,
+      "en": "(Come to think of it, I left early yesterday after that fight.)",
+      "flat": 169
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 96,
+      "slot": 170,
+      "en": "(Sigh... Totomaru-kun must be furious. What if he picks another fight with me today...?)",
+      "flat": 171
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 162,
+      "slot": 153,
+      "en": "Hikaru Onigashima!",
+      "display": 175
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 96,
+      "slot": 154,
+      "en": "?!"
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 96,
+      "slot": 128,
+      "en": "T-Totomaru-kun?!"
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 96,
+      "slot": 174,
+      "en": "(I can't believe I ran into him already!)"
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 162,
+      "slot": 116,
+      "en": "...I need a word with you."
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 96,
+      "slot": 166,
+      "en": "(Huh? Wh-What's going on...? Does he want to fight me again after all?)",
+      "flat": 167
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 96,
+      "slot": 173,
+      "en": "(I'm ready to give up already...)"
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 162,
+      "slot": 136,
+      "en": "You... Where'd you learn those moves?"
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 96,
+      "slot": 149,
+      "en": "What moves?"
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 162,
+      "slot": 146,
+      "en": "The ones you used in our fight yesterday! What else?!"
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 96,
+      "slot": 119,
+      "en": "Oh, that... Um, I learned them for self-defense."
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 162,
+      "slot": 151,
+      "en": "Self-defense? That was way beyond self-defense...",
+      "flat": 152
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 162,
+      "slot": 115,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 96,
+      "slot": 117,
+      "en": "Um, I..."
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 162,
+      "slot": 125,
+      "en": "Aaagh! Why can't I just spit it out?!"
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 96,
+      "slot": 154,
+      "en": "?!"
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 162,
+      "slot": 144,
+      "en": "I spent all that time thinking it over yesterday. I thought I'd made my peace with it, but I still can't say it. Pretty lame, huh...",
+      "flat": 145
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 96,
+      "slot": 143,
+      "en": "Totomaru-kun...?"
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 162,
+      "slot": 132,
+      "en": "Phew. Look, what I'm trying to say is, I was no match for you. That's a fact.",
+      "flat": 133
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 162,
+      "slot": 126,
+      "en": "So you've got my respect. I made up my mind to admit it fair and square. You beat me.",
+      "flat": 127
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 96,
+      "slot": 150,
+      "en": "Your respect?"
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 162,
+      "slot": 147,
+      "en": "At yesterday's entrance ceremony, I was the first-years' top dog. It wasn't official yet. As of today, that spot's yours.",
+      "flat": 148
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 162,
+      "slot": 139,
+      "en": "I'm your number two now. Where you go, I follow.",
+      "flat": 140
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 96,
+      "slot": 121,
+      "en": "Wait a minute... Me? I mean, I'm the first-years' top dog until it's official?!",
+      "flat": 122
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 96,
+      "slot": 130,
+      "en": "Wh-What are you talking about? I don't have the slightest intention of running this school...",
+      "flat": 131
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 162,
+      "slot": 134,
+      "en": "Too late. Word's already out that you beat me. Far as everyone's concerned, you're top dog for now.",
+      "flat": 135
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 96,
+      "slot": 120,
+      "en": "Y-You're kidding..."
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 162,
+      "slot": 141,
+      "en": "I was dead set on taking the top spot at Shishiku. Losing to you taught me something. There's always somebody stronger.",
+      "flat": 142
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 162,
+      "slot": 137,
+      "en": "I'm behind you all the way! I'm counting on you to take over Shishiku!",
+      "flat": 138
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 162,
+      "slot": 123,
+      "en": "Oh, look at the time. For now, just hold your head high and act like you own the place!",
+      "flat": 124
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 96,
+      "slot": 118,
+      "en": "Hey, wait...!"
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 96,
+      "slot": 129,
+      "en": "How do I keep getting into these situations...?"
+    }
+  ]
+}

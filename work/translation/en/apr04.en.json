@@ -1,0 +1,633 @@
+{
+  "title": "PCSG00829",
+  "revision": "01.00",
+  "scene": "April 4 • Morning",
+  "capture": "PCSG00829-20261229-135147-742",
+  "source": "Display order, default name. IDs refer to captured screens, not archive offsets.",
+  "rows": [
+    {
+      "id": "apr04.001",
+      "speaker": null,
+      "en": "Cherry blossoms... I never knew the petals could be so beautiful.",
+      "frame": "0020.png",
+      "fingerprint": "ae67977192136e3d00e43590a19c30b910cfda05b42151be69135db34461bc6b"
+    },
+    {
+      "id": "apr04.002",
+      "speaker": null,
+      "en": "I don't think I'd ever really stopped to look at them before.",
+      "frame": "auto-135553435738/0002206.png",
+      "fingerprint": "2cf72d5688f48749fac3fccd9648e85abe3d6cfddc6e86b57206b9bb8e5d14e9"
+    },
+    {
+      "id": "apr04.003",
+      "speaker": null,
+      "en": "Maybe it was because I always walked with my head down.",
+      "frame": "auto-135553435738/0002375.png",
+      "fingerprint": "acb4fd6148f9061c5373c74a3ba4c0aaa93c14371ac03ae824495a7b227fb292"
+    },
+    {
+      "id": "apr04.004",
+      "speaker": null,
+      "en": "Or maybe, deep down, I felt a little lonely.",
+      "frame": "auto-135553435738/0002540.png",
+      "fingerprint": "b5f446348a96a25c021dd33f2c73e1aa7575461046e36affbd6e44c59707bff9"
+    },
+    {
+      "id": "apr04.005",
+      "speaker": null,
+      "en": "But today is different. I have a feeling I can be someone new. That's right. Today I start high school.",
+      "frame": "auto-135553435738/0002728.png",
+      "fingerprint": "aa518060225e6b653a0cdc7354ac7aba8d1a3292ef6929c5f48f577567684a7b"
+    },
+    {
+      "id": "apr04.006",
+      "speaker": null,
+      "en": "I've never been good with people, so I haven't made many friends. But starting today, I'm going to change.",
+      "frame": "auto-135553435738/0002893.png",
+      "fingerprint": "72aecbf1204b8ba7f213ee26b016b2064b67fccf6e3f0a7a4c5aac4f851be889"
+    },
+    {
+      "id": "apr04.007",
+      "speaker": null,
+      "en": "If I do, I'm sure a whole new life and lots of friends will be waiting for me at high school, just beyond these blossoms...",
+      "frame": "auto-135553435738/0003072.png",
+      "fingerprint": "f8bcbe4bdc091a04594c0c2bedeaf8699a54f4e928cacd348cc93874b9f93831"
+    },
+    {
+      "id": "apr04.008",
+      "speaker": "Hinako Nakayama",
+      "en": "Hm?",
+      "frame": "auto-135553435738/0003217.png",
+      "fingerprint": "5fc3ce7b375aba35e5a8edd49745aa874d64c8481464085764d8bbafa5be7dbe"
+    },
+    {
+      "id": "apr04.009",
+      "speaker": "Schoolboy",
+      "en": "Move! Move!",
+      "frame": "auto-135553435738/0003343.png",
+      "fingerprint": "338713b189abb9c7c3d639a8377f4d16978b4926b383c970e228032589ab6979"
+    },
+    {
+      "id": "apr04.010",
+      "speaker": null,
+      "en": "I looked up and saw a schoolboy sprinting straight toward me.",
+      "frame": "auto-135553435738/0003512.png",
+      "fingerprint": "6734d503ee0f5c244e92411f35263c005503583ac1a93fdc4e56e91c08ea5e11"
+    },
+    {
+      "id": "apr04.011",
+      "speaker": "Hinako Nakayama",
+      "en": "(He's in a hurry. I'd better get out of his way...)",
+      "frame": "auto-135553435738/0003649.png",
+      "fingerprint": "0b0fda48f51f2ea9fdffbc0fc74030ca3bc86b5e50ef5b100374e6dfddb1e689"
+    },
+    {
+      "id": "apr04.012",
+      "speaker": "Schoolboy",
+      "en": "You're in the way! Move it! ...Ah!",
+      "frame": "auto-135553435738/0003796.png",
+      "fingerprint": "35d8786186f58b1ee7c369ade65534e471fb8d6b02b4fe5fa5cf61a87d0ad787"
+    },
+    {
+      "id": "apr04.013",
+      "speaker": "Hinako Nakayama",
+      "en": "Huh?! Whoa!",
+      "frame": "auto-135553435738/0003958.png",
+      "fingerprint": "b9736211a015a93dc8e5774deeac3f1ec90248fe91fbb05a9447558f35808061"
+    },
+    {
+      "id": "apr04.014",
+      "speaker": "Schoolboy",
+      "en": "Owww!",
+      "frame": "auto-135553435738/0004162.png",
+      "fingerprint": "35823965bb57f97f4187d57170d7199b2c299e6751c80fc6da59be226ad24c73"
+    },
+    {
+      "id": "apr04.015",
+      "speaker": "Hinako Nakayama",
+      "en": "I'm so sorry! Are you okay?!",
+      "frame": "auto-135553435738/0004329.png",
+      "fingerprint": "f7eccdce83275776ab15dbc22c06bbe56f25420ae111aa657bc5c0f033a829be"
+    },
+    {
+      "id": "apr04.016",
+      "speaker": "Passerby",
+      "en": "H-hey, are you all right?! That was quite a fall.",
+      "frame": "auto-135553435738/0004481.png",
+      "fingerprint": "f35a0b4382b968a6f41f466d7962add173c67f37c47c37c764cf659ec353df5c"
+    },
+    {
+      "id": "apr04.017",
+      "speaker": "Passerby",
+      "en": "Where did you hurt yourself?!",
+      "frame": "auto-135553435738/0004778.png",
+      "fingerprint": "3439472e4068663d1f3cbc042c691d67267a1c501ea4586dc7167f347d6d1ffd"
+    },
+    {
+      "id": "apr04.018",
+      "speaker": "Schoolboy",
+      "en": "M-my leg...",
+      "frame": "auto-135553435738/0004908.png",
+      "fingerprint": "598780cb90cba9ccc3ab72c48867a0e7e1cb664687177764939f4c51c4af6d01"
+    },
+    {
+      "id": "apr04.019",
+      "speaker": "Passerby",
+      "en": "Let me see... Wh-what's this?! ...This is bad. You've got a compound fracture!",
+      "frame": "auto-135553435738/0005089.png",
+      "fingerprint": "a3f188638c100eab59e430a1c0d93bb61441d277a97daf1e29ce37c036ea4be6"
+    },
+    {
+      "id": "apr04.020",
+      "speaker": "Hinako Nakayama",
+      "en": "What?! A compound fracture?!",
+      "frame": "auto-135553435738/0005563.png",
+      "fingerprint": "f5f9690bf850f325defb6a2eafbdb5c6c9828c3ff5641b9720522922df7a1a35"
+    },
+    {
+      "id": "apr04.021",
+      "speaker": "Hinako Nakayama",
+      "en": "(Isn't that a really serious injury...? What do I do?!)",
+      "frame": "auto-135553435738/0005722.png",
+      "fingerprint": "de92d0ec62d44045cf788668079af62a7da347475ba83d09b2a3946563e57a0e"
+    },
+    {
+      "id": "apr04.022",
+      "speaker": "Passerby",
+      "en": "I'm a doctor. I can tell this is serious... We need to get you to a hospital right away!",
+      "frame": "auto-135720529661/0005965.png",
+      "fingerprint": "1745982d4276025355861d2ea8f53b94a7f17ee6b4369e2b5326825844cde25f"
+    },
+    {
+      "id": "apr04.023",
+      "speaker": "Hinako Nakayama",
+      "en": "Oh no! We'd better hurry!",
+      "frame": "auto-135720529661/0006326.png",
+      "fingerprint": "22279a6661e07a2ce24cbc6453b44a708ee903c024156855ba7a01a85b7e1980"
+    },
+    {
+      "id": "apr04.024",
+      "speaker": "Passerby",
+      "en": "Were you the one who ran into this boy...?",
+      "frame": "auto-135720529661/0006472.png",
+      "fingerprint": "4e6fe478bf72e0af159d6b633ef35ba05d92390956a04020f44ce61f5356e8da"
+    },
+    {
+      "id": "apr04.025",
+      "speaker": "Hinako Nakayama",
+      "en": "Yes. It was my fault. I'm so sorry...!",
+      "frame": "auto-135720529661/0006661.png",
+      "fingerprint": "6c5aa101c5e8af6c0ecccfe4f7563c29edae27fd949fd843513974e121e449cd"
+    },
+    {
+      "id": "apr04.026",
+      "speaker": "Schoolboy",
+      "en": "Wait, please! My high school entrance ceremony's about to start. I don't have time to go to the hospital... Ugh!",
+      "frame": "auto-135720529661/0006839.png",
+      "fingerprint": "53c7c254112a87819949efdc90cf0490a7d4aefc77ba5ac3cff46133d2387f5d"
+    },
+    {
+      "id": "apr04.027",
+      "speaker": "Passerby",
+      "en": "What are you talking about?! If we don't go now, the damage could be permanent! Get in the car! And you, too!",
+      "frame": "auto-135720529661/0007290.png",
+      "fingerprint": "3fea3100cdaa6ef69b75ce27e7db62c82217bc0741ee1b2ce6b9bb9fce5f1df0"
+    },
+    {
+      "id": "apr04.028",
+      "speaker": "Hinako Nakayama",
+      "en": "O-okay!",
+      "frame": "auto-135720529661/0007701.png",
+      "fingerprint": "439abb52b28de2a6adb63417761aa1449eed08423ca2915e9c50a0b3da019577"
+    },
+    {
+      "id": "apr04.029",
+      "speaker": "Hinako Nakayama",
+      "en": "(It's my entrance ceremony too, but... now's no time to bring that up!)",
+      "frame": "auto-135720529661/0007859.png",
+      "fingerprint": "d1c86ab04e9a7adf0aaf024ccbe9f2049de0a9f9de12d0be1a5880933c0fd046"
+    },
+    {
+      "id": "apr04.030",
+      "speaker": "Schoolboy",
+      "en": "Wait a second! I really have to be at that ceremony!",
+      "frame": "auto-135720529661/0008020.png",
+      "fingerprint": "2e786a54057aac3b67ec64630cbd03caf7623641eccfd39048da3abf8a561a46"
+    },
+    {
+      "id": "apr04.031",
+      "speaker": "Schoolboy",
+      "en": "I... I'm going to Shishiku Academy...!",
+      "frame": "auto-135720529661/0008295.png",
+      "fingerprint": "a21bfb21d1d52200fa616b7767e220dd38d9740cf7aa7a97579c31f5c986b461"
+    },
+    {
+      "id": "apr04.032",
+      "speaker": "Passerby",
+      "en": "Wh-what?! Did you say Shishiku...?!",
+      "frame": "auto-135720529661/0008468.png",
+      "fingerprint": "47c2ad0ae2c03d1ac4e1b87c29ad71fae581b38eee2a04a3dcd0ea7309f8b9cf"
+    },
+    {
+      "id": "apr04.033",
+      "speaker": "Hinako Nakayama",
+      "en": "(Why did that come as such a shock?)",
+      "frame": "auto-135720529661/0008753.png",
+      "fingerprint": "72bed8dc9480328d6a932592356f694acb8a002f606782151f43445941bab46e"
+    },
+    {
+      "id": "apr04.034",
+      "speaker": "Hinako Nakayama",
+      "en": "But with an injury as serious as a compound fracture, you can't be worrying about your entrance ceremony!",
+      "frame": "auto-135720529661/0008937.png",
+      "fingerprint": "d2012d75ea05ac3dd5f126a3f30e07e3b60149fd41178d27cfb925daadab92e7"
+    },
+    {
+      "id": "apr04.035",
+      "speaker": "Schoolboy",
+      "en": "You only say that because you don't know Shishiku...! Huh?! Wait, what?!",
+      "frame": "auto-135720529661/0009095.png",
+      "fingerprint": "2c073b9add59c382411b4b72b90ae8192ee06d9937d8bd32dad95aaf1e7050b9"
+    },
+    {
+      "id": "apr04.036",
+      "speaker": "Hinako Nakayama",
+      "en": "Huh? Is something wrong?",
+      "frame": "auto-135847231960/0009421.png",
+      "fingerprint": "fd893ec16978a83ec3909bb8834f73aa201c70dfbaf8bc6511583df2df76835d"
+    },
+    {
+      "id": "apr04.037",
+      "speaker": "Hinako Nakayama",
+      "en": "(He's really staring at me...)",
+      "frame": "auto-135847231960/0009568.png",
+      "fingerprint": "08200b3a210f0b4cbe488ccd652c2edf4fb3d90c11f860fdfed0e133845b6e45"
+    },
+    {
+      "id": "apr04.038",
+      "speaker": "Schoolboy",
+      "en": "Y-you're...",
+      "frame": "auto-135847231960/0009770.png",
+      "fingerprint": "dd4cfbac3ce0c65f302f093efbc481d660f02600905749958967a12e973325e3"
+    },
+    {
+      "id": "apr04.039",
+      "speaker": "Hinako Nakayama",
+      "en": "Y-yes?",
+      "frame": "0031.png",
+      "fingerprint": "e3a0283e00bdc7ef029992fc6d453288d66ed51795d1d7bc9d3fd06f245d29ee",
+      "area": "history.top"
+    },
+    {
+      "id": "apr04.040",
+      "speaker": null,
+      "en": "After studying my face for a while, the boy whipped off his glasses and mask.",
+      "frame": "auto-135847231960/0010071.png",
+      "fingerprint": "14ea5ff3612761e58a24f5f3971ac8411ded485fb63cc6da92d834b7b84d068c"
+    },
+    {
+      "id": "apr04.041",
+      "speaker": null,
+      "en": "And the face underneath was—",
+      "frame": "auto-135847231960/0010134.png",
+      "fingerprint": "6f21c9a582185b25cbcabae9deba7f05b278d27994e7403b336833c57f9cf874"
+    },
+    {
+      "id": "apr04.042",
+      "speaker": "Hinako Nakayama",
+      "en": "W-wait, what?!",
+      "frame": "auto-135847231960/0010280.png",
+      "fingerprint": "ab29b8b21f94b59cd2780e338d4ffedacd6db37a0d7228b15bbfd80e56ae8dd6"
+    },
+    {
+      "id": "apr04.043",
+      "speaker": "Schoolboy",
+      "en": "M-me?!",
+      "frame": "auto-135847231960/0010515.png",
+      "fingerprint": "96a0d53ebd1fc638502d0446fe4a2a50128694f724a89e1ece94d416ee3700cc"
+    },
+    {
+      "id": "apr04.044",
+      "speaker": "Hinako Nakayama",
+      "en": "Me...?!",
+      "frame": "auto-135847231960/0010661.png",
+      "fingerprint": "8a254670e366a42d1b9869d7c9c80a8d96191eea18f8aa84075dd54e39855969"
+    },
+    {
+      "id": "apr04.045",
+      "speaker": "Passerby",
+      "en": "Wh... What's going on? Do you two know each other or something?",
+      "frame": "auto-135847231960/0010830.png",
+      "fingerprint": "fbfbc044f2037740a8c4147d57fdcf30b441127e9a48ce575e76a51d605f9d79"
+    },
+    {
+      "id": "apr04.046",
+      "speaker": "Schoolboy",
+      "en": "No, not at all... We just happened to run into each other here.",
+      "frame": "auto-135847231960/0011210.png",
+      "fingerprint": "ecf127ec16af09901aabb4ae6dc0972cce2aecba438c86691565a513ee48be23"
+    },
+    {
+      "id": "apr04.047",
+      "speaker": "Hinako Nakayama",
+      "en": "That's right...",
+      "frame": "auto-135847231960/0011417.png",
+      "fingerprint": "a397ed678cce7010b2504060a234c7139b4ab8b2b5e035c674a15cbf04fa274e"
+    },
+    {
+      "id": "apr04.048",
+      "speaker": "Passerby",
+      "en": "Still, I never knew two people could look so much alike...",
+      "frame": "auto-135847231960/0011585.png",
+      "fingerprint": "077286c35004a543b53a1aeecb453c77559936ca1fd38fcadb718476f1e498b6"
+    },
+    {
+      "id": "apr04.049",
+      "speaker": "Schoolboy",
+      "en": "It's a miracle...",
+      "frame": "auto-135847231960/0011772.png",
+      "fingerprint": "2e327270f10d0566ff75e7419043691ec830ec8fac0d265238f26a438b9eada4"
+    },
+    {
+      "id": "apr04.050",
+      "speaker": "Schoolboy",
+      "en": "A miracle? ...Th-that's it! This is a miracle... I'd be crazy not to put it to use!",
+      "frame": "auto-135847231960/0012042.png",
+      "fingerprint": "393d7e6be2d06455ca339b0856f35629510b1580627c1a6215ae22018100d13c"
+    },
+    {
+      "id": "apr04.051",
+      "speaker": "Hinako Nakayama",
+      "en": "Put it to use...?",
+      "frame": "auto-135847231960/0012521.png",
+      "fingerprint": "368d3cc31f8d3bfb4d7c15ced409591eca712c4e5e40a71bd490b5f24ef432c1"
+    },
+    {
+      "id": "apr04.052",
+      "speaker": "Schoolboy",
+      "en": "Look at the state I'm in... I'm supposed to go to the entrance ceremony, but I can't go like this.",
+      "frame": "auto-135847231960/0012698.png",
+      "fingerprint": "a493682343c917e10d1901d3efa16211b15695ecf58d9cdc8a814b08181eefc9"
+    },
+    {
+      "id": "apr04.053",
+      "speaker": "Schoolboy",
+      "en": "I'm sorry to ask, but could you go to the entrance ceremony in my place?",
+      "frame": "auto-140016463324/0013044.png",
+      "fingerprint": "d47004aac8f323bdad842c2c180fa540131e0e513af5ffd1edf9dd59c65c62da"
+    },
+    {
+      "id": "apr04.054",
+      "speaker": "Hinako Nakayama",
+      "en": "What?!",
+      "frame": "auto-140016463324/0013298.png",
+      "fingerprint": "9988b886ad7722597254ea82cfd46297a14fd71c3b686d773509f40ebad330f6"
+    },
+    {
+      "id": "apr04.055",
+      "speaker": "Schoolboy",
+      "en": "My school's a little different. Miss the entrance ceremony and you're expelled on the spot. I have to be there, no matter what.",
+      "frame": "auto-140016463324/0013491.png",
+      "fingerprint": "ae6b388bc796d1e76aeb212912909229534c4c15d305b42a0540638378c7a557"
+    },
+    {
+      "id": "apr04.056",
+      "speaker": "Hinako Nakayama",
+      "en": "Wait a minute! What kind of high school would expel you just for missing the entrance ceremony...?",
+      "frame": "auto-140016463324/0013992.png",
+      "fingerprint": "1a8fa11598b0a0d09a494a5ecfa122dcd0f6244cb99b685188bf2a495c69a60a"
+    },
+    {
+      "id": "apr04.057",
+      "speaker": "Passerby",
+      "en": "His would.",
+      "frame": "auto-140016463324/0014136.png",
+      "fingerprint": "94ea61b9db93efd4375e2ca8933063a828cd4b79ffe96e27daa911b3658ecab0"
+    },
+    {
+      "id": "apr04.058",
+      "speaker": "Hinako Nakayama",
+      "en": "Huh?",
+      "frame": "auto-140016463324/0014291.png",
+      "fingerprint": "360023c4f98e1dd54dc41edd3345ff0818a80cb43a37d748a7eb16640d40f3d0"
+    },
+    {
+      "id": "apr04.059",
+      "speaker": "Passerby",
+      "en": "I was surprised to hear he's going to Shishiku, too. But that's the kind of school it is.",
+      "frame": "auto-140016463324/0014457.png",
+      "fingerprint": "33ea7704c0e1eae52203bf411d750b1e324e5e28fe0e8c46fa2b1170f3e74b51"
+    },
+    {
+      "id": "apr04.060",
+      "speaker": "Passerby",
+      "en": "So I understand why he's so desperate to get there!",
+      "frame": "auto-140016463324/0014810.png",
+      "fingerprint": "d8396c245c973fb78e6d1a8ace3643d6f3b8d2c7c9584860943e5c0ec947d4cb"
+    },
+    {
+      "id": "apr04.061",
+      "speaker": "Hinako Nakayama",
+      "en": "That's ridiculous...",
+      "frame": "auto-140016463324/0015021.png",
+      "fingerprint": "98f0cc7100740b0fbaa202d6449359b53b1dce09c71b28475cf000ebcc623ce8"
+    },
+    {
+      "id": "apr04.062",
+      "speaker": "Schoolboy",
+      "en": "Don't worry! We look so much alike, we can pull it off! It's just for today. Please, go in my place!",
+      "frame": "auto-140016463324/0015239.png",
+      "fingerprint": "334a42115b21dce0d2e38cef8c240d397afbceec3e668081bd0c7d7491250042"
+    },
+    {
+      "id": "apr04.063",
+      "speaker": "Hinako Nakayama",
+      "en": "B-but... How can I go to a school I know nothing about...?",
+      "frame": "auto-140016463324/0015704.png",
+      "fingerprint": "2d7b36cd526b4f8a9a89f93aabf079670293bb232f5e67a8a918bfd77f465efa"
+    },
+    {
+      "id": "apr04.064",
+      "speaker": "Schoolboy",
+      "en": "Aaargh!",
+      "frame": "auto-140016463324/0015847.png",
+      "fingerprint": "5f653b6beabe112451fc209499b987e45d2adf72a74c5aae11323abd80283969"
+    },
+    {
+      "id": "apr04.065",
+      "speaker": "Hinako Nakayama",
+      "en": "What happened?!",
+      "frame": "auto-140016463324/0015992.png",
+      "fingerprint": "0bfaac2a70a905d96618f4097d75e49aaf6871f6153ee73696ab1d628447a512"
+    },
+    {
+      "id": "apr04.066",
+      "speaker": "Passerby",
+      "en": "This is bad! It looks like his condition's getting worse!",
+      "frame": "auto-140016463324/0016154.png",
+      "fingerprint": "74ed76a1c0df1ddcb83dfca5e4eea28e5f2541d430ce62c4b38a85832a9f8550"
+    },
+    {
+      "id": "apr04.067",
+      "speaker": "Hinako Nakayama",
+      "en": "What?!",
+      "frame": "auto-140016463324/0016333.png",
+      "fingerprint": "f366748bd504579b1dd053703eac98bd2f51751f855b7b75d32722e10161354a"
+    },
+    {
+      "id": "apr04.068",
+      "speaker": "Passerby",
+      "en": "Every second counts! There's no time to hesitate! I need to get him to the hospital right away!",
+      "frame": "auto-140146772081/0016493.png",
+      "fingerprint": "cbad828d7dad2a75f42d95e7675a4aeb7c1376d533cdef681141102d3a37957c"
+    },
+    {
+      "id": "apr04.069",
+      "speaker": "Hinako Nakayama",
+      "en": "B-but...",
+      "frame": "auto-140146772081/0016860.png",
+      "fingerprint": "74b603b3f9a3f18cafe536107ebc3c8bbf73412765c5a6cd2ecfce3e72cbce0b"
+    },
+    {
+      "id": "apr04.070",
+      "speaker": "Passerby",
+      "en": "Listen, take my advice. I think you'd better go to the entrance ceremony in his place.",
+      "frame": "auto-140146772081/0017042.png",
+      "fingerprint": "af10b9411894818ad787917bf30753e5c9182bf815b069642db1f9c405105090"
+    },
+    {
+      "id": "apr04.071",
+      "speaker": "Hinako Nakayama",
+      "en": "What?! Why?!",
+      "frame": "auto-140146772081/0017399.png",
+      "fingerprint": "2bada7d9f6da2635f9d4fad65ea5f69983aafcc539a9edb7cf7d8ce0097934bc"
+    },
+    {
+      "id": "apr04.072",
+      "speaker": "Passerby",
+      "en": "I hate to say this, but the reason he can't make it to the ceremony is that you two collided, right?",
+      "frame": "auto-140146772081/0017579.png",
+      "fingerprint": "f87b893d6a405659857b2b184a49e16cf00f52d9d8a62f6c964bdc9c44cf1172"
+    },
+    {
+      "id": "apr04.073",
+      "speaker": "Hinako Nakayama",
+      "en": "Yes...",
+      "frame": "auto-140146772081/0017943.png",
+      "fingerprint": "8ec3274d87de246f5913c075db96b1710c11636e49901225974b750492486df3"
+    },
+    {
+      "id": "apr04.074",
+      "speaker": "Passerby",
+      "en": "If he misses the ceremony and gets expelled as a result...",
+      "frame": "auto-140146772081/0018106.png",
+      "fingerprint": "355e22c466f871f9f37fe83ef1285aef3210e5a75dee519fcbbcf87b79725540"
+    },
+    {
+      "id": "apr04.075",
+      "speaker": "Passerby",
+      "en": "There'd be the cost of enrolling in that school, plus compensation for the emotional distress of being expelled...",
+      "frame": "auto-140146772081/0018429.png",
+      "fingerprint": "c951803ed82a04a1d4578e6ac8d5517878d3bf74e008738429e108cd011222ca"
+    },
+    {
+      "id": "apr04.076",
+      "speaker": "Passerby",
+      "en": "In other words, you'll have to pay him damages!",
+      "frame": "auto-140146772081/0018863.png",
+      "fingerprint": "0e3f51a16e8a888a62e9b202805634cb0346b7fa56b5ddba5ec146ed3b5cb399"
+    },
+    {
+      "id": "apr04.077",
+      "speaker": "Hinako Nakayama",
+      "en": "N-no way!",
+      "frame": "auto-140146772081/0019153.png",
+      "fingerprint": "571f34a75c747283ef15b5398973d393d9baf435fe95da34174ca7945d1a9f10"
+    },
+    {
+      "id": "apr04.078",
+      "speaker": "Schoolboy",
+      "en": "...He's right. Much as I'd hate to, at this rate I'd have to ask you for a huge sum in damages. A huge sum.",
+      "frame": "auto-140146772081/0019389.png",
+      "fingerprint": "7ce7c07217352837cab9f0e7416b57864e6b8dbb2f469b41c5c6bbd9619ec31f"
+    },
+    {
+      "id": "apr04.079",
+      "speaker": "Hinako Nakayama",
+      "en": "(He said \"a huge sum\" twice...)",
+      "frame": "auto-140146772081/0019932.png",
+      "fingerprint": "bb022394dd8357850e5add31f1f76597061641f3e3268ac0f13096f568c5abbd"
+    },
+    {
+      "id": "apr04.080",
+      "speaker": "Schoolboy",
+      "en": "Still, you're a student. I suppose your parents would end up paying.",
+      "frame": "auto-140334432445/0020076.png",
+      "fingerprint": "0c927de19377187dc9b3bf54505231965f4df649ce6d39c55e9dda86e0ab3ded"
+    },
+    {
+      "id": "apr04.081",
+      "speaker": "Hinako Nakayama",
+      "en": "!",
+      "frame": "auto-140334432445/0020371.png",
+      "fingerprint": "bd4e506b2bd677061abecd68b5c30ed826768d501559c9e9cd8c089559f44451"
+    },
+    {
+      "id": "apr04.082",
+      "speaker": "Hinako Nakayama",
+      "en": "That's... impossible.",
+      "frame": "auto-140334432445/0020508.png",
+      "fingerprint": "34b1cb388df056393d5896460a5c544f7dd6266ae7d4f947fecfffcbeb51f94e"
+    },
+    {
+      "id": "apr04.083",
+      "speaker": "Hinako Nakayama",
+      "en": "My parents, they...",
+      "frame": "auto-140334432445/0020645.png",
+      "fingerprint": "321504944598f7b5f98e7466aa1af03c7b10b2bedae76ebcfbdebed29cadc508"
+    },
+    {
+      "id": "apr04.084",
+      "speaker": "Schoolboy",
+      "en": "Huh?",
+      "frame": "auto-140334432445/0020770.png",
+      "fingerprint": "f6698378ad5bfdf63dc49d54724118ffa8fa1935072f3a40d3da82e97a765a15"
+    },
+    {
+      "id": "apr04.085",
+      "speaker": "Hinako Nakayama",
+      "en": "...Never mind.",
+      "frame": "auto-140334432445/0020903.png",
+      "fingerprint": "001014f6496aa05f886740666d1e7f66ba11221973c1048b9522475f120f0f33"
+    },
+    {
+      "id": "apr04.086",
+      "speaker": "Hinako Nakayama",
+      "en": "...All right.",
+      "frame": "auto-140334432445/0021050.png",
+      "fingerprint": "c629da2fb611da51785e2a22b8d0d20e2ad18daeef2ffff00926bce225b1720f"
+    },
+    {
+      "id": "apr04.087",
+      "speaker": "Hinako Nakayama",
+      "en": "I'll go to the entrance ceremony in your place.",
+      "frame": "auto-140334432445/0021198.png",
+      "fingerprint": "a64abf982b514e8203947f8507c99ee370f8fee834674ed5d41feba562e4a3c4"
+    },
+    {
+      "id": "apr04.088",
+      "speaker": "Passerby",
+      "en": "Oh! That's the spirit!",
+      "frame": "auto-140334432445/0021328.png",
+      "fingerprint": "f4ae44ac6f15989364cf328339efd1acebdcf56ba1c96addb5218763ae1f5324"
+    },
+    {
+      "id": "apr04.089",
+      "speaker": "Schoolboy",
+      "en": "Thanks! I'm counting on you, then.",
+      "frame": "auto-140334432445/0021477.png",
+      "fingerprint": "85e229d45e6d039abb243b13a31b53892a5efd6a22271d6ecb3c82d848f23706"
+    }
+  ]
+}

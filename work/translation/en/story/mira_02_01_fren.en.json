@@ -1,0 +1,583 @@
+{
+  "name": "mira_02_01_fren.ks",
+  "offset": 112464,
+  "head": 600,
+  "size": 14496,
+  "count": 298,
+  "tag": "0x1c7ddf813482811f",
+  "source_sha256": "a66ed520a8cbb262de37d3badd8109fed5ec890e25026409a8de91a0b243c83d",
+  "labels": {
+    "268": "Mirako",
+    "273": "Tatesato",
+    "274": "Tatesato",
+    "259": "Sakaura",
+    "260": "Sakaura",
+    "276": "Shizuki",
+    "277": "Shizuki",
+    "271": "Mutake",
+    "272": "Mutake",
+    "250": "Everyone",
+    "265": "Uramijima A",
+    "297": "???",
+    "251": "Agency Man",
+    "280": "Houoh"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": null,
+      "slot": 252,
+      "en": "Once the roads reopened, Mirako-senpai and I made it back to town safely.",
+      "flat": 253
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": null,
+      "slot": 269,
+      "en": "Before he could change his mind, as he put it, Mirako-senpai called his agency and had them set up a meeting with his old group...",
+      "flat": 270
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 268,
+      "slot": 244,
+      "en": "Sorry I called you all here on such short notice. There's something I want to talk to you about.",
+      "flat": 245
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 273,
+      "slot": 159,
+      "en": "...Have you made up your mind?",
+      "display": 274
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 259,
+      "slot": 200,
+      "en": "Quit keepin' us in suspense and spit it out.",
+      "display": 260
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 268,
+      "slot": 242,
+      "en": "You guys haven't changed. You want results, but you never put in the work.",
+      "flat": 243
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 276,
+      "slot": 219,
+      "en": "If you came here to pick a fight, we'll be leaving. We have our future to discuss.",
+      "display": 277,
+      "flat": 220
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 268,
+      "slot": 189,
+      "en": "It's just an observation. I'm not here to pick a fight."
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 271,
+      "slot": 147,
+      "en": "...What did you want to say?",
+      "display": 272
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 268,
+      "slot": 202,
+      "en": "If you'll give me a chance to start over, I want to perform with all of you again.",
+      "flat": 203
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 273,
+      "slot": 197,
+      "en": "Y-You mean it?!",
+      "display": 274
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 259,
+      "slot": 222,
+      "en": "Tch. Why didn't you just say so in the first place?!",
+      "display": 260
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 268,
+      "slot": 246,
+      "en": "How could I? There's been... too much bad blood between us.",
+      "flat": 247
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 259,
+      "slot": 186,
+      "en": "We still need you, damn it.",
+      "display": 260
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 268,
+      "slot": 148,
+      "en": "...I can never tell if you're the kind of guy who says what he means or not.",
+      "flat": 149
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 259,
+      "slot": 194,
+      "en": "Huh?",
+      "display": 260
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 268,
+      "slot": 213,
+      "en": "It just hit me that back when we were in the group together, I never even tried to get to know you guys.",
+      "flat": 214
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 273,
+      "slot": 239,
+      "en": "You really have changed. You've gotten kinder, I guess... Thanks for coming back. Now I know FroBlue can make it!",
+      "display": 274,
+      "flat": 240
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 276,
+      "slot": 150,
+      "en": "...Will it be that easy? Given the state we're in, I doubt they'll just let us make a comeback.",
+      "display": 277,
+      "flat": 151
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 268,
+      "slot": 215,
+      "en": "I'm in a temporary duo right now. Our farewell concert's in March... I'm making it a joint event. Our farewell and FroBlue's comeback.",
+      "flat": 216
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 271,
+      "slot": 157,
+      "en": "...Seriously?",
+      "display": 272
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 268,
+      "slot": 165,
+      "en": "Yeah. The agency and the show both gave me the go-ahead."
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 271,
+      "slot": 146,
+      "en": "...So we get to perform again.",
+      "display": 272
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 268,
+      "slot": 211,
+      "en": "Me coming back wouldn't be enough to get us up and running. Consider it a little gift.",
+      "flat": 212
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 259,
+      "slot": 241,
+      "en": "You're still a smug bastard.",
+      "display": 260
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 276,
+      "slot": 231,
+      "en": "Watch your language, Sakaura.",
+      "display": 277
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 259,
+      "slot": 193,
+      "en": "Whose damn side are you on?!",
+      "display": 260
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 268,
+      "slot": 166,
+      "en": "Hey, can we not fight the very day we decide to get back together? I'm ready to own up to my part in all this, too.",
+      "flat": 167
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 268,
+      "slot": 223,
+      "en": "I'm sorry about my attitude back then. I never gave a thought to how any of you felt.",
+      "flat": 224
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 271,
+      "slot": 158,
+      "en": "...Are you really Mirako?",
+      "display": 272
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 268,
+      "slot": 217,
+      "en": "I've been through a lot since I left you guys.",
+      "flat": 218
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 259,
+      "slot": 221,
+      "en": "You used to be such a stuck-up prick...",
+      "display": 260
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 273,
+      "slot": 155,
+      "en": "...Mirako, I'm sorry you had to go first. I should've been the first to apologize. ...I really am sorry.",
+      "display": 274,
+      "flat": 156
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 268,
+      "slot": 153,
+      "en": "...I wasn't trying to get you to apologize, you know.",
+      "flat": 154
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 271,
+      "slot": 174,
+      "en": "At a time like this, just shut up and let us apologize. ...I'm sorry.",
+      "display": 272,
+      "flat": 175
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 276,
+      "slot": 170,
+      "en": "Yes, I agree. I'm really sorry. Sakaura, you too...",
+      "display": 277,
+      "flat": 171
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 259,
+      "slot": 152,
+      "en": "...Hmph. Sorry, all right?",
+      "display": 260
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 268,
+      "slot": 176,
+      "en": "Okay, let's turn over a new leaf and give it all we've got."
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 273,
+      "slot": 173,
+      "en": "Yeah!!",
+      "display": 250
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 268,
+      "slot": 205,
+      "en": "I couldn't have moved on without those guys. It's thanks to them I was able to apologize like that.",
+      "flat": 206
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 268,
+      "slot": 232,
+      "en": "They're all rooting for me. I'd better put on a show I can be proud of when I face them again.",
+      "flat": 233
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 273,
+      "slot": 236,
+      "en": "Mirako agreed to the comeback.",
+      "display": 274
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 265,
+      "slot": 201,
+      "en": "Finally. Took you long enough.",
+      "display": 297
+    },
+    {
+      "id": "dummy1.044",
+      "speaker": 273,
+      "slot": 168,
+      "en": "After everything that happened, what did you expect?",
+      "display": 274
+    },
+    {
+      "id": "dummy1.045",
+      "speaker": 273,
+      "slot": 191,
+      "en": "I'll bring Mirako down, like you asked. Just keep your promise and give me my solo debut here at your agency, UR Star.",
+      "display": 274,
+      "flat": 192
+    },
+    {
+      "id": "dummy1.046",
+      "speaker": 265,
+      "slot": 225,
+      "en": "Leave it to me. In return, make sure you take Mirako down along with that duo's whole event.",
+      "display": 251,
+      "flat": 226
+    },
+    {
+      "id": "dummy1.047",
+      "speaker": 273,
+      "slot": 204,
+      "en": "I know.",
+      "display": 274
+    },
+    {
+      "id": "dummy1.048",
+      "speaker": 130,
+      "slot": 291,
+      "en": "(I wonder how Mirako-senpai's talk with the group went.)",
+      "flat": 292
+    },
+    {
+      "id": "dummy1.049",
+      "speaker": 130,
+      "slot": 281,
+      "en": "(I'm sure it went fine, right? He's changed. He's not the same person he used to be.)",
+      "flat": 282
+    },
+    {
+      "id": "dummy1.050",
+      "speaker": 280,
+      "slot": 196,
+      "en": "Hikaru."
+    },
+    {
+      "id": "dummy1.051",
+      "speaker": 130,
+      "slot": 164,
+      "en": "Oh, Big Bro! Long time no see."
+    },
+    {
+      "id": "dummy1.052",
+      "speaker": 280,
+      "slot": 237,
+      "en": "It sure has been. Never thought you'd skip coming home for New Year's, too.",
+      "flat": 238
+    },
+    {
+      "id": "dummy1.053",
+      "speaker": 130,
+      "slot": 285,
+      "en": "(Come to think of it, Hikaru spent the whole time at our place.)"
+    },
+    {
+      "id": "dummy1.054",
+      "speaker": 280,
+      "slot": 187,
+      "en": "Does it keep you that busy? That idol work of yours?",
+      "flat": 188
+    },
+    {
+      "id": "dummy1.055",
+      "speaker": 130,
+      "slot": 160,
+      "en": "Oh..."
+    },
+    {
+      "id": "dummy1.056",
+      "speaker": 130,
+      "slot": 293,
+      "en": "(He knows... Of course he does. I've been on TV.)",
+      "flat": 294
+    },
+    {
+      "id": "dummy1.057",
+      "speaker": 280,
+      "slot": 198,
+      "en": "Never figured you'd become an idol. Dad and the guys were just as surprised. And you teamed up with Mirako, of all people?",
+      "flat": 199
+    },
+    {
+      "id": "dummy1.058",
+      "speaker": 130,
+      "slot": 181,
+      "en": "Um, I'm sorry I started without telling you."
+    },
+    {
+      "id": "dummy1.059",
+      "speaker": 280,
+      "slot": 229,
+      "en": "I'm not blaming you. Did Mirako ask you to do it?",
+      "flat": 230
+    },
+    {
+      "id": "dummy1.060",
+      "speaker": 130,
+      "slot": 195,
+      "en": "Yes. But I made the decision myself."
+    },
+    {
+      "id": "dummy1.061",
+      "speaker": 280,
+      "slot": 177,
+      "en": "I see..."
+    },
+    {
+      "id": "dummy1.062",
+      "speaker": 280,
+      "slot": 207,
+      "en": "If you took it up because you wanted to, I'd like to cheer you on, but...",
+      "flat": 208
+    },
+    {
+      "id": "dummy1.063",
+      "speaker": 130,
+      "slot": 228,
+      "en": "Big Bro...?"
+    },
+    {
+      "id": "dummy1.064",
+      "speaker": 280,
+      "slot": 209,
+      "en": "I guess it's selfish of me to want you to come back home for good.",
+      "flat": 210
+    },
+    {
+      "id": "dummy1.065",
+      "speaker": 130,
+      "slot": 248,
+      "en": "!"
+    },
+    {
+      "id": "dummy1.066",
+      "speaker": 280,
+      "slot": 234,
+      "en": "You've always hated the family business, but I figured someday you'd face it head-on.",
+      "flat": 235
+    },
+    {
+      "id": "dummy1.067",
+      "speaker": 280,
+      "slot": 184,
+      "en": "Never in a million years did I think you'd become an idol...",
+      "flat": 185
+    },
+    {
+      "id": "dummy1.068",
+      "speaker": 130,
+      "slot": 162,
+      "en": "Oh, the idol thing's just a temporary duo! It's only till March.",
+      "flat": 163
+    },
+    {
+      "id": "dummy1.069",
+      "speaker": 280,
+      "slot": 172,
+      "en": "Huh...?"
+    },
+    {
+      "id": "dummy1.070",
+      "speaker": 130,
+      "slot": 190,
+      "en": "So it's not like I'm going to keep doing it forever..."
+    },
+    {
+      "id": "dummy1.071",
+      "speaker": 280,
+      "slot": 179,
+      "en": "That's it...?! Here I thought you'd gone and become a full-time idol and you'd never come home again...",
+      "flat": 180
+    },
+    {
+      "id": "dummy1.072",
+      "speaker": 130,
+      "slot": 169,
+      "en": "No! I'm not going to do it forever."
+    },
+    {
+      "id": "dummy1.073",
+      "speaker": 130,
+      "slot": 288,
+      "en": "(But I doubt Hikaru's planning to go home either way...)",
+      "flat": 289
+    },
+    {
+      "id": "dummy1.074",
+      "speaker": 280,
+      "slot": 178,
+      "en": "I see. That's a relief."
+    },
+    {
+      "id": "dummy1.075",
+      "speaker": 130,
+      "slot": 290,
+      "en": "(My heart aches a little.)"
+    },
+    {
+      "id": "dummy1.076",
+      "speaker": 130,
+      "slot": 283,
+      "en": "(He really wants Hikaru to come back home.)",
+      "flat": 284
+    },
+    {
+      "id": "dummy1.077",
+      "speaker": 280,
+      "slot": 182,
+      "en": "You said that duo of yours is only till March, right? Then give it everything you've got till then.",
+      "flat": 183
+    },
+    {
+      "id": "dummy1.078",
+      "speaker": 280,
+      "slot": 227,
+      "en": "The guys in the family and I will be cheering you on all the way!"
+    },
+    {
+      "id": "dummy1.079",
+      "speaker": 130,
+      "slot": 161,
+      "en": "Th-Thank you."
+    },
+    {
+      "id": "dummy1.080",
+      "speaker": 130,
+      "slot": 295,
+      "en": "(The whole family cheering him on... I don't think Hikaru would like that very much.)",
+      "flat": 296
+    },
+    {
+      "id": "dummy1.081",
+      "speaker": 130,
+      "slot": 286,
+      "en": "(Still, he has such a kind big brother. He cares so much about him.)",
+      "flat": 287
+    }
+  ]
+}

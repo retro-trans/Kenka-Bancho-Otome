@@ -1,0 +1,453 @@
+{
+  "name": "2_05_18_01.ks",
+  "offset": 110014,
+  "head": 542,
+  "size": 10658,
+  "count": 269,
+  "tag": "0xfd9ff2383bf95fd0",
+  "source_sha256": "ff56fa1b50f18b2f26e90b178b94b2d34864b9ef2136ae55bbac69f57675246a",
+  "labels": {
+    "256": "Konparu",
+    "254": "Minowa",
+    "249": "Kira"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": null,
+      "slot": 241,
+      "en": "I survived the pin hunt, and thanks to the handout and a weekend of frantic cramming, I survived midterms, too.",
+      "flat": 242
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 256,
+      "slot": 177,
+      "en": "Seems like word's spread through the whole school these past few days. Everyone knows you're the top first-year.",
+      "flat": 178
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 130,
+      "slot": 164,
+      "en": "Yeah, it looks that way. I couldn't have done it without you two. Thank you.",
+      "flat": 165
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 256,
+      "slot": 229,
+      "en": "No need to thank me. More importantly, is Totomaru still like that?",
+      "flat": 230
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 254,
+      "slot": 199,
+      "en": "Huh? What? What's this about me? I'm doing great, same as always!",
+      "flat": 200
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 130,
+      "slot": 264,
+      "en": "(He's so easy to read...)"
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 256,
+      "slot": 191,
+      "en": "Oh, for crying out loud, snap out of it already. ...None of this was your fault.",
+      "flat": 192
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 130,
+      "slot": 231,
+      "en": "Konparu-kun?"
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 256,
+      "slot": 220,
+      "en": "Everyone has their own place in life. All you can do is find your own way to make the most of it.",
+      "flat": 221
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 256,
+      "slot": 218,
+      "en": "He should understand that now, too. If he's a man, he'll take it from here on his own.",
+      "flat": 219
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 254,
+      "slot": 216,
+      "en": "Konparu..."
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 256,
+      "slot": 240,
+      "en": "What?"
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 254,
+      "slot": 158,
+      "en": "...You're a hell of a guy!"
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 256,
+      "slot": 235,
+      "en": "Sh-shut up. Don't make me sound like some kind of soft touch.",
+      "flat": 236
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 254,
+      "slot": 159,
+      "en": "What's the big deal? You're trying to cheer me up, right?",
+      "flat": 160
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 256,
+      "slot": 184,
+      "en": "I am not! I just thought if you can't get to the top with your fists, you could always do it with your grades...",
+      "flat": 185
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 254,
+      "slot": 206,
+      "en": "Oho! Didn't know you thought that highly of me, Konparu-kun!",
+      "flat": 207
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 256,
+      "slot": 238,
+      "en": "!"
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 254,
+      "slot": 210,
+      "en": "Guess I'd better live up to those expectations and come top of the class.",
+      "flat": 211
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 254,
+      "slot": 226,
+      "en": "First up, I'll blow you outta the water with a killer score, Konparu!",
+      "flat": 227
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 256,
+      "slot": 189,
+      "en": "The exams are over already! It's a little late to get fired up now!",
+      "flat": 190
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 254,
+      "slot": 168,
+      "en": "Huh? Well, yeah. But I feel better, so who cares? Thanks for looking out for me, guys.",
+      "flat": 169
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 130,
+      "slot": 163,
+      "en": "Of course! That's what friends do!"
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 256,
+      "slot": 203,
+      "en": "Hmph."
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 130,
+      "slot": 262,
+      "en": "(Thank goodness... I think I'm starting to see a little of the old Totomaru.)",
+      "flat": 263
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 130,
+      "slot": 259,
+      "en": "(And once he gets a good grade, he'll be back to his old self for sure!)",
+      "flat": 260
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 130,
+      "slot": 261,
+      "en": "(Or so I thought...)"
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 254,
+      "slot": 154,
+      "en": "......"
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 256,
+      "slot": 179,
+      "en": "This is..."
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 254,
+      "slot": 197,
+      "en": "How the hell did I get a ZERO?!"
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 256,
+      "slot": 222,
+      "en": "What did you expect? You filled in the wrong rows on the answer sheet.",
+      "flat": 223
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 254,
+      "slot": 224,
+      "en": "I knew every answer! And I lost to Konparu with his lousy 65!",
+      "flat": 225
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 130,
+      "slot": 195,
+      "en": "B-but if you knew all the answers, you'll ace the makeup exam!",
+      "flat": 196
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 254,
+      "slot": 183,
+      "en": "That's not helping!"
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 256,
+      "slot": 208,
+      "en": "You really are an idiot. Maybe it's that lack of attention to detail that keeps you from reaching the top.",
+      "flat": 209
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 254,
+      "slot": 174,
+      "en": "Ghh..."
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 130,
+      "slot": 186,
+      "en": "A-are you okay, Totomaru?"
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 256,
+      "slot": 156,
+      "en": "...Well, as long as you don't pull this again on the finals, it shouldn't be a problem...",
+      "flat": 157
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 254,
+      "slot": 204,
+      "en": "Pfft... Haha! Ahahahahaha!"
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 130,
+      "slot": 166,
+      "en": "Huh?!"
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 256,
+      "slot": 239,
+      "en": "?!"
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 254,
+      "slot": 161,
+      "en": "Man, that feels good! A zero! I've never gotten a score like that in my life!",
+      "flat": 162
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 254,
+      "slot": 232,
+      "en": "Guess thinking about Tatsuo so much knocked everything else right outta my head.",
+      "flat": 233
+    },
+    {
+      "id": "dummy1.044",
+      "speaker": 130,
+      "slot": 228,
+      "en": "Totomaru...?"
+    },
+    {
+      "id": "dummy1.045",
+      "speaker": 254,
+      "slot": 175,
+      "en": "But that's fine! You ain't a real delinquent if you don't have the guts to get a zero!",
+      "flat": 176
+    },
+    {
+      "id": "dummy1.046",
+      "speaker": 256,
+      "slot": 182,
+      "en": "Isn't that a bit of a stretch?"
+    },
+    {
+      "id": "dummy1.047",
+      "speaker": 254,
+      "slot": 212,
+      "en": "No way! Anyway, sitting around moping just ain't me. I'm done with it for good!",
+      "flat": 213
+    },
+    {
+      "id": "dummy1.048",
+      "speaker": 254,
+      "slot": 193,
+      "en": "So, how 'bout the three of us hang out today? Been a while.",
+      "flat": 194
+    },
+    {
+      "id": "dummy1.049",
+      "speaker": 130,
+      "slot": 167,
+      "en": "Huh? Oh, I've always wanted to go to a cafe!"
+    },
+    {
+      "id": "dummy1.050",
+      "speaker": 254,
+      "slot": 214,
+      "en": "A cafe? What are you, a girl? Real men head straight to the arcade.",
+      "flat": 215
+    },
+    {
+      "id": "dummy1.051",
+      "speaker": 256,
+      "slot": 181,
+      "en": "In that case, I'd rather go sparring."
+    },
+    {
+      "id": "dummy1.052",
+      "speaker": 130,
+      "slot": 170,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.053",
+      "speaker": 254,
+      "slot": 201,
+      "en": "What?"
+    },
+    {
+      "id": "dummy1.054",
+      "speaker": 256,
+      "slot": 234,
+      "en": "I mean, look..."
+    },
+    {
+      "id": "dummy1.055",
+      "speaker": 256,
+      "slot": 187,
+      "en": "I just thought with the three of us, I could get in a different kind of training for once!",
+      "flat": 188
+    },
+    {
+      "id": "dummy1.056",
+      "speaker": 254,
+      "slot": 205,
+      "en": "Pfft! There he is, the fight freak!"
+    },
+    {
+      "id": "dummy1.057",
+      "speaker": 256,
+      "slot": 198,
+      "en": "What?!"
+    },
+    {
+      "id": "dummy1.058",
+      "speaker": 256,
+      "slot": 217,
+      "en": "You're the freak here, Zero-maru."
+    },
+    {
+      "id": "dummy1.059",
+      "speaker": 254,
+      "slot": 237,
+      "en": "Z-Zero-maru?!"
+    },
+    {
+      "id": "dummy1.060",
+      "speaker": 130,
+      "slot": 173,
+      "en": "Pfft, hee hee..."
+    },
+    {
+      "id": "dummy1.061",
+      "speaker": 254,
+      "slot": 171,
+      "en": "Hey, Hikaru! It's not that funny!",
+      "flat": 172
+    },
+    {
+      "id": "dummy1.062",
+      "speaker": 130,
+      "slot": 180,
+      "en": "S-sorry, sorry!"
+    },
+    {
+      "id": "dummy1.063",
+      "speaker": 130,
+      "slot": 267,
+      "en": "(It's so much fun goofing around with the three of us together...)",
+      "flat": 268
+    },
+    {
+      "id": "dummy1.064",
+      "speaker": 130,
+      "slot": 265,
+      "en": "(I still have a long way to go before I take over the school, but I hope we can keep doing this.)",
+      "flat": 266
+    },
+    {
+      "id": "dummy2.001",
+      "speaker": 249,
+      "slot": 155,
+      "en": "..."
+    },
+    {
+      "id": "dummy3.001",
+      "speaker": 249,
+      "slot": 202,
+      "en": "Hinako..."
+    },
+    {
+      "id": "name01_01.001",
+      "speaker": 249,
+      "slot": 152,
+      "en": "$myname2();...",
+      "flat": 153,
+      "flat_en": "${myname2()}..."
+    }
+  ]
+}

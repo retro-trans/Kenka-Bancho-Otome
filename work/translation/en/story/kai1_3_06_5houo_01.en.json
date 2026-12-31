@@ -1,0 +1,117 @@
+{
+  "name": "kai1_3_06_5houo_01.ks",
+  "offset": 26766,
+  "head": 223,
+  "size": 3206,
+  "count": 110,
+  "tag": "0xffbfdaf327510e00",
+  "source_sha256": "3e19768fd8e6894855efbda3f529908bfc569296fbed534d5e8d6558344a5910",
+  "labels": {
+    "109": "Houoh"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 64,
+      "slot": 80,
+      "en": "Um, Big Bro, don't you hate me?"
+    },
+    {
+      "id": "start.002",
+      "speaker": 64,
+      "slot": 97,
+      "en": "I said so many awful things to you in the past...",
+      "flat": 98
+    },
+    {
+      "id": "start.003",
+      "speaker": 109,
+      "slot": 89,
+      "en": "Hahaha! I've forgotten all about that."
+    },
+    {
+      "id": "start.004",
+      "speaker": 109,
+      "slot": 85,
+      "en": "I was surprised how much you've changed, though. Couldn't fight to save your life as a kid, and now you're the top first-year.",
+      "flat": 86
+    },
+    {
+      "id": "start.005",
+      "speaker": 64,
+      "slot": 84,
+      "en": "W-well, you see..."
+    },
+    {
+      "id": "select01.001",
+      "speaker": 64,
+      "slot": 95,
+      "en": "It's all thanks to a lot of hard training."
+    },
+    {
+      "id": "select01.002",
+      "speaker": 109,
+      "slot": 87,
+      "en": "I see. Hard work paid off, huh?"
+    },
+    {
+      "id": "select01.003",
+      "speaker": 109,
+      "slot": 92,
+      "en": "You've been working hard all this time and I never knew. You make your big brother proud.",
+      "flat": 93
+    },
+    {
+      "id": "select02.001",
+      "speaker": 64,
+      "slot": 99,
+      "en": "I've done all kinds of training. But I still don't like fighting.",
+      "flat": 100
+    },
+    {
+      "id": "dummy1.001",
+      "speaker": 109,
+      "slot": 78,
+      "en": "Yeah, I can tell. That's no bad thing.",
+      "flat": 79
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 109,
+      "slot": 90,
+      "en": "Best to avoid a fight if you can. But if it comes down to it, give it everything you've got.",
+      "flat": 91
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 109,
+      "slot": 96,
+      "en": "A man fights when he has to."
+    },
+    {
+      "id": "select_end.001",
+      "speaker": 64,
+      "slot": 94,
+      "en": "Big Bro..."
+    },
+    {
+      "id": "select_end.002",
+      "speaker": 109,
+      "slot": 81,
+      "en": "I'm glad we can talk like this."
+    },
+    {
+      "id": "select_end.003",
+      "speaker": 109,
+      "slot": 82,
+      "en": "Whenever you've got time, I'd love to hear more about how you're doing.",
+      "flat": 83
+    },
+    {
+      "id": "select_end.004",
+      "speaker": 64,
+      "slot": 88,
+      "en": "Sure."
+    }
+  ]
+}

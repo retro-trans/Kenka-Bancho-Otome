@@ -1,0 +1,461 @@
+{
+  "name": "5_08_01_04.ks",
+  "offset": 117115,
+  "head": 483,
+  "size": 13016,
+  "count": 240,
+  "tag": "0xadc9d125e24a955c",
+  "source_sha256": "91a259d1577dadfe93095ab397ed61555667c4cf3dce03b2490649cc5d07c278",
+  "labels": {
+    "221": "Mirako"
+  },
+  "rows": [
+    {
+      "id": "normal.001",
+      "speaker": 101,
+      "slot": 230,
+      "en": "(...Oh, if Hikaru comes back and starts making a fuss again, things'll get messy. Maybe I should get Mirako-senpai out of here.)",
+      "flat": 231
+    },
+    {
+      "id": "normal.002",
+      "speaker": 101,
+      "slot": 236,
+      "en": "(He looked a little worn out from all those advances...)",
+      "flat": 237
+    },
+    {
+      "id": "normal.003",
+      "speaker": 101,
+      "slot": 134,
+      "en": "Um, Mirako-senpai, if you're free, would you mind coming to the store with me?",
+      "flat": 135
+    },
+    {
+      "id": "normal.004",
+      "speaker": 221,
+      "slot": 189,
+      "en": "Oh? You've got some nerve, trying to use me as a pack mule.",
+      "flat": 190
+    },
+    {
+      "id": "normal.005",
+      "speaker": 101,
+      "slot": 150,
+      "en": "Um, how about a change of scenery?"
+    },
+    {
+      "id": "normal.006",
+      "speaker": 101,
+      "slot": 154,
+      "en": "I just thought if you stayed here, you might find yourself in a tight spot again.",
+      "flat": 155
+    },
+    {
+      "id": "normal.007",
+      "speaker": 221,
+      "slot": 114,
+      "en": "..."
+    },
+    {
+      "id": "normal.008",
+      "speaker": 221,
+      "slot": 119,
+      "en": "...Sigh. Hate to admit it, but you're right. Guess I'll have to go with you.",
+      "flat": 120
+    },
+    {
+      "id": "normal.009",
+      "speaker": 221,
+      "slot": 192,
+      "en": "Well, being alone with you sounds like fun, too. Keep me entertained, okay, Hikaru?",
+      "flat": 193
+    },
+    {
+      "id": "normal.010",
+      "speaker": 101,
+      "slot": 180,
+      "en": "Uh, sure..."
+    },
+    {
+      "id": "normal.011",
+      "speaker": 221,
+      "slot": 181,
+      "en": "Whew... Going wild at the beach is fun, but a nice quiet walk like this is good, too.",
+      "flat": 182
+    },
+    {
+      "id": "normal.012",
+      "speaker": 101,
+      "slot": 175,
+      "en": "But if we stop for a break on the way back from shopping, we might miss dinner.",
+      "flat": 176
+    },
+    {
+      "id": "normal.013",
+      "speaker": 221,
+      "slot": 205,
+      "en": "We'll be fine. We haven't been out that long. Might as well enjoy ourselves.",
+      "flat": 206
+    },
+    {
+      "id": "normal.014",
+      "speaker": 221,
+      "slot": 168,
+      "en": "It's important to switch off and relax once in a while, don't you think?",
+      "flat": 169
+    },
+    {
+      "id": "normal.015",
+      "speaker": 101,
+      "slot": 115,
+      "en": "...Well, yes, but..."
+    },
+    {
+      "id": "normal.016",
+      "speaker": 221,
+      "slot": 172,
+      "en": "Right? A little weird with just two guys, but once in a while's fine.",
+      "flat": 173
+    },
+    {
+      "id": "normal.017",
+      "speaker": 101,
+      "slot": 185,
+      "en": "Hehe, okay. I'll enjoy myself, too, then.",
+      "flat": 186
+    },
+    {
+      "id": "normal.018",
+      "speaker": 221,
+      "slot": 126,
+      "en": "Yeah, do that. It'll be my reward for carrying the bags.",
+      "flat": 127
+    },
+    {
+      "id": "normal.019",
+      "speaker": 101,
+      "slot": 123,
+      "en": "Oh, about that. I'll carry half the rest of the way back to the house.",
+      "flat": 124
+    },
+    {
+      "id": "normal.020",
+      "speaker": 101,
+      "slot": 200,
+      "en": "I'm not letting you carry almost everything like you have been.",
+      "flat": 201
+    },
+    {
+      "id": "normal.021",
+      "speaker": 221,
+      "slot": 149,
+      "en": "Hmm, I'm afraid I can't agree to that."
+    },
+    {
+      "id": "normal.022",
+      "speaker": 101,
+      "slot": 177,
+      "en": "Why not?"
+    },
+    {
+      "id": "normal.023",
+      "speaker": 221,
+      "slot": 194,
+      "en": "We're staying at your vacation house, right? You've gotta let me do a little work to say thanks.",
+      "flat": 195
+    },
+    {
+      "id": "normal.024",
+      "speaker": 101,
+      "slot": 161,
+      "en": "Is that how it works?"
+    },
+    {
+      "id": "normal.025",
+      "speaker": 221,
+      "slot": 147,
+      "en": "Yep, that's how it works. Though I'll happily let you spoil me when I can.",
+      "flat": 148
+    },
+    {
+      "id": "normal.026",
+      "speaker": 221,
+      "slot": 207,
+      "en": "Can't have a first-year waiting on me hand and foot. At least at times like this, learn to take a favor when it's offered.",
+      "flat": 208
+    },
+    {
+      "id": "normal.027",
+      "speaker": 101,
+      "slot": 238,
+      "en": "(Mirako-senpai's surprisingly serious about things like this. He always makes sure to do right by people...)",
+      "flat": 239
+    },
+    {
+      "id": "normal.028",
+      "speaker": 101,
+      "slot": 234,
+      "en": "(Maybe that's what working in show business does to you.)",
+      "flat": 235
+    },
+    {
+      "id": "normal.029",
+      "speaker": 221,
+      "slot": 204,
+      "en": "What? Why are you staring at me?"
+    },
+    {
+      "id": "normal.030",
+      "speaker": 101,
+      "slot": 151,
+      "en": "Huh? I-I'm not."
+    },
+    {
+      "id": "normal.031",
+      "speaker": 221,
+      "slot": 145,
+      "en": "You were, too. I know I'm good-looking, but having a guy stare at me like that is a little much.",
+      "flat": 146
+    },
+    {
+      "id": "normal.032",
+      "speaker": 101,
+      "slot": 158,
+      "en": "S-sorry."
+    },
+    {
+      "id": "normal.033",
+      "speaker": 221,
+      "slot": 121,
+      "en": "...Pfft, kidding. I don't mind if it's you, Hikaru.",
+      "flat": 122
+    },
+    {
+      "id": "normal.034",
+      "speaker": 221,
+      "slot": 163,
+      "en": "So? Something you want to ask me?"
+    },
+    {
+      "id": "normal.035",
+      "speaker": 101,
+      "slot": 140,
+      "en": "No... It's not that. I was just thinking you're a little different from my first impression of you.",
+      "flat": 141
+    },
+    {
+      "id": "normal.036",
+      "speaker": 221,
+      "slot": 191,
+      "en": "Oh? Now I'm curious. Different how?"
+    },
+    {
+      "id": "normal.037",
+      "speaker": 101,
+      "slot": 178,
+      "en": "Well, you always make everything look so easy.",
+      "flat": 179
+    },
+    {
+      "id": "normal.038",
+      "speaker": 101,
+      "slot": 196,
+      "en": "I got the impression you weren't the type to seriously work toward something. Lately, though, I'm starting to think I was wrong.",
+      "flat": 197
+    },
+    {
+      "id": "normal.039",
+      "speaker": 221,
+      "slot": 187,
+      "en": "Hmm... You really are interesting.",
+      "flat": 188
+    },
+    {
+      "id": "normal.040",
+      "speaker": 101,
+      "slot": 153,
+      "en": "Huh?"
+    },
+    {
+      "id": "normal.041",
+      "speaker": 221,
+      "slot": 142,
+      "en": "I'm surprised. You're pretty close to the mark."
+    },
+    {
+      "id": "normal.042",
+      "speaker": 221,
+      "slot": 166,
+      "en": "Yeah, I probably look like I'm just coasting through life. And that's not wrong.",
+      "flat": 167
+    },
+    {
+      "id": "normal.043",
+      "speaker": 221,
+      "slot": 174,
+      "en": "But there's one thing I'm pretty serious about. Being an idol."
+    },
+    {
+      "id": "normal.044",
+      "speaker": 101,
+      "slot": 162,
+      "en": "Really?"
+    },
+    {
+      "id": "normal.045",
+      "speaker": 221,
+      "slot": 128,
+      "en": "Yeah. I'm going to make it in that world. I'm not settling for being one guy in an idol group.",
+      "flat": 129
+    },
+    {
+      "id": "normal.046",
+      "speaker": 221,
+      "slot": 209,
+      "en": "I got into it on a whim, but now I really want to succeed. My solo debut the other day was the first step.",
+      "flat": 210
+    },
+    {
+      "id": "normal.047",
+      "speaker": 101,
+      "slot": 132,
+      "en": "That concert at school was amazing. You had this aura about you, like a real star.",
+      "flat": 133
+    },
+    {
+      "id": "normal.048",
+      "speaker": 221,
+      "slot": 183,
+      "en": "Heh, don't let a little thing like that impress you. Show business is full of people who'll blow you away.",
+      "flat": 184
+    },
+    {
+      "id": "normal.049",
+      "speaker": 221,
+      "slot": 130,
+      "en": "Even that show, I only held it at school to get people talking. Right now, that's what it takes for me to draw a crowd.",
+      "flat": 131
+    },
+    {
+      "id": "normal.050",
+      "speaker": 101,
+      "slot": 159,
+      "en": "Th-that's not true! I was really moved!",
+      "flat": 160
+    },
+    {
+      "id": "normal.051",
+      "speaker": 101,
+      "slot": 211,
+      "en": "I know there's a long, hard road ahead of you, Mirako-senpai... But I'm sure you can make your dream come true.",
+      "flat": 212
+    },
+    {
+      "id": "normal.052",
+      "speaker": 101,
+      "slot": 198,
+      "en": "If you really work at it, the results are bound to follow!",
+      "flat": 199
+    },
+    {
+      "id": "normal.053",
+      "speaker": 221,
+      "slot": 114,
+      "en": "..."
+    },
+    {
+      "id": "normal.054",
+      "speaker": 101,
+      "slot": 138,
+      "en": "Oh! Sorry, listen to me talking like I know it all! Please forget I said anything!",
+      "flat": 139
+    },
+    {
+      "id": "normal.055",
+      "speaker": 101,
+      "slot": 232,
+      "en": "(I just blurted out what I was thinking! Is he mad?)",
+      "flat": 233
+    },
+    {
+      "id": "normal.056",
+      "speaker": 221,
+      "slot": 116,
+      "en": "...Pfft, heh heh, ahahaha!"
+    },
+    {
+      "id": "normal.057",
+      "speaker": 101,
+      "slot": 213,
+      "en": "Hm? Senpai?"
+    },
+    {
+      "id": "normal.058",
+      "speaker": 221,
+      "slot": 143,
+      "en": "I was just thinking you really did sound like a know-it-all. And you hardly know me.",
+      "flat": 144
+    },
+    {
+      "id": "normal.059",
+      "speaker": 101,
+      "slot": 158,
+      "en": "S-sorry."
+    },
+    {
+      "id": "normal.060",
+      "speaker": 221,
+      "slot": 117,
+      "en": "...But coming from someone as good-hearted as you, maybe I can believe it a little.",
+      "flat": 118
+    },
+    {
+      "id": "normal.061",
+      "speaker": 101,
+      "slot": 152,
+      "en": "Huh? What did you just...?"
+    },
+    {
+      "id": "normal.062",
+      "speaker": 221,
+      "slot": 202,
+      "en": "Nothing. If you couldn't quite hear it, maybe you imagined it.",
+      "flat": 203
+    },
+    {
+      "id": "normal.063",
+      "speaker": 221,
+      "slot": 164,
+      "en": "Or were you hoping I'd whisper sweet nothings in your ear?",
+      "flat": 165
+    },
+    {
+      "id": "normal.064",
+      "speaker": 101,
+      "slot": 170,
+      "en": "No, thank you!! I'm a guy, remember?!",
+      "flat": 171
+    },
+    {
+      "id": "normal.065",
+      "speaker": 221,
+      "slot": 136,
+      "en": "Ahaha, right. I think I'll pass, too.",
+      "flat": 137
+    },
+    {
+      "id": "normal.066",
+      "speaker": 221,
+      "slot": 156,
+      "en": "Well, let's get going. It really is getting dark now.",
+      "flat": 157
+    },
+    {
+      "id": "normal.067",
+      "speaker": 101,
+      "slot": 125,
+      "en": "Oh, wait for me, Senpai!"
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "name": "1_04_16_01.ks",
+  "offset": 33839,
+  "head": 279,
+  "size": 4685,
+  "count": 138,
+  "tag": "0xdb02fb7dbc32352c",
+  "source_sha256": "f0720b4b62026715c49a65ea04476bb6820f2f62d6caaa4bb7e2230c92f7f762",
+  "labels": {
+    "134": "Hikaru"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 134,
+      "slot": 124,
+      "en": "You beat Konparu?!"
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 77,
+      "slot": 121,
+      "en": "We ended up facing off yesterday, and..."
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 134,
+      "slot": 102,
+      "en": "Then you've finally taken over the first year..."
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 134,
+      "slot": 106,
+      "en": "Heh. That's my little sister. You cut it awfully close, but you delivered.",
+      "flat": 107
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 77,
+      "slot": 95,
+      "en": "Um... Now that I've taken the top spot among the first-years, can I still live here?",
+      "flat": 96
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 134,
+      "slot": 114,
+      "en": "Of course. As long as you do your part, I've got no complaints.",
+      "flat": 115
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 77,
+      "slot": 116,
+      "en": "Thank goodness."
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 77,
+      "slot": 137,
+      "en": "(As long as I do my part, huh...)"
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 77,
+      "slot": 135,
+      "en": "(Maybe it really is too much to hope that Hikaru-kun and I could live like a normal family.)",
+      "flat": 136
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 77,
+      "slot": 103,
+      "en": "Sigh..."
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 134,
+      "slot": 117,
+      "en": "What's with the sigh? Hold on, is that a scrape?",
+      "flat": 118
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 77,
+      "slot": 93,
+      "en": "Oh, I must've scraped myself fighting Konparu-kun yesterday.",
+      "flat": 94
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 134,
+      "slot": 112,
+      "en": "Honestly, you're supposed to treat that right away. Here.",
+      "flat": 113
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 77,
+      "slot": 125,
+      "en": "Hm?"
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 134,
+      "slot": 122,
+      "en": "Give me your arm. I'll put some antiseptic on it. Come on, hold still.",
+      "flat": 123
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 77,
+      "slot": 99,
+      "en": "Huh...? Ow!"
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 134,
+      "slot": 119,
+      "en": "Don't be so dramatic. It's just a scratch. A little of this and it'll heal in no time.",
+      "flat": 120
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 77,
+      "slot": 91,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 134,
+      "slot": 104,
+      "en": "There, all done! Just be careful when you take a bath."
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 77,
+      "slot": 92,
+      "en": "Th-Thank you... Hikaru-kun."
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 134,
+      "slot": 108,
+      "en": "I-It's nothing... I just thought I'd give you a hand, that's all...",
+      "flat": 109
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 134,
+      "slot": 100,
+      "en": "But don't let it go to your head. You haven't completed your mission yet. You've still got a long way to go.",
+      "flat": 101
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 77,
+      "slot": 97,
+      "en": "R-Right."
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 134,
+      "slot": 110,
+      "en": "Well, good work so far. You can take it easy for one day, at least. You should probably let your body rest anyway...",
+      "flat": 111
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 77,
+      "slot": 105,
+      "en": "Hikaru-kun..."
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 77,
+      "slot": 98,
+      "en": "Yeah! I will!"
+    }
+  ]
+}

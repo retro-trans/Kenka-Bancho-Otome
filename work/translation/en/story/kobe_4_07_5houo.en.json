@@ -1,0 +1,417 @@
+{
+  "name": "kobe_4_07_5houo.ks",
+  "offset": 86188,
+  "head": 433,
+  "size": 8085,
+  "count": 215,
+  "tag": "0xbda73752fe697bd9",
+  "source_sha256": "2dc4a02470a306eed5df0ae6a07a9bd607a4cc338c5ebd450f28ae2cc164196a",
+  "labels": {
+    "196": "Houoh"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 196,
+      "slot": 136,
+      "en": "Well, if it isn't Hikaru. Wasn't expecting to see you on a day off.",
+      "flat": 137
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 99,
+      "slot": 173,
+      "en": "Big Bro. What a coincidence!"
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 196,
+      "slot": 166,
+      "en": "Not with your usual buddies today?"
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 99,
+      "slot": 153,
+      "en": "No, they both had plans. What brings you here, Big Bro?",
+      "flat": 154
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 196,
+      "slot": 149,
+      "en": "Just out for a stroll. Taking my time while I'm out picking up stuff for dinner.",
+      "flat": 150
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 99,
+      "slot": 182,
+      "en": "You're out shopping?"
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 196,
+      "slot": 125,
+      "en": "Yeah. I live near here."
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 99,
+      "slot": 143,
+      "en": "Oh, I see."
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 99,
+      "slot": 201,
+      "en": "(Come to think of it, I heard he's never lived with Hikaru...)",
+      "flat": 202
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 196,
+      "slot": 164,
+      "en": "Come over sometime. Though it's just a cramped little studio with nothing in it. Pretty lonely place.",
+      "flat": 165
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 99,
+      "slot": 209,
+      "en": "(He lives alone.)"
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 99,
+      "slot": 138,
+      "en": "Then I'd love to come over sometime."
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 196,
+      "slot": 135,
+      "en": "Yeah, drop on by."
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 196,
+      "slot": 151,
+      "en": "Hey, Hikaru, since we're here, wanna walk together for a bit?"
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 99,
+      "slot": 155,
+      "en": "Sure."
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 196,
+      "slot": 167,
+      "en": "Walking side by side with you on a day off... You never know what life's got in store.",
+      "flat": 168
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 99,
+      "slot": 140,
+      "en": "Oh, come on. We're just taking a walk...",
+      "flat": 141
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 196,
+      "slot": 146,
+      "en": "That's what makes it nice. Feels like we're a family, right?",
+      "flat": 147
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 99,
+      "slot": 175,
+      "en": "Family..."
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 99,
+      "slot": 207,
+      "en": "(He's my half brother. It's such a strange feeling.)",
+      "flat": 208
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 196,
+      "slot": 157,
+      "en": "Lots of families out here on the weekend."
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 99,
+      "slot": 178,
+      "en": "You're right. There's so much space here, you can play all kinds of games.",
+      "flat": 179
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 99,
+      "slot": 160,
+      "en": "Catch, Frisbee... Hehe, dads sure have their hands full on their days off.",
+      "flat": 161
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 99,
+      "slot": 212,
+      "en": "(The kids look so happy.)"
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 99,
+      "slot": 198,
+      "en": "(It must be nice to have your dad play with you like that...)",
+      "flat": 199
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 196,
+      "slot": 123,
+      "en": "Yeah, you're right..."
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 196,
+      "slot": 116,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 99,
+      "slot": 174,
+      "en": "Big Bro?"
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 99,
+      "slot": 200,
+      "en": "(Is he staring at that family...?)"
+    },
+    {
+      "id": "select01.001",
+      "speaker": 99,
+      "slot": 131,
+      "en": "Must be nice..."
+    },
+    {
+      "id": "select01.002",
+      "speaker": 196,
+      "slot": 158,
+      "en": "Hm? Did you say something?"
+    },
+    {
+      "id": "select01.003",
+      "speaker": 99,
+      "slot": 129,
+      "en": "Oh, no... I was just thinking how jealous I am.",
+      "flat": 130
+    },
+    {
+      "id": "select01.004",
+      "speaker": 99,
+      "slot": 128,
+      "en": "Getting to play with your dad like that."
+    },
+    {
+      "id": "dummy2.001",
+      "speaker": 196,
+      "slot": 159,
+      "en": "You too?"
+    },
+    {
+      "id": "dummy2.002",
+      "speaker": 99,
+      "slot": 132,
+      "en": "Huh...?"
+    },
+    {
+      "id": "dummy2.003",
+      "speaker": 196,
+      "slot": 117,
+      "en": "...Nah, it's nothing. Families are nice, aren't they?",
+      "flat": 118
+    },
+    {
+      "id": "dummy2.004",
+      "speaker": 99,
+      "slot": 171,
+      "en": "Big Bro..."
+    },
+    {
+      "id": "dummy2.005",
+      "speaker": 99,
+      "slot": 144,
+      "en": "Um, Big Bro, what memory of Dad stands out the most to you?",
+      "flat": 145
+    },
+    {
+      "id": "select02.001",
+      "speaker": 99,
+      "slot": 172,
+      "en": "Big Bro, is something wrong?"
+    },
+    {
+      "id": "select02.002",
+      "speaker": 196,
+      "slot": 126,
+      "en": "Oh, sorry. Spaced out for a second there.",
+      "flat": 127
+    },
+    {
+      "id": "select02.003",
+      "speaker": 99,
+      "slot": 169,
+      "en": "Did something happen?"
+    },
+    {
+      "id": "select02.004",
+      "speaker": 196,
+      "slot": 119,
+      "en": "...It's nothing. Just remembering something silly.",
+      "flat": 120
+    },
+    {
+      "id": "select02.005",
+      "speaker": 99,
+      "slot": 171,
+      "en": "Big Bro..."
+    },
+    {
+      "id": "select02.006",
+      "speaker": 99,
+      "slot": 144,
+      "en": "Um, Big Bro, what memory of Dad stands out the most to you?",
+      "flat": 145
+    },
+    {
+      "id": "select_end.001",
+      "speaker": 196,
+      "slot": 152,
+      "en": "Nothing..."
+    },
+    {
+      "id": "select_end.002",
+      "speaker": 99,
+      "slot": 133,
+      "en": "Huh? Nothing?"
+    },
+    {
+      "id": "select_end.003",
+      "speaker": 196,
+      "slot": 121,
+      "en": "Oh, no, of course I've got memories of the old man.",
+      "flat": 122
+    },
+    {
+      "id": "select_end.004",
+      "speaker": 196,
+      "slot": 162,
+      "en": "The one that stands out most... The first time he ever gave me anything.",
+      "flat": 163
+    },
+    {
+      "id": "select_end.005",
+      "speaker": 99,
+      "slot": 180,
+      "en": "The first time ever?"
+    },
+    {
+      "id": "select_end.006",
+      "speaker": 196,
+      "slot": 124,
+      "en": "Yeah. Still my most prized possession."
+    },
+    {
+      "id": "select_end.007",
+      "speaker": 99,
+      "slot": 156,
+      "en": "Oh, really?"
+    },
+    {
+      "id": "select_end.008",
+      "speaker": 99,
+      "slot": 213,
+      "en": "(Something he got as a kid is still his favorite thing in the world. I didn't know he had such a cute side.)",
+      "flat": 214
+    },
+    {
+      "id": "select_end.009",
+      "speaker": 99,
+      "slot": 170,
+      "en": "What did he give you?"
+    },
+    {
+      "id": "select_end.010",
+      "speaker": 196,
+      "slot": 181,
+      "en": "A sake cup."
+    },
+    {
+      "id": "select_end.011",
+      "speaker": 99,
+      "slot": 134,
+      "en": "Huh?"
+    },
+    {
+      "id": "select_end.012",
+      "speaker": 196,
+      "slot": 176,
+      "en": "I'll never forget it. I was three. That sake cup was the very first thing the old man ever gave me.",
+      "flat": 177
+    },
+    {
+      "id": "select_end.013",
+      "speaker": 99,
+      "slot": 210,
+      "en": "(A sake cup for a three-year-old... I guess that figures, but still...)",
+      "flat": 211
+    },
+    {
+      "id": "select_end.014",
+      "speaker": 99,
+      "slot": 148,
+      "en": "And it's still your most prized possession?"
+    },
+    {
+      "id": "select_end.015",
+      "speaker": 196,
+      "slot": 142,
+      "en": "That's right."
+    },
+    {
+      "id": "select_end.016",
+      "speaker": 99,
+      "slot": 139,
+      "en": "O-oh, I see..."
+    },
+    {
+      "id": "select_end.017",
+      "speaker": 196,
+      "slot": 115,
+      "en": "......"
+    },
+    {
+      "id": "select_end.018",
+      "speaker": 99,
+      "slot": 205,
+      "en": "(He's still watching that family. I wonder why he's so interested.)",
+      "flat": 206
+    },
+    {
+      "id": "select_end.019",
+      "speaker": 99,
+      "slot": 203,
+      "en": "(Is it just me, or does he look a little lonely...?)",
+      "flat": 204
+    }
+  ]
+}

@@ -1,0 +1,315 @@
+{
+  "name": "4_07_05_02.ks",
+  "offset": 71293,
+  "head": 427,
+  "size": 8030,
+  "count": 212,
+  "tag": "0x8b9d4a58ace66371",
+  "source_sha256": "1558e5dc0c1fc0bb559158cb23beb84dffdea158eeb47d03eda857bfe37ff37b",
+  "labels": {
+    "196": "Mirako"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 111,
+      "slot": 208,
+      "en": "(I've never faked being sick before. I feel so guilty...)",
+      "flat": 209
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 111,
+      "slot": 202,
+      "en": "(But I can't exactly put on a swimsuit. I have no choice.)",
+      "flat": 203
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 111,
+      "slot": 139,
+      "en": "Cough, cough! U-um, Nurse? I don't feel so... Huh?",
+      "flat": 140
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 111,
+      "slot": 210,
+      "en": "(Nobody's here. Is the nurse out? And I was all worked up for that...)",
+      "flat": 211
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 111,
+      "slot": 171,
+      "en": "Oh well. As long as I put my name and class in the sign-in book, it should be fine to use a bed.",
+      "flat": 172
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 111,
+      "slot": 206,
+      "en": "(The pool, huh... I wish I could swim with everyone. I bet the water feels great.)",
+      "flat": 207
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 111,
+      "slot": 164,
+      "en": "Yaaawn... Lying down's making me sleepy...",
+      "flat": 165
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 111,
+      "slot": 151,
+      "en": "Maybe I'll just... nap for a bit..."
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 111,
+      "slot": 147,
+      "en": "Zzz..."
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 196,
+      "slot": 160,
+      "en": "Ugh... These meetings with the school are a pain. Maybe I should've picked somewhere else for my solo show.",
+      "flat": 161
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 196,
+      "slot": 168,
+      "en": "Yaaawn... I'm beat. Time for a little nap."
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 196,
+      "slot": 133,
+      "en": "Oh, someone's here already? Just my luck. Who is it, anyway?",
+      "flat": 134
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 111,
+      "slot": 127,
+      "en": "......"
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 196,
+      "slot": 184,
+      "en": "Hey, it's that kid... Got a cold or something?",
+      "flat": 185
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 111,
+      "slot": 127,
+      "en": "......"
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 196,
+      "slot": 156,
+      "en": "Right, like I'm gonna get an answer from someone who's asleep. Up we go...",
+      "flat": 157
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 196,
+      "slot": 169,
+      "en": "Hmm... Still looks like a girl to me. This is the top first-year? Seriously?",
+      "flat": 170
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 196,
+      "slot": 141,
+      "en": "So tiny... And that silky hair. Wow, what shampoo do you use?",
+      "flat": 142
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 196,
+      "slot": 179,
+      "en": "Such clear skin, too. No way a guy could...",
+      "flat": 180
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 111,
+      "slot": 173,
+      "en": "Mm..."
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 196,
+      "slot": 166,
+      "en": "Heh, pretty sound sleeper. Didn't even notice me touching you. Nerves of steel, huh?",
+      "flat": 167
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 111,
+      "slot": 132,
+      "en": "Mmm..."
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 196,
+      "slot": 154,
+      "en": "Sleeping in your uniform, too? Aren't you worried about wrinkles?",
+      "flat": 155
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 196,
+      "slot": 145,
+      "en": "Even got that collar buttoned all the way up. In July? Now that's suspicious.",
+      "flat": 146
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 111,
+      "slot": 174,
+      "en": "Mmm... Huh?"
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 196,
+      "slot": 129,
+      "en": "Oh."
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 111,
+      "slot": 189,
+      "en": "Hm...? Mirako-senpai?!"
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 196,
+      "slot": 175,
+      "en": "No need to shout. I can hear you. Morning.",
+      "flat": 176
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 111,
+      "slot": 137,
+      "en": "G-good morning. Wait a second!",
+      "flat": 138
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 111,
+      "slot": 204,
+      "en": "(Why is he here?! And why's he so close?!)",
+      "flat": 205
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 196,
+      "slot": 181,
+      "en": "You were really out. Feeling sick?"
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 111,
+      "slot": 135,
+      "en": "Huh? Oh... Yeah, actually. I was just resting a bit...",
+      "flat": 136
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 111,
+      "slot": 152,
+      "en": "Wait, first, back up! Why are you right in my face?!",
+      "flat": 153
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 196,
+      "slot": 162,
+      "en": "Okay, okay, sorry. I was just looking.",
+      "flat": 163
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 196,
+      "slot": 158,
+      "en": "You've got great skin, though. I couldn't believe how smooth it felt.",
+      "flat": 159
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 111,
+      "slot": 187,
+      "en": "Wh-what?! Where did you touch me?",
+      "flat": 188
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 196,
+      "slot": 143,
+      "en": "Hmm, where indeed? So you've got a reason you don't want me touching you?",
+      "flat": 144
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 196,
+      "slot": 128,
+      "en": "...You really are a girl, aren't you?"
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 111,
+      "slot": 186,
+      "en": "N-no, I'm not!"
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 196,
+      "slot": 150,
+      "en": "Really? I have my doubts."
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 111,
+      "slot": 200,
+      "en": "(If I keep talking, I'm going to slip up! I need to get out of here!)",
+      "flat": 201
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 111,
+      "slot": 177,
+      "en": "Believe it or not, I'm a guy! Excuse me!",
+      "flat": 178
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 196,
+      "slot": 130,
+      "en": "Aw, there goes that kid again. Fun little thing, though.",
+      "flat": 131
+    },
+    {
+      "id": "dummy1.044",
+      "speaker": 196,
+      "slot": 148,
+      "en": "Should've at least asked for a name while I had the chance... Hm?",
+      "flat": 149
+    },
+    {
+      "id": "dummy1.045",
+      "speaker": 196,
+      "slot": 182,
+      "en": "Wait, this name in the sign-in book... Hikaru Onigashima? Don't tell me...",
+      "flat": 183
+    }
+  ]
+}

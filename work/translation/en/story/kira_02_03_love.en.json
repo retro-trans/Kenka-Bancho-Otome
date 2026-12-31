@@ -1,0 +1,3193 @@
+{
+  "name": "kira_02_03_love.ks",
+  "offset": 818230,
+  "head": 4288,
+  "size": 88610,
+  "count": 1428,
+  "tag": "0x42aa943f771e892d",
+  "source_sha256": "a2247402b2c7996e2a1088b4dbe0751f0b82e3c277fedf8985108c173bbcd416",
+  "labels": {
+    "1301": "Hikaru",
+    "1277": "Sakaguchi",
+    "1275": "Kira",
+    "1257": "Yakuza A",
+    "1273": "Nozomi",
+    "1258": "Yakuza B",
+    "1427": "???",
+    "1274": "Mr. Kira"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 594,
+      "slot": 1359,
+      "en": "(March already... I haven't heard a thing about Nozomi-kun since then. I wonder how things turned out.)",
+      "flat": 1360
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 594,
+      "slot": 1368,
+      "en": "(Worrying won't help, I know. Maybe I'll ask Kira-senpai tomorrow.)",
+      "flat": 1369
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 1301,
+      "slot": 989,
+      "en": "Huh?! What the hell is this?! Absolutely out of the question! I should never have let her email Kira!",
+      "flat": 990
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 594,
+      "slot": 1352,
+      "en": "(That startled me... What's he making such a fuss about? Well, nothing new there...)",
+      "flat": 1353
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 594,
+      "slot": 717,
+      "en": "...Hm?"
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 594,
+      "slot": 1388,
+      "en": "(Didn't he just say Kira?)"
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 594,
+      "slot": 1380,
+      "en": "(Something about letting me email him... Wait, is he talking about Kira-senpai?!)",
+      "flat": 1381
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 594,
+      "slot": 1001,
+      "en": "Hikaru? Sakaguchi-san?"
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 1277,
+      "slot": 806,
+      "en": "Y-Young Miss! What brings you down here? I thought you'd gone to bed.",
+      "flat": 807
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 594,
+      "slot": 1004,
+      "en": "I heard Hikaru's voice."
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 594,
+      "slot": 1000,
+      "en": "Hikaru, were you just talking about Kira-senpai?"
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 1301,
+      "slot": 856,
+      "en": "Yeah, so? Am I not allowed to talk about Kirarin?",
+      "flat": 857
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 594,
+      "slot": 1057,
+      "en": "It's not that... I just wondered why his name suddenly came up.",
+      "flat": 1058
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 1301,
+      "slot": 795,
+      "en": "Hmm. Well, if you really want to know, why don't you take a look at this?",
+      "flat": 796
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 1277,
+      "slot": 1198,
+      "en": "Young Master... I think you might've gone too far this time. She's going to be mad, you know.",
+      "flat": 1199
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 594,
+      "slot": 845,
+      "en": "These papers are about Kira-senpai...? What are they, anyway?",
+      "flat": 846
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 1301,
+      "slot": 1133,
+      "en": "That Kira-senpai of yours, the one you call \"Big Brother.\" I had Sakaguchi look into him.",
+      "flat": 1134
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 594,
+      "slot": 975,
+      "en": "Wh-Why would you do that...?! Sakaguchi-san!",
+      "flat": 976
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 1277,
+      "slot": 863,
+      "en": "I-I'm sorry! It's just, the Young Master and I couldn't help wondering about this man in your life... We were worried!",
+      "flat": 864
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 594,
+      "slot": 932,
+      "en": "N-Nobody asked you to do that...!"
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 1301,
+      "slot": 1186,
+      "en": "Aren't you glad you found out before you got in too deep? Here. Read this and you'll want to keep your distance.",
+      "flat": 1187
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 594,
+      "slot": 851,
+      "en": "This is awful! Do you know how low that is?! Investigating someone behind his back!",
+      "flat": 852
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 1301,
+      "slot": 1067,
+      "en": "I'm the one who's low? Me, after I went to all the trouble of looking into this for you?",
+      "flat": 1068
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 594,
+      "slot": 1033,
+      "en": "For me...? You think I'm happy about this?!",
+      "flat": 1034
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 1301,
+      "slot": 1088,
+      "en": "What's your problem? Lately, every time you open your mouth, it's Kira, Kira, Kira, Kira, Kira...! Anyone can see you're into him!",
+      "flat": 1089
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 594,
+      "slot": 1035,
+      "en": "What do my feelings have to do with this? I'm angry because you had him investigated!",
+      "flat": 1036
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 1301,
+      "slot": 938,
+      "en": "That's exactly why!"
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 594,
+      "slot": 737,
+      "en": "...You're all over the place. I don't understand what you're saying.",
+      "flat": 738
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 594,
+      "slot": 1137,
+      "en": "Sakaguchi-san... Why didn't you stop him?",
+      "flat": 1138
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 1277,
+      "slot": 1200,
+      "en": "It was a request from the Young Master. More importantly, I felt the same way he did.",
+      "flat": 1201
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 594,
+      "slot": 966,
+      "en": "What do you mean?"
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 1277,
+      "slot": 827,
+      "en": "I can't stand the thought of some wolf sniffing around you, Young Miss. And by \"wolf,\" I mean Rintaro Kira.",
+      "flat": 828
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 594,
+      "slot": 1175,
+      "en": "A wolf...?"
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 1277,
+      "slot": 1169,
+      "en": "We're worried about you. When a guy gets close to a member of the family, especially a girl, we men can't help turning into idiots.",
+      "flat": 1170
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 594,
+      "slot": 684,
+      "en": "...It's not fair to put it like that."
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 1277,
+      "slot": 1064,
+      "en": "Haha! Maybe not. But it's the truth.",
+      "flat": 1065
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 594,
+      "slot": 955,
+      "en": "But..."
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 1301,
+      "slot": 729,
+      "en": "...Relax. I'm not asking you to understand.",
+      "flat": 730
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 594,
+      "slot": 791,
+      "en": "Good. Because I'll never understand it, and I can't forgive you for it.",
+      "flat": 792
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 1301,
+      "slot": 706,
+      "en": "...Hmph. Do whatever you want. Don't come crying to me when something awful happens to you.",
+      "flat": 707
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 594,
+      "slot": 1346,
+      "en": "(Wh-Why's Hikaru the one getting angry?)"
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 1277,
+      "slot": 826,
+      "en": "Young Miss, about this report..."
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 594,
+      "slot": 1179,
+      "en": "Throw it away."
+    },
+    {
+      "id": "dummy1.044",
+      "speaker": 1277,
+      "slot": 782,
+      "en": "You're welcome to destroy it, but there's one thing I want you to know first.",
+      "flat": 783
+    },
+    {
+      "id": "dummy1.045",
+      "speaker": 594,
+      "slot": 652,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.046",
+      "speaker": 594,
+      "slot": 1370,
+      "en": "(Should I even be listening to this?)"
+    },
+    {
+      "id": "dummy1.047",
+      "speaker": 1277,
+      "slot": 1049,
+      "en": "It's about the Kira boys' mother. I found out where she is.",
+      "flat": 1050
+    },
+    {
+      "id": "dummy1.048",
+      "speaker": 594,
+      "slot": 1243,
+      "en": "?!"
+    },
+    {
+      "id": "dummy1.049",
+      "speaker": 1277,
+      "slot": 898,
+      "en": "It's all in there. If you want to tell Kira, go ahead.",
+      "flat": 899
+    },
+    {
+      "id": "dummy1.050",
+      "speaker": 594,
+      "slot": 652,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.051",
+      "speaker": 594,
+      "slot": 1409,
+      "en": "(Knowing where she is might change things.)"
+    },
+    {
+      "id": "dummy1.052",
+      "speaker": 594,
+      "slot": 1367,
+      "en": "(I don't know, but if it'll help the two of them...)"
+    },
+    {
+      "id": "dummy1.053",
+      "speaker": 594,
+      "slot": 1336,
+      "en": "(But...)"
+    },
+    {
+      "id": "dummy1.054",
+      "speaker": 1277,
+      "slot": 867,
+      "en": "I don't expect you to make up your mind right away. But I'm sure it'll help. Sounds like that family's in quite a bind.",
+      "flat": 868
+    },
+    {
+      "id": "dummy1.055",
+      "speaker": 594,
+      "slot": 731,
+      "en": "...You looked into an awful lot, Sakaguchi-san."
+    },
+    {
+      "id": "dummy1.056",
+      "speaker": 1277,
+      "slot": 996,
+      "en": "Haha, sorry. But believe me, Young Miss. That Uramijima Family is bad news.",
+      "flat": 997
+    },
+    {
+      "id": "dummy1.057",
+      "speaker": 594,
+      "slot": 646,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.058",
+      "speaker": 594,
+      "slot": 1404,
+      "en": "(Sakaguchi-san's words weigh on me.)"
+    },
+    {
+      "id": "dummy1.059",
+      "speaker": 594,
+      "slot": 1371,
+      "en": "(It feels like he's telling me that what I do could make things even worse for Kira-senpai's family.)",
+      "flat": 1372
+    },
+    {
+      "id": "dummy1.060",
+      "speaker": 594,
+      "slot": 1361,
+      "en": "(If this report could help Kira-senpai... Of course, I still can't forgive them for investigating him.)",
+      "flat": 1362
+    },
+    {
+      "id": "dummy1.061",
+      "speaker": 594,
+      "slot": 1002,
+      "en": "Hikaru, you're awake, aren't you? You can stay in your room. Just hear me out.",
+      "flat": 1003
+    },
+    {
+      "id": "dummy1.062",
+      "speaker": 594,
+      "slot": 767,
+      "en": "Listen, I'm glad you care enough to worry about me. And... this time, you might've helped. So can we make up?",
+      "flat": 768
+    },
+    {
+      "id": "dummy1.063",
+      "speaker": 1301,
+      "slot": 646,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.064",
+      "speaker": 594,
+      "slot": 1354,
+      "en": "(Well, I didn't expect an answer right away.)",
+      "flat": 1355
+    },
+    {
+      "id": "dummy1.065",
+      "speaker": 594,
+      "slot": 943,
+      "en": "But next time, I won't let it slide. Don't ever do anything like this again, okay?",
+      "flat": 944
+    },
+    {
+      "id": "dummy1.066",
+      "speaker": 1301,
+      "slot": 789,
+      "en": "Shut up! I'm going to bed!!",
+      "flat": 790
+    },
+    {
+      "id": "dummy1.067",
+      "speaker": 594,
+      "slot": 716,
+      "en": "...Okay, I hear you. Good night."
+    },
+    {
+      "id": "dummy1.068",
+      "speaker": 594,
+      "slot": 1373,
+      "en": "(I'm going over to Kira-senpai's right now. I want to ask about the bankruptcy and tell him where his mother is.)",
+      "flat": 1374
+    },
+    {
+      "id": "dummy1.069",
+      "speaker": 594,
+      "slot": 1417,
+      "en": "(It can't wait till tomorrow.)"
+    },
+    {
+      "id": "dummy1.070",
+      "speaker": 1275,
+      "slot": 719,
+      "en": "...What time do you think it is? It's dangerous to be out alone.",
+      "flat": 720
+    },
+    {
+      "id": "dummy1.071",
+      "speaker": 594,
+      "slot": 871,
+      "en": "I'm sorry you ended up having to come out to meet me... But there's something I had to tell you.",
+      "flat": 872
+    },
+    {
+      "id": "dummy1.072",
+      "speaker": 1275,
+      "slot": 1071,
+      "en": "What on earth happened?"
+    },
+    {
+      "id": "dummy1.073",
+      "speaker": 594,
+      "slot": 1147,
+      "en": "The thing is... I found out where your mother is, Kira-senpai.",
+      "flat": 1148
+    },
+    {
+      "id": "dummy1.074",
+      "speaker": 1275,
+      "slot": 967,
+      "en": "How did you find out?!"
+    },
+    {
+      "id": "dummy1.075",
+      "speaker": 594,
+      "slot": 1135,
+      "en": "I was worried about you, so I looked into it...",
+      "flat": 1136
+    },
+    {
+      "id": "dummy1.076",
+      "speaker": 1275,
+      "slot": 1212,
+      "en": "You looked into it? That's not true, is it? You're not the kind of person who'd do that.",
+      "flat": 1213
+    },
+    {
+      "id": "dummy1.077",
+      "speaker": 1275,
+      "slot": 819,
+      "en": "Was it your family? Did the Onigashimas dig it up?"
+    },
+    {
+      "id": "dummy1.078",
+      "speaker": 594,
+      "slot": 733,
+      "en": "...I'm so sorry! I gave him a good scolding. I'll make him come apologize in person later--",
+      "flat": 734
+    },
+    {
+      "id": "dummy1.079",
+      "speaker": 1275,
+      "slot": 779,
+      "en": "It's fine. I might've done the same thing in his shoes.",
+      "flat": 780
+    },
+    {
+      "id": "dummy1.080",
+      "speaker": 594,
+      "slot": 798,
+      "en": "Huh...? You would, Kira-senpai?"
+    },
+    {
+      "id": "dummy1.081",
+      "speaker": 1275,
+      "slot": 1173,
+      "en": "Probably. But that doesn't matter right now.",
+      "flat": 1174
+    },
+    {
+      "id": "dummy1.082",
+      "speaker": 594,
+      "slot": 847,
+      "en": "Her address is in this report. With the debt gone, the four of you can live together as a family again, right?",
+      "flat": 848
+    },
+    {
+      "id": "dummy1.083",
+      "speaker": 1275,
+      "slot": 918,
+      "en": "No. I don't want anything to do with parents like that.",
+      "flat": 919
+    },
+    {
+      "id": "dummy1.084",
+      "speaker": 1275,
+      "slot": 1232,
+      "en": "The more I'm around them, the more I feel like I might turn out the same way...",
+      "flat": 1233
+    },
+    {
+      "id": "dummy1.085",
+      "speaker": 594,
+      "slot": 883,
+      "en": "I... see. But please go get her, at least. I want you to tell her she can come home.",
+      "flat": 884
+    },
+    {
+      "id": "dummy1.086",
+      "speaker": 1275,
+      "slot": 1112,
+      "en": "You want me to go get the mother who dumped her debt on her family and ran?",
+      "flat": 1113
+    },
+    {
+      "id": "dummy1.087",
+      "speaker": 594,
+      "slot": 1400,
+      "en": "(I completely understand why Kira-senpai's had enough of his family.)",
+      "flat": 1401
+    },
+    {
+      "id": "dummy1.088",
+      "speaker": 594,
+      "slot": 1336,
+      "en": "(But...)"
+    },
+    {
+      "id": "dummy1.089",
+      "speaker": 594,
+      "slot": 1029,
+      "en": "Wh-When I heard what you'd been through, I thought what they did was unforgivable... I understand why you'd want to keep your distance.",
+      "flat": 1030
+    },
+    {
+      "id": "dummy1.090",
+      "speaker": 594,
+      "slot": 956,
+      "en": "But whatever they're like, they're still your parents. What if she's in trouble? What if she borrows more money?",
+      "flat": 957
+    },
+    {
+      "id": "dummy1.091",
+      "speaker": 594,
+      "slot": 892,
+      "en": "Nozomi-kun will suffer all over again... That's why I want you to go get her.",
+      "flat": 893
+    },
+    {
+      "id": "dummy1.092",
+      "speaker": 594,
+      "slot": 1125,
+      "en": "I know it's selfish of me to say that. Besides, I grew up in a children's home. I don't know what it's like to have parents...",
+      "flat": 1126
+    },
+    {
+      "id": "dummy1.093",
+      "speaker": 1275,
+      "slot": 820,
+      "en": "I understand what you're saying. But...",
+      "flat": 821
+    },
+    {
+      "id": "dummy1.094",
+      "speaker": 594,
+      "slot": 849,
+      "en": "Are you okay with keeping your distance like this? You could end up with no family left at all!",
+      "flat": 850
+    },
+    {
+      "id": "dummy1.095",
+      "speaker": 1275,
+      "slot": 1184,
+      "en": "I don't mind."
+    },
+    {
+      "id": "dummy1.096",
+      "speaker": 594,
+      "slot": 687,
+      "en": "...But..."
+    },
+    {
+      "id": "dummy1.097",
+      "speaker": 1275,
+      "slot": 1100,
+      "en": "I've got you."
+    },
+    {
+      "id": "dummy1.098",
+      "speaker": 594,
+      "slot": 797,
+      "en": "Huh...?"
+    },
+    {
+      "id": "dummy1.099",
+      "speaker": 594,
+      "slot": 1322,
+      "en": "(H-He must still think of us the way we were at the home... I did look up to him as my big brother there. But...)",
+      "flat": 1323
+    },
+    {
+      "id": "dummy1.100",
+      "speaker": 594,
+      "slot": 1037,
+      "en": "I'm not your little sister, Kira-senpai! I can't... take the place of your family.",
+      "flat": 1038
+    },
+    {
+      "id": "dummy1.101",
+      "speaker": 1275,
+      "slot": 1085,
+      "en": "I've never wanted you to take anyone's place."
+    },
+    {
+      "id": "dummy1.102",
+      "speaker": 1275,
+      "slot": 1090,
+      "en": "And more importantly... I don't think of you as my little sister.",
+      "flat": 1091
+    },
+    {
+      "id": "dummy1.103",
+      "speaker": 594,
+      "slot": 653,
+      "en": "...U-Um..."
+    },
+    {
+      "id": "dummy1.104",
+      "speaker": 594,
+      "slot": 1332,
+      "en": "(What does that mean...?)"
+    },
+    {
+      "id": "dummy1.105",
+      "speaker": 594,
+      "slot": 1337,
+      "en": "(But if I'm not his little sister, what did he mean by \"I've got you\"...?)",
+      "flat": 1338
+    },
+    {
+      "id": "dummy1.106",
+      "speaker": 594,
+      "slot": 1240,
+      "en": "!!"
+    },
+    {
+      "id": "dummy1.107",
+      "speaker": 594,
+      "slot": 750,
+      "en": "U-Um! I just remembered something urgent! I have to go!",
+      "flat": 751
+    },
+    {
+      "id": "dummy1.108",
+      "speaker": 1275,
+      "slot": 1166,
+      "en": "Wait! What's gotten into you all of a sudden?!"
+    },
+    {
+      "id": "dummy1.109",
+      "speaker": 594,
+      "slot": 873,
+      "en": "I'm sorry. Please let me think this through on my own!",
+      "flat": 874
+    },
+    {
+      "id": "dummy1.110",
+      "speaker": 1257,
+      "slot": 948,
+      "en": "Damn it, this brat's useless!"
+    },
+    {
+      "id": "dummy1.111",
+      "speaker": 1273,
+      "slot": 689,
+      "en": "...Then quit asking me to do stuff."
+    },
+    {
+      "id": "dummy1.112",
+      "speaker": 1258,
+      "slot": 904,
+      "en": "And he's got an attitude to boot. Screw this. Let's make 'em pay up already.",
+      "flat": 905
+    },
+    {
+      "id": "dummy1.113",
+      "speaker": 1257,
+      "slot": 754,
+      "en": "Yeah, good idea. ...Your big brother goes to Shishiku, right?",
+      "flat": 755
+    },
+    {
+      "id": "dummy1.114",
+      "speaker": 1273,
+      "slot": 746,
+      "en": "Y-Yeah... What about it?",
+      "flat": 748
+    },
+    {
+      "id": "dummy1.115",
+      "speaker": 1257,
+      "slot": 761,
+      "en": "Word is Onigashima's son goes there. Get your brother to bring him here.",
+      "flat": 762
+    },
+    {
+      "id": "dummy1.116",
+      "speaker": 1258,
+      "slot": 908,
+      "en": "I like it. We get a ransom and the Onigashima Family loses face. Two birds, one stone.",
+      "flat": 909
+    },
+    {
+      "id": "dummy1.117",
+      "speaker": 1273,
+      "slot": 979,
+      "en": "Wh-That's a crime!"
+    },
+    {
+      "id": "dummy1.118",
+      "speaker": 1257,
+      "slot": 985,
+      "en": "Huh? You think a yakuza boss is gonna go crying to the cops 'cause somebody snatched his kid?!",
+      "flat": 986
+    },
+    {
+      "id": "dummy1.119",
+      "speaker": 1257,
+      "slot": 1222,
+      "en": "You know what happens if you cross us, right? You don't wanna start planning your old man's funeral, do you?",
+      "flat": 1223
+    },
+    {
+      "id": "dummy1.120",
+      "speaker": 1273,
+      "slot": 649,
+      "en": "...!"
+    },
+    {
+      "id": "dummy1.121",
+      "speaker": 594,
+      "slot": 1350,
+      "en": "(*sigh* Today was so awkward...)"
+    },
+    {
+      "id": "dummy1.122",
+      "speaker": 594,
+      "slot": 1395,
+      "en": "(Kira-senpai probably knew I'd run away. I guess that's why he didn't come by my classroom.)",
+      "flat": 1396
+    },
+    {
+      "id": "dummy1.123",
+      "speaker": 594,
+      "slot": 1363,
+      "en": "(Maybe he was giving me space... Tomorrow, I'll go see him myself.)",
+      "flat": 1364
+    },
+    {
+      "id": "dummy1.124",
+      "speaker": 1273,
+      "slot": 1083,
+      "en": "You're alone today. Good timing.",
+      "flat": 1084
+    },
+    {
+      "id": "dummy1.125",
+      "speaker": 594,
+      "slot": 765,
+      "en": "Oh, Nozomi-kun!"
+    },
+    {
+      "id": "dummy1.126",
+      "speaker": 594,
+      "slot": 1329,
+      "en": "(That's right. We got off track yesterday. I wonder how the paperwork's going.)",
+      "flat": 1330
+    },
+    {
+      "id": "dummy1.127",
+      "speaker": 594,
+      "slot": 1114,
+      "en": "I don't know if it's okay for me to ask, but I've been wondering... Is everything going okay with the bankruptcy?",
+      "flat": 1115
+    },
+    {
+      "id": "dummy1.128",
+      "speaker": 1273,
+      "slot": 685,
+      "en": "...If you wanna hear about that, shut up and follow me.",
+      "flat": 686
+    },
+    {
+      "id": "dummy1.129",
+      "speaker": 594,
+      "slot": 1159,
+      "en": "Nozomi-kun?"
+    },
+    {
+      "id": "dummy1.130",
+      "speaker": 594,
+      "slot": 1155,
+      "en": "What's wrong, Nozomi-kun? What do you need to do all the way out here?",
+      "flat": 1156
+    },
+    {
+      "id": "dummy1.131",
+      "speaker": 1273,
+      "slot": 662,
+      "en": "...Shut up. Just shut up and fight me. Then... everything'll work out!",
+      "flat": 663
+    },
+    {
+      "id": "dummy1.132",
+      "speaker": 594,
+      "slot": 1072,
+      "en": "What are you talking about? Could you explain--?!",
+      "flat": 1073
+    },
+    {
+      "id": "dummy1.133",
+      "speaker": 1273,
+      "slot": 1046,
+      "en": "Take that!"
+    },
+    {
+      "id": "dummy1.134",
+      "speaker": 594,
+      "slot": 670,
+      "en": "...Ghh!"
+    },
+    {
+      "id": "dummy1.135",
+      "speaker": 594,
+      "slot": 1334,
+      "en": "(He'll never land a punch with a swing that wide.)",
+      "flat": 1335
+    },
+    {
+      "id": "dummy1.136",
+      "speaker": 594,
+      "slot": 1384,
+      "en": "(What on earth's gotten into him?)"
+    },
+    {
+      "id": "dummy1.137",
+      "speaker": 1273,
+      "slot": 1052,
+      "en": "Damn it! How about this?!"
+    },
+    {
+      "id": "dummy1.138",
+      "speaker": 594,
+      "slot": 1152,
+      "en": "Nozomi-kun, calm down! I've got no reason to fight you!",
+      "flat": 1153
+    },
+    {
+      "id": "dummy1.139",
+      "speaker": 1273,
+      "slot": 1099,
+      "en": "Well, I do!!"
+    },
+    {
+      "id": "dummy1.140",
+      "speaker": 594,
+      "slot": 1310,
+      "en": "(...I don't know what happened. But I'll never get it out of him while he's like this.)",
+      "flat": 1311
+    },
+    {
+      "id": "dummy1.141",
+      "speaker": 594,
+      "slot": 1158,
+      "en": "Nozomi-kun!"
+    },
+    {
+      "id": "dummy1.142",
+      "speaker": 1273,
+      "slot": 837,
+      "en": "Gah!"
+    },
+    {
+      "id": "dummy1.143",
+      "speaker": 1273,
+      "slot": 832,
+      "en": "Ngh... Hah... Hah... You really are strong...",
+      "flat": 833
+    },
+    {
+      "id": "dummy1.144",
+      "speaker": 1273,
+      "slot": 1109,
+      "en": "I never stood a chance on my own.",
+      "flat": 1110
+    },
+    {
+      "id": "dummy1.145",
+      "speaker": 594,
+      "slot": 853,
+      "en": "I'm sorry, Nozomi-kun! I think I hit you a little too hard. Let's get something cold on that right away.",
+      "flat": 854
+    },
+    {
+      "id": "dummy1.146",
+      "speaker": 1273,
+      "slot": 673,
+      "en": "...This is nothing. Just leave me alone. You're gonna get hurt too.",
+      "flat": 674
+    },
+    {
+      "id": "dummy1.147",
+      "speaker": 594,
+      "slot": 1188,
+      "en": "I can't! I've already gotten involved in your family's problems.",
+      "flat": 1189
+    },
+    {
+      "id": "dummy1.148",
+      "speaker": 594,
+      "slot": 941,
+      "en": "And now you're telling me to run away to save my own skin. Please, let me see this through to the end.",
+      "flat": 942
+    },
+    {
+      "id": "dummy1.149",
+      "speaker": 1273,
+      "slot": 699,
+      "en": "...What's... with you? Why won't you... just leave a guy like me alone...?",
+      "flat": 700
+    },
+    {
+      "id": "dummy1.150",
+      "speaker": 594,
+      "slot": 660,
+      "en": "...Because you always look like you're hurting, I guess. And Kira-senpai worries about you. He has trouble saying how he feels about family.",
+      "flat": 661
+    },
+    {
+      "id": "dummy1.151",
+      "speaker": 1273,
+      "slot": 1066,
+      "en": "You're an idiot..."
+    },
+    {
+      "id": "dummy1.152",
+      "speaker": 594,
+      "slot": 829,
+      "en": "Please, tell me what happened. If you can't tell me, I'll go get Kira-senpai.",
+      "flat": 830
+    },
+    {
+      "id": "dummy1.153",
+      "speaker": 1257,
+      "slot": 813,
+      "en": "Whoa there. Can't have that.",
+      "display": 1427
+    },
+    {
+      "id": "dummy1.154",
+      "speaker": 594,
+      "slot": 803,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.155",
+      "speaker": 1258,
+      "slot": 1053,
+      "en": "So this is Onigashima's boy. Nice work, kid. We'll take it from here.",
+      "display": 1427,
+      "flat": 1054
+    },
+    {
+      "id": "dummy1.156",
+      "speaker": 594,
+      "slot": 844,
+      "en": "These guys..."
+    },
+    {
+      "id": "dummy1.157",
+      "speaker": 1273,
+      "slot": 981,
+      "en": "What?! What the hell are you doing here? You said you'd leave it to me!",
+      "flat": 982
+    },
+    {
+      "id": "dummy1.158",
+      "speaker": 1257,
+      "slot": 1062,
+      "en": "Ha! Never thought you could pull it off to begin with. Getting him out here was enough.",
+      "flat": 1063
+    },
+    {
+      "id": "dummy1.159",
+      "speaker": 594,
+      "slot": 964,
+      "en": "What's going on, Nozomi-kun? What did these men say to you?",
+      "flat": 965
+    },
+    {
+      "id": "dummy1.160",
+      "speaker": 1258,
+      "slot": 1194,
+      "en": "Simple. We told him to kidnap Onigashima's son or we'd kill his old man. That's all.",
+      "flat": 1195
+    },
+    {
+      "id": "dummy1.161",
+      "speaker": 594,
+      "slot": 923,
+      "en": "You did what?!"
+    },
+    {
+      "id": "dummy1.162",
+      "speaker": 1273,
+      "slot": 691,
+      "en": "...!"
+    },
+    {
+      "id": "dummy1.163",
+      "speaker": 594,
+      "slot": 683,
+      "en": "...Is that how they threatened you?"
+    },
+    {
+      "id": "dummy1.164",
+      "speaker": 1273,
+      "slot": 1230,
+      "en": "I wasn't... making them any money. So they told me to kidnap you... Onigashima's son.",
+      "flat": 1231
+    },
+    {
+      "id": "dummy1.165",
+      "speaker": 594,
+      "slot": 1387,
+      "en": "(How could they ask a middle school kid to do that...?!)"
+    },
+    {
+      "id": "dummy1.166",
+      "speaker": 1273,
+      "slot": 1092,
+      "en": "I'm stupid, okay...? I don't know what to do anymore. I don't wanna commit a crime... I wanna go to school... What the hell am I supposed to do?!",
+      "flat": 1093
+    },
+    {
+      "id": "dummy1.167",
+      "speaker": 594,
+      "slot": 675,
+      "en": "...I won't stand for this."
+    },
+    {
+      "id": "dummy1.168",
+      "speaker": 1257,
+      "slot": 1206,
+      "en": "Yeah? What are you gonna do about it? Might wanna take a good look around first.",
+      "flat": 1207
+    },
+    {
+      "id": "dummy1.169",
+      "speaker": 594,
+      "slot": 1328,
+      "en": "(There are so many...)"
+    },
+    {
+      "id": "dummy1.170",
+      "speaker": 594,
+      "slot": 1376,
+      "en": "(If it were just me, I might manage somehow. But Nozomi-kun's here too.)",
+      "flat": 1377
+    },
+    {
+      "id": "dummy1.171",
+      "speaker": 594,
+      "slot": 1410,
+      "en": "(I can't drag him into this...)",
+      "flat": 1411
+    },
+    {
+      "id": "dummy1.172",
+      "speaker": 594,
+      "slot": 732,
+      "en": "...Nozomi-kun, I need a favor."
+    },
+    {
+      "id": "dummy1.173",
+      "speaker": 1273,
+      "slot": 797,
+      "en": "Huh...?"
+    },
+    {
+      "id": "dummy1.174",
+      "speaker": 594,
+      "slot": 1116,
+      "en": "I'm going to let them take me. I want you to tell someone what happened.",
+      "flat": 1117
+    },
+    {
+      "id": "dummy1.175",
+      "speaker": 1273,
+      "slot": 1178,
+      "en": "Let them take you?! Are you out of your mind?!"
+    },
+    {
+      "id": "dummy1.176",
+      "speaker": 594,
+      "slot": 855,
+      "en": "Shh! They'll hear you."
+    },
+    {
+      "id": "dummy1.177",
+      "speaker": 1273,
+      "slot": 721,
+      "en": "...Who do I tell?"
+    },
+    {
+      "id": "dummy1.178",
+      "speaker": 594,
+      "slot": 727,
+      "en": "...The person I trust most in the world."
+    },
+    {
+      "id": "dummy1.179",
+      "speaker": 594,
+      "slot": 1086,
+      "en": "Once you've told him, you don't have to come back here. Please.",
+      "flat": 1087
+    },
+    {
+      "id": "dummy1.180",
+      "speaker": 1257,
+      "slot": 1047,
+      "en": "Hey! Where's all that fire gone? Scared now you've seen how many of us there are?",
+      "flat": 1048
+    },
+    {
+      "id": "dummy1.181",
+      "speaker": 594,
+      "slot": 793,
+      "en": "Yeah. I don't want to get hurt. I'll come quietly.",
+      "flat": 794
+    },
+    {
+      "id": "dummy1.182",
+      "speaker": 594,
+      "slot": 1154,
+      "en": "Nozomi-kun, I'm counting on you."
+    },
+    {
+      "id": "dummy1.183",
+      "speaker": 1273,
+      "slot": 692,
+      "en": "...!"
+    },
+    {
+      "id": "dummy1.184",
+      "speaker": 1273,
+      "slot": 701,
+      "en": "...Hah... Hah... There you are!"
+    },
+    {
+      "id": "dummy1.185",
+      "speaker": 1275,
+      "slot": 1069,
+      "en": "What's going on? It's not like you to come looking for me.",
+      "flat": 1070
+    },
+    {
+      "id": "dummy1.186",
+      "speaker": 1273,
+      "slot": 1044,
+      "en": "He... Hikaru Onigashima's been taken by some yakuza called the Uramijima Family.",
+      "flat": 1045
+    },
+    {
+      "id": "dummy1.187",
+      "speaker": 1275,
+      "slot": 984,
+      "en": "What?! How the hell did that happen?!"
+    },
+    {
+      "id": "dummy1.188",
+      "speaker": 1273,
+      "slot": 1013,
+      "en": "H-Hold on. I'll explain... They told me to kidnap Onigashima. Said they'd kill Dad if I didn't.",
+      "flat": 1014
+    },
+    {
+      "id": "dummy1.189",
+      "speaker": 1275,
+      "slot": 1239,
+      "en": "!"
+    },
+    {
+      "id": "dummy1.190",
+      "speaker": 1273,
+      "slot": 915,
+      "en": "So I called him out there. But I couldn't beat him... Then those Uramijima guys showed up...",
+      "flat": 916
+    },
+    {
+      "id": "dummy1.191",
+      "speaker": 1275,
+      "slot": 912,
+      "en": "And they caught him?!"
+    },
+    {
+      "id": "dummy1.192",
+      "speaker": 1273,
+      "slot": 1101,
+      "en": "It's my fault! He let them take him because I was there!",
+      "flat": 1102
+    },
+    {
+      "id": "dummy1.193",
+      "speaker": 1275,
+      "slot": 949,
+      "en": "...!"
+    },
+    {
+      "id": "dummy1.194",
+      "speaker": 1275,
+      "slot": 671,
+      "en": "...We're wasting time talking here. Stay at my place, got it?!",
+      "flat": 672
+    },
+    {
+      "id": "dummy1.195",
+      "speaker": 1273,
+      "slot": 804,
+      "en": "H-Hey! Where are you going?!"
+    },
+    {
+      "id": "dummy1.196",
+      "speaker": 1301,
+      "slot": 951,
+      "en": "So my little sister got mixed up in your family's debt problems and ended up getting kidnapped. Is that it?",
+      "flat": 952
+    },
+    {
+      "id": "dummy1.197",
+      "speaker": 1275,
+      "slot": 654,
+      "en": "...Yeah. That's right."
+    },
+    {
+      "id": "dummy1.198",
+      "speaker": 1301,
+      "slot": 987,
+      "en": "*sigh* Kirarin, the only thing bright about you is your name. Completely useless. And \"Kirarin\" sounds so cute, too.",
+      "flat": 988
+    },
+    {
+      "id": "dummy1.199",
+      "speaker": 1275,
+      "slot": 688,
+      "en": "...We've got more important things to talk about. Like her."
+    },
+    {
+      "id": "dummy1.200",
+      "speaker": 1301,
+      "slot": 752,
+      "en": "Oh, right. But first... So you know we've switched places.",
+      "flat": 753
+    },
+    {
+      "id": "dummy1.201",
+      "speaker": 1275,
+      "slot": 722,
+      "en": "...I forced it out of her. She didn't do anything wrong.",
+      "flat": 723
+    },
+    {
+      "id": "dummy1.202",
+      "speaker": 1301,
+      "slot": 1218,
+      "en": "And I told her I'd throw her out if anyone found out. Honestly, what am I going to do now?",
+      "flat": 1219
+    },
+    {
+      "id": "dummy1.203",
+      "speaker": 1275,
+      "slot": 1103,
+      "en": "I'm ready to take her in anytime. In fact, please do throw her out.",
+      "flat": 1104
+    },
+    {
+      "id": "dummy1.204",
+      "speaker": 1301,
+      "slot": 991,
+      "en": "Huh?! Like hell I'd hand her over to you! Oh, I get it. You came here knowing I might throw her out... You're the worst!",
+      "flat": 992
+    },
+    {
+      "id": "dummy1.205",
+      "speaker": 1275,
+      "slot": 1144,
+      "en": "That's rich coming from a brother who forces his little sister to go to Shishiku.",
+      "flat": 1145
+    },
+    {
+      "id": "dummy1.206",
+      "speaker": 1301,
+      "slot": 842,
+      "en": "I've got my reasons. And I'm not throwing her out. No matter what.",
+      "flat": 843
+    },
+    {
+      "id": "dummy1.207",
+      "speaker": 1277,
+      "slot": 926,
+      "en": "W-W-We've got trouble! Young Master! Someone just contacted the family saying you've been kidnapped...!",
+      "flat": 927
+    },
+    {
+      "id": "dummy1.208",
+      "speaker": 1301,
+      "slot": 1202,
+      "en": "Calm down, Sakaguchi. I'm getting the details right now.",
+      "flat": 1203
+    },
+    {
+      "id": "dummy1.209",
+      "speaker": 1277,
+      "slot": 702,
+      "en": "...Huh? From him? Did Kira kidnap her?! Is he trying to make the Young Miss his own?!",
+      "flat": 703
+    },
+    {
+      "id": "dummy1.210",
+      "speaker": 1275,
+      "slot": 646,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.211",
+      "speaker": 1301,
+      "slot": 784,
+      "en": "Hey, this is where you deny it! Don't start thinking it sounds like a good idea. Jeez. So is the family paying my ransom?",
+      "flat": 785
+    },
+    {
+      "id": "dummy1.212",
+      "speaker": 1277,
+      "slot": 910,
+      "en": "That's the subject of a very lively debate right now. And the timing couldn't be worse. The boss and Houoh-san are both away...",
+      "flat": 911
+    },
+    {
+      "id": "dummy1.213",
+      "speaker": 1275,
+      "slot": 947,
+      "en": "Hold on. Then what happens to her?"
+    },
+    {
+      "id": "dummy1.214",
+      "speaker": 1301,
+      "slot": 647,
+      "en": "...Who knows? Maybe she'll end up at the bottom of the sea in my place.",
+      "flat": 648
+    },
+    {
+      "id": "dummy1.215",
+      "speaker": 1275,
+      "slot": 666,
+      "en": "...If you're going to abandon her, I'll go save her myself.",
+      "flat": 667
+    },
+    {
+      "id": "dummy1.216",
+      "speaker": 1301,
+      "slot": 1127,
+      "en": "You're going to take on the yakuza on your own? How? You'll only get in the way if you go charging in without a plan.",
+      "flat": 1128
+    },
+    {
+      "id": "dummy1.217",
+      "speaker": 1275,
+      "slot": 713,
+      "en": "...I know. But... just thinking about what they could be doing to her while we sit here...",
+      "flat": 714
+    },
+    {
+      "id": "dummy1.218",
+      "speaker": 1301,
+      "slot": 840,
+      "en": "It's only been a few hours. They'd have to be out of their minds to hurt her already. She's a valuable hostage. They'll take good care of her for now.",
+      "flat": 841
+    },
+    {
+      "id": "dummy1.219",
+      "speaker": 1301,
+      "slot": 939,
+      "en": "That's why the last thing she needs is you panicking and making a wrong move. In other words, if she gets hurt, it'll be your fault.",
+      "flat": 940
+    },
+    {
+      "id": "dummy1.220",
+      "speaker": 1275,
+      "slot": 691,
+      "en": "...!"
+    },
+    {
+      "id": "dummy1.221",
+      "speaker": 1277,
+      "slot": 1130,
+      "en": "Kira, the Young Master's right. One wrong move from you and our Young Miss is in even more danger.",
+      "flat": 1131
+    },
+    {
+      "id": "dummy1.222",
+      "speaker": 1275,
+      "slot": 945,
+      "en": "Then what am I supposed to do?! She only got dragged into this because of my family!",
+      "flat": 946
+    },
+    {
+      "id": "dummy2.001",
+      "speaker": 1301,
+      "slot": 1209,
+      "en": "Nobody's going to abandon her. In case you've forgotten, Hinako's my little sister!",
+      "flat": 1211
+    },
+    {
+      "id": "name01_01.001",
+      "speaker": 1301,
+      "slot": 1208,
+      "en": "Nobody's going to abandon her. In case you've forgotten, $myname2();'s my little sister!",
+      "flat": 1210,
+      "flat_en": "Nobody's going to abandon her. In case you've forgotten, ${myname2()}'s my little sister!"
+    },
+    {
+      "id": "name01_02.001",
+      "speaker": 1275,
+      "slot": 644,
+      "en": "...So what? She thinks of me as her big brother too.",
+      "flat": 645
+    },
+    {
+      "id": "name01_02.002",
+      "speaker": 1301,
+      "slot": 960,
+      "en": "But you're not related by blood, are you? She and I look so much alike, anyone can tell she's my little sister.",
+      "flat": 961
+    },
+    {
+      "id": "name01_02.003",
+      "speaker": 1275,
+      "slot": 900,
+      "en": "You look alike...! I've got an idea.",
+      "flat": 901
+    },
+    {
+      "id": "name01_02.004",
+      "speaker": 1301,
+      "slot": 696,
+      "en": "...Wh-What? Quit smiling at me like that. It's creepy.",
+      "flat": 697
+    },
+    {
+      "id": "name01_02.005",
+      "speaker": 1275,
+      "slot": 902,
+      "en": "I'm going to put that identical face of yours to use. Be a man and do something for your little sister. Got it?",
+      "flat": 903
+    },
+    {
+      "id": "name01_02.006",
+      "speaker": 1301,
+      "slot": 977,
+      "en": "Wh-What are you thinking?! I'm not doing anything dangerous!",
+      "flat": 978
+    },
+    {
+      "id": "dummy3.001",
+      "speaker": 1275,
+      "slot": 1351,
+      "en": "(Hinako, I'm coming to get you right now.)"
+    },
+    {
+      "id": "name02_01.001",
+      "speaker": 1275,
+      "slot": 1302,
+      "en": "($myname2();, I'm coming to get you right now.)",
+      "flat": 1303,
+      "flat_en": "(${myname2()}, I'm coming to get you right now.)"
+    },
+    {
+      "id": "name02_02.001",
+      "speaker": 594,
+      "slot": 1378,
+      "en": "(Hm...? I just got a chill... For a second there, I thought I could feel Hikaru getting mad. Must be my imagination.)",
+      "flat": 1379
+    },
+    {
+      "id": "name02_02.002",
+      "speaker": 594,
+      "slot": 1424,
+      "en": "(My arms are getting tired. I've been in the same position ever since they brought me here.)",
+      "flat": 1425
+    },
+    {
+      "id": "name02_02.003",
+      "speaker": 594,
+      "slot": 1413,
+      "en": "(I get why they had to tie my hands, but I wish they'd loosen the ropes a little...)",
+      "flat": 1414
+    },
+    {
+      "id": "name02_02.004",
+      "speaker": 594,
+      "slot": 1318,
+      "en": "(Huh...? Why...?! I told him not to come back here!)",
+      "flat": 1319
+    },
+    {
+      "id": "name02_02.005",
+      "speaker": 1273,
+      "slot": 643,
+      "en": "...I'm back."
+    },
+    {
+      "id": "name02_02.006",
+      "speaker": 1257,
+      "slot": 655,
+      "en": "...About damn time! How far did you go to buy that stuff?!",
+      "flat": 656
+    },
+    {
+      "id": "name02_02.007",
+      "speaker": 1273,
+      "slot": 861,
+      "en": "S-Sorry. Here, I got what you asked for.",
+      "flat": 862
+    },
+    {
+      "id": "name02_02.008",
+      "speaker": 1257,
+      "slot": 810,
+      "en": "Good. We're gonna go grab a bite, so keep an eye on him.",
+      "flat": 811
+    },
+    {
+      "id": "name02_02.009",
+      "speaker": 1273,
+      "slot": 994,
+      "en": "Yes, sir..."
+    },
+    {
+      "id": "name02_02.010",
+      "speaker": 594,
+      "slot": 1150,
+      "en": "Nozomi-kun, why did you come back? I wanted you to stay somewhere safe...",
+      "flat": 1151
+    },
+    {
+      "id": "name02_02.011",
+      "speaker": 1273,
+      "slot": 1094,
+      "en": "I got you into this. How could I? Besides, I'm the only one who could get a message to you...",
+      "flat": 1095
+    },
+    {
+      "id": "name02_02.012",
+      "speaker": 594,
+      "slot": 657,
+      "en": "...Thank you."
+    },
+    {
+      "id": "name02_02.013",
+      "speaker": 1273,
+      "slot": 1139,
+      "en": "You're weird. Nobody in their right mind thanks the guy who got them into trouble.",
+      "flat": 1140
+    },
+    {
+      "id": "name02_02.014",
+      "speaker": 594,
+      "slot": 1234,
+      "en": "That doesn't matter. Besides, I came here of my own free will... So, what's the message?",
+      "flat": 1235
+    },
+    {
+      "id": "name02_02.015",
+      "speaker": 1273,
+      "slot": 759,
+      "en": "Right. Your twin sister and... my big brother are coming to rescue you.",
+      "flat": 760
+    },
+    {
+      "id": "name02_02.016",
+      "speaker": 594,
+      "slot": 718,
+      "en": "...Right now?!"
+    },
+    {
+      "id": "name02_02.017",
+      "speaker": 594,
+      "slot": 1327,
+      "en": "(And Hikaru's coming too?!)"
+    },
+    {
+      "id": "name02_02.018",
+      "speaker": 594,
+      "slot": 1399,
+      "en": "(What kind of help is Kira-senpai expecting from Hikaru?)"
+    },
+    {
+      "id": "name02_02.019",
+      "speaker": 1273,
+      "slot": 858,
+      "en": "That's it, then. I'll untie you now. When you hear a commotion at the warehouse entrance, make a run for it.",
+      "flat": 859
+    },
+    {
+      "id": "name02_02.020",
+      "speaker": 594,
+      "slot": 769,
+      "en": "Thanks. My hands finally feel better.",
+      "flat": 770
+    },
+    {
+      "id": "name02_02.021",
+      "speaker": 594,
+      "slot": 1157,
+      "en": "What about you, Nozomi-kun?"
+    },
+    {
+      "id": "name02_02.022",
+      "speaker": 1273,
+      "slot": 1220,
+      "en": "I'm getting out of here. Dad's here too, though. I'm taking him with me.",
+      "flat": 1221
+    },
+    {
+      "id": "name02_02.023",
+      "speaker": 594,
+      "slot": 704,
+      "en": "...Will you be okay on your own? I could come with you...",
+      "flat": 705
+    },
+    {
+      "id": "name02_02.024",
+      "speaker": 1273,
+      "slot": 1160,
+      "en": "I'll be fine. I can't put you through any more trouble. Go on, get going.",
+      "flat": 1161
+    },
+    {
+      "id": "name02_02.025",
+      "speaker": 594,
+      "slot": 1204,
+      "en": "Go...? Now?"
+    },
+    {
+      "id": "name02_02.026",
+      "speaker": 1273,
+      "slot": 1023,
+      "en": "They're already here."
+    },
+    {
+      "id": "name02_02.027",
+      "speaker": 1301,
+      "slot": 814,
+      "en": "Yoo-hoo! Calling all you idiots in the Uramijima Family! The real Hikaru Onigashima's right here!",
+      "flat": 815
+    },
+    {
+      "id": "name02_02.028",
+      "speaker": 1257,
+      "slot": 694,
+      "en": "...Wh-What the hell's going on?! Hey! Don't tell me that brat let him get away!",
+      "flat": 695
+    },
+    {
+      "id": "name02_02.029",
+      "speaker": 1258,
+      "slot": 1018,
+      "en": "No way! Maybe that one's a fake?",
+      "flat": 1019
+    },
+    {
+      "id": "name02_02.030",
+      "speaker": 1257,
+      "slot": 805,
+      "en": "H-Hey! Grab that one too!"
+    },
+    {
+      "id": "name02_02.031",
+      "speaker": 594,
+      "slot": 1324,
+      "en": "(That voice... He really came!)"
+    },
+    {
+      "id": "name02_02.032",
+      "speaker": 1273,
+      "slot": 1205,
+      "en": "Go!"
+    },
+    {
+      "id": "name02_02.033",
+      "speaker": 594,
+      "slot": 786,
+      "en": "O-Okay... Thank you. Make sure you get out of here too, Nozomi-kun!",
+      "flat": 787
+    },
+    {
+      "id": "name02_02.034",
+      "speaker": 594,
+      "slot": 1405,
+      "en": "(I hope he'll be okay. But if they catch him with me, there's no telling what they'll do to him.)",
+      "flat": 1406
+    },
+    {
+      "id": "name02_02.035",
+      "speaker": 594,
+      "slot": 1392,
+      "en": "(I want to help him get out from under that debt too... For now, I'd better find Kira-senpai.)",
+      "flat": 1393
+    },
+    {
+      "id": "name02_02.036",
+      "speaker": 1257,
+      "slot": 809,
+      "en": "Hey! Found him over here!"
+    },
+    {
+      "id": "name02_02.037",
+      "speaker": 594,
+      "slot": 1382,
+      "en": "(Oh, no! I ran right into the guys looking for Hikaru...)",
+      "flat": 1383
+    },
+    {
+      "id": "name02_02.038",
+      "speaker": 1258,
+      "slot": 1059,
+      "en": "Tch. Making us go to all this trouble. You're gonna pay for that!"
+    },
+    {
+      "id": "dummy16.001",
+      "speaker": 594,
+      "slot": 709,
+      "en": "...The yakuza really are a lot tougher than street punks. I'd better keep out of sight as much as I can.",
+      "flat": 710
+    },
+    {
+      "id": "dummy16.002",
+      "speaker": 1274,
+      "slot": 808,
+      "en": "Hey, where do you think you're going, Hikaru Onigashima?"
+    },
+    {
+      "id": "dummy16.003",
+      "speaker": 594,
+      "slot": 664,
+      "en": "...Huh...? Who are you?"
+    },
+    {
+      "id": "dummy16.004",
+      "speaker": 1274,
+      "slot": 838,
+      "en": "Hah. I always knew that kid was useless, but I never thought he'd turn on his own father like this.",
+      "flat": 839
+    },
+    {
+      "id": "dummy16.005",
+      "speaker": 594,
+      "slot": 1017,
+      "en": "Wait, are you Kira-senpai and Nozomi-kun's father?"
+    },
+    {
+      "id": "dummy16.006",
+      "speaker": 1274,
+      "slot": 771,
+      "en": "Yeah, that's me. Now, back you go. They'll have that other brat soon enough.",
+      "flat": 772
+    },
+    {
+      "id": "dummy16.007",
+      "speaker": 594,
+      "slot": 735,
+      "en": "...I'm sorry, but I refuse. Do you even realize what you're making your own child do?!",
+      "flat": 736
+    },
+    {
+      "id": "dummy16.008",
+      "speaker": 1274,
+      "slot": 1162,
+      "en": "Of course I do. He's mine. I can use him any way I want.",
+      "flat": 1163
+    },
+    {
+      "id": "dummy16.009",
+      "speaker": 594,
+      "slot": 980,
+      "en": "What?!"
+    },
+    {
+      "id": "dummy16.010",
+      "speaker": 594,
+      "slot": 1422,
+      "en": "(How dare he...)"
+    },
+    {
+      "id": "dummy16.011",
+      "speaker": 1274,
+      "slot": 1176,
+      "en": "If you won't go back, I'm gonna have to hurt you.",
+      "flat": 1177
+    },
+    {
+      "id": "dummy16.012",
+      "speaker": 594,
+      "slot": 1423,
+      "en": "(I've got to get away...!)"
+    },
+    {
+      "id": "dummy16.013",
+      "speaker": 594,
+      "slot": 1344,
+      "en": "(What do I do? I can't just keep running. But I can't hit their father...)",
+      "flat": 1345
+    },
+    {
+      "id": "dummy16.014",
+      "speaker": 1273,
+      "slot": 1185,
+      "en": "Stop!"
+    },
+    {
+      "id": "dummy16.015",
+      "speaker": 594,
+      "slot": 1158,
+      "en": "Nozomi-kun!"
+    },
+    {
+      "id": "dummy16.016",
+      "speaker": 1274,
+      "slot": 950,
+      "en": "Ow...! You little shit! Is that any way to treat your father?!"
+    },
+    {
+      "id": "dummy16.017",
+      "speaker": 1273,
+      "slot": 708,
+      "en": "...S-Stop it. He's got nothing to do with this."
+    },
+    {
+      "id": "dummy16.018",
+      "speaker": 1274,
+      "slot": 993,
+      "en": "Huh? That's what makes him perfect."
+    },
+    {
+      "id": "dummy16.019",
+      "speaker": 1274,
+      "slot": 1055,
+      "en": "This kid's our ticket to the money. You know my life's on the line if I don't get that money, don't you?",
+      "flat": 1056
+    },
+    {
+      "id": "dummy16.020",
+      "speaker": 1274,
+      "slot": 1060,
+      "en": "All you have to do is listen to me!",
+      "flat": 1061
+    },
+    {
+      "id": "dummy16.021",
+      "speaker": 594,
+      "slot": 745,
+      "en": "Ah... Stop...!"
+    },
+    {
+      "id": "dummy16.022",
+      "speaker": 594,
+      "slot": 1426,
+      "en": "(I won't make it...!)"
+    },
+    {
+      "id": "dummy16.023",
+      "speaker": 1275,
+      "slot": 1146,
+      "en": "Don't hit your kid!",
+      "display": 1427
+    },
+    {
+      "id": "dummy16.024",
+      "speaker": 1274,
+      "slot": 836,
+      "en": "Ghh... Y-You... Rintaro!"
+    },
+    {
+      "id": "dummy16.025",
+      "speaker": 594,
+      "slot": 1132,
+      "en": "Kira-senpai...!"
+    },
+    {
+      "id": "dummy16.026",
+      "speaker": 1275,
+      "slot": 658,
+      "en": "...You haven't changed. All you know how to do is hurt people weaker than you. You couldn't protect someone if you tried.",
+      "flat": 659
+    },
+    {
+      "id": "dummy16.027",
+      "speaker": 1274,
+      "slot": 775,
+      "en": "Huh? You're just like me. You raised a hand to your own father when he was weak.",
+      "flat": 776
+    },
+    {
+      "id": "dummy16.028",
+      "speaker": 594,
+      "slot": 1229,
+      "en": "That's not true!"
+    },
+    {
+      "id": "dummy16.029",
+      "speaker": 1273,
+      "slot": 1226,
+      "en": "He's nothing like you!"
+    },
+    {
+      "id": "dummy16.030",
+      "speaker": 594,
+      "slot": 1312,
+      "en": "(Oh...)"
+    },
+    {
+      "id": "dummy16.031",
+      "speaker": 1273,
+      "slot": 1076,
+      "en": "He just... protected me! He's not like you! Don't you dare... lump him in with you!",
+      "flat": 1077
+    },
+    {
+      "id": "dummy16.032",
+      "speaker": 1275,
+      "slot": 724,
+      "en": "...I'm nothing like you people. Neither Nozomi nor I will do your bidding anymore. From now on, pay your own debts.",
+      "flat": 725
+    },
+    {
+      "id": "dummy16.033",
+      "speaker": 1274,
+      "slot": 831,
+      "en": "D-Damn it!"
+    },
+    {
+      "id": "dummy16.034",
+      "speaker": 594,
+      "slot": 744,
+      "en": "Oh...! We've got to go after him!"
+    },
+    {
+      "id": "dummy16.035",
+      "speaker": 1275,
+      "slot": 1167,
+      "en": "Don't worry. Sakaguchi-san's waiting outside to pick him up.",
+      "flat": 1168
+    },
+    {
+      "id": "dummy16.036",
+      "speaker": 594,
+      "slot": 897,
+      "en": "Oh, he is...? Thank goodness."
+    },
+    {
+      "id": "dummy16.037",
+      "speaker": 1275,
+      "slot": 920,
+      "en": "That's my line. Thank goodness you're safe.",
+      "flat": 921
+    },
+    {
+      "id": "dummy16.038",
+      "speaker": 594,
+      "slot": 877,
+      "en": "S-Senpai?!"
+    },
+    {
+      "id": "dummy16.039",
+      "speaker": 594,
+      "slot": 1415,
+      "en": "(He's hugging me...! Right in front of Nozomi-kun...!)",
+      "flat": 1416
+    },
+    {
+      "id": "dummy16.040",
+      "speaker": 1275,
+      "slot": 817,
+      "en": "Let me make sure you're all right. Ever since I heard you'd been kidnapped, I've been so worried...",
+      "flat": 818
+    },
+    {
+      "id": "dummy16.041",
+      "speaker": 594,
+      "slot": 1171,
+      "en": "I'm sorry I worried you. I... I just wanted to help Nozomi-kun...",
+      "flat": 1172
+    },
+    {
+      "id": "dummy16.042",
+      "speaker": 1275,
+      "slot": 711,
+      "en": "...I know. And because I know that, I can't scold you. I just... want to thank you.",
+      "flat": 712
+    },
+    {
+      "id": "dummy16.043",
+      "speaker": 594,
+      "slot": 1120,
+      "en": "Senpai..."
+    },
+    {
+      "id": "dummy16.044",
+      "speaker": 1273,
+      "slot": 728,
+      "en": "...Bro."
+    },
+    {
+      "id": "dummy16.045",
+      "speaker": 1275,
+      "slot": 1149,
+      "en": "Nozomi, are you all right too?"
+    },
+    {
+      "id": "dummy16.046",
+      "speaker": 594,
+      "slot": 1402,
+      "en": "(Seeing the two of them face each other like this... My heart feels so full...)",
+      "flat": 1403
+    },
+    {
+      "id": "dummy16.047",
+      "speaker": 1273,
+      "slot": 1118,
+      "en": "Bro... Um, I'm sorry about all this. And... thanks for saving me.",
+      "flat": 1119
+    },
+    {
+      "id": "dummy16.048",
+      "speaker": 1275,
+      "slot": 1214,
+      "en": "I'm the one who should apologize. I was weak. I ran away from our family and just watched from a distance.",
+      "flat": 1215
+    },
+    {
+      "id": "dummy16.049",
+      "speaker": 1275,
+      "slot": 823,
+      "en": "All while you were doing your best on your own. I'm sorry, Nozomi. I'll be there for you from now on.",
+      "flat": 824
+    },
+    {
+      "id": "dummy16.050",
+      "speaker": 1273,
+      "slot": 973,
+      "en": "Wh... What's that supposed to mean...? Don't go acting like... my big brother all of a sudden.",
+      "flat": 974
+    },
+    {
+      "id": "dummy16.051",
+      "speaker": 1275,
+      "slot": 1121,
+      "en": "I'm not acting. As far as I'm concerned, I am your big brother.",
+      "flat": 1122
+    },
+    {
+      "id": "dummy16.052",
+      "speaker": 1273,
+      "slot": 934,
+      "en": "That's what I mean...! You never cared about me before. Even when we were little... you never had time for me...",
+      "flat": 935
+    },
+    {
+      "id": "dummy16.053",
+      "speaker": 1275,
+      "slot": 1224,
+      "en": "That's not true. I kept my distance, that's all. I didn't know what to do.",
+      "flat": 1225
+    },
+    {
+      "id": "dummy16.054",
+      "speaker": 594,
+      "slot": 1306,
+      "en": "(...I wonder if they're finally a family now.)"
+    },
+    {
+      "id": "dummy16.055",
+      "speaker": 594,
+      "slot": 1308,
+      "en": "(...I'll go on ahead and meet up with Hikaru and the others.)",
+      "flat": 1309
+    },
+    {
+      "id": "dummy16.056",
+      "speaker": 1275,
+      "slot": 970,
+      "en": "Where are you going?"
+    },
+    {
+      "id": "dummy16.057",
+      "speaker": 594,
+      "slot": 743,
+      "en": "Oh... Um, I thought I'd go meet up with Hikaru."
+    },
+    {
+      "id": "dummy16.058",
+      "speaker": 594,
+      "slot": 1394,
+      "en": "(He took my hand...)"
+    },
+    {
+      "id": "dummy16.059",
+      "speaker": 1275,
+      "slot": 1111,
+      "en": "I'm coming too."
+    },
+    {
+      "id": "dummy16.060",
+      "speaker": 594,
+      "slot": 690,
+      "en": "...! Um, I can walk on my own..."
+    },
+    {
+      "id": "dummy16.061",
+      "speaker": 1275,
+      "slot": 1192,
+      "en": "I know. But stay close to me. Nozomi, you're coming too. It's dangerous to stick around here.",
+      "flat": 1193
+    },
+    {
+      "id": "dummy16.062",
+      "speaker": 1273,
+      "slot": 747,
+      "en": "Y-Yeah... You know, my brother... he's different around you.",
+      "flat": 749
+    },
+    {
+      "id": "dummy16.063",
+      "speaker": 594,
+      "slot": 881,
+      "en": "Y-You think so?! I'm sure you're imagining it...",
+      "flat": 882
+    },
+    {
+      "id": "dummy16.064",
+      "speaker": 1275,
+      "slot": 822,
+      "en": "You're... special to me."
+    },
+    {
+      "id": "dummy16.065",
+      "speaker": 594,
+      "slot": 665,
+      "en": "...Huh?"
+    },
+    {
+      "id": "dummy16.066",
+      "speaker": 1275,
+      "slot": 646,
+      "en": "..."
+    },
+    {
+      "id": "dummy16.067",
+      "speaker": 594,
+      "slot": 1398,
+      "en": "(Did I hear him right?)"
+    },
+    {
+      "id": "dummy16.068",
+      "speaker": 594,
+      "slot": 1333,
+      "en": "(Either way, this is so embarrassing...)"
+    },
+    {
+      "id": "dummy16.069",
+      "speaker": null,
+      "slot": 1296,
+      "en": "After the kidnapping, life went on as if nothing had happened.",
+      "flat": 1297
+    },
+    {
+      "id": "dummy16.070",
+      "speaker": null,
+      "slot": 1251,
+      "en": "I went to school, sat through classes, ate lunch...",
+      "flat": 1252
+    },
+    {
+      "id": "dummy16.071",
+      "speaker": null,
+      "slot": 1249,
+      "en": "Only one thing was missing. Kira-senpai."
+    },
+    {
+      "id": "dummy16.072",
+      "speaker": null,
+      "slot": 1247,
+      "en": "Then one Sunday, he asked me to meet him in the park.",
+      "flat": 1248
+    },
+    {
+      "id": "dummy16.073",
+      "speaker": 1275,
+      "slot": 878,
+      "en": "Sorry to call you out on your day off."
+    },
+    {
+      "id": "dummy16.074",
+      "speaker": 594,
+      "slot": 781,
+      "en": "Oh, I didn't have any plans..."
+    },
+    {
+      "id": "dummy16.075",
+      "speaker": 1275,
+      "slot": 889,
+      "en": "I see. It's overdue, but let me apologize. ...I'm sorry for all the trouble I caused you.",
+      "flat": 890
+    },
+    {
+      "id": "dummy16.076",
+      "speaker": 594,
+      "slot": 1031,
+      "en": "I went and did all that on my own. Please don't worry about it. Um... What happened after that?",
+      "flat": 1032
+    },
+    {
+      "id": "dummy16.077",
+      "speaker": 1275,
+      "slot": 1074,
+      "en": "My parents are discussing a divorce. They never got along to begin with. It'll probably be a relief.",
+      "flat": 1075
+    },
+    {
+      "id": "dummy16.078",
+      "speaker": 594,
+      "slot": 676,
+      "en": "...Then what about Nozomi-kun?"
+    },
+    {
+      "id": "dummy16.079",
+      "speaker": 1275,
+      "slot": 1098,
+      "en": "He'll live with me."
+    },
+    {
+      "id": "dummy16.080",
+      "speaker": 594,
+      "slot": 802,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy16.081",
+      "speaker": 1275,
+      "slot": 1078,
+      "en": "He's better off away from that man for now. It's not like he'll never see his father again. And my mother... I hear she's moving to the country.",
+      "flat": 1079
+    },
+    {
+      "id": "dummy16.082",
+      "speaker": 594,
+      "slot": 885,
+      "en": "Oh... I see..."
+    },
+    {
+      "id": "dummy16.083",
+      "speaker": 594,
+      "slot": 1420,
+      "en": "(So the family's splitting up after all.)"
+    },
+    {
+      "id": "dummy16.084",
+      "speaker": 1275,
+      "slot": 886,
+      "en": "Anyway, Nozomi will be going to school from my apartment.",
+      "flat": 887
+    },
+    {
+      "id": "dummy16.085",
+      "speaker": 594,
+      "slot": 860,
+      "en": "Then you two will be together."
+    },
+    {
+      "id": "dummy16.086",
+      "speaker": 1275,
+      "slot": 894,
+      "en": "Yeah. I can't live with my parents, but I'll be with my brother. I couldn't make all your wishes come true... I hope you'll forgive me.",
+      "flat": 895
+    },
+    {
+      "id": "dummy16.087",
+      "speaker": 594,
+      "slot": 924,
+      "en": "Oh, no! There's nothing to forgive. What matters most to me is that you and Nozomi-kun are happy!",
+      "flat": 925
+    },
+    {
+      "id": "dummy16.088",
+      "speaker": 594,
+      "slot": 933,
+      "en": "So... be happy, okay? Both of you."
+    },
+    {
+      "id": "dummy16.089",
+      "speaker": 1275,
+      "slot": 922,
+      "en": "I can't."
+    },
+    {
+      "id": "dummy16.090",
+      "speaker": 594,
+      "slot": 650,
+      "en": "...!"
+    },
+    {
+      "id": "dummy16.091",
+      "speaker": 594,
+      "slot": 962,
+      "en": "Wh... Why not?"
+    },
+    {
+      "id": "dummy16.092",
+      "speaker": 1275,
+      "slot": 1107,
+      "en": "When I left the home, I thought I'd be happy, just like you told me to be. But I couldn't.",
+      "flat": 1108
+    },
+    {
+      "id": "dummy16.093",
+      "speaker": 594,
+      "slot": 1313,
+      "en": "(Oh... I said the same thing again without even realizing it.)",
+      "flat": 1314
+    },
+    {
+      "id": "dummy16.094",
+      "speaker": 1275,
+      "slot": 1105,
+      "en": "I can't be happy without you. The reason I'm happy at Shishiku is because you're there.",
+      "flat": 1106
+    },
+    {
+      "id": "dummy16.095",
+      "speaker": 594,
+      "slot": 1241,
+      "en": "?! Th-That's not... true. You can find happiness on your own, senpai--",
+      "flat": 1242
+    },
+    {
+      "id": "dummy17.001",
+      "speaker": 1275,
+      "slot": 1005,
+      "en": "Hinako, I love you. Do you know how happy it makes you to be with the person you love?",
+      "flat": 1006
+    },
+    {
+      "id": "name03_01.001",
+      "speaker": 1275,
+      "slot": 641,
+      "en": "$myname2();, I love you. Do you know how happy it makes you to be with the person you love?",
+      "flat": 642,
+      "flat_en": "${myname2()}, I love you. Do you know how happy it makes you to be with the person you love?"
+    },
+    {
+      "id": "name03_02.001",
+      "speaker": 594,
+      "slot": 691,
+      "en": "...!"
+    },
+    {
+      "id": "name03_02.002",
+      "speaker": 1275,
+      "slot": 1190,
+      "en": "Let me be the man by your side. I want to protect you for the rest of my life... I want you to fall in love with me someday.",
+      "flat": 1191
+    },
+    {
+      "id": "name03_02.003",
+      "speaker": 594,
+      "slot": 875,
+      "en": "I-I thought you only saw me as a little sister, senpai... So I...",
+      "flat": 876
+    },
+    {
+      "id": "name03_02.004",
+      "speaker": 1275,
+      "slot": 1180,
+      "en": "Maybe I did at first. But somewhere along the way, you became more than the girl I owed so much to. You became the only woman for me.",
+      "flat": 1181
+    },
+    {
+      "id": "name03_02.005",
+      "speaker": 594,
+      "slot": 742,
+      "en": "Oh... Um..."
+    },
+    {
+      "id": "name03_02.006",
+      "speaker": 1275,
+      "slot": 865,
+      "en": "I don't need an answer right away. Take all the time you need. I hope one day you'll feel the same way.",
+      "flat": 866
+    },
+    {
+      "id": "name03_02.007",
+      "speaker": 594,
+      "slot": 715,
+      "en": "...I do...!"
+    },
+    {
+      "id": "name03_02.008",
+      "speaker": 1275,
+      "slot": 1043,
+      "en": "Hm?"
+    },
+    {
+      "id": "name03_02.009",
+      "speaker": 594,
+      "slot": 1039,
+      "en": "I love you too... Kira-senpai."
+    },
+    {
+      "id": "name03_02.010",
+      "speaker": 1275,
+      "slot": 646,
+      "en": "..."
+    },
+    {
+      "id": "name03_02.011",
+      "speaker": 594,
+      "slot": 766,
+      "en": "Um... Senpai?"
+    },
+    {
+      "id": "name03_02.012",
+      "speaker": 594,
+      "slot": 1343,
+      "en": "(What's wrong...?)"
+    },
+    {
+      "id": "name03_02.013",
+      "speaker": 1275,
+      "slot": 825,
+      "en": "Did you say you love me too?"
+    },
+    {
+      "id": "name03_02.014",
+      "speaker": 594,
+      "slot": 995,
+      "en": "Y-Yes..."
+    },
+    {
+      "id": "name03_02.015",
+      "speaker": 1275,
+      "slot": 726,
+      "en": "...I love you too."
+    },
+    {
+      "id": "name03_02.016",
+      "speaker": 594,
+      "slot": 651,
+      "en": "...? Yes..."
+    },
+    {
+      "id": "name03_02.017",
+      "speaker": 1275,
+      "slot": 1015,
+      "en": "I can't believe it... Haha! We've been in love with each other all along. I had no idea.",
+      "flat": 1016
+    },
+    {
+      "id": "name03_02.018",
+      "speaker": 594,
+      "slot": 1040,
+      "en": "Whoa...! S-Senpai...?!"
+    },
+    {
+      "id": "name03_02.019",
+      "speaker": 594,
+      "slot": 1412,
+      "en": "(What's gotten into him, hugging me out of nowhere?)"
+    },
+    {
+      "id": "name03_02.020",
+      "speaker": 1275,
+      "slot": 869,
+      "en": "I'm just... so happy... This might be the happiest I'll ever be.",
+      "flat": 870
+    },
+    {
+      "id": "name03_02.021",
+      "speaker": 594,
+      "slot": 879,
+      "en": "W-We'll be even happier than this. Let's make lots of happy memories together.",
+      "flat": 880
+    },
+    {
+      "id": "dummy18.001",
+      "speaker": 1275,
+      "slot": 678,
+      "en": "...You're right. Hinako, I love you... No matter how many times I say it, it's never enough.",
+      "flat": 680
+    },
+    {
+      "id": "name04_01.001",
+      "speaker": 1275,
+      "slot": 677,
+      "en": "...You're right. $myname2();, I love you... No matter how many times I say it, it's never enough.",
+      "flat": 679,
+      "flat_en": "...You're right. ${myname2()}, I love you... No matter how many times I say it, it's never enough."
+    },
+    {
+      "id": "name04_02.001",
+      "speaker": 594,
+      "slot": 1240,
+      "en": "!!"
+    },
+    {
+      "id": "name04_02.002",
+      "speaker": 594,
+      "slot": 1349,
+      "en": "(I-It's embarrassing, but... I'm happy too.)"
+    },
+    {
+      "id": "name04_02.003",
+      "speaker": 1301,
+      "slot": 1022,
+      "en": "Getting ready to leave already? Isn't it a little early?"
+    },
+    {
+      "id": "name04_02.004",
+      "speaker": 594,
+      "slot": 1041,
+      "en": "Yeah. Nozomi-kun's starting at Shishiku today. I thought I'd get there early to give him a little encouragement.",
+      "flat": 1042
+    },
+    {
+      "id": "name04_02.005",
+      "speaker": 594,
+      "slot": 1397,
+      "en": "(The entrance ceremony, huh...)"
+    },
+    {
+      "id": "name04_02.006",
+      "speaker": 1301,
+      "slot": 1011,
+      "en": "Oh, that obnoxious little brat? I hope he gets his butt kicked.",
+      "flat": 1012
+    },
+    {
+      "id": "name04_02.007",
+      "speaker": 594,
+      "slot": 1357,
+      "en": "(Honestly... It's easy for him to say that when he didn't have to go through it.)",
+      "flat": 1358
+    },
+    {
+      "id": "name04_02.008",
+      "speaker": 594,
+      "slot": 1317,
+      "en": "(He has no idea how strange it feels to be in that room.)"
+    },
+    {
+      "id": "name04_02.009",
+      "speaker": 1301,
+      "slot": 1051,
+      "en": "Are you meeting Kirarin too?"
+    },
+    {
+      "id": "name04_02.010",
+      "speaker": 594,
+      "slot": 1356,
+      "en": "(There he goes sticking his first and last names together again.)"
+    },
+    {
+      "id": "name04_02.011",
+      "speaker": 594,
+      "slot": 896,
+      "en": "Yeah. Why?"
+    },
+    {
+      "id": "name04_02.012",
+      "speaker": 1301,
+      "slot": 1009,
+      "en": "Heh heh heh... The time has finally come to get him back for what he did to me that day!",
+      "flat": 1010
+    },
+    {
+      "id": "name04_02.013",
+      "speaker": 594,
+      "slot": 1315,
+      "en": "(Just when those two brothers finally start getting along, I have to deal with this one...)",
+      "flat": 1316
+    },
+    {
+      "id": "name04_02.014",
+      "speaker": 594,
+      "slot": 1389,
+      "en": "(I wish they'd be friends, but I don't see that happening anytime soon.)"
+    },
+    {
+      "id": "name04_02.015",
+      "speaker": 1301,
+      "slot": 953,
+      "en": "Now, your cooperation is absolutely vital to my revenge.",
+      "flat": 954
+    },
+    {
+      "id": "name04_02.016",
+      "speaker": 594,
+      "slot": 800,
+      "en": "Huh? I'd really rather you left me out of it...",
+      "flat": 801
+    },
+    {
+      "id": "name04_02.017",
+      "speaker": 1301,
+      "slot": 1080,
+      "en": "You don't have to help if you don't want to. But then this relationship doesn't have my approval. I'll get in your way every chance I get.",
+      "flat": 1081
+    },
+    {
+      "id": "name04_02.018",
+      "speaker": 594,
+      "slot": 739,
+      "en": "...!"
+    },
+    {
+      "id": "name04_02.019",
+      "speaker": 1301,
+      "slot": 1123,
+      "en": "I'm not going to do anything bad. I'm just going to do what he did.",
+      "flat": 1124
+    },
+    {
+      "id": "name04_02.020",
+      "speaker": 594,
+      "slot": 693,
+      "en": "...What do you mean?"
+    },
+    {
+      "id": "name04_02.021",
+      "speaker": 1301,
+      "slot": 936,
+      "en": "We'll put Kira to the test. See if he notices when we switch places.",
+      "flat": 937
+    },
+    {
+      "id": "name04_02.022",
+      "speaker": 594,
+      "slot": 917,
+      "en": "Does that mean... we go back to wearing our own clothes...?"
+    },
+    {
+      "id": "name04_02.023",
+      "speaker": 594,
+      "slot": 1418,
+      "en": "(I'm always dressed as a boy these days... That might actually be nice.)",
+      "flat": 1419
+    },
+    {
+      "id": "name04_02.024",
+      "speaker": 1301,
+      "slot": 1007,
+      "en": "Hehe, looks like you're warming to the idea. Remember, when we say hello, we have to be completely in character as each other, okay?",
+      "flat": 1008
+    },
+    {
+      "id": "name04_02.025",
+      "speaker": 594,
+      "slot": 928,
+      "en": "B-But... won't that be hard?"
+    },
+    {
+      "id": "name04_02.026",
+      "speaker": 1301,
+      "slot": 1236,
+      "en": "That's what makes it worth doing. So, what do you say?",
+      "flat": 1237
+    },
+    {
+      "id": "name04_02.027",
+      "speaker": 594,
+      "slot": 1304,
+      "en": "(...It's been so long since I wore this. I can feel the breeze around my legs. It's so strange...)",
+      "flat": 1305
+    },
+    {
+      "id": "name04_02.028",
+      "speaker": 594,
+      "slot": 1325,
+      "en": "(If that's the first thing I think, am I a lost cause as a girl...?)",
+      "flat": 1326
+    },
+    {
+      "id": "name04_02.029",
+      "speaker": 1301,
+      "slot": 773,
+      "en": "Ugh, this collar's choking me. And these pants? So tacky.",
+      "flat": 774
+    },
+    {
+      "id": "name04_02.030",
+      "speaker": 594,
+      "slot": 1321,
+      "en": "(We're both lost causes...)"
+    },
+    {
+      "id": "name04_02.031",
+      "speaker": 1301,
+      "slot": 763,
+      "en": "Oh, Kira spotted! Now, just like we rehearsed.",
+      "flat": 764
+    },
+    {
+      "id": "name04_02.032",
+      "speaker": 594,
+      "slot": 788,
+      "en": "O-Okay. Got it."
+    },
+    {
+      "id": "name04_02.033",
+      "speaker": 1301,
+      "slot": 1182,
+      "en": "Here he comes... All right, showtime. Kira-senpai! Over here! Here!",
+      "flat": 1183
+    },
+    {
+      "id": "name04_02.034",
+      "speaker": 1275,
+      "slot": 1246,
+      "en": "Hm?"
+    },
+    {
+      "id": "name04_02.035",
+      "speaker": 594,
+      "slot": 963,
+      "en": "H-Hi! Good morning!"
+    },
+    {
+      "id": "name04_02.036",
+      "speaker": 594,
+      "slot": 1365,
+      "en": "(Should I be a little more bubbly? This is hard...)",
+      "flat": 1366
+    },
+    {
+      "id": "name04_02.037",
+      "speaker": 1275,
+      "slot": 1082,
+      "en": "What's going on today?"
+    },
+    {
+      "id": "name04_02.038",
+      "speaker": 1301,
+      "slot": 968,
+      "en": "My little sister insisted on coming along, so... here we are.",
+      "flat": 969
+    },
+    {
+      "id": "name04_02.039",
+      "speaker": 594,
+      "slot": 983,
+      "en": "Got a problem with that, Kirarin?"
+    },
+    {
+      "id": "name04_02.040",
+      "speaker": 594,
+      "slot": 1320,
+      "en": "(Ooh, that was pretty good, wasn't it?)"
+    },
+    {
+      "id": "name04_02.041",
+      "speaker": 1275,
+      "slot": 668,
+      "en": "...I don't mind that nickname coming from you."
+    },
+    {
+      "id": "name04_02.042",
+      "speaker": 594,
+      "slot": 998,
+      "en": "Huh? Wh-What are you talking about, Kira-senpai? What kind of boyfriend gets distracted by how cute my brother is, anyway?",
+      "flat": 999
+    },
+    {
+      "id": "name04_02.043",
+      "speaker": 1275,
+      "slot": 1227,
+      "en": "You've got it backward, haven't you? You two switched places today.",
+      "flat": 1228
+    },
+    {
+      "id": "name04_02.044",
+      "speaker": 594,
+      "slot": 665,
+      "en": "...Huh?"
+    },
+    {
+      "id": "name04_02.045",
+      "speaker": 1275,
+      "slot": 1025,
+      "en": "Are you going back to being yourselves?"
+    },
+    {
+      "id": "name04_02.046",
+      "speaker": 594,
+      "slot": 1024,
+      "en": "You figured it out already?!"
+    },
+    {
+      "id": "name04_02.047",
+      "speaker": 1275,
+      "slot": 1164,
+      "en": "Of course. You're so different. Anyone could tell.",
+      "flat": 1165
+    },
+    {
+      "id": "name04_02.048",
+      "speaker": 594,
+      "slot": 1341,
+      "en": "(Oh... Oh, no. I'm so happy...!)",
+      "flat": 1342
+    },
+    {
+      "id": "name04_02.049",
+      "speaker": 1275,
+      "slot": 1196,
+      "en": "I didn't think you'd ever switch back. I'm glad.",
+      "flat": 1197
+    },
+    {
+      "id": "name04_02.050",
+      "speaker": 1301,
+      "slot": 930,
+      "en": "Wh-Who said anything about switching back?! That's never happening!",
+      "flat": 931
+    },
+    {
+      "id": "name04_02.051",
+      "speaker": 1275,
+      "slot": 698,
+      "en": "...What's with him?"
+    },
+    {
+      "id": "name04_02.052",
+      "speaker": 594,
+      "slot": 777,
+      "en": "H-He's got a lot on his mind, I guess."
+    },
+    {
+      "id": "name04_02.053",
+      "speaker": 1275,
+      "slot": 888,
+      "en": "I see. Well, never mind."
+    },
+    {
+      "id": "name04_02.054",
+      "speaker": 594,
+      "slot": 1339,
+      "en": "(So he's still not happy about me going to Shishiku.)",
+      "flat": 1340
+    },
+    {
+      "id": "name04_02.055",
+      "speaker": 594,
+      "slot": 1375,
+      "en": "(I don't mind it nearly as much as I used to, though...)"
+    },
+    {
+      "id": "name04_02.056",
+      "speaker": 594,
+      "slot": 958,
+      "en": "Still, I'm impressed, senpai. Did you know the second you saw us?",
+      "flat": 959
+    },
+    {
+      "id": "name04_02.057",
+      "speaker": 1275,
+      "slot": 758,
+      "en": "Yeah. You're completely different."
+    },
+    {
+      "id": "name04_02.058",
+      "speaker": 594,
+      "slot": 681,
+      "en": "...Really? I think we're a lot alike.",
+      "flat": 682
+    },
+    {
+      "id": "name04_02.059",
+      "speaker": 1275,
+      "slot": 1216,
+      "en": "You're the only one who makes me happy just by coming near me.",
+      "flat": 1217
+    },
+    {
+      "id": "name04_02.060",
+      "speaker": 594,
+      "slot": 650,
+      "en": "...!"
+    },
+    {
+      "id": "name04_02.061",
+      "speaker": 594,
+      "slot": 1347,
+      "en": "(Oh, this is embarrassing...! I'm happy, but I'm so embarrassed!)",
+      "flat": 1348
+    },
+    {
+      "id": "name04_02.062",
+      "speaker": 1275,
+      "slot": 1238,
+      "en": "Why are you blushing?"
+    },
+    {
+      "id": "name04_02.063",
+      "speaker": 594,
+      "slot": 669,
+      "en": "...K-Kirarin, you idiot."
+    },
+    {
+      "id": "name04_02.064",
+      "speaker": 1275,
+      "slot": 756,
+      "en": "Oh, you're embarrassed. That explains it.",
+      "flat": 757
+    },
+    {
+      "id": "name04_02.065",
+      "speaker": 594,
+      "slot": 778,
+      "en": "Y-You don't have to say it out loud!"
+    },
+    {
+      "id": "name04_02.066",
+      "speaker": 1275,
+      "slot": 834,
+      "en": "Heh heh. All right. But let me say one thing.",
+      "flat": 835
+    },
+    {
+      "id": "name04_02.067",
+      "speaker": 594,
+      "slot": 799,
+      "en": "Huh...?"
+    },
+    {
+      "id": "name04_02.068",
+      "speaker": 1275,
+      "slot": 906,
+      "en": "That uniform really suits you. I've always wanted to see you in it. I'm glad I finally got to.",
+      "flat": 907
+    },
+    {
+      "id": "name04_02.069",
+      "speaker": 594,
+      "slot": 1421,
+      "en": "(How can he whisper something like that in my ear...?!)"
+    },
+    {
+      "id": "name04_02.070",
+      "speaker": 1275,
+      "slot": 1129,
+      "en": "You're cute."
+    },
+    {
+      "id": "name04_02.071",
+      "speaker": 594,
+      "slot": 1243,
+      "en": "?!"
+    },
+    {
+      "id": "name04_02.072",
+      "speaker": 1275,
+      "slot": 740,
+      "en": "...Hm? Why are you looking away?"
+    },
+    {
+      "id": "name04_02.073",
+      "speaker": 594,
+      "slot": 929,
+      "en": "B-Because you're... smiling at me, senpai..."
+    },
+    {
+      "id": "name04_02.074",
+      "speaker": 1275,
+      "slot": 1096,
+      "en": "Even I smile. When I'm happy, it shows on my face. Is that strange?",
+      "flat": 1097
+    },
+    {
+      "id": "name04_02.075",
+      "speaker": 594,
+      "slot": 812,
+      "en": "It's not strange... It just makes my heart ache."
+    },
+    {
+      "id": "name04_02.076",
+      "speaker": 1275,
+      "slot": 891,
+      "en": "I see. Then we're the same."
+    },
+    {
+      "id": "name04_02.077",
+      "speaker": 594,
+      "slot": 1331,
+      "en": "(Are we really...?)"
+    },
+    {
+      "id": "name04_02.078",
+      "speaker": 1275,
+      "slot": 1043,
+      "en": "Hm?"
+    },
+    {
+      "id": "name04_02.079",
+      "speaker": 594,
+      "slot": 1390,
+      "en": "(He's so calm! There's no way his heart's aching!)",
+      "flat": 1391
+    },
+    {
+      "id": "name04_02.080",
+      "speaker": 1275,
+      "slot": 1020,
+      "en": "There you go, looking away again... I don't want you to look away from me anymore.",
+      "flat": 1021
+    },
+    {
+      "id": "name04_02.081",
+      "speaker": 594,
+      "slot": 741,
+      "en": "Oh..."
+    },
+    {
+      "id": "name04_02.082",
+      "speaker": 594,
+      "slot": 1385,
+      "en": "(He's cupping my cheeks... in both hands...! Now I can't look away.)",
+      "flat": 1386
+    },
+    {
+      "id": "dummy19.001",
+      "speaker": 1275,
+      "slot": 1028,
+      "en": "There. Now I can see you. You really are cute, Hinako."
+    },
+    {
+      "id": "name05_01.001",
+      "speaker": 1275,
+      "slot": 1026,
+      "en": "There. Now I can see you. You really are cute, $myname2();.",
+      "flat": 1027,
+      "flat_en": "There. Now I can see you. You really are cute, ${myname2()}."
+    },
+    {
+      "id": "name05_02.001",
+      "speaker": 594,
+      "slot": 971,
+      "en": "H-How can you say that with such a serious look on your face...?!",
+      "flat": 972
+    },
+    {
+      "id": "name05_02.002",
+      "speaker": 1275,
+      "slot": 1244,
+      "en": "Hm? What kind of face should I make? I'm just saying what I honestly think.",
+      "flat": 1245
+    },
+    {
+      "id": "name05_02.003",
+      "speaker": 594,
+      "slot": 1307,
+      "en": "(...That might be true, but...)"
+    },
+    {
+      "id": "name05_02.004",
+      "speaker": 594,
+      "slot": 1407,
+      "en": "(It makes me happy, but when Kira-senpai says things like that, my heart aches.)",
+      "flat": 1408
+    },
+    {
+      "id": "name05_02.005",
+      "speaker": 1275,
+      "slot": 816,
+      "en": "I know it embarrasses you."
+    },
+    {
+      "id": "name05_02.006",
+      "speaker": 1275,
+      "slot": 913,
+      "en": "But I still want to tell you. So I hope you'll get used to it someday. Seems I have a habit of saying whatever's on my mind.",
+      "flat": 914
+    },
+    {
+      "id": "dummy20.001",
+      "speaker": 1275,
+      "slot": 1143,
+      "en": "I love you, Hinako. Let's stay together forever."
+    },
+    {
+      "id": "name06_01.001",
+      "speaker": 1275,
+      "slot": 1141,
+      "en": "I love you, $myname2();. Let's stay together forever.",
+      "flat": 1142,
+      "flat_en": "I love you, ${myname2()}. Let's stay together forever."
+    }
+  ]
+}

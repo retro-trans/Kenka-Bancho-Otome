@@ -1,0 +1,69 @@
+{
+  "name": "kai1_3_06_0mob_01.ks",
+  "offset": 61739,
+  "head": 640,
+  "size": 11672,
+  "count": 318,
+  "tag": "0x7d6183942abf10ab",
+  "source_sha256": "caaec8442e56f025fad4a61d225deff823e921fc8abb70c9b5facb9753294951",
+  "labels": {
+    "305": "Ushimata B"
+  },
+  "rows": [
+    {
+      "id": "repstart.001",
+      "speaker": 241,
+      "slot": 313,
+      "en": "(What a nice day. Where should I go?)"
+    },
+    {
+      "id": "repstart.002",
+      "speaker": 241,
+      "slot": 285,
+      "en": "Oh!"
+    },
+    {
+      "id": "repstart.003",
+      "speaker": 241,
+      "slot": 316,
+      "en": "(Ushimata. After what just happened, I'd better stay out of sight.)",
+      "flat": 317
+    },
+    {
+      "id": "repstart.004",
+      "speaker": 305,
+      "slot": 286,
+      "en": "Huh? What the hell are you looking at?"
+    },
+    {
+      "id": "talk.001",
+      "speaker": 241,
+      "slot": 284,
+      "en": "Oh, nothing! I'm not looking!"
+    },
+    {
+      "id": "talk.002",
+      "speaker": 241,
+      "slot": 314,
+      "en": "(Oops. I stared too long without realizing it.)"
+    },
+    {
+      "id": "talk.003",
+      "speaker": 305,
+      "slot": 287,
+      "en": "Tch. Middle school brat."
+    },
+    {
+      "id": "talk.004",
+      "speaker": 241,
+      "slot": 288,
+      "en": "Middle school...?"
+    },
+    {
+      "id": "talk.005",
+      "speaker": 241,
+      "slot": 315,
+      "en": "(He thought I was in middle school.)"
+    }
+  ]
+}

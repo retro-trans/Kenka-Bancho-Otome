@@ -1,0 +1,67 @@
+{
+  "name": "kai1_4_07_4mira_02.ks",
+  "offset": 12244,
+  "head": 169,
+  "size": 1992,
+  "count": 83,
+  "tag": "0x4bd39d482f6075c0",
+  "source_sha256": "aa4c730191a6d440178ae90f5477856ffe868d0c36c097af4cd41eec7faa7d00",
+  "labels": {
+    "79": "Mirako"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 51,
+      "slot": 72,
+      "en": "What was life like for you in middle school, Senpai?",
+      "flat": 73
+    },
+    {
+      "id": "start.002",
+      "speaker": 79,
+      "slot": 63,
+      "en": "...Huh? Where'd that come from?"
+    },
+    {
+      "id": "start.003",
+      "speaker": 51,
+      "slot": 64,
+      "en": "Um, I was just curious."
+    },
+    {
+      "id": "start.004",
+      "speaker": 79,
+      "slot": 70,
+      "en": "Hmm... Well, I don't owe you an answer.",
+      "flat": 71
+    },
+    {
+      "id": "start.005",
+      "speaker": 79,
+      "slot": 66,
+      "en": "Besides, I don't remember anything about middle school. Isn't it pretty much the same for everyone?",
+      "flat": 67
+    },
+    {
+      "id": "start.006",
+      "speaker": 51,
+      "slot": 65,
+      "en": "O-oh, really...?"
+    },
+    {
+      "id": "start.007",
+      "speaker": 79,
+      "slot": 68,
+      "en": "Sigh... Well, that killed the mood. I'm heading home for the day.",
+      "flat": 69
+    },
+    {
+      "id": "start.008",
+      "speaker": 51,
+      "slot": 74,
+      "en": "Huh? He seemed a little off for a second... Was I imagining it?",
+      "flat": 75
+    }
+  ]
+}

@@ -1,0 +1,439 @@
+{
+  "name": "config007",
+  "offset": 3007,
+  "head": 243,
+  "size": 3180,
+  "count": 120,
+  "tag": "0x4f6a1fe65e56829a",
+  "source_sha256": "f69e88f58d8cefaebddf7e2fc412be30f13869bf661d72e4d0840722a0085fd9",
+  "notes": "Display-only roster. Keep lookup names, costume IDs, staff notes, stats and conditions unchanged. Preserve Mirako's disguised identity in slot 107.",
+  "rows": [
+    {
+      "slot": 65,
+      "en": "Shark Gallows"
+    },
+    {
+      "slot": 67,
+      "en": "Thug"
+    },
+    {
+      "slot": 89,
+      "en": "Yakuza A"
+    },
+    {
+      "slot": 90,
+      "en": "Yakuza B"
+    },
+    {
+      "slot": 93,
+      "en": "Rintaro Kira"
+    },
+    {
+      "slot": 96,
+      "en": "Ushimata A"
+    },
+    {
+      "slot": 97,
+      "en": "Ushimata B"
+    },
+    {
+      "slot": 98,
+      "en": "Ushimata C"
+    },
+    {
+      "slot": 99,
+      "en": "Rival in a Blazer"
+    },
+    {
+      "slot": 100,
+      "en": "Uniformed Punk A"
+    },
+    {
+      "slot": 101,
+      "en": "Uniformed Punk B"
+    },
+    {
+      "slot": 102,
+      "en": "Punk A"
+    },
+    {
+      "slot": 103,
+      "en": "Punk B"
+    },
+    {
+      "slot": 104,
+      "en": "Punk C"
+    },
+    {
+      "slot": 105,
+      "en": "Tatsuo Yamamoto"
+    },
+    {
+      "slot": 106,
+      "en": "Yuta Mirako"
+    },
+    {
+      "slot": 107,
+      "en": "Flirt"
+    },
+    {
+      "slot": 108,
+      "en": "Peach Punk"
+    },
+    {
+      "slot": 109,
+      "en": "Sakuragi"
+    },
+    {
+      "slot": 110,
+      "en": "Plum Punk"
+    },
+    {
+      "slot": 111,
+      "en": "Camellia Punk"
+    },
+    {
+      "slot": 112,
+      "en": "Tatesato"
+    },
+    {
+      "slot": 113,
+      "en": "Totomaru Minowa"
+    },
+    {
+      "slot": 114,
+      "en": "Muneo Hebikawa"
+    },
+    {
+      "slot": 115,
+      "en": "Takayuki Konparu"
+    },
+    {
+      "slot": 116,
+      "en": "Houoh Onigashima"
+    },
+    {
+      "slot": 117,
+      "en": "1st Year B"
+    },
+    {
+      "slot": 118,
+      "en": "1st Year C"
+    }
+  ],
+  "fights": [
+    {
+      "id": 0,
+      "opponent": 113
+    },
+    {
+      "id": 1,
+      "opponent": 113
+    },
+    {
+      "id": 2,
+      "opponent": 102,
+      "label": 117
+    },
+    {
+      "id": 3,
+      "opponent": 114
+    },
+    {
+      "id": 4,
+      "opponent": 100,
+      "label": 110
+    },
+    {
+      "id": 5,
+      "opponent": 101,
+      "label": 108
+    },
+    {
+      "id": 6,
+      "opponent": 103,
+      "label": 111
+    },
+    {
+      "id": 7,
+      "opponent": 115
+    },
+    {
+      "id": 8,
+      "opponent": 113
+    },
+    {
+      "id": 9,
+      "opponent": 115
+    },
+    {
+      "id": 10,
+      "opponent": 93
+    },
+    {
+      "id": 11,
+      "opponent": 104,
+      "label": 118
+    },
+    {
+      "id": 19,
+      "opponent": 98
+    },
+    {
+      "id": 20,
+      "opponent": 97
+    },
+    {
+      "id": 21,
+      "opponent": 96
+    },
+    {
+      "id": 22,
+      "opponent": 105
+    },
+    {
+      "id": 23,
+      "opponent": 113
+    },
+    {
+      "id": 24,
+      "opponent": 115
+    },
+    {
+      "id": 25,
+      "opponent": 93
+    },
+    {
+      "id": 26,
+      "opponent": 107
+    },
+    {
+      "id": 27,
+      "opponent": 102
+    },
+    {
+      "id": 28,
+      "opponent": 103
+    },
+    {
+      "id": 29,
+      "opponent": 99
+    },
+    {
+      "id": 30,
+      "opponent": 97
+    },
+    {
+      "id": 31,
+      "opponent": 104
+    },
+    {
+      "id": 32,
+      "opponent": 102
+    },
+    {
+      "id": 33,
+      "opponent": 101
+    },
+    {
+      "id": 34,
+      "opponent": 93
+    },
+    {
+      "id": 35,
+      "opponent": 113
+    },
+    {
+      "id": 36,
+      "opponent": 115
+    },
+    {
+      "id": 37,
+      "opponent": 93
+    },
+    {
+      "id": 38,
+      "opponent": 116
+    },
+    {
+      "id": 39,
+      "opponent": 116
+    },
+    {
+      "id": 41,
+      "opponent": 101
+    },
+    {
+      "id": 42,
+      "opponent": 102
+    },
+    {
+      "id": 43,
+      "opponent": 103
+    },
+    {
+      "id": 44,
+      "opponent": 113
+    },
+    {
+      "id": 45,
+      "opponent": 115
+    },
+    {
+      "id": 46,
+      "opponent": 93
+    },
+    {
+      "id": 47,
+      "opponent": 106
+    },
+    {
+      "id": 48,
+      "opponent": 116
+    },
+    {
+      "id": 49,
+      "opponent": 113
+    },
+    {
+      "id": 50,
+      "opponent": 93
+    },
+    {
+      "id": 51,
+      "opponent": 96
+    },
+    {
+      "id": 52,
+      "opponent": 97
+    },
+    {
+      "id": 53,
+      "opponent": 96
+    },
+    {
+      "id": 54,
+      "opponent": 113
+    },
+    {
+      "id": 55,
+      "opponent": 109
+    },
+    {
+      "id": 56,
+      "opponent": 109
+    },
+    {
+      "id": 57,
+      "opponent": 96
+    },
+    {
+      "id": 61,
+      "opponent": 90
+    },
+    {
+      "id": 62,
+      "opponent": 89
+    },
+    {
+      "id": 63,
+      "opponent": 115
+    },
+    {
+      "id": 64,
+      "opponent": 90
+    },
+    {
+      "id": 65,
+      "opponent": 65
+    },
+    {
+      "id": 71,
+      "opponent": 104
+    },
+    {
+      "id": 72,
+      "opponent": 99
+    },
+    {
+      "id": 73,
+      "opponent": 93
+    },
+    {
+      "id": 74,
+      "opponent": 99
+    },
+    {
+      "id": 75,
+      "opponent": 89
+    },
+    {
+      "id": 76,
+      "opponent": 89
+    },
+    {
+      "id": 77,
+      "opponent": 90
+    },
+    {
+      "id": 78,
+      "opponent": 90
+    },
+    {
+      "id": 81,
+      "opponent": 106
+    },
+    {
+      "id": 82,
+      "opponent": 106
+    },
+    {
+      "id": 83,
+      "opponent": 67
+    },
+    {
+      "id": 84,
+      "opponent": 112
+    },
+    {
+      "id": 85,
+      "opponent": 99
+    },
+    {
+      "id": 86,
+      "opponent": 89
+    },
+    {
+      "id": 87,
+      "opponent": 90
+    },
+    {
+      "id": 88,
+      "opponent": 89
+    },
+    {
+      "id": 91,
+      "opponent": 106
+    },
+    {
+      "id": 92,
+      "opponent": 116
+    },
+    {
+      "id": 93,
+      "opponent": 89
+    },
+    {
+      "id": 94,
+      "opponent": 89
+    },
+    {
+      "id": 95,
+      "opponent": 90
+    },
+    {
+      "id": 96,
+      "opponent": 67
+    }
+  ]
+}

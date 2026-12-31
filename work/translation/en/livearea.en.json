@@ -1,0 +1,9 @@
+{
+  "source": "sce_sys/livearea/contents/template.xml",
+  "notes": "Leave the existing link, logo art and English publisher credits intact. Use the romanized title for text labels.",
+  "labels": {
+    "frame1/site_banner.png": "Official Site",
+    "gate/startup.png": "Kenka Bancho Otome",
+    "sce_sys/icon0.png": "Kenka Bancho Otome"
+  }
+}

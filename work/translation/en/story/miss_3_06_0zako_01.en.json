@@ -1,0 +1,72 @@
+{
+  "name": "miss_3_06_0zako_01.ks",
+  "offset": 65057,
+  "head": 646,
+  "size": 11600,
+  "count": 321,
+  "tag": "0xa651787a340dbe4d",
+  "source_sha256": "a355d6c5816c2abe3f8df2c02e02b15dd8acab1a1ed11a2ab1f330d50c3b4b30",
+  "labels": {
+    "320": "2nd Year A",
+    "319": "1st Year A"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 320,
+      "slot": 296,
+      "en": "Found a first-year! Time for a little fun on the hunt!",
+      "flat": 297
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 319,
+      "slot": 292,
+      "en": "Eek!"
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 320,
+      "slot": 294,
+      "en": "Blame your rotten luck, kid."
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 244,
+      "slot": 290,
+      "en": "Hold it right there!"
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 319,
+      "slot": 293,
+      "en": "Hikaru-kun!"
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 244,
+      "slot": 295,
+      "en": "I'm here to protect the first-years!"
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 320,
+      "slot": 288,
+      "en": "Tch, playing hero? Fine by me. I'll show you why you should fear your elders!",
+      "flat": 289
+    },
+    {
+      "id": "dummy15.001",
+      "speaker": 320,
+      "slot": 286,
+      "en": "Ugh... So that's the power of the top first-year... You're... good...",
+      "flat": 287
+    },
+    {
+      "id": "dummy15.002",
+      "speaker": 244,
+      "slot": 291,
+      "en": "Whew, the second-years really are strong."
+    }
+  ]
+}

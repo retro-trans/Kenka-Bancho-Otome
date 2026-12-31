@@ -1,0 +1,2176 @@
+{
+  "name": "houo_01_11.ks",
+  "offset": 545303,
+  "head": 1720,
+  "size": 55434,
+  "count": 858,
+  "tag": "0xbc56899728588cd7",
+  "source_sha256": "d888b6a850029d8576835e66c89040e36cbf0b7aa47f2056d5a82c6388ed51e0",
+  "labels": {
+    "762": "Hikaru",
+    "741": "Sakaguchi",
+    "763": "Houoh"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 762,
+      "slot": 339,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 741,
+      "slot": 381,
+      "en": "...Young Master."
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 741,
+      "slot": 340,
+      "en": "...Um, Young Master?"
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 741,
+      "slot": 465,
+      "en": "Can you actually read your book like--"
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 762,
+      "slot": 408,
+      "en": "SHUT UUUUP!!!! I don't give a damn who's taking over the family!!",
+      "flat": 409
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 741,
+      "slot": 577,
+      "en": "Y-Young Master?"
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 762,
+      "slot": 530,
+      "en": "Hah, hah... I'm so sick of it...!"
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 741,
+      "slot": 616,
+      "en": "Did something else happen today?"
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 762,
+      "slot": 554,
+      "en": "Hmph. The men won't stop whispering. Do they think I can't hear them? Or are they making sure I can?",
+      "flat": 555
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 762,
+      "slot": 589,
+      "en": "They're saying it's a lie that I beat him, there's no way I'm fit to take over, he's the spitting image of Dad...",
+      "flat": 590
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 741,
+      "slot": 382,
+      "en": "...You mean Houoh-san?"
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 762,
+      "slot": 617,
+      "en": "Who else?! Geez, I don't need them to tell me that. I already know!",
+      "flat": 618
+    },
+    {
+      "id": "dummy2.001",
+      "speaker": 762,
+      "slot": 724,
+      "en": "Hinako's the one who beat Houoh. I never wanted to take over in the first place. And I know better than anyone I'm nothing like Dad!",
+      "flat": 725
+    },
+    {
+      "id": "name01_01.001",
+      "speaker": 762,
+      "slot": 722,
+      "en": "$myname2();'s the one who beat Houoh. I never wanted to take over in the first place. And I know better than anyone I'm nothing like Dad!",
+      "flat": 723,
+      "flat_en": "${myname2()}'s the one who beat Houoh. I never wanted to take over in the first place. And I know better than anyone I'm nothing like Dad!"
+    },
+    {
+      "id": "name01_02.001",
+      "speaker": 762,
+      "slot": 490,
+      "en": "That's why I didn't want to come back to this house...!",
+      "flat": 491
+    },
+    {
+      "id": "name01_02.002",
+      "speaker": 741,
+      "slot": 687,
+      "en": "Young Master... They don't know the whole story yet. Let them talk. They'll be ashamed of themselves later.",
+      "flat": 688
+    },
+    {
+      "id": "name01_02.003",
+      "speaker": 762,
+      "slot": 510,
+      "en": "But they won't shut UP! Who's the heir, who's the legitimate wife... All they talk about is stuff I couldn't care less about.",
+      "flat": 511
+    },
+    {
+      "id": "name01_02.004",
+      "speaker": 762,
+      "slot": 603,
+      "en": "I'm not interested in taking over... Why drag me into it? Just... let them do whatever they want...",
+      "flat": 604
+    },
+    {
+      "id": "name01_02.005",
+      "speaker": 741,
+      "slot": 379,
+      "en": "...Young Master... The Young Miss was worried about you, too.",
+      "flat": 380
+    },
+    {
+      "id": "name01_02.006",
+      "speaker": 762,
+      "slot": 552,
+      "en": "Hmph. Must be nice. We're twins, but she gets to sit back and watch from the sidelines.",
+      "flat": 553
+    },
+    {
+      "id": "name01_02.007",
+      "speaker": 762,
+      "slot": 587,
+      "en": "If she'd been a boy, they never would've picked me as heir.",
+      "flat": 588
+    },
+    {
+      "id": "name01_02.008",
+      "speaker": 762,
+      "slot": 567,
+      "en": "Or if I'd been like her... If I'd-- ...",
+      "flat": 568
+    },
+    {
+      "id": "name01_02.009",
+      "speaker": 741,
+      "slot": 335,
+      "en": "...By the way, Young Master, do you know why she was the only one taken in as an orphan?",
+      "flat": 338
+    },
+    {
+      "id": "name01_02.010",
+      "speaker": 762,
+      "slot": 483,
+      "en": "How would I know? But knowing that bastard I call Dad... he probably figured he had no use for a girl.",
+      "flat": 484
+    },
+    {
+      "id": "name01_02.011",
+      "speaker": 741,
+      "slot": 502,
+      "en": "You think so...? He doesn't strike me as that sort of man.",
+      "flat": 503
+    },
+    {
+      "id": "dummy3.001",
+      "speaker": 762,
+      "slot": 525,
+      "en": "What's this about, all of a sudden? Are you saying I should feel sorrier for Hinako than for myself?!",
+      "flat": 527
+    },
+    {
+      "id": "name02_01.001",
+      "speaker": 762,
+      "slot": 524,
+      "en": "What's this about, all of a sudden? Are you saying I should feel sorrier for $myname2(); than for myself?!",
+      "flat": 526,
+      "flat_en": "What's this about, all of a sudden? Are you saying I should feel sorrier for ${myname2()} than for myself?!"
+    },
+    {
+      "id": "name02_02.001",
+      "speaker": 741,
+      "slot": 401,
+      "en": "No, I was just wondering. Besides... I know how strong you are, too, Young Master.",
+      "flat": 402
+    },
+    {
+      "id": "name02_02.002",
+      "speaker": 762,
+      "slot": 321,
+      "en": "...Shut up. Get out, you pervert."
+    },
+    {
+      "id": "name02_02.003",
+      "speaker": 741,
+      "slot": 531,
+      "en": "Yes, sir. Sorry to disturb you."
+    },
+    {
+      "id": "name02_02.004",
+      "speaker": 762,
+      "slot": 563,
+      "en": "Ugh... What is it with everybody...?"
+    },
+    {
+      "id": "name02_02.005",
+      "speaker": 299,
+      "slot": 614,
+      "en": "Let's see how today's stew turned out... Yep, that's good.",
+      "flat": 615
+    },
+    {
+      "id": "name02_02.006",
+      "speaker": 299,
+      "slot": 529,
+      "en": "*sigh*"
+    },
+    {
+      "id": "name02_02.007",
+      "speaker": 299,
+      "slot": 780,
+      "en": "(I guess you get used to anything... Eating alone, figuring out how to cook... I've managed both with enough practice.)",
+      "flat": 781
+    },
+    {
+      "id": "name02_02.008",
+      "speaker": 299,
+      "slot": 790,
+      "en": "(Of course, food still tastes better when you've got someone to share it with--)",
+      "flat": 791
+    },
+    {
+      "id": "name02_02.009",
+      "speaker": 762,
+      "slot": 571,
+      "en": "THIS IS NO TIME TO BE ENJOYING A LEISURELY DINNER!!",
+      "flat": 572
+    },
+    {
+      "id": "name02_02.010",
+      "speaker": 299,
+      "slot": 556,
+      "en": "Pffft!"
+    },
+    {
+      "id": "name02_02.011",
+      "speaker": 762,
+      "slot": 425,
+      "en": "Gross! I haven't seen you in ages and THIS is how you greet me? Unbelievable!",
+      "flat": 426
+    },
+    {
+      "id": "name02_02.012",
+      "speaker": 299,
+      "slot": 389,
+      "en": "H-Hey... That's my line. You don't live here anymore. At least ring the doorbell before you come in...",
+      "flat": 390
+    },
+    {
+      "id": "name02_02.013",
+      "speaker": 762,
+      "slot": 396,
+      "en": "Never mind that, come on, hurry! I mean, go! Go right now!!!!",
+      "flat": 397
+    },
+    {
+      "id": "name02_02.014",
+      "speaker": 299,
+      "slot": 669,
+      "en": "You're not making any sense... What happened? Start from the beginning.",
+      "flat": 670
+    },
+    {
+      "id": "name02_02.015",
+      "speaker": 762,
+      "slot": 492,
+      "en": "I told you! They called everyone in the family together and started talking about a ceremony to announce the successor!!",
+      "flat": 493
+    },
+    {
+      "id": "name02_02.016",
+      "speaker": 299,
+      "slot": 705,
+      "en": "A ceremony?"
+    },
+    {
+      "id": "name02_02.017",
+      "speaker": 741,
+      "slot": 706,
+      "en": "It's where they formally announce who's next in line. They make the heir's name known both inside and outside the family.",
+      "flat": 707
+    },
+    {
+      "id": "name02_02.018",
+      "speaker": 299,
+      "slot": 363,
+      "en": "...You mean they're going to announce that Hikaru's the next boss of the Onigashima Family?",
+      "flat": 364
+    },
+    {
+      "id": "name02_02.019",
+      "speaker": 762,
+      "slot": 447,
+      "en": "No, but yes! And I want you to make it a no!!",
+      "flat": 448
+    },
+    {
+      "id": "name02_02.020",
+      "speaker": 741,
+      "slot": 689,
+      "en": "Young Master, please calm down."
+    },
+    {
+      "id": "name02_02.021",
+      "speaker": 741,
+      "slot": 423,
+      "en": "Young Miss, at that meeting the boss made it clear that Houoh-san isn't his biological son and that the Young Master is his only heir.",
+      "flat": 424
+    },
+    {
+      "id": "name02_02.022",
+      "speaker": 741,
+      "slot": 720,
+      "en": "He took the time to explain exactly how he came to take Houoh-san in. Even so, there was quite an uproar...",
+      "flat": 721
+    },
+    {
+      "id": "name02_02.023",
+      "speaker": 741,
+      "slot": 427,
+      "en": "It only died down when he announced that Houoh-san would stand by the Young Master as family and they'd build up the Onigashima Family together.",
+      "flat": 428
+    },
+    {
+      "id": "name02_02.024",
+      "speaker": 762,
+      "slot": 641,
+      "en": "I don't WANT it to die down!! At this rate they'll officially make me the heir!",
+      "flat": 642
+    },
+    {
+      "id": "name02_02.025",
+      "speaker": 299,
+      "slot": 506,
+      "en": "But... what other choice is there?"
+    },
+    {
+      "id": "name02_02.026",
+      "speaker": 762,
+      "slot": 565,
+      "en": "Ugh! You're so narrow-minded! Everyone's lost it. Why are they so hung up on blood ties?",
+      "flat": 566
+    },
+    {
+      "id": "name02_02.027",
+      "speaker": 762,
+      "slot": 696,
+      "en": "They go on and on about how we're still family even if we're not related by blood, and they're the ones who care about it most!",
+      "flat": 697
+    },
+    {
+      "id": "name02_02.028",
+      "speaker": 762,
+      "slot": 605,
+      "en": "I'm not cut out to take over. I don't have what it takes. Give the job to somebody who's suited for it! Why won't they do that?!",
+      "flat": 606
+    },
+    {
+      "id": "name02_02.029",
+      "speaker": 299,
+      "slot": 644,
+      "en": "Somebody who's suited for it... You mean Houoh-san...?",
+      "flat": 645
+    },
+    {
+      "id": "name02_02.030",
+      "speaker": 762,
+      "slot": 658,
+      "en": "Obviously! Nobody had to tell the men anything. They all thought he was next in line!",
+      "flat": 659
+    },
+    {
+      "id": "name02_02.031",
+      "speaker": 762,
+      "slot": 466,
+      "en": "Isn't that enough? What's their problem? It's got to be better than letting me run the whole family into the ground!",
+      "flat": 467
+    },
+    {
+      "id": "name02_02.032",
+      "speaker": 299,
+      "slot": 339,
+      "en": "..."
+    },
+    {
+      "id": "name02_02.033",
+      "speaker": 762,
+      "slot": 456,
+      "en": "Go tell him that. There's no way I can be the boss.",
+      "flat": 457
+    },
+    {
+      "id": "name02_02.034",
+      "speaker": 762,
+      "slot": 718,
+      "en": "Tell Houoh Onigashima to his face that for the good of the Onigashima Family, he should take over!",
+      "flat": 719
+    },
+    {
+      "id": "name02_02.035",
+      "speaker": 299,
+      "slot": 359,
+      "en": "...Why don't you tell him yourself?"
+    },
+    {
+      "id": "name02_02.036",
+      "speaker": 762,
+      "slot": 473,
+      "en": "Well... I've spent all this time avoiding him...",
+      "flat": 474
+    },
+    {
+      "id": "name02_02.037",
+      "speaker": 762,
+      "slot": 512,
+      "en": "But you haven't. You beat him because you're you. The one who really earned his respect was--",
+      "flat": 513
+    },
+    {
+      "id": "name02_02.038",
+      "speaker": 762,
+      "slot": 602,
+      "en": "You. It was all you, not me."
+    },
+    {
+      "id": "name02_02.039",
+      "speaker": 299,
+      "slot": 538,
+      "en": "Hikaru..."
+    },
+    {
+      "id": "select01_01.001",
+      "speaker": 299,
+      "slot": 468,
+      "en": "I still think you should tell him yourself, Hikaru. You two need to talk more.",
+      "flat": 469
+    },
+    {
+      "id": "select01_01.002",
+      "speaker": 762,
+      "slot": 600,
+      "en": "I don't want to! I'm sick of being compared to him. I'm sick of him playing big brother. I hate it!",
+      "flat": 601
+    },
+    {
+      "id": "select01_01.003",
+      "speaker": 762,
+      "slot": 591,
+      "en": "Even if I went to see him, I wouldn't be able to say a word.",
+      "flat": 592
+    },
+    {
+      "id": "select01_01.004",
+      "speaker": 762,
+      "slot": 494,
+      "en": "Because he's always right...!",
+      "flat": 495
+    },
+    {
+      "id": "select01_01.005",
+      "speaker": 299,
+      "slot": 847,
+      "en": "(Right...?)"
+    },
+    {
+      "id": "select01_01.006",
+      "speaker": 762,
+      "slot": 346,
+      "en": "...Please, just go see him. This can be the last time. If even you can't get through to him, I'll give up.",
+      "flat": 347
+    },
+    {
+      "id": "select01_01.007",
+      "speaker": 299,
+      "slot": 538,
+      "en": "Hikaru..."
+    },
+    {
+      "id": "select01_01.008",
+      "speaker": 299,
+      "slot": 855,
+      "en": "(He doesn't have to be so afraid of Houoh-san.)"
+    },
+    {
+      "id": "select01_01.009",
+      "speaker": 299,
+      "slot": 782,
+      "en": "(He's such a good big brother. How can Hikaru and I see him so differently?)",
+      "flat": 783
+    },
+    {
+      "id": "select01_01.010",
+      "speaker": 299,
+      "slot": 832,
+      "en": "(It's so strange...)"
+    },
+    {
+      "id": "select01_02.001",
+      "speaker": 299,
+      "slot": 354,
+      "en": "...That's not true. As far as Houoh-san's concerned, both versions of Hikaru are one and the same.",
+      "flat": 355
+    },
+    {
+      "id": "select01_02.002",
+      "speaker": 762,
+      "slot": 611,
+      "en": "That's just what he believes for now. He adores you. The way he acted after we switched back made that clear.",
+      "flat": 612
+    },
+    {
+      "id": "select01_02.003",
+      "speaker": 299,
+      "slot": 521,
+      "en": "Wh-What's that supposed to mean...?"
+    },
+    {
+      "id": "select01_02.004",
+      "speaker": 762,
+      "slot": 488,
+      "en": "It means you can work something out if you go! Tell him no, loud and clear!",
+      "flat": 489
+    },
+    {
+      "id": "select01_02.005",
+      "speaker": 299,
+      "slot": 412,
+      "en": "W-Whaaat?"
+    },
+    {
+      "id": "select01_02.006",
+      "speaker": 762,
+      "slot": 429,
+      "en": "Go on, get going! It'll be too late if you don't hurry. Don't worry, you can do it!",
+      "flat": 430
+    },
+    {
+      "id": "select01_02.007",
+      "speaker": 299,
+      "slot": 496,
+      "en": "Wait, isn't this your problem, Hikaru?!"
+    },
+    {
+      "id": "select01_02.008",
+      "speaker": 762,
+      "slot": 640,
+      "en": "They say twins are two halves of a whole."
+    },
+    {
+      "id": "select01_02.009",
+      "speaker": 299,
+      "slot": 619,
+      "en": "Oh, NOW you say that...!"
+    },
+    {
+      "id": "select01_02.010",
+      "speaker": 299,
+      "slot": 807,
+      "en": "(And what's this about him adoring me...?)"
+    },
+    {
+      "id": "select01_02.011",
+      "speaker": 299,
+      "slot": 800,
+      "en": "(He loves me as family. Honestly, Hikaru...)"
+    },
+    {
+      "id": "select01_end.001",
+      "speaker": null,
+      "slot": 756,
+      "en": "In the end, I let Hikaru talk me into asking Houoh-san to meet me.",
+      "flat": 757
+    },
+    {
+      "id": "select01_end.002",
+      "speaker": null,
+      "slot": 732,
+      "en": "All I was going to do was tell him how Hikaru felt. That was all, but...",
+      "flat": 733
+    },
+    {
+      "id": "select01_end.003",
+      "speaker": 299,
+      "slot": 833,
+      "en": "(I'm glad I'll get to see him again. It's been so long.)"
+    },
+    {
+      "id": "select01_end.004",
+      "speaker": null,
+      "slot": 746,
+      "en": "Part of me was looking forward to it, and I felt a little guilty about that, for Hikaru's sake.",
+      "flat": 747
+    },
+    {
+      "id": "select01_end.005",
+      "speaker": null,
+      "slot": 765,
+      "en": "I checked Houoh-san's email and sat down on a bench to catch my breath. Only then did I realize how nervous I was.",
+      "flat": 766
+    },
+    {
+      "id": "select01_end.006",
+      "speaker": 299,
+      "slot": 839,
+      "en": "(This is the same park we talked in last time...)"
+    },
+    {
+      "id": "select01_end.007",
+      "speaker": null,
+      "slot": 769,
+      "en": "Houoh-san's words were always honest, warm and kind.",
+      "flat": 770
+    },
+    {
+      "id": "select01_end.008",
+      "speaker": null,
+      "slot": 754,
+      "en": "He thought about the other person and chose his words with care. That was just like him, so easygoing and kind.",
+      "flat": 755
+    },
+    {
+      "id": "select01_end.009",
+      "speaker": 299,
+      "slot": 853,
+      "en": "(Isn't there some way for things to work out for both of them? For Houoh-san and Hikaru?)",
+      "flat": 854
+    },
+    {
+      "id": "select01_end.010",
+      "speaker": 299,
+      "slot": 851,
+      "en": "(I understand what Houoh-san's saying. But I feel bad for Hikaru, too. Having to take over the family when he's so dead set against it...)",
+      "flat": 852
+    },
+    {
+      "id": "select01_end.011",
+      "speaker": 299,
+      "slot": 856,
+      "en": "(If only there were a way to respect both their feelings--)",
+      "flat": 857
+    },
+    {
+      "id": "select01_end.012",
+      "speaker": 763,
+      "slot": 328,
+      "en": "Hikaru!!"
+    },
+    {
+      "id": "select01_end.013",
+      "speaker": 299,
+      "slot": 500,
+      "en": "!!"
+    },
+    {
+      "id": "select01_end.014",
+      "speaker": 299,
+      "slot": 820,
+      "en": "(That scared me! He shouted my name out of nowhere...)",
+      "flat": 821
+    },
+    {
+      "id": "select01_end.015",
+      "speaker": 763,
+      "slot": 528,
+      "en": "Hah, hah... Sorry to keep you waiting...!"
+    },
+    {
+      "id": "select01_end.016",
+      "speaker": 299,
+      "slot": 436,
+      "en": "S-Sorry I made you rush over here like that.",
+      "flat": 437
+    },
+    {
+      "id": "select01_end.017",
+      "speaker": 763,
+      "slot": 399,
+      "en": "Nah, I just... I saw you and my legs took off on their own!",
+      "flat": 400
+    },
+    {
+      "id": "select01_end.018",
+      "speaker": 299,
+      "slot": 808,
+      "en": "(On their own...? I can see the big dog in him now.)"
+    },
+    {
+      "id": "select01_end.019",
+      "speaker": 299,
+      "slot": 365,
+      "en": "...Hehe."
+    },
+    {
+      "id": "select01_end.020",
+      "speaker": 763,
+      "slot": 383,
+      "en": "...! Was that funny? I can go back and run over again if you like.",
+      "flat": 384
+    },
+    {
+      "id": "select01_end.021",
+      "speaker": 299,
+      "slot": 394,
+      "en": "N-No, that's okay. Once was plenty."
+    },
+    {
+      "id": "select01_end.022",
+      "speaker": 763,
+      "slot": 441,
+      "en": "Yeah? Been a long time since I saw you smile, Hikaru.",
+      "flat": 442
+    },
+    {
+      "id": "select01_end.023",
+      "speaker": 299,
+      "slot": 352,
+      "en": "...I'm sorry."
+    },
+    {
+      "id": "select01_end.024",
+      "speaker": 763,
+      "slot": 406,
+      "en": "No, no, nothing to apologize for. You're talking to me now. That's what counts.",
+      "flat": 407
+    },
+    {
+      "id": "select01_end.025",
+      "speaker": 763,
+      "slot": 700,
+      "en": "Just having you talk to me is enough."
+    },
+    {
+      "id": "select01_end.026",
+      "speaker": 299,
+      "slot": 788,
+      "en": "(So Hikaru really hasn't been talking to Houoh-san at all...)",
+      "flat": 789
+    },
+    {
+      "id": "select01_end.027",
+      "speaker": 299,
+      "slot": 698,
+      "en": "It's not that I didn't want to talk to you. I... don't mind talking to you either, Big Bro.",
+      "flat": 699
+    },
+    {
+      "id": "select01_end.028",
+      "speaker": 763,
+      "slot": 726,
+      "en": "!!"
+    },
+    {
+      "id": "select01_end.029",
+      "speaker": 763,
+      "slot": 439,
+      "en": "I see... Man, I thought you hated me. That's such a relief to hear.",
+      "flat": 440
+    },
+    {
+      "id": "select01_end.030",
+      "speaker": 299,
+      "slot": 848,
+      "en": "(Just talking to him puts such a happy smile on his face...)",
+      "flat": 849
+    },
+    {
+      "id": "select01_end.031",
+      "speaker": 299,
+      "slot": 771,
+      "en": "(...It makes me happy, too.)"
+    },
+    {
+      "id": "select01_end.032",
+      "speaker": 299,
+      "slot": 840,
+      "en": "(I used to think I felt this warm inside because we were related by blood.)",
+      "flat": 841
+    },
+    {
+      "id": "select01_end.033",
+      "speaker": 299,
+      "slot": 804,
+      "en": "(But that had nothing to do with it. I feel this way because it's Houoh-san.)",
+      "flat": 805
+    },
+    {
+      "id": "select01_end.034",
+      "speaker": 763,
+      "slot": 324,
+      "en": "...So, is it the ceremony you wanted to talk about? The one to announce the heir?",
+      "flat": 325
+    },
+    {
+      "id": "select01_end.035",
+      "speaker": 299,
+      "slot": 387,
+      "en": "Oh... Yes. Something like that.",
+      "flat": 388
+    },
+    {
+      "id": "select01_end.036",
+      "speaker": 763,
+      "slot": 443,
+      "en": "Okay. Tell me anything you want. Can't promise I'll have the answer you're looking for, though.",
+      "flat": 444
+    },
+    {
+      "id": "select01_end.037",
+      "speaker": 299,
+      "slot": 333,
+      "en": "...Um, what \"I\" think is...",
+      "flat": 336
+    },
+    {
+      "id": "select01_end.038",
+      "speaker": 299,
+      "slot": 818,
+      "en": "(I need to work in Hikaru's point of view and help Houoh-san understand...)",
+      "flat": 819
+    },
+    {
+      "id": "select01_end.039",
+      "speaker": 299,
+      "slot": 634,
+      "en": "It made me happy when you told me we were brothers even if we weren't related by blood.",
+      "flat": 635
+    },
+    {
+      "id": "select01_end.040",
+      "speaker": 299,
+      "slot": 470,
+      "en": "And there's something else I think about the same way."
+    },
+    {
+      "id": "select01_end.041",
+      "speaker": 763,
+      "slot": 643,
+      "en": "The same way?"
+    },
+    {
+      "id": "select01_end.042",
+      "speaker": 299,
+      "slot": 694,
+      "en": "I think you could lead the Onigashima Family even if you're not related by blood.",
+      "flat": 695
+    },
+    {
+      "id": "select01_end.043",
+      "speaker": 763,
+      "slot": 385,
+      "en": "...!"
+    },
+    {
+      "id": "select01_end.044",
+      "speaker": 299,
+      "slot": 692,
+      "en": "I respect you, Big Bro, even if we're not blood relatives. I think the other men in the family feel the same.",
+      "flat": 693
+    },
+    {
+      "id": "select01_end.045",
+      "speaker": 299,
+      "slot": 701,
+      "en": "It shouldn't matter whose son someone is. The person who can lead everyone in the right direction should be the one to take over.",
+      "flat": 702
+    },
+    {
+      "id": "select01_end.046",
+      "speaker": 763,
+      "slot": 538,
+      "en": "Hikaru..."
+    },
+    {
+      "id": "select01_end.047",
+      "speaker": 299,
+      "slot": 471,
+      "en": "Besides, I'm not cut out to be the heir! I've got my hands full looking after myself. I can't think about everyone else, too.",
+      "flat": 472
+    },
+    {
+      "id": "select01_end.048",
+      "speaker": 299,
+      "slot": 514,
+      "en": "But I know you'd do a good job taking over the Onigashima Family, Big Bro! I want you to do it instead of me...!",
+      "flat": 515
+    },
+    {
+      "id": "select01_end.049",
+      "speaker": 299,
+      "slot": 824,
+      "en": "(My feelings and Hikaru's...)"
+    },
+    {
+      "id": "select01_end.050",
+      "speaker": 299,
+      "slot": 786,
+      "en": "(They're all jumbled up, but I think I got across how I feel right now... Didn't I?)",
+      "flat": 787
+    },
+    {
+      "id": "select01_end.051",
+      "speaker": 763,
+      "slot": 360,
+      "en": "...Hikaru, thanks."
+    },
+    {
+      "id": "select01_end.052",
+      "speaker": 763,
+      "slot": 593,
+      "en": "It makes me damn proud to know you think that highly of me.",
+      "flat": 594
+    },
+    {
+      "id": "select01_end.053",
+      "speaker": 763,
+      "slot": 504,
+      "en": "But... thanks to you, I've made up my mind.",
+      "flat": 505
+    },
+    {
+      "id": "select01_end.054",
+      "speaker": 299,
+      "slot": 419,
+      "en": "Huh?!"
+    },
+    {
+      "id": "select01_end.055",
+      "speaker": 763,
+      "slot": 541,
+      "en": "Hikaru. You're just scared. With me right beside you, you're scared people will compare us and find fault with you.",
+      "flat": 542
+    },
+    {
+      "id": "select01_end.056",
+      "speaker": 299,
+      "slot": 797,
+      "en": "(That's...)"
+    },
+    {
+      "id": "select01_end.057",
+      "speaker": 763,
+      "slot": 626,
+      "en": "I'm older than you. Naturally, I was bigger than you, and I was always pretty good at talking to people.",
+      "flat": 627
+    },
+    {
+      "id": "select01_end.058",
+      "speaker": 763,
+      "slot": 671,
+      "en": "It's hard not to compare us. You do it, other people do it, too. And it gets you down when you come up short, doesn't it?",
+      "flat": 672
+    },
+    {
+      "id": "select01_end.059",
+      "speaker": 763,
+      "slot": 598,
+      "en": "You've always had plenty going for you, too... You just didn't know how to make the most of it.",
+      "flat": 599
+    },
+    {
+      "id": "select01_end.060",
+      "speaker": 763,
+      "slot": 716,
+      "en": "Truth is, there's no reason the boss of the Onigashima Family has to be a bancho or even a good fighter.",
+      "flat": 717
+    },
+    {
+      "id": "select01_end.061",
+      "speaker": 763,
+      "slot": 331,
+      "en": "If you can say \"I can't do it,\" that means you've got a good grasp of what's going on around you. That's enough.",
+      "flat": 332
+    },
+    {
+      "id": "select01_end.062",
+      "speaker": 299,
+      "slot": 795,
+      "en": "(That... I can understand. Hikaru takes action, he's smart, and he knows himself well.)",
+      "flat": 796
+    },
+    {
+      "id": "select01_end.063",
+      "speaker": 299,
+      "slot": 784,
+      "en": "(I'm sure he wouldn't run the Onigashima Family into the ground if he took over.)",
+      "flat": 785
+    },
+    {
+      "id": "select01_end.064",
+      "speaker": 763,
+      "slot": 487,
+      "en": "So I'm the one the family doesn't need."
+    },
+    {
+      "id": "select01_end.065",
+      "speaker": 299,
+      "slot": 358,
+      "en": "...?!"
+    },
+    {
+      "id": "select01_end.066",
+      "speaker": 763,
+      "slot": 679,
+      "en": "I'm the one throwing the family off balance. Take me out of the picture, and everything falls into place.",
+      "flat": 680
+    },
+    {
+      "id": "select01_end.067",
+      "speaker": 299,
+      "slot": 438,
+      "en": "N-No! That's not what I--"
+    },
+    {
+      "id": "select01_end.068",
+      "speaker": 763,
+      "slot": 391,
+      "en": "I thought the same when I saw how the men reacted. Even after they found out I'm not Dad's son, some of them still said, \"Even so...\"",
+      "flat": 392
+    },
+    {
+      "id": "select01_end.069",
+      "speaker": 763,
+      "slot": 607,
+      "en": "It looked like things had settled down, but inside they're still hanging on to those feelings. All because I'm here. Right?",
+      "flat": 608
+    },
+    {
+      "id": "select01_end.070",
+      "speaker": 299,
+      "slot": 353,
+      "en": "...That's not..."
+    },
+    {
+      "id": "select01_end.071",
+      "speaker": 763,
+      "slot": 628,
+      "en": "You know, I've had this dream ever since I was little. Being part of a warm, loving family, spending our days laughing together.",
+      "flat": 629
+    },
+    {
+      "id": "select01_end.072",
+      "speaker": 763,
+      "slot": 560,
+      "en": "Sure, we could have a fight now and then. But just now and then. I want my family to get along and be together.",
+      "flat": 561
+    },
+    {
+      "id": "select01_end.073",
+      "speaker": 299,
+      "slot": 639,
+      "en": "You're part of that family, too, aren't you, Big Bro...?"
+    },
+    {
+      "id": "select01_end.074",
+      "speaker": 763,
+      "slot": 451,
+      "en": "Yeah. But I told you how much you mean to me, didn't I? I'd rather leave the Onigashima household than make you unhappy.",
+      "flat": 452
+    },
+    {
+      "id": "select01_end.075",
+      "speaker": 299,
+      "slot": 420,
+      "en": "What?!"
+    },
+    {
+      "id": "select01_end.076",
+      "speaker": 763,
+      "slot": 476,
+      "en": "I made that decision the day Dad took me in. I've spent all these years steeling myself for it.",
+      "flat": 477
+    },
+    {
+      "id": "select01_end.077",
+      "speaker": 763,
+      "slot": 539,
+      "en": "Hikaru... When you officially take over, that'll be as good a time as any.",
+      "flat": 540
+    },
+    {
+      "id": "select01_end.078",
+      "speaker": 763,
+      "slot": 595,
+      "en": "Once I've seen you take over the Onigashima Family, I'm leaving town.",
+      "flat": 596
+    },
+    {
+      "id": "select01_end.079",
+      "speaker": 763,
+      "slot": 522,
+      "en": "Hey, I spent last year wandering around, too. This'll just be a slightly longer trip.",
+      "flat": 523
+    },
+    {
+      "id": "select01_end.080",
+      "speaker": 299,
+      "slot": 827,
+      "en": "(No... This isn't what I wanted at all...!)"
+    },
+    {
+      "id": "select02_01.001",
+      "speaker": 299,
+      "slot": 481,
+      "en": "You're only doing that to make yourself feel better! You really think that'll make me happy?!",
+      "flat": 482
+    },
+    {
+      "id": "select02_01.002",
+      "speaker": 763,
+      "slot": 661,
+      "en": "I do. But I guess in the end I'm being selfish, too. I want to see you do a fine job leading the family.",
+      "flat": 662
+    },
+    {
+      "id": "select02_01.003",
+      "speaker": 763,
+      "slot": 654,
+      "en": "All I want is to see the people I love come together as a family.",
+      "flat": 655
+    },
+    {
+      "id": "select02_01.004",
+      "speaker": 763,
+      "slot": 459,
+      "en": "Even if I'm not part of it, that'll be enough to make me happy.",
+      "flat": 460
+    },
+    {
+      "id": "select02_01.005",
+      "speaker": 299,
+      "slot": 373,
+      "en": "...You ARE selfish..."
+    },
+    {
+      "id": "select02_01.006",
+      "speaker": 763,
+      "slot": 432,
+      "en": "Sorry, Hikaru."
+    },
+    {
+      "id": "select02_01.007",
+      "speaker": 763,
+      "slot": 648,
+      "en": "Stand tall and keep your head up. Sooner or later, everyone'll follow you. That's how the world works.",
+      "flat": 649
+    },
+    {
+      "id": "select02_01.008",
+      "speaker": 299,
+      "slot": 809,
+      "en": "(But... Houoh-san won't be one of them.)",
+      "flat": 810
+    },
+    {
+      "id": "select02_01.009",
+      "speaker": 299,
+      "slot": 801,
+      "en": "(I'll miss him so much...)"
+    },
+    {
+      "id": "select02_01.010",
+      "speaker": 299,
+      "slot": 339,
+      "en": "..."
+    },
+    {
+      "id": "select02_02.001",
+      "speaker": 299,
+      "slot": 569,
+      "en": "There has to be another way! There must be something else we can do--",
+      "flat": 570
+    },
+    {
+      "id": "select02_02.002",
+      "speaker": 763,
+      "slot": 361,
+      "en": "...Hikaru. The fact that you're trying to find another way is exactly why you're so precious to me.",
+      "flat": 362
+    },
+    {
+      "id": "select02_02.003",
+      "speaker": 299,
+      "slot": 357,
+      "en": "...!"
+    },
+    {
+      "id": "select02_02.004",
+      "speaker": 763,
+      "slot": 703,
+      "en": "You say you don't want to take over, but you're still thinking about the people around you.",
+      "flat": 704
+    },
+    {
+      "id": "select02_02.005",
+      "speaker": 763,
+      "slot": 558,
+      "en": "Sure, maybe you were a little overwhelmed, but...",
+      "flat": 559
+    },
+    {
+      "id": "select02_02.006",
+      "speaker": 763,
+      "slot": 485,
+      "en": "Let me protect you and your family. ...That's what I want. Please understand.",
+      "flat": 486
+    },
+    {
+      "id": "select02_02.007",
+      "speaker": 763,
+      "slot": 665,
+      "en": "The day you helped me look into the Uramijima Family, that tournament where we fought for real for the first time... I had a blast.",
+      "flat": 666
+    },
+    {
+      "id": "select02_02.008",
+      "speaker": 299,
+      "slot": 475,
+      "en": "I... I did, too..."
+    },
+    {
+      "id": "select02_02.009",
+      "speaker": 763,
+      "slot": 536,
+      "en": "Haha, glad to hear it!"
+    },
+    {
+      "id": "select02_02.010",
+      "speaker": 299,
+      "slot": 802,
+      "en": "(When you bring up those memories... it just makes me want you to stay even more...!)",
+      "flat": 803
+    },
+    {
+      "id": "select02_02.011",
+      "speaker": 299,
+      "slot": 339,
+      "en": "..."
+    },
+    {
+      "id": "select02_end.001",
+      "speaker": 763,
+      "slot": 371,
+      "en": "...You're a bit of a crybaby, aren't you, Hikaru? Wouldn't have guessed it.",
+      "flat": 372
+    },
+    {
+      "id": "select02_end.002",
+      "speaker": 299,
+      "slot": 356,
+      "en": "...I'm not crying..."
+    },
+    {
+      "id": "select02_end.003",
+      "speaker": 763,
+      "slot": 573,
+      "en": "There, there. It's okay, don't worry. When it's time for me to go, I'll make sure I say goodbye.",
+      "flat": 574
+    },
+    {
+      "id": "select02_end.004",
+      "speaker": 299,
+      "slot": 812,
+      "en": "(Why...?)"
+    },
+    {
+      "id": "select02_end.005",
+      "speaker": 299,
+      "slot": 813,
+      "en": "(Why can't I think of a single thing to say that'll make Houoh-san stay?)",
+      "flat": 814
+    },
+    {
+      "id": "select02_end.006",
+      "speaker": 299,
+      "slot": 845,
+      "en": "(I'm so frustrated the tears just keep coming...)"
+    },
+    {
+      "id": "select02_end.007",
+      "speaker": null,
+      "slot": 767,
+      "en": "I told Hikaru about my conversation with Houoh-san, word for word, in as much detail as I could.",
+      "flat": 768
+    },
+    {
+      "id": "select02_end.008",
+      "speaker": null,
+      "slot": 320,
+      "en": "Two days went by."
+    },
+    {
+      "id": "select02_end.009",
+      "speaker": 299,
+      "slot": 778,
+      "en": "(I haven't heard a word from Hikaru since then...)",
+      "flat": 779
+    },
+    {
+      "id": "select02_end.010",
+      "speaker": 299,
+      "slot": 850,
+      "en": "(Has he really given up?)"
+    },
+    {
+      "id": "select02_end.011",
+      "speaker": 299,
+      "slot": 792,
+      "en": "(If he has... does that mean Houoh-san's really going to leave...?)",
+      "flat": 793
+    },
+    {
+      "id": "select02_end.012",
+      "speaker": 299,
+      "slot": 817,
+      "en": "(As soon as Hikaru takes over, he'll just--)"
+    },
+    {
+      "id": "select02_end.013",
+      "speaker": 299,
+      "slot": 586,
+      "en": "Hmm? An email from Sakaguchi-san...?"
+    },
+    {
+      "id": "select02_end.014",
+      "speaker": 299,
+      "slot": 386,
+      "en": "...!!"
+    },
+    {
+      "id": "select02_end.015",
+      "speaker": 299,
+      "slot": 842,
+      "en": "(What's taking Sakaguchi-san so long...?)"
+    },
+    {
+      "id": "select02_end.016",
+      "speaker": 299,
+      "slot": 499,
+      "en": "!"
+    },
+    {
+      "id": "select02_end.017",
+      "speaker": 299,
+      "slot": 548,
+      "en": "Hikaru!!"
+    },
+    {
+      "id": "select02_end.018",
+      "speaker": 762,
+      "slot": 339,
+      "en": "..."
+    },
+    {
+      "id": "select02_end.019",
+      "speaker": 299,
+      "slot": 537,
+      "en": "H-Hikaru... Are you okay...?"
+    },
+    {
+      "id": "select02_end.020",
+      "speaker": 741,
+      "slot": 685,
+      "en": "The Young Master's fine apart from a little scrape on his knee. Physically, I mean.",
+      "flat": 686
+    },
+    {
+      "id": "select02_end.021",
+      "speaker": 299,
+      "slot": 609,
+      "en": "Are you sure it was the Uramijima Family that attacked him on the way home from school...?",
+      "flat": 610
+    },
+    {
+      "id": "select02_end.022",
+      "speaker": 741,
+      "slot": 416,
+      "en": "Yes. I got a good look at their faces. There's no mistake.",
+      "flat": 417
+    },
+    {
+      "id": "select02_end.023",
+      "speaker": 299,
+      "slot": 516,
+      "en": "H-Here, Hikaru... Sit down."
+    },
+    {
+      "id": "select02_end.024",
+      "speaker": 299,
+      "slot": 376,
+      "en": "...And you, Sakaguchi-san? Are you hurt?",
+      "flat": 377
+    },
+    {
+      "id": "select02_end.025",
+      "speaker": 741,
+      "slot": 650,
+      "en": "Nothing serious. They were small fry.",
+      "flat": 651
+    },
+    {
+      "id": "select02_end.026",
+      "speaker": 741,
+      "slot": 663,
+      "en": "They probably got wind of the succession and came to stir up trouble. This was just a light jab to test the waters.",
+      "flat": 664
+    },
+    {
+      "id": "select02_end.027",
+      "speaker": 299,
+      "slot": 349,
+      "en": "...Then..."
+    },
+    {
+      "id": "select02_end.028",
+      "speaker": 741,
+      "slot": 413,
+      "en": "Yes. I think they'll try again."
+    },
+    {
+      "id": "select02_end.029",
+      "speaker": 299,
+      "slot": 339,
+      "en": "..."
+    },
+    {
+      "id": "select02_end.030",
+      "speaker": 299,
+      "slot": 798,
+      "en": "(No wonder Hikaru's white as a sheet...)",
+      "flat": 799
+    },
+    {
+      "id": "select02_end.031",
+      "speaker": 299,
+      "slot": 646,
+      "en": "Sakaguchi-san, I think Hikaru should stay here at the apartment.",
+      "flat": 647
+    },
+    {
+      "id": "select02_end.032",
+      "speaker": 299,
+      "slot": 714,
+      "en": "I'll go to the Onigashima house and Shishiku in his place.",
+      "flat": 715
+    },
+    {
+      "id": "select02_end.033",
+      "speaker": 741,
+      "slot": 345,
+      "en": "...Young Miss!"
+    },
+    {
+      "id": "select02_end.034",
+      "speaker": 762,
+      "slot": 369,
+      "en": "...What kind of idiot would go out of their way to walk into danger...?",
+      "flat": 370
+    },
+    {
+      "id": "select02_end.035",
+      "speaker": 299,
+      "slot": 660,
+      "en": "You're worried about me."
+    },
+    {
+      "id": "select02_end.036",
+      "speaker": 762,
+      "slot": 709,
+      "en": "No! I called you an idiot! All anybody wants to do is fight. You're all such idiots...",
+      "flat": 710
+    },
+    {
+      "id": "select02_end.037",
+      "speaker": 299,
+      "slot": 826,
+      "en": "(I think I used to feel that way, too.)"
+    },
+    {
+      "id": "select02_end.038",
+      "speaker": 299,
+      "slot": 507,
+      "en": "But Hikaru... right now I just want to take your place.",
+      "flat": 508
+    },
+    {
+      "id": "select02_end.039",
+      "speaker": 299,
+      "slot": 546,
+      "en": "I'm glad I got strong enough to protect you.",
+      "flat": 547
+    },
+    {
+      "id": "select02_end.040",
+      "speaker": 741,
+      "slot": 422,
+      "en": "I feel the same way, Young Miss."
+    },
+    {
+      "id": "select02_end.041",
+      "speaker": 762,
+      "slot": 727,
+      "en": "Grrr... I'm surrounded by idiots! Idiots! IDIOTS!!",
+      "flat": 728
+    },
+    {
+      "id": "select02_end.042",
+      "speaker": 741,
+      "slot": 405,
+      "en": "Ahh, I feel so fulfilled..."
+    },
+    {
+      "id": "select02_end.043",
+      "speaker": 299,
+      "slot": 613,
+      "en": "Right now I'd rather not have anything in common with you, Sakaguchi-san..."
+    },
+    {
+      "id": "select02_end.044",
+      "speaker": 299,
+      "slot": 549,
+      "en": "Whew... I don't think anyone's caught on yet, but what about Hikaru's father? Will I be okay...?",
+      "flat": 550
+    },
+    {
+      "id": "select02_end.045",
+      "speaker": 299,
+      "slot": 543,
+      "en": "Hikaru said not to worry because they hardly ever see each other even when they're both home.",
+      "flat": 544
+    },
+    {
+      "id": "select02_end.046",
+      "speaker": 741,
+      "slot": 690,
+      "en": "The Young Master usually holes up in his room. As long as you stay in here, I doubt anyone will notice.",
+      "flat": 691
+    },
+    {
+      "id": "select02_end.047",
+      "speaker": 299,
+      "slot": 816,
+      "en": "(That's how much distance Hikaru keeps between himself and his family...)"
+    },
+    {
+      "id": "select02_end.048",
+      "speaker": 741,
+      "slot": 677,
+      "en": "The boss said it might be best to stay home from Shishiku for a little while, too.",
+      "flat": 678
+    },
+    {
+      "id": "select02_end.049",
+      "speaker": 299,
+      "slot": 453,
+      "en": "Right... Maybe we should wait and see how things go first.",
+      "flat": 454
+    },
+    {
+      "id": "select02_end.050",
+      "speaker": 741,
+      "slot": 414,
+      "en": "Yes. I'm heading over to the Young Master's place, but I'll have a word with the boys. Let them know if you need anything.",
+      "flat": 415
+    },
+    {
+      "id": "select02_end.051",
+      "speaker": 741,
+      "slot": 667,
+      "en": "I've told the boss about the Uramijima Family's attack. I'm sure he'll make allowances for you.",
+      "flat": 668
+    },
+    {
+      "id": "select02_end.052",
+      "speaker": 299,
+      "slot": 579,
+      "en": "Okay."
+    },
+    {
+      "id": "select02_end.053",
+      "speaker": 741,
+      "slot": 350,
+      "en": "...I'm sorry, Young Miss. Here I am asking a lady to take the fall for him. It's all wrong, I know, but...",
+      "flat": 351
+    },
+    {
+      "id": "select02_end.054",
+      "speaker": 299,
+      "slot": 580,
+      "en": "With Hikaru and me, it's hard to tell which one's the boy and which one's the girl anyway. Don't worry about it.",
+      "flat": 581
+    },
+    {
+      "id": "select02_end.055",
+      "speaker": 741,
+      "slot": 479,
+      "en": "That's not true! Though you've certainly got the heart of a man, Young Miss!",
+      "flat": 480
+    },
+    {
+      "id": "select02_end.056",
+      "speaker": 299,
+      "slot": 435,
+      "en": "Uh, thanks for that..."
+    },
+    {
+      "id": "select02_end.057",
+      "speaker": 741,
+      "slot": 497,
+      "en": "Well, I'm worried about the young master. I'd better get back to him. Call me if anything happens.",
+      "flat": 498
+    },
+    {
+      "id": "select02_end.058",
+      "speaker": 299,
+      "slot": 411,
+      "en": "Okay. Say hi to Hikaru for me."
+    },
+    {
+      "id": "select02_end.059",
+      "speaker": 299,
+      "slot": 348,
+      "en": "...So this is where the Onigashimas live..."
+    },
+    {
+      "id": "select02_end.060",
+      "speaker": 299,
+      "slot": 844,
+      "en": "(This huge, beautiful house, all these men around the place...)"
+    },
+    {
+      "id": "select02_end.061",
+      "speaker": 299,
+      "slot": 846,
+      "en": "(Hikaru really is the heir to the Onigashima Family...)"
+    },
+    {
+      "id": "select02_end.062",
+      "speaker": 299,
+      "slot": 825,
+      "en": "(And I was supposed to be the daughter of this house.)"
+    },
+    {
+      "id": "select02_end.063",
+      "speaker": 299,
+      "slot": 843,
+      "en": "(It doesn't feel real, and I don't have any particular feelings about it either way, but...)"
+    },
+    {
+      "id": "select02_end.064",
+      "speaker": 299,
+      "slot": 772,
+      "en": "(...It's weird.)"
+    },
+    {
+      "id": "select02_end.065",
+      "speaker": 299,
+      "slot": 836,
+      "en": "(Day five. Still nothing.)"
+    },
+    {
+      "id": "select02_end.066",
+      "speaker": 299,
+      "slot": 834,
+      "en": "(There's only so much sitting around in one room a girl can take...)",
+      "flat": 835
+    },
+    {
+      "id": "select02_end.067",
+      "speaker": 299,
+      "slot": 776,
+      "en": "(I don't have my martial arts DVDs or my books here like I do back home.)",
+      "flat": 777
+    },
+    {
+      "id": "select02_end.068",
+      "speaker": 299,
+      "slot": 837,
+      "en": "(I guess I could do some sit-ups. I should've brought something to do.)",
+      "flat": 838
+    },
+    {
+      "id": "select02_end.069",
+      "speaker": 299,
+      "slot": 584,
+      "en": "Ngh... One, two..."
+    },
+    {
+      "id": "select02_end.070",
+      "speaker": 299,
+      "slot": 773,
+      "en": "(...This chest guard's in the way. I'm only doing sit-ups. I can take it off for a bit.)",
+      "flat": 774
+    },
+    {
+      "id": "select02_end.071",
+      "speaker": 299,
+      "slot": 368,
+      "en": "...Okay. Three, four, five--"
+    },
+    {
+      "id": "select02_end.072",
+      "speaker": 763,
+      "slot": 545,
+      "en": "HIKARU!!!!"
+    },
+    {
+      "id": "select02_end.073",
+      "speaker": 299,
+      "slot": 578,
+      "en": "Aaaaaah!"
+    },
+    {
+      "id": "select02_end.074",
+      "speaker": 763,
+      "slot": 501,
+      "en": "...!"
+    },
+    {
+      "id": "select02_end.075",
+      "speaker": 763,
+      "slot": 519,
+      "en": "Wh-What's wrong?! Is it your wound?!",
+      "flat": 520
+    },
+    {
+      "id": "select02_end.076",
+      "speaker": 299,
+      "slot": 395,
+      "en": "N-No, I was just...!"
+    },
+    {
+      "id": "select02_end.077",
+      "speaker": 299,
+      "slot": 828,
+      "en": "(Of all the times to come barging in, he picks the one time I take my chest guard off...!!)",
+      "flat": 829
+    },
+    {
+      "id": "select02_end.078",
+      "speaker": 763,
+      "slot": 652,
+      "en": "Are you okay?! Damn those Uramijima bastards. They had to pick the one time I was away...",
+      "flat": 653
+    },
+    {
+      "id": "select02_end.079",
+      "speaker": 299,
+      "slot": 711,
+      "en": "No, no! I was just doing some push-ups! I'm not hurt! Not even a scratch!",
+      "flat": 712
+    },
+    {
+      "id": "select02_end.080",
+      "speaker": 763,
+      "slot": 455,
+      "en": "You're sure...?"
+    },
+    {
+      "id": "select02_end.081",
+      "speaker": 299,
+      "slot": 532,
+      "en": "See? Fit as a fiddle!"
+    },
+    {
+      "id": "select02_end.082",
+      "speaker": 763,
+      "slot": 403,
+      "en": "Man, you're okay... Thank God...",
+      "flat": 404
+    },
+    {
+      "id": "select02_end.083",
+      "speaker": 299,
+      "slot": 378,
+      "en": "...Did you come all this way because you were worried about me?"
+    },
+    {
+      "id": "select02_end.084",
+      "speaker": 763,
+      "slot": 656,
+      "en": "Of course I did. I was scared half to death till I saw you with my own eyes.",
+      "flat": 657
+    },
+    {
+      "id": "select02_end.085",
+      "speaker": 299,
+      "slot": 708,
+      "en": "Sorry. If anything, I've got a little too much energy."
+    },
+    {
+      "id": "select02_end.086",
+      "speaker": 763,
+      "slot": 564,
+      "en": "You look ready to go another round with me in the tournament."
+    },
+    {
+      "id": "select02_end.087",
+      "speaker": 299,
+      "slot": 551,
+      "en": "Hehe. I think I could."
+    },
+    {
+      "id": "select02_end.088",
+      "speaker": 763,
+      "slot": 329,
+      "en": "Well, you can rest easy now. Starting tomorrow, I'm your bodyguard!",
+      "flat": 330
+    },
+    {
+      "id": "select02_end.089",
+      "speaker": 299,
+      "slot": 557,
+      "en": "Huh?!"
+    },
+    {
+      "id": "select02_end.090",
+      "speaker": 763,
+      "slot": 624,
+      "en": "With me along, you can go to Shishiku again. Two birds with one stone. Unless you don't think I'm up to it?",
+      "flat": 625
+    },
+    {
+      "id": "select02_end.091",
+      "speaker": 299,
+      "slot": 398,
+      "en": "No, of course I do, but..."
+    },
+    {
+      "id": "select02_end.092",
+      "speaker": 763,
+      "slot": 675,
+      "en": "Then it's settled! You could probably use a little more rest, though. Let's hold off on school till next month.",
+      "flat": 676
+    },
+    {
+      "id": "select02_end.093",
+      "speaker": 299,
+      "slot": 576,
+      "en": "O-Okay."
+    },
+    {
+      "id": "select02_end.094",
+      "speaker": 763,
+      "slot": 575,
+      "en": "I'm counting on you, kid."
+    },
+    {
+      "id": "select02_end.095",
+      "speaker": 299,
+      "slot": 478,
+      "en": "Isn't that my line...?"
+    },
+    {
+      "id": "select02_end.096",
+      "speaker": 763,
+      "slot": 445,
+      "en": "Is it? Well, either way, nobody's laying a finger on you.",
+      "flat": 446
+    },
+    {
+      "id": "select03_01.001",
+      "speaker": 299,
+      "slot": 517,
+      "en": "For now, um... I hate to ask, but could you leave...?",
+      "flat": 518
+    },
+    {
+      "id": "select03_01.002",
+      "speaker": 763,
+      "slot": 582,
+      "en": "Hm? What's up? Don't like people seeing how hard you work, huh?",
+      "flat": 583
+    },
+    {
+      "id": "select03_01.003",
+      "speaker": 299,
+      "slot": 806,
+      "en": "(There are people like that?!)"
+    },
+    {
+      "id": "select03_01.004",
+      "speaker": 763,
+      "slot": 673,
+      "en": "Don't sweat it. We're both guys here. To be honest, I've been kinda curious about your workout.",
+      "flat": 674
+    },
+    {
+      "id": "select03_01.005",
+      "speaker": 763,
+      "slot": 681,
+      "en": "You're awfully slim for a guy who packs a punch like that. And you've got muscle on you, too. How do you get a build like yours?",
+      "flat": 682
+    },
+    {
+      "id": "select03_01.006",
+      "speaker": 299,
+      "slot": 410,
+      "en": "Ahh! D-Don't look at me!"
+    },
+    {
+      "id": "select03_01.007",
+      "speaker": 763,
+      "slot": 322,
+      "en": "...S-Sorry. You were serious, huh? My bad.",
+      "flat": 323
+    },
+    {
+      "id": "select03_01.008",
+      "speaker": 299,
+      "slot": 815,
+      "en": "(Whew... He's finally gone.)"
+    },
+    {
+      "id": "select03_01.009",
+      "speaker": 299,
+      "slot": 822,
+      "en": "(He almost found me out. I've got to be more careful...)",
+      "flat": 823
+    },
+    {
+      "id": "select03_02.001",
+      "speaker": 299,
+      "slot": 636,
+      "en": "I'll be careful, too. I don't want to be a burden to you, Big Bro.",
+      "flat": 637
+    },
+    {
+      "id": "select03_02.002",
+      "speaker": 763,
+      "slot": 374,
+      "en": "...What are you talking about? Lean on me all you want.",
+      "flat": 375
+    },
+    {
+      "id": "select03_02.003",
+      "speaker": 763,
+      "slot": 433,
+      "en": "I can't be with you forever, but I'd give an arm for you. Hell, I'd give you both.",
+      "flat": 434
+    },
+    {
+      "id": "select03_02.004",
+      "speaker": 299,
+      "slot": 632,
+      "en": "I... wouldn't want them. I'd much rather have you in one piece.",
+      "flat": 633
+    },
+    {
+      "id": "select03_02.005",
+      "speaker": 763,
+      "slot": 534,
+      "en": "Haha, I bet you would. But that's what I'm prepared to do. ...Hikaru.",
+      "flat": 535
+    },
+    {
+      "id": "select03_02.006",
+      "speaker": 299,
+      "slot": 341,
+      "en": "...Yeah?"
+    },
+    {
+      "id": "select03_02.007",
+      "speaker": 763,
+      "slot": 630,
+      "en": "Don't you go dying on me. Not today, not tomorrow, not after you take over the family. You hear me? Never.",
+      "flat": 631
+    },
+    {
+      "id": "select03_02.008",
+      "speaker": 299,
+      "slot": 339,
+      "en": "..."
+    },
+    {
+      "id": "select03_02.009",
+      "speaker": 763,
+      "slot": 622,
+      "en": "Keep somebody you trust by your side. Somebody who'll put his life on the line to protect you if it comes down to it.",
+      "flat": 623
+    },
+    {
+      "id": "select03_02.010",
+      "speaker": 763,
+      "slot": 449,
+      "en": "Do that, and you'll get through anything life throws at you.",
+      "flat": 450
+    },
+    {
+      "id": "select03_02.011",
+      "speaker": 299,
+      "slot": 458,
+      "en": "If that's how you feel..."
+    },
+    {
+      "id": "select03_02.012",
+      "speaker": 299,
+      "slot": 638,
+      "en": "Then you stay by my side, Big Bro."
+    },
+    {
+      "id": "select03_02.013",
+      "speaker": 763,
+      "slot": 326,
+      "en": "...Hey, don't look at me like that. Even I can't take that look without feeling a little pang right here...",
+      "flat": 327
+    },
+    {
+      "id": "select03_02.014",
+      "speaker": 299,
+      "slot": 794,
+      "en": "(Then please don't go.)"
+    },
+    {
+      "id": "select03_02.015",
+      "speaker": 299,
+      "slot": 811,
+      "en": "(But I could say it a hundred times and it wouldn't change a thing.)"
+    },
+    {
+      "id": "select03_02.016",
+      "speaker": 763,
+      "slot": 334,
+      "en": "...Well, see you. Get some sleep, okay?",
+      "flat": 337
+    },
+    {
+      "id": "select03_02.017",
+      "speaker": 299,
+      "slot": 344,
+      "en": "...Good night."
+    },
+    {
+      "id": "select03_02.018",
+      "speaker": 763,
+      "slot": 421,
+      "en": "Yeah. Night."
+    },
+    {
+      "id": "select03_03.001",
+      "speaker": 299,
+      "slot": 597,
+      "en": "Don't get hurt, okay, Big Bro?"
+    },
+    {
+      "id": "select03_03.002",
+      "speaker": 763,
+      "slot": 461,
+      "en": "That's my line. Long as I'm watching out for you, you won't get so much as a scratch.",
+      "flat": 462
+    },
+    {
+      "id": "select03_03.003",
+      "speaker": 299,
+      "slot": 713,
+      "en": "I feel safer already."
+    },
+    {
+      "id": "select03_03.004",
+      "speaker": 763,
+      "slot": 366,
+      "en": "...Though when it comes to fighting, you're stronger than me.",
+      "flat": 367
+    },
+    {
+      "id": "select03_03.005",
+      "speaker": 299,
+      "slot": 393,
+      "en": "That was just a fluke, wasn't it?"
+    },
+    {
+      "id": "select03_03.006",
+      "speaker": 763,
+      "slot": 620,
+      "en": "Like hell it was. I meant it when I said I gave that fight everything I had.",
+      "flat": 621
+    },
+    {
+      "id": "select03_03.007",
+      "speaker": 299,
+      "slot": 509,
+      "en": "Well, you'd definitely beat me at arm wrestling."
+    },
+    {
+      "id": "select03_03.008",
+      "speaker": 763,
+      "slot": 463,
+      "en": "Sure I would. Look at the size of me next to you. ...Wanna give it a shot?",
+      "flat": 464
+    },
+    {
+      "id": "select03_03.009",
+      "speaker": 299,
+      "slot": 431,
+      "en": "Okay, just one-- Ah!"
+    },
+    {
+      "id": "select03_03.010",
+      "speaker": 299,
+      "slot": 830,
+      "en": "(I forgot I took my chest guard off...!!)",
+      "flat": 831
+    },
+    {
+      "id": "select03_03.011",
+      "speaker": 763,
+      "slot": 585,
+      "en": "Hm? What's wrong?"
+    },
+    {
+      "id": "select03_03.012",
+      "speaker": 299,
+      "slot": 418,
+      "en": "Um! I just remembered I was in the middle of my push-ups!"
+    },
+    {
+      "id": "select03_03.013",
+      "speaker": 763,
+      "slot": 683,
+      "en": "Aw, I was curious how you'd do in an arm wrestle.",
+      "flat": 684
+    },
+    {
+      "id": "select03_03.014",
+      "speaker": 299,
+      "slot": 562,
+      "en": "Some other time!"
+    },
+    {
+      "id": "select03_03.015",
+      "speaker": 763,
+      "slot": 342,
+      "en": "...O-Okay. See you tomorrow, then.",
+      "flat": 343
+    },
+    {
+      "id": "select03_03.016",
+      "speaker": 299,
+      "slot": 533,
+      "en": "Right! Good night...!"
+    },
+    {
+      "id": "select03_03.017",
+      "speaker": 299,
+      "slot": 775,
+      "en": "(Th-That was close...)"
+    }
+  ]
+}

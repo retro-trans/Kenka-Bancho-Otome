@@ -1,0 +1,59 @@
+{
+  "name": "kai1_1_04_0mob_01.ks",
+  "offset": 59675,
+  "head": 636,
+  "size": 12090,
+  "count": 316,
+  "tag": "0xdfda997e2db3d3f6",
+  "source_sha256": "ae229e7c567b87b6d526a91ce2460ff455485da3b33a365ecf398583221febbc",
+  "labels": {
+    "315": "1st Year C"
+  },
+  "rows": [
+    {
+      "id": "repstart.001",
+      "speaker": 315,
+      "slot": 287,
+      "en": "You're Hikaru Onigashima?"
+    },
+    {
+      "id": "repstart.002",
+      "speaker": 239,
+      "slot": 284,
+      "en": "Y-Yeah, that's me."
+    },
+    {
+      "id": "repstart.003",
+      "speaker": 315,
+      "slot": 288,
+      "en": "No shit? Minowa and Hebikawa both lost to a guy who looks like a girl? What kind of dirty trick did you pull?",
+      "flat": 289
+    },
+    {
+      "id": "repstart.004",
+      "speaker": 239,
+      "slot": 290,
+      "en": "I fought fair and square."
+    },
+    {
+      "id": "repstart.005",
+      "speaker": 315,
+      "slot": 285,
+      "en": "Ha! Keep talking. You're no match for Konparu anyway.",
+      "flat": 286
+    },
+    {
+      "id": "repstart.006",
+      "speaker": 315,
+      "slot": 282,
+      "en": "I don't give a damn how many fights you win. Until you beat Konparu, I'll never accept you as top dog.",
+      "flat": 283
+    },
+    {
+      "id": "repstart.007",
+      "speaker": 239,
+      "slot": 314,
+      "en": "(I really do have to beat Konparu-kun...)"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "name": "kai1_4_07_4mira_03.ks",
+  "offset": 24246,
+  "head": 219,
+  "size": 3833,
+  "count": 108,
+  "tag": "0x807796c5fe712511",
+  "source_sha256": "c2d358ca8134ef4fd06696c6621b9a9bba8ac94cca38a7a5c26e0c0491aa6b9a",
+  "labels": {
+    "104": "Mirako"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 63,
+      "slot": 97,
+      "en": "I used to see you around town all the time, Mirako-senpai. Don't you have to study?",
+      "flat": 98
+    },
+    {
+      "id": "start.002",
+      "speaker": 104,
+      "slot": 76,
+      "en": "Oh, worried about my credits and grades? I do the bare minimum, but honestly, I couldn't care less.",
+      "flat": 77
+    },
+    {
+      "id": "start.003",
+      "speaker": 63,
+      "slot": 83,
+      "en": "Huh? I-is that okay?"
+    },
+    {
+      "id": "start.004",
+      "speaker": 104,
+      "slot": 95,
+      "en": "I'm an idol. My face is my biggest asset. With these looks, I can make it just about anywhere. Don't worry about me.",
+      "flat": 96
+    },
+    {
+      "id": "select01.001",
+      "speaker": 63,
+      "slot": 89,
+      "en": "Even so, I think you should work on who you are inside, too.",
+      "flat": 90
+    },
+    {
+      "id": "select01.002",
+      "speaker": 63,
+      "slot": 84,
+      "en": "I mean... what's on the inside is bound to shine through somehow.",
+      "flat": 85
+    },
+    {
+      "id": "dummy1.001",
+      "speaker": 104,
+      "slot": 80,
+      "en": "Wow, listen to you, wise beyond your years. Is that the authority that comes with leading Shishiku's first-years?",
+      "flat": 81
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 104,
+      "slot": 93,
+      "en": "But none of that matters to me. As long as I can stay in show business, I'm happy.",
+      "flat": 94
+    },
+    {
+      "id": "select02.001",
+      "speaker": 63,
+      "slot": 88,
+      "en": "Well, I do think you're handsome, Senpai, but..."
+    },
+    {
+      "id": "select02.002",
+      "speaker": 104,
+      "slot": 78,
+      "en": "Whoa, was that a compliment? Caught me off guard, hearing you come right out and say it.",
+      "flat": 79
+    },
+    {
+      "id": "select02.003",
+      "speaker": 104,
+      "slot": 86,
+      "en": "It'd be fun if you'd keep that up and admit you're a girl, too.",
+      "flat": 87
+    },
+    {
+      "id": "select_end.001",
+      "speaker": 104,
+      "slot": 91,
+      "en": "Oh, crap. I forgot I've got work now. Gotta go. Later!",
+      "flat": 92
+    },
+    {
+      "id": "select_end.002",
+      "speaker": 63,
+      "slot": 82,
+      "en": "Huh? ...He's gone."
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "name": "4_07_09_01.ks",
+  "offset": 38654,
+  "head": 351,
+  "size": 6739,
+  "count": 174,
+  "tag": "0x6571ad295bcbc9fa",
+  "source_sha256": "e8168fc12bf7b3c9eac82c7c3fa8cff6ef7e08930282024ae2d38729f9ea3d0f",
+  "labels": {
+    "154": "Manager",
+    "167": "Junichi Makita",
+    "163": "Mirako",
+    "155": "Sakaura",
+    "156": "Arata Sakaura",
+    "168": "Tatesato",
+    "169": "Kyoya Tatesato",
+    "171": "Shizuki",
+    "172": "Yuzuru Shizuki",
+    "165": "Mutake",
+    "166": "Yuto Mutake"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 154,
+      "slot": 123,
+      "en": "Now, about your solo concert, Mirako-kun. Since it's your first, they'll be broadcasting it live.",
+      "display": 167,
+      "flat": 124
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 163,
+      "slot": 146,
+      "en": "Sounds like the fact that I'm performing at my own school is getting a lot of buzz, too.",
+      "flat": 147
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 154,
+      "slot": 121,
+      "en": "Exactly! I never expected this many camera crews to want to cover it.",
+      "display": 167,
+      "flat": 122
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 163,
+      "slot": 132,
+      "en": "Oh, really? Well, it IS my show. What do you expect?",
+      "flat": 133
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 154,
+      "slot": 150,
+      "en": "Mirako-kun... Confidence is good, but we really can't afford any mistakes here. Your future's riding on this concert.",
+      "display": 167,
+      "flat": 151
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 163,
+      "slot": 137,
+      "en": "I know. I can't hang around a bunch of guys forever. I'll knock it out of the park and from then on, I'm going solo.",
+      "flat": 138
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 155,
+      "slot": 110,
+      "en": "Hey! I've been sitting here listening to you spout this crap long enough!",
+      "display": 156,
+      "flat": 111
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 168,
+      "slot": 152,
+      "en": "Getting all excited about yourself like that. What's wrong with you?",
+      "display": 169,
+      "flat": 153
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 163,
+      "slot": 144,
+      "en": "What? I didn't invite you guys."
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 154,
+      "slot": 108,
+      "en": "H-hey, don't say that! You're all in the same group. I invited them because I thought they might have some ideas for your solo show.",
+      "display": 167,
+      "flat": 109
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 171,
+      "slot": 113,
+      "en": "Doesn't look like he wants our input, boss.",
+      "display": 172,
+      "flat": 114
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 163,
+      "slot": 119,
+      "en": "Exactly. Why would I take advice from guys who aren't as popular as me?",
+      "flat": 120
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 155,
+      "slot": 139,
+      "en": "What the hell did you say?!",
+      "display": 156
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 163,
+      "slot": 125,
+      "en": "It's true, isn't it? Most FroBlue fans come to see me. I'm the most popular and the most talented.",
+      "flat": 126
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 163,
+      "slot": 140,
+      "en": "Once I go solo, you're finished. ...Better cash in while you can.",
+      "flat": 141
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 155,
+      "slot": 115,
+      "en": "You little... That's enough outta you!!",
+      "display": 156
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 168,
+      "slot": 129,
+      "en": "Hey, don't hit him! We'll be in real trouble!",
+      "display": 169
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 163,
+      "slot": 131,
+      "en": "Heh. I don't mind."
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 165,
+      "slot": 135,
+      "en": "Leave it. He's a kickboxer. You'll just get your ass kicked.",
+      "display": 166,
+      "flat": 136
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 154,
+      "slot": 134,
+      "en": "Come on, everyone. Let's keep this civil.",
+      "display": 167
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 155,
+      "slot": 112,
+      "en": "Damn it! I'm done with this!",
+      "display": 156
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 168,
+      "slot": 107,
+      "en": "Hey, wait up!",
+      "display": 169
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 171,
+      "slot": 105,
+      "en": "...We're heading home for the day, boss.",
+      "display": 172,
+      "flat": 106
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 165,
+      "slot": 145,
+      "en": "Excuse us...",
+      "display": 166
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 163,
+      "slot": 116,
+      "en": "Finally, some peace and quiet."
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 154,
+      "slot": 127,
+      "en": "Mirako-kun, that was a bit much, even for you...",
+      "display": 167,
+      "flat": 128
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 163,
+      "slot": 117,
+      "en": "Then why don't you go smooth things over, Makita-san?",
+      "flat": 118
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 154,
+      "slot": 130,
+      "en": "Sigh... All right.",
+      "display": 167
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 163,
+      "slot": 104,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 163,
+      "slot": 142,
+      "en": "All those years together and this is what it comes to. There's no such thing as friendship.",
+      "flat": 143
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 163,
+      "slot": 148,
+      "en": "Time that kid learned that, too. Now, how should I go about it...?",
+      "flat": 149
+    }
+  ]
+}

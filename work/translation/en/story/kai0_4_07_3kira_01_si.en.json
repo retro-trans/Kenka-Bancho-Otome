@@ -1,0 +1,53 @@
+{
+  "name": "kai0_4_07_3kira_01_si.ks",
+  "offset": 66923,
+  "head": 672,
+  "size": 12340,
+  "count": 334,
+  "tag": "0xf3f11f50b4cadaa6",
+  "source_sha256": "8e2aa91dc731ed5af806f0cf18f22cd5015d406e06b4533803b118945fe52bbd",
+  "labels": {
+    "317": "Kira"
+  },
+  "rows": [
+    {
+      "id": "repstart.001",
+      "speaker": 256,
+      "slot": 304,
+      "en": "Hi, Kira-senpai."
+    },
+    {
+      "id": "repstart.002",
+      "speaker": 317,
+      "slot": 298,
+      "en": "Hey. It's unusual to see you alone."
+    },
+    {
+      "id": "repstart.003",
+      "speaker": 256,
+      "slot": 299,
+      "en": "Huh? Do you always picture me with Totomaru and the others?",
+      "flat": 300
+    },
+    {
+      "id": "repstart.004",
+      "speaker": 317,
+      "slot": 301,
+      "en": "You're close. They even came along for our fight.",
+      "flat": 302
+    },
+    {
+      "id": "repstart.005",
+      "speaker": 256,
+      "slot": 303,
+      "en": "Oh, right, they did."
+    },
+    {
+      "id": "repstart.006",
+      "speaker": 256,
+      "slot": 332,
+      "en": "(His expression seems softer than it used to be. Maybe I'll talk to him a little longer.)",
+      "flat": 333
+    }
+  ]
+}

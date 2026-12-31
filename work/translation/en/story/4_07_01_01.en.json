@@ -1,0 +1,114 @@
+{
+  "name": "4_07_01_01.ks",
+  "offset": 23677,
+  "head": 241,
+  "size": 3499,
+  "count": 119,
+  "tag": "0x2ed0a5cf06402c3a",
+  "source_sha256": "0a77eccc9b0b1911b69752f907e9e6af19cd44368ac8f76465d6a413e6889de8",
+  "labels": {
+    "112": "Hikaru",
+    "102": "Sakaguchi"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 112,
+      "slot": 97,
+      "en": "July already, huh... It's getting hotter by the day. Perfect ice cream weather.",
+      "flat": 98
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 102,
+      "slot": 88,
+      "en": "Then I'll have something cold ready for dessert tonight.",
+      "flat": 89
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 112,
+      "slot": 93,
+      "en": "Hehe, sounds good. Pick out something nice.",
+      "flat": 94
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 102,
+      "slot": 92,
+      "en": "Of course. Leave it to me."
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 68,
+      "slot": 116,
+      "en": "(July already... I've actually been going to Shishiku for three whole months. It feels so strange.)",
+      "flat": 117
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 112,
+      "slot": 83,
+      "en": "Oh, but whether YOU get dessert depends on how much you get done today.",
+      "flat": 84
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 68,
+      "slot": 86,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 112,
+      "slot": 99,
+      "en": "You said you still haven't taken over the second year, right? At least dig up some information before the weekend.",
+      "flat": 100
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 112,
+      "slot": 95,
+      "en": "Blink and it'll be summer break. Go wrap it up, will you?",
+      "flat": 96
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 68,
+      "slot": 87,
+      "en": "Y-you make it sound like something I can do in my spare time..."
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 112,
+      "slot": 90,
+      "en": "Well, that's your mission, isn't it? You know what happens if you fail, right?",
+      "flat": 91
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 68,
+      "slot": 85,
+      "en": "Ugh, yes..."
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 68,
+      "slot": 118,
+      "en": "(Hikaru's as demanding as ever.)"
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 68,
+      "slot": 113,
+      "en": "(But I still haven't managed to meet this Mirako-senpai. He hasn't even been coming to school.)",
+      "flat": 114
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 68,
+      "slot": 115,
+      "en": "(How am I supposed to find him...?)"
+    }
+  ]
+}

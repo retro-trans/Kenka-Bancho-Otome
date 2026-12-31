@@ -1,0 +1,181 @@
+{
+  "name": "4_07_05_03.ks",
+  "offset": 39532,
+  "head": 321,
+  "size": 5685,
+  "count": 159,
+  "tag": "0x92a018230de2c763",
+  "source_sha256": "1028f4ba1b586f29577e40ccd6f315c6becbf6c9b83a8c03809e7568104780e0",
+  "labels": {
+    "143": "Sakaguchi"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 87,
+      "slot": 125,
+      "en": "...And that's what happened. Mirako-senpai's pretty much convinced I'm a girl.",
+      "flat": 126
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 143,
+      "slot": 134,
+      "en": "Pretty much convinced?"
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 87,
+      "slot": 133,
+      "en": "Pretty much convinced."
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 143,
+      "slot": 131,
+      "en": "I see. Trouble already, just when you thought you'd taken over the second year.",
+      "flat": 132
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 87,
+      "slot": 127,
+      "en": "Wh-what should I do, Sakaguchi-san?! At this rate he's going to find out I'm a girl!",
+      "flat": 128
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 87,
+      "slot": 121,
+      "en": "Then I'll lose my spot at the top and end up out on the street!",
+      "flat": 122
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 143,
+      "slot": 107,
+      "en": "Young Miss..."
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 143,
+      "slot": 108,
+      "en": "I won't let that happen to you! Leave it to me.",
+      "flat": 109
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 143,
+      "slot": 129,
+      "en": "Why, all it takes to quiet a kid down is to snatch him up and give him a little tune-up.",
+      "flat": 130
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 87,
+      "slot": 112,
+      "en": "A-a tune-up...?"
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 87,
+      "slot": 155,
+      "en": "(I have no idea what he means, but that sounded an awful lot like real yakuza talk...!)",
+      "flat": 156
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 143,
+      "slot": 110,
+      "en": "I'll tell him to stay away from you, Young Miss. The nerve of that flashy little pop star...",
+      "flat": 111
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 143,
+      "slot": 115,
+      "en": "And then he goes and steals the young master's heart! I'll never forgive you, Mirako!!",
+      "flat": 116
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 87,
+      "slot": 140,
+      "en": "This is personal?!"
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 87,
+      "slot": 113,
+      "en": "L-let's keep you out of it, Sakaguchi-san! Anything else? Any other ideas?!",
+      "flat": 114
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 143,
+      "slot": 137,
+      "en": "Something else? Well, the quickest way might be to prove you're a man with your fists, like you did with Kira.",
+      "flat": 138
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 87,
+      "slot": 123,
+      "en": "But... Mirako-senpai won't fight me one-on-one.",
+      "flat": 124
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 87,
+      "slot": 135,
+      "en": "He doesn't seem to care about being on top or how strong he is... He just handed the spot over.",
+      "flat": 136
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 143,
+      "slot": 119,
+      "en": "Weren't Konparu and Kira the same way? You managed to work things out with them, didn't you?",
+      "flat": 120
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 87,
+      "slot": 141,
+      "en": "!"
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 143,
+      "slot": 117,
+      "en": "Then I'm sure you'll be fine this time, too. You can do it, Young Miss.",
+      "flat": 118
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 87,
+      "slot": 139,
+      "en": "Sakaguchi-san... Thank you!"
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 87,
+      "slot": 154,
+      "en": "(He's right. I have to find a way this time, too.)"
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 87,
+      "slot": 152,
+      "en": "(Okay, I'll figure out how to get Mirako-senpai to fight me!)",
+      "flat": 153
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 87,
+      "slot": 157,
+      "en": "(I'm done fighting the second-years. All that's left is to take on the third-years!)",
+      "flat": 158
+    }
+  ]
+}

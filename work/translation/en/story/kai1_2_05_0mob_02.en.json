@@ -1,0 +1,65 @@
+{
+  "name": "kai1_2_05_0mob_02.ks",
+  "offset": 62881,
+  "head": 648,
+  "size": 12053,
+  "count": 322,
+  "tag": "0x5b58f80cd5d7342f",
+  "source_sha256": "15df2471e083ebaf965e40fbcea7e43456cfebc31734e351aac5bec8030a80ee",
+  "labels": {
+    "320": "1st Year C",
+    "321": "1st Year D"
+  },
+  "rows": [
+    {
+      "id": "repstart.001",
+      "speaker": 243,
+      "slot": 317,
+      "en": "(Oh, there are some other first-years.)"
+    },
+    {
+      "id": "talk.001",
+      "speaker": 320,
+      "slot": 290,
+      "en": "This pin hunt's a damn joke. And Ushimata, of all schools?",
+      "flat": 291
+    },
+    {
+      "id": "talk.002",
+      "speaker": 321,
+      "slot": 292,
+      "en": "Can't believe even the likes of Ushimata are picking a fight with Shishiku."
+    },
+    {
+      "id": "talk.003",
+      "speaker": 320,
+      "slot": 289,
+      "en": "Course they don't take us seriously. Look who's on top."
+    },
+    {
+      "id": "talk.004",
+      "speaker": 321,
+      "slot": 287,
+      "en": "Hey, I haven't accepted him as our leader yet."
+    },
+    {
+      "id": "talk.005",
+      "speaker": 320,
+      "slot": 288,
+      "en": "Well, let's see how he handles this."
+    },
+    {
+      "id": "talk.006",
+      "speaker": 321,
+      "slot": 286,
+      "en": "Yeah. If he screws up, I'm coming for his head!"
+    },
+    {
+      "id": "talk.007",
+      "speaker": 243,
+      "slot": 318,
+      "en": "(So that's how everyone feels. I'd better put a stop to this soon...)",
+      "flat": 319
+    }
+  ]
+}

@@ -1,0 +1,1974 @@
+{
+  "name": "toto_02_02_love.ks",
+  "offset": 605952,
+  "head": 1706,
+  "size": 51517,
+  "count": 851,
+  "tag": "0xa9732a6d64fd258c",
+  "source_sha256": "811449e1ec65522a3c25c62c3d24f8ea177954ac7c2b3478498b2028b1c717d0",
+  "labels": {
+    "790": "Konparu",
+    "787": "Minowa",
+    "843": "1st Year A",
+    "844": "1st Year B",
+    "845": "1st Year C",
+    "846": "1st Year D",
+    "847": "1st Year E",
+    "793": "Hikaru",
+    "768": "Sakaguchi",
+    "789": "Hebikawa",
+    "848": "2nd Year A",
+    "849": "2nd Year B",
+    "850": "2nd Year C",
+    "780": "Mirako",
+    "767": "Kira",
+    "777": "Minowa's Dad",
+    "786": "Mr. Minowa"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 790,
+      "slot": 577,
+      "en": "Hikaru, can I borrow your dictionary after this? I've got English next period and I forgot mine.",
+      "flat": 578
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 135,
+      "slot": 378,
+      "en": "Oh, sure. Go ahead."
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 787,
+      "slot": 344,
+      "en": "......"
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 790,
+      "slot": 402,
+      "en": "I also brought that recording of the match you wanted. I'll give it to you when I get the dictionary.",
+      "flat": 403
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 135,
+      "slot": 613,
+      "en": "O-Okay."
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 787,
+      "slot": 344,
+      "en": "......"
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 790,
+      "slot": 358,
+      "en": "...Sigh. Hey, Totomaru. Quit making that face. You're making me uncomfortable.",
+      "flat": 359
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 135,
+      "slot": 706,
+      "en": "Totomaru... Did you get nowhere talking to your dad about studying abroad?",
+      "flat": 707
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 787,
+      "slot": 345,
+      "en": "...Yeah, he pretty much ignores everything I say. Turns out it's basically a transfer. He wants me overseas for the rest of high school. It's insane.",
+      "flat": 346
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 787,
+      "slot": 720,
+      "en": "Yesterday we went around in circles for HOURS, and then he comes out with some crap like, \"If that's how it is, I have other ways.\"",
+      "flat": 721
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 135,
+      "slot": 511,
+      "en": "That sounds rough..."
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 787,
+      "slot": 519,
+      "en": "Aaargh, dammit! Sorry... I know I shouldn't take it out on you guys.",
+      "flat": 520
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 787,
+      "slot": 631,
+      "en": "I'm gonna go cool my head."
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 135,
+      "slot": 688,
+      "en": "Is Totomaru going to be okay...? He's been on edge all the time lately.",
+      "flat": 689
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 790,
+      "slot": 554,
+      "en": "At the end of the day, it's a family matter. Hard for us to get involved.",
+      "flat": 555
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 135,
+      "slot": 421,
+      "en": "Yeah... But I can see where Totomaru and his dad are both coming from.",
+      "flat": 422
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 135,
+      "slot": 741,
+      "en": "It's frustrating just watching from the sidelines... I know I shouldn't jump in without thinking, but...",
+      "flat": 742
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 790,
+      "slot": 663,
+      "en": "Just so we're clear, you're not planning to encourage Totomaru to go abroad, are you?",
+      "flat": 664
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 135,
+      "slot": 447,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 790,
+      "slot": 461,
+      "en": "Do you want Totomaru to stay?"
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 790,
+      "slot": 505,
+      "en": "Or do you want to talk him into going, like his father asked? Which is it?",
+      "flat": 506
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 135,
+      "slot": 375,
+      "en": "Oh..."
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 135,
+      "slot": 806,
+      "en": "(Now that he asks... What do I want?)"
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 135,
+      "slot": 594,
+      "en": "I-I..."
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 790,
+      "slot": 699,
+      "en": "And before you answer, don't go thinking about how everyone else feels.",
+      "flat": 700
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 135,
+      "slot": 447,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 790,
+      "slot": 671,
+      "en": "I'm asking what YOU want. Forget Totomaru and his father for a minute.",
+      "flat": 672
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 135,
+      "slot": 754,
+      "en": "What I want..."
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 790,
+      "slot": 541,
+      "en": "Well?"
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 135,
+      "slot": 675,
+      "en": "I... want to be with Totomaru. I understand how his dad feels, but I don't want him to go abroad.",
+      "flat": 676
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 790,
+      "slot": 559,
+      "en": "Then what's wrong with at least telling him honestly how you feel?",
+      "flat": 560
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 790,
+      "slot": 459,
+      "en": "You're Totomaru's friend. You aren't his father's friend.",
+      "flat": 460
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 790,
+      "slot": 457,
+      "en": "Just knowing you're looking out for him should give Totomaru some courage. Tell him while you can, so you won't regret it later.",
+      "flat": 458
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 135,
+      "slot": 748,
+      "en": "...You're amazing, Konparu-kun. I feel better already.",
+      "flat": 749
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 790,
+      "slot": 533,
+      "en": "It's nothing. Anyone could've told you that."
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 135,
+      "slot": 485,
+      "en": "You think so? Well, it meant a lot to me."
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 843,
+      "slot": 452,
+      "en": "Hey, it's Konparu and Hikaru-kun. You guys having some big, serious talk over here?",
+      "flat": 453
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 135,
+      "slot": 750,
+      "en": "Oh! No, nothing like that."
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 844,
+      "slot": 657,
+      "en": "Really? Oh, were you talking about what's coming up?",
+      "flat": 658
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 135,
+      "slot": 444,
+      "en": "Huh? What's coming up?"
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 844,
+      "slot": 651,
+      "en": "Valentine's Day, obviously. The worst day of the year. Nothing but misery for us guys at all-boys schools...",
+      "flat": 652
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 843,
+      "slot": 487,
+      "en": "Yeah, we were just saying it'll probably be Mom and nobody else again this year. Though it's been that way since middle school for me.",
+      "flat": 488
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 790,
+      "slot": 466,
+      "en": "How stupid. That's what you were talking about?",
+      "flat": 467
+    },
+    {
+      "id": "dummy1.044",
+      "speaker": 843,
+      "slot": 439,
+      "en": "Come on, Konparu, what are you saying? A girl gives you chocolate and tells you she loves you! That's every guy's dream!",
+      "flat": 440
+    },
+    {
+      "id": "dummy1.045",
+      "speaker": 135,
+      "slot": 807,
+      "en": "(Oh, right... It's February. Valentine's Day is coming up. I guess it's rough going to a boys' school and getting no chocolate...)",
+      "flat": 808
+    },
+    {
+      "id": "dummy1.046",
+      "speaker": 843,
+      "slot": 567,
+      "en": "Sigh... Can't we get some girls to come to Shishiku, just for the 14th?",
+      "flat": 568
+    },
+    {
+      "id": "dummy1.047",
+      "speaker": 844,
+      "slot": 649,
+      "en": "Are you stupid...? Chocolate doesn't exactly go with a school full of guys like us anyway.",
+      "flat": 650
+    },
+    {
+      "id": "dummy1.048",
+      "speaker": 843,
+      "slot": 486,
+      "en": "You think? Oh, but hey--"
+    },
+    {
+      "id": "dummy1.049",
+      "speaker": 135,
+      "slot": 816,
+      "en": "(Chocolate, huh... I'd love to take the chance to give some to everyone who's helped me, as a thank-you.)",
+      "flat": 817
+    },
+    {
+      "id": "dummy1.050",
+      "speaker": 135,
+      "slot": 834,
+      "en": "(But maybe Totomaru's got too much on his mind? Oh, more importantly, now he knows I'm a girl, would it be weird if I gave him some?)",
+      "flat": 835
+    },
+    {
+      "id": "dummy1.051",
+      "speaker": 135,
+      "slot": 836,
+      "en": "(I'm sure he only sees me as a friend. Still, I want to do something for him.)",
+      "flat": 837
+    },
+    {
+      "id": "dummy1.052",
+      "speaker": 135,
+      "slot": 599,
+      "en": "Well, I don't think anyone would get mad about giving out chocolate...",
+      "flat": 600
+    },
+    {
+      "id": "dummy1.053",
+      "speaker": 844,
+      "slot": 450,
+      "en": "Oh, seriously?! Then we'll go ahead and spread the word!",
+      "flat": 451
+    },
+    {
+      "id": "dummy1.054",
+      "speaker": 135,
+      "slot": 447,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.055",
+      "speaker": 843,
+      "slot": 579,
+      "en": "We heard you loud and clear, Hikaru-kun! You've got something to look forward to!",
+      "flat": 580
+    },
+    {
+      "id": "dummy1.056",
+      "speaker": 135,
+      "slot": 445,
+      "en": "Huh? Wait, what do I have to look forward to?!"
+    },
+    {
+      "id": "dummy1.057",
+      "speaker": 790,
+      "slot": 571,
+      "en": "Sigh. What an idiot. Totomaru's one thing, but you're an idiot, too.",
+      "flat": 572
+    },
+    {
+      "id": "dummy1.058",
+      "speaker": 135,
+      "slot": 415,
+      "en": "Ugh... All I did was get lost in thought for a minute."
+    },
+    {
+      "id": "dummy1.059",
+      "speaker": 790,
+      "slot": 398,
+      "en": "That's what you get for agreeing to their Valentine's Day event.",
+      "flat": 399
+    },
+    {
+      "id": "dummy1.060",
+      "speaker": 135,
+      "slot": 653,
+      "en": "A Valentine's Day event? I didn't agree to anything.",
+      "flat": 654
+    },
+    {
+      "id": "dummy1.061",
+      "speaker": 790,
+      "slot": 374,
+      "en": "...You really weren't listening?"
+    },
+    {
+      "id": "dummy1.062",
+      "speaker": 790,
+      "slot": 661,
+      "en": "They said if they couldn't get chocolate from girls, they could at least give it to each other. You told them that was fine, remember?",
+      "flat": 662
+    },
+    {
+      "id": "dummy1.063",
+      "speaker": 135,
+      "slot": 442,
+      "en": "What?! Is that what they were talking about?!"
+    },
+    {
+      "id": "dummy1.064",
+      "speaker": 790,
+      "slot": 393,
+      "en": "Yeah. This is definitely going to be a pain."
+    },
+    {
+      "id": "dummy1.065",
+      "speaker": 135,
+      "slot": 429,
+      "en": "Oh... Now I'm really worried..."
+    },
+    {
+      "id": "dummy1.066",
+      "speaker": 135,
+      "slot": 812,
+      "en": "(D-Don't tell me this is what they were talking about the other day...?)",
+      "flat": 813
+    },
+    {
+      "id": "dummy1.067",
+      "speaker": 790,
+      "slot": 703,
+      "en": "They put it on the bulletin board...? They're going all out with this.",
+      "flat": 704
+    },
+    {
+      "id": "dummy1.068",
+      "speaker": 843,
+      "slot": 471,
+      "en": "Step right up, everyone! Take a good look! With Hikaru Onigashima's official seal of approval, the 14th of this month is Manly Valentine's Day!",
+      "flat": 472
+    },
+    {
+      "id": "dummy1.069",
+      "speaker": 844,
+      "slot": 678,
+      "en": "Everyone bring chocolate and give it to the guys you think have real guts!",
+      "flat": 679
+    },
+    {
+      "id": "dummy1.070",
+      "speaker": 843,
+      "slot": 730,
+      "en": "Here at Shishiku, it's the strong, cool guys who get all the love! Am I right, boys?!",
+      "flat": 731
+    },
+    {
+      "id": "dummy1.071",
+      "speaker": 135,
+      "slot": 801,
+      "en": "(Wow... That's Shishiku for you. They turned a cute little event into a terrifying spectacle overnight!)",
+      "flat": 802
+    },
+    {
+      "id": "dummy1.072",
+      "speaker": 845,
+      "slot": 478,
+      "en": "Awesome! Says you can bring as many chocolates as you want!",
+      "flat": 479
+    },
+    {
+      "id": "dummy1.073",
+      "speaker": 846,
+      "slot": 734,
+      "en": "A lifeline for guys at a boys' school, huh?! Guess I'll go buy a whole box of chocolate bars!",
+      "flat": 735
+    },
+    {
+      "id": "dummy1.074",
+      "speaker": 847,
+      "slot": 416,
+      "en": "Sniff... Now I can take Mom's chocolate without bursting into tears!",
+      "flat": 417
+    },
+    {
+      "id": "dummy1.075",
+      "speaker": 790,
+      "slot": 646,
+      "en": "I can't believe they're getting this excited over chocolate..."
+    },
+    {
+      "id": "dummy1.076",
+      "speaker": 135,
+      "slot": 544,
+      "en": "Well, what's the harm? They're having fun.",
+      "flat": 545
+    },
+    {
+      "id": "dummy1.077",
+      "speaker": 790,
+      "slot": 665,
+      "en": "You make it sound like it doesn't concern you. Under those rules, won't you be pretty popular?",
+      "flat": 666
+    },
+    {
+      "id": "dummy1.078",
+      "speaker": 135,
+      "slot": 753,
+      "en": "M-Me?!"
+    },
+    {
+      "id": "dummy1.079",
+      "speaker": 135,
+      "slot": 838,
+      "en": "(Am I going to get a ton of chocolate from boys? I'm not sure how I feel about that...)",
+      "flat": 839
+    },
+    {
+      "id": "dummy1.080",
+      "speaker": 787,
+      "slot": 563,
+      "en": "What's all the noise about?"
+    },
+    {
+      "id": "dummy1.081",
+      "speaker": 843,
+      "slot": 454,
+      "en": "Oh, Totomaru! Perfect timing! Check this out!",
+      "flat": 455
+    },
+    {
+      "id": "dummy1.082",
+      "speaker": 787,
+      "slot": 728,
+      "en": "Manly Valentine's Day? Wow, you guys are going all out.",
+      "flat": 729
+    },
+    {
+      "id": "dummy1.083",
+      "speaker": 843,
+      "slot": 630,
+      "en": "You're in, too, right?!"
+    },
+    {
+      "id": "dummy1.084",
+      "speaker": 787,
+      "slot": 588,
+      "en": "Huh. I get the idea, but is getting chocolate really the whole point?",
+      "flat": 589
+    },
+    {
+      "id": "dummy1.085",
+      "speaker": 787,
+      "slot": 468,
+      "en": "I mean, doesn't it kinda defeat the purpose if it's not from a girl?",
+      "flat": 469
+    },
+    {
+      "id": "dummy1.086",
+      "speaker": 843,
+      "slot": 757,
+      "en": "!!"
+    },
+    {
+      "id": "dummy1.087",
+      "speaker": 844,
+      "slot": 757,
+      "en": "!!"
+    },
+    {
+      "id": "dummy1.088",
+      "speaker": 845,
+      "slot": 531,
+      "en": "I-Idiot! That's where your imagination comes in! We can't call it off now!",
+      "flat": 532
+    },
+    {
+      "id": "dummy1.089",
+      "speaker": 790,
+      "slot": 714,
+      "en": "You mean I have to imagine Totomaru as a girl? ...Totoko? That's disgusting.",
+      "flat": 715
+    },
+    {
+      "id": "dummy1.090",
+      "speaker": 787,
+      "slot": 621,
+      "en": "What, Totoko? Sounds like a girl with a catchy name to me. Hey, who are you calling disgusting?!",
+      "flat": 622
+    },
+    {
+      "id": "dummy1.091",
+      "speaker": 846,
+      "slot": 425,
+      "en": "Hmm, in that case I'd rather go with Konparu. He made a cute cheerleader.",
+      "flat": 426
+    },
+    {
+      "id": "dummy1.092",
+      "speaker": 790,
+      "slot": 758,
+      "en": "What?! Don't bring that up again!"
+    },
+    {
+      "id": "dummy1.093",
+      "speaker": 787,
+      "slot": 591,
+      "en": "Pfft! Then you can be Takako-chan!",
+      "flat": 592
+    },
+    {
+      "id": "dummy1.094",
+      "speaker": 790,
+      "slot": 727,
+      "en": "I'll kill you!"
+    },
+    {
+      "id": "dummy1.095",
+      "speaker": 135,
+      "slot": 797,
+      "en": "(Oh. Totomaru hasn't smiled much lately, but he looks like he's having fun now... He really does love goofing off with everyone.)",
+      "flat": 798
+    },
+    {
+      "id": "dummy1.096",
+      "speaker": 135,
+      "slot": 794,
+      "en": "(...That's it! Now that it's a school event, maybe I can give him chocolate without it being weird.)",
+      "flat": 795
+    },
+    {
+      "id": "dummy1.097",
+      "speaker": 135,
+      "slot": 799,
+      "en": "(We've been talking even less about studying abroad since then. This could be a good chance to bring it up.)",
+      "flat": 800
+    },
+    {
+      "id": "dummy1.098",
+      "speaker": 135,
+      "slot": 803,
+      "en": "(I want to stay with him. I want us to find a way to win his dad over together...)",
+      "flat": 804
+    },
+    {
+      "id": "dummy1.099",
+      "speaker": 135,
+      "slot": 809,
+      "en": "(I'm going to tell him exactly how I feel.)"
+    },
+    {
+      "id": "dummy1.100",
+      "speaker": 135,
+      "slot": 614,
+      "en": "Wow, what a crowd..."
+    },
+    {
+      "id": "dummy1.101",
+      "speaker": 135,
+      "slot": 818,
+      "en": "(I just came to buy chocolate, and the energy in here is incredible! Is the Valentine's sale like this every year?)",
+      "flat": 819
+    },
+    {
+      "id": "dummy1.102",
+      "speaker": 135,
+      "slot": 820,
+      "en": "(I never had friends to give chocolate to in middle school... I had no idea.)",
+      "flat": 821
+    },
+    {
+      "id": "dummy1.103",
+      "speaker": 793,
+      "slot": 410,
+      "en": "Huh? What are you doing here? Shopping for Valentine's Day?",
+      "flat": 411
+    },
+    {
+      "id": "dummy1.104",
+      "speaker": 135,
+      "slot": 583,
+      "en": "Hikaru! I could ask you the same thing. What are you shopping for?",
+      "flat": 584
+    },
+    {
+      "id": "dummy1.105",
+      "speaker": 793,
+      "slot": 695,
+      "en": "Chocolate to hand out at school, obviously. You don't think a bunch of girls with a sweet tooth would let this pass, do you?",
+      "flat": 696
+    },
+    {
+      "id": "dummy1.106",
+      "speaker": 793,
+      "slot": 684,
+      "en": "I have to get chocolate for my friends, courtesy chocolate, the works. Oh, and fan chocolate, too.",
+      "flat": 685
+    },
+    {
+      "id": "dummy1.107",
+      "speaker": 135,
+      "slot": 656,
+      "en": "Fan chocolate?"
+    },
+    {
+      "id": "dummy1.108",
+      "speaker": 793,
+      "slot": 518,
+      "en": "Yep! For Mirako-kun!"
+    },
+    {
+      "id": "dummy1.109",
+      "speaker": 135,
+      "slot": 385,
+      "en": "Oh, I see... For your favorite idol.",
+      "flat": 386
+    },
+    {
+      "id": "dummy1.110",
+      "speaker": 793,
+      "slot": 550,
+      "en": "I'm surprised you're buying chocolate, though. Don't tell me you've got a crush on someone.",
+      "flat": 551
+    },
+    {
+      "id": "dummy1.111",
+      "speaker": 135,
+      "slot": 441,
+      "en": "What?! W-Well..."
+    },
+    {
+      "id": "dummy1.112",
+      "speaker": 793,
+      "slot": 368,
+      "en": "...No way. Seriously? You? When you seem so incredibly clueless about that stuff?",
+      "flat": 369
+    },
+    {
+      "id": "dummy1.113",
+      "speaker": 135,
+      "slot": 480,
+      "en": "Y-You don't have to put it like that."
+    },
+    {
+      "id": "dummy1.114",
+      "speaker": 793,
+      "slot": 521,
+      "en": "But you are clueless. You're sure it's not just a passing fancy?",
+      "flat": 522
+    },
+    {
+      "id": "dummy1.115",
+      "speaker": 135,
+      "slot": 743,
+      "en": "It's not! But I'm not going to confess my feelings or anything. Shishiku's having an event, so I wanted to give him some as a thank-you.",
+      "flat": 744
+    },
+    {
+      "id": "dummy1.116",
+      "speaker": 135,
+      "slot": 404,
+      "en": "And he's been down lately, so I thought maybe I could make him smile a little...",
+      "flat": 405
+    },
+    {
+      "id": "dummy1.117",
+      "speaker": 793,
+      "slot": 586,
+      "en": "Hmm... Well, why not? Now that that's settled, we've got shopping to do! Come on, we're hitting the make-your-own section!",
+      "flat": 587
+    },
+    {
+      "id": "dummy1.118",
+      "speaker": 135,
+      "slot": 701,
+      "en": "Homemade chocolate? Isn't that setting the bar a little high for my first try...?",
+      "flat": 702
+    },
+    {
+      "id": "dummy1.119",
+      "speaker": 793,
+      "slot": 692,
+      "en": "You'll be fine! We've got Sakaguchi to help. We'll make it work!",
+      "flat": 693
+    },
+    {
+      "id": "dummy1.120",
+      "speaker": 135,
+      "slot": 397,
+      "en": "Ahhh, wait for me!"
+    },
+    {
+      "id": "dummy1.121",
+      "speaker": 768,
+      "slot": 464,
+      "en": "Well done, Young Miss. Tomorrow's the big day! Valentine's Day!",
+      "flat": 465
+    },
+    {
+      "id": "dummy1.122",
+      "speaker": 135,
+      "slot": 573,
+      "en": "Yes, thank you for letting me use the kitchen.",
+      "flat": 574
+    },
+    {
+      "id": "dummy1.123",
+      "speaker": 768,
+      "slot": 413,
+      "en": "Not at all! The two of you looked absolutely divine in your aprons, too!",
+      "flat": 414
+    },
+    {
+      "id": "dummy1.124",
+      "speaker": 135,
+      "slot": 376,
+      "en": "Ah, ha ha... Did we?"
+    },
+    {
+      "id": "dummy1.125",
+      "speaker": 793,
+      "slot": 611,
+      "en": "Okay, all wrapped! Ugh, I'm sleepy... I really need to get to bed.",
+      "flat": 612
+    },
+    {
+      "id": "dummy1.126",
+      "speaker": 135,
+      "slot": 436,
+      "en": "Um, then is it okay if I give you these now? I know it's a day early.",
+      "flat": 437
+    },
+    {
+      "id": "dummy1.127",
+      "speaker": 793,
+      "slot": 446,
+      "en": "Huh? For me?"
+    },
+    {
+      "id": "dummy1.128",
+      "speaker": 768,
+      "slot": 449,
+      "en": "F-For me, too?!"
+    },
+    {
+      "id": "dummy1.129",
+      "speaker": 135,
+      "slot": 497,
+      "en": "Well... We met under pretty strange circumstances, but now I'm really grateful to you both. So this is my thank-you chocolate.",
+      "flat": 498
+    },
+    {
+      "id": "dummy1.130",
+      "speaker": 768,
+      "slot": 462,
+      "en": "Young Miss!! Thank you so much!",
+      "flat": 463
+    },
+    {
+      "id": "dummy1.131",
+      "speaker": 135,
+      "slot": 618,
+      "en": "Ah! Sakaguchi-san, I can't breathe!"
+    },
+    {
+      "id": "dummy1.132",
+      "speaker": 768,
+      "slot": 512,
+      "en": "How can I help hugging you after hearing that?! You're happy, too, aren't you, Young Master?",
+      "flat": 514
+    },
+    {
+      "id": "dummy1.133",
+      "speaker": 793,
+      "slot": 366,
+      "en": "...Well, yeah. It is from my little twin sister, after all.",
+      "flat": 367
+    },
+    {
+      "id": "dummy1.134",
+      "speaker": 793,
+      "slot": 537,
+      "en": "Actually, why don't you call it \"family chocolate\" instead of \"thank-you chocolate\"?",
+      "flat": 538
+    },
+    {
+      "id": "dummy1.135",
+      "speaker": 135,
+      "slot": 576,
+      "en": "Hikaru..."
+    },
+    {
+      "id": "dummy1.136",
+      "speaker": 793,
+      "slot": 603,
+      "en": "Geez, don't make me say embarrassing things like that. Make sure you give him his tomorrow, too.",
+      "flat": 604
+    },
+    {
+      "id": "dummy1.137",
+      "speaker": 135,
+      "slot": 424,
+      "en": "I will!"
+    },
+    {
+      "id": "dummy1.138",
+      "speaker": 843,
+      "slot": 626,
+      "en": "Hey, Hikaru-kun! Happy Valentine's Day!",
+      "flat": 627
+    },
+    {
+      "id": "dummy1.139",
+      "speaker": 844,
+      "slot": 648,
+      "en": "Happy Valentine's Daaay!"
+    },
+    {
+      "id": "dummy1.140",
+      "speaker": 845,
+      "slot": 593,
+      "en": "Here, take this!"
+    },
+    {
+      "id": "dummy1.141",
+      "speaker": 135,
+      "slot": 377,
+      "en": "Th-Thanks."
+    },
+    {
+      "id": "dummy1.142",
+      "speaker": 843,
+      "slot": 609,
+      "en": "You're amazing, Hikaru-kun. You've already got both hands full of chocolate!",
+      "flat": 610
+    },
+    {
+      "id": "dummy1.143",
+      "speaker": 135,
+      "slot": 490,
+      "en": "Yeah... Everyone crowded around me the minute I got here. It really surprised me.",
+      "flat": 491
+    },
+    {
+      "id": "dummy1.144",
+      "speaker": 844,
+      "slot": 637,
+      "en": "I even put up signs on my desk and locker saying \"Please feed me,\" and I still haven't gotten a thing...",
+      "flat": 638
+    },
+    {
+      "id": "dummy1.145",
+      "speaker": 845,
+      "slot": 590,
+      "en": "Pfft! That's so lame!"
+    },
+    {
+      "id": "dummy1.146",
+      "speaker": 843,
+      "slot": 418,
+      "en": "Shut up. All anybody's given you is chocolate coins.",
+      "flat": 419
+    },
+    {
+      "id": "dummy1.147",
+      "speaker": 845,
+      "slot": 619,
+      "en": "Well, guess we'll join the battle for the chocolate bars. I hear the lady at the school store's got some for us.",
+      "flat": 620
+    },
+    {
+      "id": "dummy1.148",
+      "speaker": 135,
+      "slot": 805,
+      "en": "(I-It's chaos already...)"
+    },
+    {
+      "id": "dummy1.149",
+      "speaker": 789,
+      "slot": 448,
+      "en": "Hey, Hikaru. Popular as ever, huh?"
+    },
+    {
+      "id": "dummy1.150",
+      "speaker": 135,
+      "slot": 739,
+      "en": "Snake-kun! You've got a whole paper bag there. Looks like you've gotten quite a few yourself.",
+      "flat": 740
+    },
+    {
+      "id": "dummy1.151",
+      "speaker": 789,
+      "slot": 525,
+      "en": "Nah. These are for Wisteria Class. I made 'em.",
+      "flat": 526
+    },
+    {
+      "id": "dummy1.152",
+      "speaker": 135,
+      "slot": 430,
+      "en": "Wow, that's amazing! You made all of those by hand?",
+      "flat": 431
+    },
+    {
+      "id": "dummy1.153",
+      "speaker": 789,
+      "slot": 643,
+      "en": "Heh heh. Piece of cake. By the way, these are Russian roulette truffles.",
+      "flat": 644
+    },
+    {
+      "id": "dummy1.154",
+      "speaker": 843,
+      "slot": 420,
+      "en": "Whoa, Wisteria Class is in trouble. What are the odds?"
+    },
+    {
+      "id": "dummy1.155",
+      "speaker": 789,
+      "slot": 760,
+      "en": "Twenty-five out of thirty have wasabi inside."
+    },
+    {
+      "id": "dummy1.156",
+      "speaker": 844,
+      "slot": 736,
+      "en": "Those are terrible odds!"
+    },
+    {
+      "id": "dummy1.157",
+      "speaker": 789,
+      "slot": 499,
+      "en": "More fun that way, right?"
+    },
+    {
+      "id": "dummy1.158",
+      "speaker": 135,
+      "slot": 840,
+      "en": "(I bet Konparu-kun gets one...)"
+    },
+    {
+      "id": "dummy1.159",
+      "speaker": 787,
+      "slot": 694,
+      "en": "Thanks for your time..."
+    },
+    {
+      "id": "dummy1.160",
+      "speaker": 790,
+      "slot": 737,
+      "en": "It's rare to see you coming out of the faculty room. And looking awfully glum, too.",
+      "flat": 738
+    },
+    {
+      "id": "dummy1.161",
+      "speaker": 787,
+      "slot": 752,
+      "en": "Whoa! What are you doing here?"
+    },
+    {
+      "id": "dummy1.162",
+      "speaker": 790,
+      "slot": 673,
+      "en": "Just passing by. Have the teachers heard about you studying abroad, too?",
+      "flat": 674
+    },
+    {
+      "id": "dummy1.163",
+      "speaker": 787,
+      "slot": 394,
+      "en": "Yeah. I figured I'd try to get our homeroom teacher on my side first. That went down in flames.",
+      "flat": 395
+    },
+    {
+      "id": "dummy1.164",
+      "speaker": 787,
+      "slot": 680,
+      "en": "I told him I'd stay in the top hundred on the national mock exams, be the first Shishiku kid ever to get into a national university straight out of high school...",
+      "flat": 681
+    },
+    {
+      "id": "dummy1.165",
+      "speaker": 787,
+      "slot": 516,
+      "en": "He said there's no way I can do that, I'd be better off abroad, and I should listen to my parents.",
+      "flat": 517
+    },
+    {
+      "id": "dummy1.166",
+      "speaker": 790,
+      "slot": 669,
+      "en": "We don't exactly inspire confidence. ...Are you still planning to handle this on your own?",
+      "flat": 670
+    },
+    {
+      "id": "dummy1.167",
+      "speaker": 787,
+      "slot": 500,
+      "en": "You talking about Hikaru?"
+    },
+    {
+      "id": "dummy1.168",
+      "speaker": 790,
+      "slot": 382,
+      "en": "Yeah, he's worried about you. I know it's your future, but can't you at least talk to him?",
+      "flat": 383
+    },
+    {
+      "id": "dummy1.169",
+      "speaker": 787,
+      "slot": 542,
+      "en": "But... you saw how worried Hikaru was about my dad, too. If we talk, that'll put him right in the middle.",
+      "flat": 543
+    },
+    {
+      "id": "dummy1.170",
+      "speaker": 787,
+      "slot": 507,
+      "en": "And... if even Hikaru tells me I should go abroad, I'll be crushed.",
+      "flat": 508
+    },
+    {
+      "id": "dummy1.171",
+      "speaker": 790,
+      "slot": 495,
+      "en": "So that's the real reason. You're surprisingly girly about this.",
+      "flat": 496
+    },
+    {
+      "id": "dummy1.172",
+      "speaker": 790,
+      "slot": 502,
+      "en": "How are you supposed to know what he thinks if you don't ask him yourself?",
+      "flat": 503
+    },
+    {
+      "id": "dummy1.173",
+      "speaker": 787,
+      "slot": 756,
+      "en": "!"
+    },
+    {
+      "id": "dummy1.174",
+      "speaker": 790,
+      "slot": 697,
+      "en": "At the very least, he told me he wanted to face this with you. You owe him a response.",
+      "flat": 698
+    },
+    {
+      "id": "dummy1.175",
+      "speaker": 787,
+      "slot": 534,
+      "en": "Man. You're a real man's man, Konparu."
+    },
+    {
+      "id": "dummy1.176",
+      "speaker": 787,
+      "slot": 406,
+      "en": "Thanks. I feel a little better now. I'll have a proper talk with Hikaru at lunch.",
+      "flat": 407
+    },
+    {
+      "id": "dummy1.177",
+      "speaker": 790,
+      "slot": 384,
+      "en": "Yeah, do that."
+    },
+    {
+      "id": "dummy1.178",
+      "speaker": 848,
+      "slot": 746,
+      "en": "Hikaru Onigashima! Please take this!",
+      "flat": 747
+    },
+    {
+      "id": "dummy1.179",
+      "speaker": 849,
+      "slot": 641,
+      "en": "I've been in love with your manly spirit for ages, too!",
+      "flat": 642
+    },
+    {
+      "id": "dummy1.180",
+      "speaker": 850,
+      "slot": 624,
+      "en": "I swear on this chocolate I'll follow you for life! Wait, huh? He's gone?",
+      "flat": 625
+    },
+    {
+      "id": "dummy1.181",
+      "speaker": 843,
+      "slot": 387,
+      "en": "Oh, Hikaru-kun made a run for it. Said he at least wanted to eat lunch in peace.",
+      "flat": 388
+    },
+    {
+      "id": "dummy1.182",
+      "speaker": 848,
+      "slot": 564,
+      "en": "What?!"
+    },
+    {
+      "id": "dummy1.183",
+      "speaker": 849,
+      "slot": 636,
+      "en": "Is he just gonna throw our friendship back in our faces?!"
+    },
+    {
+      "id": "dummy1.184",
+      "speaker": 850,
+      "slot": 352,
+      "en": "...No choice, then. We'll get him after school!",
+      "flat": 353
+    },
+    {
+      "id": "dummy1.185",
+      "speaker": 135,
+      "slot": 569,
+      "en": "Hah... Hah... How did it come to this? I appreciate the thought, but I'm exhausted.",
+      "flat": 570
+    },
+    {
+      "id": "dummy1.186",
+      "speaker": 135,
+      "slot": 708,
+      "en": "I wanted to give Totomaru his chocolate... Will I even get to talk to him before we go home?",
+      "flat": 709
+    },
+    {
+      "id": "dummy1.187",
+      "speaker": 780,
+      "slot": 408,
+      "en": "Oh, hey, Hikaru. What are you doing all the way over there?",
+      "flat": 409
+    },
+    {
+      "id": "dummy1.188",
+      "speaker": 767,
+      "slot": 745,
+      "en": "You look worn out."
+    },
+    {
+      "id": "dummy1.189",
+      "speaker": 135,
+      "slot": 379,
+      "en": "Oh, Senpai! ...Well, I've got all kinds of people chasing me around.",
+      "flat": 380
+    },
+    {
+      "id": "dummy1.190",
+      "speaker": 780,
+      "slot": 391,
+      "en": "Oh, right. It's Manly Valentine's Day. I guess you'd be popular today.",
+      "flat": 392
+    },
+    {
+      "id": "dummy1.191",
+      "speaker": 135,
+      "slot": 677,
+      "en": "Haven't you two gotten any chocolate?"
+    },
+    {
+      "id": "dummy1.192",
+      "speaker": 780,
+      "slot": 607,
+      "en": "Oh, we have. Rintaro's got three whole bags. That's got to be a personal record, right?",
+      "flat": 608
+    },
+    {
+      "id": "dummy1.193",
+      "speaker": 767,
+      "slot": 489,
+      "en": "Yeah. I'm surprised myself."
+    },
+    {
+      "id": "dummy1.194",
+      "speaker": 135,
+      "slot": 796,
+      "en": "(...He doesn't look the least bit surprised.)"
+    },
+    {
+      "id": "dummy1.195",
+      "speaker": 780,
+      "slot": 605,
+      "en": "Maekawa and the guys got nothing. They were in tears making chocolate fondue on the mahjong table. Quite a contrast, huh?",
+      "flat": 606
+    },
+    {
+      "id": "dummy1.196",
+      "speaker": 135,
+      "slot": 841,
+      "en": "(Chocolate fondue on a mahjong table?! I don't even know what's going on anymore...)",
+      "flat": 842
+    },
+    {
+      "id": "dummy1.197",
+      "speaker": 767,
+      "slot": 483,
+      "en": "Come to think of it, your fans were lined up at the school gate.",
+      "flat": 484
+    },
+    {
+      "id": "dummy1.198",
+      "speaker": 780,
+      "slot": 601,
+      "en": "Well, chocolate from girls is always welcome. I've had about enough from guys for one day, though.",
+      "flat": 602
+    },
+    {
+      "id": "dummy1.199",
+      "speaker": 135,
+      "slot": 381,
+      "en": "Oh!"
+    },
+    {
+      "id": "dummy1.200",
+      "speaker": 780,
+      "slot": 623,
+      "en": "Hm? What's up?"
+    },
+    {
+      "id": "dummy1.201",
+      "speaker": 135,
+      "slot": 655,
+      "en": "Speaking of your fans, that reminds me--"
+    },
+    {
+      "id": "dummy2.001",
+      "speaker": 787,
+      "slot": 364,
+      "en": "...Where'd Hinako go? Took off the second lunch break started.",
+      "flat": 365
+    },
+    {
+      "id": "name01_01.001",
+      "speaker": 787,
+      "slot": 342,
+      "en": "...Where'd $myname2(); go? Took off the second lunch break started.",
+      "flat": 343,
+      "flat_en": "...Where'd ${myname2()} go? Took off the second lunch break started."
+    },
+    {
+      "id": "name01_02.001",
+      "speaker": 787,
+      "slot": 595,
+      "en": "Well, this time of day, the courtyard or the roof... If she's hiding, the roof.",
+      "flat": 596
+    },
+    {
+      "id": "name01_02.002",
+      "speaker": 787,
+      "slot": 360,
+      "en": "...Sigh. When's the last time I really looked her in the face?",
+      "flat": 361
+    },
+    {
+      "id": "name01_02.003",
+      "speaker": 787,
+      "slot": 667,
+      "en": "When I see her, we'll talk it out. Then it'll be just like always...",
+      "flat": 668
+    },
+    {
+      "id": "name01_02.004",
+      "speaker": 787,
+      "slot": 535,
+      "en": "Wait, huh? You've been up here with Kira and Mirako?",
+      "flat": 536
+    },
+    {
+      "id": "name01_02.005",
+      "speaker": 135,
+      "slot": 716,
+      "en": "Totomaru! Were you looking for me?"
+    },
+    {
+      "id": "name01_02.006",
+      "speaker": 787,
+      "slot": 349,
+      "en": "...Yeah, there's something I wanna talk to you about."
+    },
+    {
+      "id": "name01_02.007",
+      "speaker": 135,
+      "slot": 494,
+      "en": "Oh, I see. Sorry."
+    },
+    {
+      "id": "name01_02.008",
+      "speaker": 135,
+      "slot": 828,
+      "en": "(Totomaru came to talk to me on his own. Maybe something's changed?)",
+      "flat": 829
+    },
+    {
+      "id": "name01_02.009",
+      "speaker": 780,
+      "slot": 712,
+      "en": "Same old Totomaru. Every time you open your mouth, it's Hikaru this, Hikaru that.",
+      "flat": 713
+    },
+    {
+      "id": "name01_02.010",
+      "speaker": 787,
+      "slot": 529,
+      "en": "That's not true! I said we've got something to talk about.",
+      "flat": 530
+    },
+    {
+      "id": "name01_02.011",
+      "speaker": 780,
+      "slot": 597,
+      "en": "Well, whatever. I'm in a pretty good mood. I just got chocolate from Hikaru himself.",
+      "flat": 598
+    },
+    {
+      "id": "name01_02.012",
+      "speaker": 787,
+      "slot": 647,
+      "en": "Chocolate? From Hikaru?"
+    },
+    {
+      "id": "name01_02.013",
+      "speaker": 767,
+      "slot": 722,
+      "en": "Mirako. Didn't you just say you'd had enough chocolate?",
+      "flat": 723
+    },
+    {
+      "id": "name01_02.014",
+      "speaker": 780,
+      "slot": 427,
+      "en": "Hmm, Hikaru's an exception. He's got such a cute face.",
+      "flat": 428
+    },
+    {
+      "id": "name01_02.015",
+      "speaker": 135,
+      "slot": 617,
+      "en": "Hey, please don't pat my head!"
+    },
+    {
+      "id": "name01_02.016",
+      "speaker": 787,
+      "slot": 756,
+      "en": "!"
+    },
+    {
+      "id": "name01_02.017",
+      "speaker": 780,
+      "slot": 509,
+      "en": "And he even gave me sweetheart chocolate. I should at least show my appreciation.",
+      "flat": 510
+    },
+    {
+      "id": "name01_02.018",
+      "speaker": 787,
+      "slot": 759,
+      "en": "Sweetheart...?!"
+    },
+    {
+      "id": "name01_02.019",
+      "speaker": 135,
+      "slot": 719,
+      "en": "Totomaru?"
+    },
+    {
+      "id": "name01_02.020",
+      "speaker": 135,
+      "slot": 824,
+      "en": "(Is Totomaru angry? I don't like the way this feels...)",
+      "flat": 825
+    },
+    {
+      "id": "name01_02.021",
+      "speaker": 135,
+      "slot": 434,
+      "en": "Um... Totomaru, you wanted to talk, right? Let's go talk somewhere else!",
+      "flat": 435
+    },
+    {
+      "id": "name01_02.022",
+      "speaker": 135,
+      "slot": 686,
+      "en": "Excuse us, Kira-senpai, Mirako-senpai!",
+      "flat": 687
+    },
+    {
+      "id": "name01_02.023",
+      "speaker": 787,
+      "slot": 443,
+      "en": "Huh? Oh, hey..."
+    },
+    {
+      "id": "name01_02.024",
+      "speaker": 780,
+      "slot": 412,
+      "en": "Aw, they got away."
+    },
+    {
+      "id": "name01_02.025",
+      "speaker": 767,
+      "slot": 456,
+      "en": "Because you were teasing him."
+    },
+    {
+      "id": "name01_02.026",
+      "speaker": 780,
+      "slot": 682,
+      "en": "Was I? ...Well, the look on Totomaru's face was pretty funny.",
+      "flat": 683
+    },
+    {
+      "id": "name01_02.027",
+      "speaker": 135,
+      "slot": 585,
+      "en": "Whew... I don't think anyone will come here."
+    },
+    {
+      "id": "name01_02.028",
+      "speaker": 135,
+      "slot": 438,
+      "en": "Um, so, what did you want to talk about, Totomaru...?"
+    },
+    {
+      "id": "name01_02.029",
+      "speaker": 787,
+      "slot": 344,
+      "en": "......"
+    },
+    {
+      "id": "name01_02.030",
+      "speaker": 135,
+      "slot": 717,
+      "en": "Totomaru? What's wrong? You've been acting strange for a while now.",
+      "flat": 718
+    },
+    {
+      "id": "name01_02.031",
+      "speaker": 787,
+      "slot": 370,
+      "en": "...Did you run out of there because you were trying to hide something?",
+      "flat": 371
+    },
+    {
+      "id": "name01_02.032",
+      "speaker": 135,
+      "slot": 810,
+      "en": "(What's wrong? He doesn't look angry anymore, so much as... really hurt.)",
+      "flat": 811
+    },
+    {
+      "id": "name01_02.033",
+      "speaker": 787,
+      "slot": 372,
+      "en": "...Do you have a thing for Mirako?",
+      "flat": 373
+    },
+    {
+      "id": "name01_02.034",
+      "speaker": 135,
+      "slot": 447,
+      "en": "Huh?"
+    },
+    {
+      "id": "name01_02.035",
+      "speaker": 787,
+      "slot": 475,
+      "en": "I mean, you looked awfully friendly chatting away with that bastard...",
+      "flat": 476
+    },
+    {
+      "id": "name01_02.036",
+      "speaker": 787,
+      "slot": 628,
+      "en": "And you're a girl... I dunno when you told him, but that's what this is about, right?",
+      "flat": 629
+    },
+    {
+      "id": "name01_02.037",
+      "speaker": 135,
+      "slot": 724,
+      "en": "Sweetheart chocolate... Oh!"
+    },
+    {
+      "id": "name01_02.038",
+      "speaker": 135,
+      "slot": 523,
+      "en": "N-No, Totomaru! That was Hikaru's chocolate!",
+      "flat": 524
+    },
+    {
+      "id": "name01_02.039",
+      "speaker": 787,
+      "slot": 575,
+      "en": "Huh? Your brother's?"
+    },
+    {
+      "id": "name01_02.040",
+      "speaker": 135,
+      "slot": 481,
+      "en": "Right. I did give both of them some chocolate myself, to thank them for everything.",
+      "flat": 482
+    },
+    {
+      "id": "name01_02.041",
+      "speaker": 135,
+      "slot": 473,
+      "en": "But what Mirako-senpai was talking about was the chocolate Hikaru made especially for him.",
+      "flat": 474
+    },
+    {
+      "id": "name01_02.042",
+      "speaker": 135,
+      "slot": 725,
+      "en": "He was going to give it to him in person, but this morning he suddenly got embarrassed and asked me to do it for him...",
+      "flat": 726
+    },
+    {
+      "id": "name01_02.043",
+      "speaker": 787,
+      "slot": 477,
+      "en": "Then the one with a crush is..."
+    },
+    {
+      "id": "name01_02.044",
+      "speaker": 135,
+      "slot": 581,
+      "en": "Hikaru. Senpai gave me a wry smile, but he said he was always happy to get chocolate from girls.",
+      "flat": 582
+    },
+    {
+      "id": "name01_02.045",
+      "speaker": 787,
+      "slot": 556,
+      "en": "Y-You've gotta be kidding me..."
+    },
+    {
+      "id": "name01_02.046",
+      "speaker": 135,
+      "slot": 755,
+      "en": "Oh! Totomaru, are you okay?"
+    },
+    {
+      "id": "name01_02.047",
+      "speaker": 787,
+      "slot": 690,
+      "en": "No, I'm not okay... I'm so damn embarrassed right now...",
+      "flat": 691
+    },
+    {
+      "id": "name01_02.048",
+      "speaker": 135,
+      "slot": 504,
+      "en": "Because you jumped to the wrong conclusion?"
+    },
+    {
+      "id": "name01_02.049",
+      "speaker": 787,
+      "slot": 527,
+      "en": "If you know, don't say it out loud. And quit looking at my face.",
+      "flat": 528
+    },
+    {
+      "id": "name01_02.050",
+      "speaker": 135,
+      "slot": 513,
+      "en": "That's a little hard when you're right in front of me...",
+      "flat": 515
+    },
+    {
+      "id": "name01_02.051",
+      "speaker": 135,
+      "slot": 826,
+      "en": "(Even his ears are red. Now I'm getting embarrassed, too...)",
+      "flat": 827
+    },
+    {
+      "id": "name01_02.052",
+      "speaker": 787,
+      "slot": 565,
+      "en": "Sigh... Can't believe I lost my cool like that. I feel like such an idiot.",
+      "flat": 566
+    },
+    {
+      "id": "name01_02.053",
+      "speaker": 787,
+      "slot": 546,
+      "en": "But I guess that just goes to show how much she means to me...",
+      "flat": 547
+    },
+    {
+      "id": "name01_02.054",
+      "speaker": 135,
+      "slot": 447,
+      "en": "Huh?"
+    },
+    {
+      "id": "name01_02.055",
+      "speaker": 787,
+      "slot": 557,
+      "en": "Hey, about what I wanted to talk to you about...",
+      "flat": 558
+    },
+    {
+      "id": "name01_02.056",
+      "speaker": 787,
+      "slot": 632,
+      "en": "I've been avoiding you, right? I wanted to apologize for that.",
+      "flat": 633
+    },
+    {
+      "id": "name01_02.057",
+      "speaker": 135,
+      "slot": 375,
+      "en": "Oh..."
+    },
+    {
+      "id": "name01_02.058",
+      "speaker": 135,
+      "slot": 822,
+      "en": "(He's holding my hand so tightly... But it's warm, and I feel safe. It's Totomaru's hand.)",
+      "flat": 823
+    },
+    {
+      "id": "name01_02.059",
+      "speaker": 787,
+      "slot": 634,
+      "en": "I was scared to death you'd tell me I should go abroad.",
+      "flat": 635
+    },
+    {
+      "id": "name01_02.060",
+      "speaker": 787,
+      "slot": 659,
+      "en": "You take things so seriously, I could just see you sending me off with your blessing. Whenever I thought about that, I didn't trust myself to talk to you.",
+      "flat": 660
+    },
+    {
+      "id": "name01_02.061",
+      "speaker": 787,
+      "slot": 552,
+      "en": "But I won't know if that's really how you feel unless I ask. Same way you won't know how I feel unless I come out and tell you.",
+      "flat": 553
+    },
+    {
+      "id": "name01_02.062",
+      "speaker": 135,
+      "slot": 705,
+      "en": "Totomaru..."
+    },
+    {
+      "id": "name01_02.063",
+      "speaker": 787,
+      "slot": 639,
+      "en": "I still wanna be with you. So I'm gonna find a way to convince my dad.",
+      "flat": 640
+    },
+    {
+      "id": "name01_02.064",
+      "speaker": 787,
+      "slot": 645,
+      "en": "Did I get it across okay?"
+    },
+    {
+      "id": "name01_02.065",
+      "speaker": 135,
+      "slot": 830,
+      "en": "(Totomaru's looking me right in the eye. My chest feels so hot, like it's bursting with everything I'm feeling...)",
+      "flat": 831
+    },
+    {
+      "id": "name01_02.066",
+      "speaker": 135,
+      "slot": 814,
+      "en": "(I want to tell him how I feel, too. I have to...)",
+      "flat": 815
+    },
+    {
+      "id": "name01_02.067",
+      "speaker": 135,
+      "slot": 347,
+      "en": "...Yeah. So will you listen to how I feel now?",
+      "flat": 348
+    },
+    {
+      "id": "name01_02.068",
+      "speaker": 787,
+      "slot": 396,
+      "en": "Yeah. Tell me."
+    },
+    {
+      "id": "name01_02.069",
+      "speaker": 135,
+      "slot": 357,
+      "en": "...Then first, here."
+    },
+    {
+      "id": "name01_02.070",
+      "speaker": 787,
+      "slot": 751,
+      "en": "Oh! This chocolate..."
+    },
+    {
+      "id": "name01_02.071",
+      "speaker": 135,
+      "slot": 615,
+      "en": "It's from me. Like I said earlier, it's a thank-you for everything you do for me.",
+      "flat": 616
+    },
+    {
+      "id": "name01_02.072",
+      "speaker": 135,
+      "slot": 400,
+      "en": "And... you mean so much to me, Totomaru. I put all my hopes of staying together with you into it, too.",
+      "flat": 401
+    },
+    {
+      "id": "name01_02.073",
+      "speaker": 787,
+      "slot": 756,
+      "en": "!"
+    },
+    {
+      "id": "name01_02.074",
+      "speaker": 135,
+      "slot": 710,
+      "en": "You should be the one to decide your future, Totomaru. That's why I thought it might be wrong for me to say anything.",
+      "flat": 711
+    },
+    {
+      "id": "name01_02.075",
+      "speaker": 135,
+      "slot": 548,
+      "en": "But I realized that deep down, I really don't want you to go abroad.",
+      "flat": 549
+    },
+    {
+      "id": "name01_02.076",
+      "speaker": 135,
+      "slot": 732,
+      "en": "Every day I've spent with you since I came to Shishiku has been so much fun. I can't imagine losing that.",
+      "flat": 733
+    },
+    {
+      "id": "name01_02.077",
+      "speaker": 135,
+      "slot": 501,
+      "en": "That's how I feel."
+    },
+    {
+      "id": "name01_02.078",
+      "speaker": 787,
+      "slot": 356,
+      "en": "...Okay. I get it."
+    },
+    {
+      "id": "name01_02.079",
+      "speaker": 787,
+      "slot": 539,
+      "en": "That means I've gotta win him over for your sake, too.",
+      "flat": 540
+    },
+    {
+      "id": "name01_02.080",
+      "speaker": 135,
+      "slot": 492,
+      "en": "Yeah. But if you ever want to talk, or need help with anything, just say so. We'll figure it out together.",
+      "flat": 493
+    },
+    {
+      "id": "name01_02.081",
+      "speaker": 787,
+      "slot": 389,
+      "en": "Yeah. Knowing you're on my side makes me feel like I can do this. Thanks.",
+      "flat": 390
+    },
+    {
+      "id": "name01_02.082",
+      "speaker": 787,
+      "slot": 561,
+      "en": "I'll get this settled as soon as I can. So hang in there a little longer, okay?",
+      "flat": 562
+    },
+    {
+      "id": "name01_02.083",
+      "speaker": 135,
+      "slot": 423,
+      "en": "Okay. I will."
+    },
+    {
+      "id": "name01_02.084",
+      "speaker": 135,
+      "slot": 832,
+      "en": "(I'm sure Totomaru's dad will understand, too... It'll be okay, right?)",
+      "flat": 833
+    },
+    {
+      "id": "name01_02.085",
+      "speaker": 777,
+      "slot": 362,
+      "en": "...Hello, Minowa speaking. Yes, I'm out of the house, so it's fine to talk.",
+      "display": 786,
+      "flat": 363
+    },
+    {
+      "id": "name01_02.086",
+      "speaker": 777,
+      "slot": 354,
+      "en": "...I see. In that case, I'd appreciate it if you could send it right away.",
+      "display": 786,
+      "flat": 355
+    },
+    {
+      "id": "name01_02.087",
+      "speaker": 777,
+      "slot": 432,
+      "en": "Yes, yes... Thank you. ...Goodbye, then.",
+      "display": 786,
+      "flat": 433
+    },
+    {
+      "id": "name01_02.088",
+      "speaker": 777,
+      "slot": 350,
+      "en": "...Well. I'd rather not do this, but it can't be helped.",
+      "display": 786,
+      "flat": 351
+    },
+    {
+      "id": "name01_02.089",
+      "speaker": 777,
+      "slot": 470,
+      "en": "That settles it. Totomaru's going abroad.",
+      "display": 786
+    }
+  ]
+}

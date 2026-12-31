@@ -1,0 +1,540 @@
+{
+  "name": "konp_02_02_fren.ks",
+  "offset": 122857,
+  "head": 614,
+  "size": 14379,
+  "count": 305,
+  "tag": "0x36af58341ad52382",
+  "source_sha256": "1420435c6f67ad141ec887f23be067847db39f0f2feb1e84d568b43a2bb735e1",
+  "labels": {
+    "281": "Konparu",
+    "273": "Doctor",
+    "280": "Henchman A",
+    "278": "Minowa"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 147,
+      "slot": 295,
+      "en": "(I haven't seen Minoru-kun since New Year's. I wonder how he's doing. He said he was bored now that they'd finished all his tests.)",
+      "flat": 296
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 147,
+      "slot": 287,
+      "en": "(...Oh, there's Konparu-kun. He's talking to the doctor outside Minoru-kun's room. Is it about the surgery?)",
+      "flat": 288
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 281,
+      "slot": 214,
+      "en": "That can't be...! Then when will you be able to operate?",
+      "flat": 215
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 273,
+      "slot": 210,
+      "en": "I'm afraid I can't say at this point... The test results weren't what we'd hoped for. And the surgeon's schedule is full.",
+      "flat": 211
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 147,
+      "slot": 292,
+      "en": "(...!)"
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 281,
+      "slot": 173,
+      "en": "...Then I'll look for another hospital."
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 273,
+      "slot": 186,
+      "en": "Hmm, but you've already paid in advance for the pre-op tests. We can't refund that money. Are you sure you're all right with that?",
+      "flat": 187
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 273,
+      "slot": 259,
+      "en": "It's quite a sum, you know..."
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 281,
+      "slot": 169,
+      "en": "......"
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 273,
+      "slot": 216,
+      "en": "Of course, we could arrange a transfer on our end and refer you to a hospital with a skilled surgeon.",
+      "flat": 217
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 273,
+      "slot": 206,
+      "en": "But I'm afraid that's going to cost you even more.",
+      "flat": 207
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 281,
+      "slot": 171,
+      "en": "...How much?"
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 273,
+      "slot": 212,
+      "en": "That would be-- No, this isn't the place for this conversation. Let's talk again with your mother present.",
+      "flat": 213
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 273,
+      "slot": 249,
+      "en": "I've got an operation to perform. If you'll excuse me."
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 281,
+      "slot": 172,
+      "en": "...Damn it..."
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 147,
+      "slot": 301,
+      "en": "(I couldn't quite hear that last part... Actually, I get the feeling I wasn't supposed to hear any of that.)",
+      "flat": 302
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 281,
+      "slot": 176,
+      "en": "...Hikaru? Did you come to visit Minoru?"
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 147,
+      "slot": 178,
+      "en": "Oh, uh, yeah! Um, do you think he'd like some manju?",
+      "flat": 179
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 281,
+      "slot": 181,
+      "en": "He'll eat anything. Well, I'm going home.",
+      "flat": 182
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 147,
+      "slot": 190,
+      "en": "Huh? Oh, okay. See you at school, then...",
+      "flat": 191
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 281,
+      "slot": 180,
+      "en": "Yeah..."
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 147,
+      "slot": 297,
+      "en": "(Did they say they couldn't do the surgery? I couldn't hear the details...)",
+      "flat": 298
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 147,
+      "slot": 285,
+      "en": "(...Oh, I can't go in looking like this. I'm sure Minoru-kun will be his usual self. Just act normal. Act normal...!)",
+      "flat": 286
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 281,
+      "slot": 167,
+      "en": "...No. I can't...",
+      "flat": 168
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 281,
+      "slot": 258,
+      "en": "I made a promise..."
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 280,
+      "slot": 235,
+      "en": "Leaving already?"
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 281,
+      "slot": 177,
+      "en": "...Of course. I've got no business here."
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 280,
+      "slot": 252,
+      "en": "Are you sure about that?"
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 281,
+      "slot": 170,
+      "en": "...Shut up."
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 280,
+      "slot": 240,
+      "en": "Just like the boss said. Once you've had a taste of this world, it's not so easy to get out.",
+      "flat": 241
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 280,
+      "slot": 199,
+      "en": "Same goes for you, doesn't it?"
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 281,
+      "slot": 260,
+      "en": "No. I didn't come here to get back in the ring!"
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 280,
+      "slot": 229,
+      "en": "Now, hold on. Don't be so quick to decide. We're in a bit of a bind ourselves. We've got an opening on the card due to an injury.",
+      "flat": 230
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 281,
+      "slot": 246,
+      "en": "Nothing to do with me."
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 280,
+      "slot": 244,
+      "en": "Just once. One last fight. You left us with a glorious undefeated record. Why don't we give you a proper farewell match?",
+      "flat": 245
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 281,
+      "slot": 247,
+      "en": "I told you I'm not coming back...!"
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 280,
+      "slot": 202,
+      "en": "We'll pay you triple your old fee. Sounds like a good deal, doesn't it? You're hurting for money anyway, I bet.",
+      "flat": 203
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 281,
+      "slot": 169,
+      "en": "......"
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 280,
+      "slot": 227,
+      "en": "Well, if you don't show, your opponent wins by default. That's fine too. The boss is a forgiving man.",
+      "flat": 228
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 280,
+      "slot": 218,
+      "en": "But if you want to make money... you'd be smart to come straight to us. Feel free to agonize over it till the last minute.",
+      "flat": 219
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 281,
+      "slot": 175,
+      "en": "...What the hell is this... Damn it...!"
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 147,
+      "slot": 224,
+      "en": "Hah!!"
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 278,
+      "slot": 261,
+      "en": "Germany's invasion of which country in 1939 sparked World War--",
+      "flat": 262
+    },
+    {
+      "id": "dummy1.044",
+      "speaker": 281,
+      "slot": 243,
+      "en": "Poland."
+    },
+    {
+      "id": "dummy1.045",
+      "speaker": 147,
+      "slot": 200,
+      "en": "Guh!"
+    },
+    {
+      "id": "dummy1.046",
+      "speaker": 278,
+      "slot": 263,
+      "en": "In 1945, the leaders of Britain, the US and the Soviet Union--",
+      "flat": 264
+    },
+    {
+      "id": "dummy1.047",
+      "speaker": 281,
+      "slot": 242,
+      "en": "The Potsdam Declaration."
+    },
+    {
+      "id": "dummy1.048",
+      "speaker": 147,
+      "slot": 174,
+      "en": "...Oww."
+    },
+    {
+      "id": "dummy1.049",
+      "speaker": 281,
+      "slot": 248,
+      "en": "Sorry. I caught you square on."
+    },
+    {
+      "id": "dummy1.050",
+      "speaker": 278,
+      "slot": 196,
+      "en": "Whoa, nice! Clean punch, perfect answers. You're all set for finals!",
+      "flat": 197
+    },
+    {
+      "id": "dummy1.051",
+      "speaker": 281,
+      "slot": 256,
+      "en": "Depends if I can write them down on the exam. You okay, Hikaru?",
+      "flat": 257
+    },
+    {
+      "id": "dummy1.052",
+      "speaker": 147,
+      "slot": 184,
+      "en": "Yeah. You've really improved. With punches that fast, I'd never guess jiu-jitsu was your specialty.",
+      "flat": 185
+    },
+    {
+      "id": "dummy1.053",
+      "speaker": 281,
+      "slot": 233,
+      "en": "I owe it to all of you. ...Hikaru.",
+      "flat": 234
+    },
+    {
+      "id": "dummy1.054",
+      "speaker": 147,
+      "slot": 194,
+      "en": "Hm?"
+    },
+    {
+      "id": "dummy1.055",
+      "speaker": 281,
+      "slot": 165,
+      "en": "...Never mind. Starting tomorrow... let's mix it all together again. I'd like to spar too, if we can.",
+      "flat": 166
+    },
+    {
+      "id": "dummy1.056",
+      "speaker": 147,
+      "slot": 265,
+      "en": "Hm? Sure. I'll bring my pads.",
+      "flat": 266
+    },
+    {
+      "id": "dummy1.057",
+      "speaker": 147,
+      "slot": 293,
+      "en": "(...Huh? I thought he was about to say something else.)",
+      "flat": 294
+    },
+    {
+      "id": "dummy1.058",
+      "speaker": 278,
+      "slot": 236,
+      "en": "Man, you're raring to go. Okay, let's move on to math.",
+      "flat": 237
+    },
+    {
+      "id": "dummy1.059",
+      "speaker": 281,
+      "slot": 250,
+      "en": "Math...?! I can't do math while I'm sparring.",
+      "flat": 251
+    },
+    {
+      "id": "dummy1.060",
+      "speaker": 278,
+      "slot": 222,
+      "en": "Where there's a will, there's a way! I wanna see you sparring and going \"sine, cosine, tangent\" at the same time, Konparu.",
+      "flat": 223
+    },
+    {
+      "id": "dummy1.061",
+      "speaker": 281,
+      "slot": 198,
+      "en": "I didn't ask what you wanted."
+    },
+    {
+      "id": "dummy1.062",
+      "speaker": 147,
+      "slot": 220,
+      "en": "Let's take a break first. Oh, today's Valentine's Day, isn't it? Did either of you get any chocolate?",
+      "flat": 221
+    },
+    {
+      "id": "dummy1.063",
+      "speaker": 278,
+      "slot": 188,
+      "en": "Huh...? When and where would I get any chocolate...?",
+      "flat": 189
+    },
+    {
+      "id": "dummy1.064",
+      "speaker": 147,
+      "slot": 201,
+      "en": "Well, I found this in my desk."
+    },
+    {
+      "id": "dummy1.065",
+      "speaker": 281,
+      "slot": 195,
+      "en": "Hey. We go to an all-boys school."
+    },
+    {
+      "id": "dummy1.066",
+      "speaker": 147,
+      "slot": 208,
+      "en": "I know. Couldn't it be friendship chocolate?"
+    },
+    {
+      "id": "dummy1.067",
+      "speaker": 278,
+      "slot": 254,
+      "en": "Why would guys at Shishiku swap chocolates? And why sneak it into your desk?",
+      "flat": 255
+    },
+    {
+      "id": "dummy1.068",
+      "speaker": 147,
+      "slot": 209,
+      "en": "Now that you mention it... maybe that is a little strange...?"
+    },
+    {
+      "id": "dummy1.069",
+      "speaker": 278,
+      "slot": 238,
+      "en": "You've got some pretty scary fans, you know... Especially since you worked at that cafe.",
+      "flat": 239
+    },
+    {
+      "id": "dummy1.070",
+      "speaker": 281,
+      "slot": 232,
+      "en": "Don't get kidnapped again."
+    },
+    {
+      "id": "dummy1.071",
+      "speaker": 147,
+      "slot": 192,
+      "en": "Huh?! Is that what this is about?! You think they put something weird in it? I was going to share it with you guys.",
+      "flat": 193
+    },
+    {
+      "id": "dummy1.072",
+      "speaker": 278,
+      "slot": 225,
+      "en": "Kinda kills my appetite thinking it might be from some guy with a burning passion for you, Hikaru...",
+      "flat": 226
+    },
+    {
+      "id": "dummy1.073",
+      "speaker": 281,
+      "slot": 231,
+      "en": "Don't tell me it's homemade...?"
+    },
+    {
+      "id": "dummy1.074",
+      "speaker": 147,
+      "slot": 204,
+      "en": "No way would they go to the trouble of-- ...Is this homemade?",
+      "flat": 205
+    },
+    {
+      "id": "dummy1.075",
+      "speaker": 278,
+      "slot": 183,
+      "en": "Oh, wow. So scary. Watch your back out there."
+    },
+    {
+      "id": "dummy1.076",
+      "speaker": 147,
+      "slot": 253,
+      "en": "You could at least try to sound like you're worried."
+    },
+    {
+      "id": "dummy1.077",
+      "speaker": 147,
+      "slot": 290,
+      "en": "(...I wonder if everything was all right with Konparu-kun after all. He seems fine when we talk.)",
+      "flat": 291
+    },
+    {
+      "id": "dummy1.078",
+      "speaker": 147,
+      "slot": 299,
+      "en": "(But it's been about ten days since then. What's happening with the surgery? Is he going to keep me in the dark again?)",
+      "flat": 300
+    },
+    {
+      "id": "dummy1.079",
+      "speaker": 147,
+      "slot": 289,
+      "en": "(...No.)"
+    },
+    {
+      "id": "dummy1.080",
+      "speaker": 147,
+      "slot": 303,
+      "en": "(He'll tell me. Things are different now. I'm sure he'll tell me...)",
+      "flat": 304
+    }
+  ]
+}

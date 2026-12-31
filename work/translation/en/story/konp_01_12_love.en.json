@@ -1,0 +1,1025 @@
+{
+  "name": "konp_01_12_love.ks",
+  "offset": 129687,
+  "head": 784,
+  "size": 24390,
+  "count": 390,
+  "tag": "0xa2a84721e2101dd2",
+  "source_sha256": "2f9ee82c18f01c95cb87a209c39f4833d168ab8c010260e1131f8b7cfff0210a",
+  "labels": {
+    "302": "Konparu",
+    "389": "???",
+    "283": "Tomoko",
+    "301": "Tomoko"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": null,
+      "slot": 277,
+      "en": "I crawled into the futon he'd lent me and let my tired body sink into it. My mind started going over everything again.",
+      "flat": 278
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 125,
+      "slot": 324,
+      "en": "(He let me spend Christmas with his family like this... He's even letting me stay the night.)",
+      "flat": 325
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 125,
+      "slot": 385,
+      "en": "(Konparu-kun's so much kinder to me than he used to be, and he tells me so much more now. But that just makes it...)",
+      "flat": 386
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 125,
+      "slot": 348,
+      "en": "(...so much harder to keep lying to him. To hide the fact that I'm really a girl.)",
+      "flat": 349
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 125,
+      "slot": 230,
+      "en": "Haaah..."
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 125,
+      "slot": 383,
+      "en": "(Konparu-kun calls me his friend. He even ended up telling me things that were hard for him to talk about.)",
+      "flat": 384
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 125,
+      "slot": 366,
+      "en": "(But he hates girls. How would he feel if he knew the truth?)",
+      "flat": 367
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 125,
+      "slot": 338,
+      "en": "(I doubt he'd call me his friend anymore... And when I think about that...)",
+      "flat": 339
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 125,
+      "slot": 340,
+      "en": "(...it really hurts.)"
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 125,
+      "slot": 177,
+      "en": "Ugh."
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 125,
+      "slot": 354,
+      "en": "(My chest guard's so tight.)"
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 125,
+      "slot": 330,
+      "en": "(When I try to sleep with it on, it presses against my stomach so hard I feel sick.)",
+      "flat": 331
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 125,
+      "slot": 333,
+      "en": "(But if I take it off, the shape of my chest might give me away. I can't take it off when I'm not at home...)",
+      "flat": 334
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 125,
+      "slot": 149,
+      "en": "...Ngh..."
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 125,
+      "slot": 375,
+      "en": "(Maybe I shouldn't have gotten carried away and eaten so much. I even had cake...)",
+      "flat": 376
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 125,
+      "slot": 157,
+      "en": "...I can't."
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 125,
+      "slot": 372,
+      "en": "(I'm really going to throw up... I'll have to take it off for a while.)",
+      "flat": 373
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 125,
+      "slot": 368,
+      "en": "(I'll set my alarm for early in the morning and put my chest guard back on before Konparu-kun and the others wake up.)",
+      "flat": 369
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 125,
+      "slot": 229,
+      "en": "Ahhh..."
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 125,
+      "slot": 350,
+      "en": "(What a relief! It really does squeeze my chest awfully tight. I guess that's what it takes to pass for a boy.)",
+      "flat": 351
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 125,
+      "slot": 341,
+      "en": "(Okay, now I can get a good night's...)"
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 125,
+      "slot": 189,
+      "en": "Good night...!"
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 125,
+      "slot": 180,
+      "en": "Whoa?!"
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 302,
+      "slot": 243,
+      "en": "Hm? You're still awake?"
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 125,
+      "slot": 201,
+      "en": "S-S-So are you, K-Konparu-kun..."
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 302,
+      "slot": 237,
+      "en": "Good timing, then. Sorry, but mind if I sleep in here? The kids are all over the place in their sleep.",
+      "flat": 238
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 125,
+      "slot": 318,
+      "en": "(Whaaaat?! Th-That's a problem!!)",
+      "flat": 319
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 125,
+      "slot": 328,
+      "en": "(But I can't say that when he's letting me stay here. What do I do? What do I do...?!)",
+      "flat": 329
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 125,
+      "slot": 184,
+      "en": "Um, uh...!"
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 302,
+      "slot": 168,
+      "en": "Oh, I'll sleep over on this side."
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 125,
+      "slot": 377,
+      "en": "(No, that's not the problem! I don't want you to figure it out, but please figure it out!!)",
+      "flat": 378
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 302,
+      "slot": 194,
+      "en": "You're not tired yet? You really do have stamina.",
+      "flat": 195
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 125,
+      "slot": 204,
+      "en": "Th-That's not quite it...!"
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 302,
+      "slot": 272,
+      "en": "Hm? Something wrong?"
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 125,
+      "slot": 150,
+      "en": "...No... Um, I was just thinking about how much fun I had today. I guess I'm too excited to sleep...",
+      "flat": 151
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 125,
+      "slot": 379,
+      "en": "(I'll just have to put my chest guard back on before Konparu-kun wakes up. It's dark, so I'm sure I'll be fine... I hope.)",
+      "flat": 380
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 302,
+      "slot": 258,
+      "en": "You're like a little kid. ...Come to think of it, didn't you say you'd never celebrated Christmas with your family?",
+      "flat": 259
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 125,
+      "slot": 181,
+      "en": "Yeah. I'd seen it on TV and in books, and I always wanted to try doing something like that.",
+      "flat": 182
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 125,
+      "slot": 219,
+      "en": "So, honestly, I did want to do it for Minoru-kun, but maybe I wanted it for myself too...",
+      "flat": 220
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 302,
+      "slot": 208,
+      "en": "I see. Well, Minoru had a good time either way. What's wrong with that?",
+      "flat": 210
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 125,
+      "slot": 170,
+      "en": "Ahaha... You think so? Well, I'm glad I wasn't a bother.",
+      "flat": 171
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 125,
+      "slot": 387,
+      "en": "(Konparu-kun and his family are so kind. Maybe I let them spoil me a little.)",
+      "flat": 388
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 125,
+      "slot": 355,
+      "en": "(When I'm with them, I feel like part of the family, even if it's only for a moment... It's so warm.)",
+      "flat": 356
+    },
+    {
+      "id": "dummy1.044",
+      "speaker": 302,
+      "slot": 141,
+      "en": "...Three years ago, when my father died in a traffic accident..."
+    },
+    {
+      "id": "dummy1.045",
+      "speaker": 302,
+      "slot": 172,
+      "en": "It was so sudden, all I felt was shock. Mom and the kids cried all the time. Nobody smiled anymore.",
+      "flat": 173
+    },
+    {
+      "id": "dummy1.046",
+      "speaker": 125,
+      "slot": 164,
+      "en": "...!"
+    },
+    {
+      "id": "dummy1.047",
+      "speaker": 302,
+      "slot": 246,
+      "en": "We didn't have it in us to celebrate Christmas or New Year's... For birthdays, we went through the motions. That was all.",
+      "flat": 247
+    },
+    {
+      "id": "dummy1.048",
+      "speaker": 302,
+      "slot": 250,
+      "en": "It wasn't until this year that we had some breathing room. I got my job in the spring, and that took some of the strain off us, money and otherwise.",
+      "flat": 251
+    },
+    {
+      "id": "dummy1.049",
+      "speaker": 302,
+      "slot": 211,
+      "en": "After that, the kids started getting back to their old selves. We could smile again without forcing it... I think all we needed was a little push.",
+      "flat": 212
+    },
+    {
+      "id": "dummy1.050",
+      "speaker": 302,
+      "slot": 217,
+      "en": "So I'm glad you suggested we celebrate Christmas. We almost missed an important chance.",
+      "flat": 218
+    },
+    {
+      "id": "dummy1.051",
+      "speaker": 302,
+      "slot": 262,
+      "en": "A chance for our family to be the way we used to be..."
+    },
+    {
+      "id": "dummy1.052",
+      "speaker": 125,
+      "slot": 144,
+      "en": "......"
+    },
+    {
+      "id": "dummy1.053",
+      "speaker": 125,
+      "slot": 320,
+      "en": "(I knew his father had passed away, but I had no idea they'd been through all that...)",
+      "flat": 321
+    },
+    {
+      "id": "dummy1.054",
+      "speaker": 302,
+      "slot": 221,
+      "en": "So you have nothing to apologize for. I don't know how many times I'd have to thank you for it to be enough.",
+      "flat": 222
+    },
+    {
+      "id": "dummy1.055",
+      "speaker": 302,
+      "slot": 269,
+      "en": "I only went to Shishiku because Mom insisted I at least finish high school. I didn't think I'd have time to make friends.",
+      "flat": 270
+    },
+    {
+      "id": "dummy1.056",
+      "speaker": 302,
+      "slot": 191,
+      "en": "Part of me thought if you got Shishiku under control, I could stay out of fights.",
+      "flat": 192
+    },
+    {
+      "id": "dummy1.057",
+      "speaker": 302,
+      "slot": 249,
+      "en": "Looking back, that was pretty selfish of me."
+    },
+    {
+      "id": "dummy1.058",
+      "speaker": 125,
+      "slot": 205,
+      "en": "N-No, it wasn't! I had my own selfish reasons for deciding to take over Shishiku...",
+      "flat": 206
+    },
+    {
+      "id": "dummy1.059",
+      "speaker": 125,
+      "slot": 342,
+      "en": "(Well, Hikaru's reasons, actually.)"
+    },
+    {
+      "id": "dummy1.060",
+      "speaker": 302,
+      "slot": 155,
+      "en": "...Well, I've only made it this far thanks to the friends I never expected to make. I'm grateful to you. To everyone.",
+      "flat": 156
+    },
+    {
+      "id": "dummy1.061",
+      "speaker": 302,
+      "slot": 260,
+      "en": "When Minoru had his accident, it brought back the day Dad died, and...",
+      "flat": 261
+    },
+    {
+      "id": "dummy1.062",
+      "speaker": 125,
+      "slot": 315,
+      "en": "(Oh...)"
+    },
+    {
+      "id": "dummy1.063",
+      "speaker": 302,
+      "slot": 267,
+      "en": "I was out of my mind with worry. All I wanted was to save Minoru. I'd made up my mind I was going to protect my family.",
+      "flat": 268
+    },
+    {
+      "id": "dummy1.064",
+      "speaker": 302,
+      "slot": 263,
+      "en": "I thought nothing mattered to me outside my family...",
+      "flat": 264
+    },
+    {
+      "id": "dummy1.065",
+      "speaker": 302,
+      "slot": 213,
+      "en": "But you still helped me. So did the others. And you're the one who brought us all together.",
+      "flat": 214
+    },
+    {
+      "id": "dummy1.066",
+      "speaker": 302,
+      "slot": 254,
+      "en": "If our positions were reversed, I could never have done what you did. I really do think you're incredible.",
+      "flat": 255
+    },
+    {
+      "id": "dummy1.067",
+      "speaker": 125,
+      "slot": 215,
+      "en": "I'm... really not..."
+    },
+    {
+      "id": "dummy1.068",
+      "speaker": 125,
+      "slot": 364,
+      "en": "(I had no idea... Behind Konparu-kun's drive to protect his family were those painful memories and a promise he was determined to keep.)",
+      "flat": 365
+    },
+    {
+      "id": "dummy1.069",
+      "speaker": 125,
+      "slot": 357,
+      "en": "(Now I know he meant it when he said he'd give up his dream of being world champion. He really would've done it for his family.)",
+      "flat": 358
+    },
+    {
+      "id": "dummy1.070",
+      "speaker": 125,
+      "slot": 158,
+      "en": "...I'm sorry I said all those things without knowing any of this...",
+      "flat": 159
+    },
+    {
+      "id": "dummy1.071",
+      "speaker": 302,
+      "slot": 196,
+      "en": "You really like apologizing, don't you? After all that, the least you can do is take the compliment.",
+      "flat": 197
+    },
+    {
+      "id": "dummy1.072",
+      "speaker": 125,
+      "slot": 166,
+      "en": "Oh, um, right... Okay. Thank you.",
+      "flat": 167
+    },
+    {
+      "id": "dummy1.073",
+      "speaker": 125,
+      "slot": 227,
+      "en": "But I've been wanting to thank you too. I have so much fun with your family, Konparu-kun. It makes me think, \"So this is what a family feels like.\"",
+      "flat": 228
+    },
+    {
+      "id": "dummy1.074",
+      "speaker": 302,
+      "slot": 207,
+      "en": "I see. I don't know what your circumstances are, and I'm not going to pry.",
+      "flat": 209
+    },
+    {
+      "id": "dummy1.075",
+      "speaker": 302,
+      "slot": 225,
+      "en": "But whenever you want a taste of what it's like to have a family... come over and play with the kids.",
+      "flat": 226
+    },
+    {
+      "id": "dummy1.076",
+      "speaker": 302,
+      "slot": 198,
+      "en": "I'm sure they already think of you as practically family too. They'd love it.",
+      "flat": 199
+    },
+    {
+      "id": "dummy1.077",
+      "speaker": 125,
+      "slot": 145,
+      "en": "...Yeah. I will.",
+      "flat": 146
+    },
+    {
+      "id": "dummy1.078",
+      "speaker": 302,
+      "slot": 162,
+      "en": "...Sorry I kept you up. I wanted to thank you properly.",
+      "flat": 163
+    },
+    {
+      "id": "dummy1.079",
+      "speaker": 302,
+      "slot": 252,
+      "en": "You've helped me a lot. Next time, I'll be the one helping you. I'll pay you back, I promise.",
+      "flat": 253
+    },
+    {
+      "id": "dummy1.080",
+      "speaker": 125,
+      "slot": 312,
+      "en": "(...!)"
+    },
+    {
+      "id": "dummy1.081",
+      "speaker": 125,
+      "slot": 256,
+      "en": "\"I'll pay you back\"... You sound like you're picking a fight...",
+      "flat": 257
+    },
+    {
+      "id": "dummy1.082",
+      "speaker": 302,
+      "slot": 231,
+      "en": "Haha, I guess I do. ...Good night.",
+      "flat": 232
+    },
+    {
+      "id": "dummy1.083",
+      "speaker": 125,
+      "slot": 188,
+      "en": "Good night..."
+    },
+    {
+      "id": "dummy1.084",
+      "speaker": 125,
+      "slot": 343,
+      "en": "(Was my voice shaking? Did I say something strange...?)",
+      "flat": 344
+    },
+    {
+      "id": "dummy1.085",
+      "speaker": 125,
+      "slot": 374,
+      "en": "(How would one of his guy friends have answered him just now?)"
+    },
+    {
+      "id": "dummy1.086",
+      "speaker": 125,
+      "slot": 308,
+      "en": "(As for me... My heart's so full it hurts. I don't think I could get the words out.)",
+      "flat": 309
+    },
+    {
+      "id": "dummy1.087",
+      "speaker": 125,
+      "slot": 381,
+      "en": "(I could feel every bit of gratitude in his voice. It made me so happy.)",
+      "flat": 382
+    },
+    {
+      "id": "dummy1.088",
+      "speaker": 125,
+      "slot": 345,
+      "en": "(All I do is lie to him. I can't even tell him about my family.)",
+      "flat": 346
+    },
+    {
+      "id": "dummy1.089",
+      "speaker": 125,
+      "slot": 359,
+      "en": "(But he tells me I can come over anytime, no questions asked. He's too kind...)",
+      "flat": 360
+    },
+    {
+      "id": "dummy1.090",
+      "speaker": 125,
+      "slot": 306,
+      "en": "(...And once again, it hurts to lie to him.)"
+    },
+    {
+      "id": "dummy1.091",
+      "speaker": null,
+      "slot": 289,
+      "en": "I was lying to a friend who meant it from the bottom of his heart when he said he'd help me.",
+      "flat": 290
+    },
+    {
+      "id": "dummy1.092",
+      "speaker": null,
+      "slot": 293,
+      "en": "The more I thought about it, the more my chest burned and ached.",
+      "flat": 294
+    },
+    {
+      "id": "dummy1.093",
+      "speaker": null,
+      "slot": 299,
+      "en": "I couldn't see Konparu-kun's face, but I could imagine the look on it as he told me about his father.",
+      "flat": 300
+    },
+    {
+      "id": "dummy1.094",
+      "speaker": null,
+      "slot": 273,
+      "en": "He'd opened up to me about everything, and I...",
+      "flat": 274
+    },
+    {
+      "id": "dummy1.095",
+      "speaker": null,
+      "slot": 275,
+      "en": "With those thoughts running through my mind, I lay awake long into the night.",
+      "flat": 276
+    },
+    {
+      "id": "dummy1.096",
+      "speaker": 125,
+      "slot": 240,
+      "en": "Mmm..."
+    },
+    {
+      "id": "dummy1.097",
+      "speaker": 302,
+      "slot": 186,
+      "en": "Hey.",
+      "display": 389
+    },
+    {
+      "id": "dummy1.098",
+      "speaker": 125,
+      "slot": 239,
+      "en": "Mmph..."
+    },
+    {
+      "id": "dummy1.099",
+      "speaker": 302,
+      "slot": 245,
+      "en": "Your alarm's going off.",
+      "display": 389
+    },
+    {
+      "id": "dummy1.100",
+      "speaker": 125,
+      "slot": 241,
+      "en": "Mmmmm... Still sleepy... Wake me up in ten minutes, Hikaru...",
+      "flat": 242
+    },
+    {
+      "id": "dummy1.101",
+      "speaker": 302,
+      "slot": 233,
+      "en": "Hikaru? ...You're Hikaru.",
+      "display": 389
+    },
+    {
+      "id": "dummy1.102",
+      "speaker": 125,
+      "slot": 235,
+      "en": "Huhhh? What are you talking about...?"
+    },
+    {
+      "id": "dummy1.103",
+      "speaker": 125,
+      "slot": 347,
+      "en": "(Hm? Wait, that voice--)"
+    },
+    {
+      "id": "dummy1.104",
+      "speaker": 125,
+      "slot": 234,
+      "en": "Eek?!"
+    },
+    {
+      "id": "dummy1.105",
+      "speaker": 302,
+      "slot": 223,
+      "en": "?! G-Good morning..."
+    },
+    {
+      "id": "dummy1.106",
+      "speaker": 125,
+      "slot": 187,
+      "en": "G-Good... morning..."
+    },
+    {
+      "id": "dummy1.107",
+      "speaker": 125,
+      "slot": 316,
+      "en": "(Oh, no... He saw me mumbling in my sleep...!)",
+      "flat": 317
+    },
+    {
+      "id": "dummy1.108",
+      "speaker": 302,
+      "slot": 265,
+      "en": "Don't crawl back under the covers. Your phone alarm's been going off forever. Didn't you have something to do?",
+      "flat": 266
+    },
+    {
+      "id": "dummy1.109",
+      "speaker": 125,
+      "slot": 185,
+      "en": "Huh? Did I have something to do...?"
+    },
+    {
+      "id": "dummy1.110",
+      "speaker": 125,
+      "slot": 326,
+      "en": "(Now that I think about it, I have a vague feeling I wanted to get up early...)",
+      "flat": 327
+    },
+    {
+      "id": "dummy1.111",
+      "speaker": 125,
+      "slot": 140,
+      "en": "...AAAAH!!"
+    },
+    {
+      "id": "dummy1.112",
+      "speaker": 302,
+      "slot": 174,
+      "en": "Hey, don't shuffle around wrapped up in your futon... Are you that sleepy?",
+      "flat": 175
+    },
+    {
+      "id": "dummy1.113",
+      "speaker": 125,
+      "slot": 169,
+      "en": "Th-Th-Thank you, give me back my phone!!"
+    },
+    {
+      "id": "dummy1.114",
+      "speaker": 125,
+      "slot": 335,
+      "en": "(What do I do? What do I do?! I was going to put my chest guard back on before Konparu-kun woke up!)",
+      "flat": 336
+    },
+    {
+      "id": "dummy1.115",
+      "speaker": 125,
+      "slot": 370,
+      "en": "(He might be able to tell even through my clothes! I've got to get it on before he notices... I've got to do something...!!)",
+      "flat": 371
+    },
+    {
+      "id": "dummy1.116",
+      "speaker": 302,
+      "slot": 216,
+      "en": "No need to panic. I'm giving it back--"
+    },
+    {
+      "id": "dummy1.117",
+      "speaker": 125,
+      "slot": 200,
+      "en": "Aah?!"
+    },
+    {
+      "id": "dummy1.118",
+      "speaker": 302,
+      "slot": 224,
+      "en": "?!"
+    },
+    {
+      "id": "dummy1.119",
+      "speaker": 302,
+      "slot": 193,
+      "en": "You're in too much of a hur-- ...?!"
+    },
+    {
+      "id": "dummy1.120",
+      "speaker": 125,
+      "slot": 314,
+      "en": "(...?!)"
+    },
+    {
+      "id": "dummy1.121",
+      "speaker": 302,
+      "slot": 153,
+      "en": "...Wha... Huh...?!",
+      "flat": 154
+    },
+    {
+      "id": "dummy1.122",
+      "speaker": 125,
+      "slot": 322,
+      "en": "(Th-This is... The way we landed...! My chest... It's pressed right against him...!!)",
+      "flat": 323
+    },
+    {
+      "id": "dummy1.123",
+      "speaker": 302,
+      "slot": 190,
+      "en": "You...!"
+    },
+    {
+      "id": "dummy1.124",
+      "speaker": 125,
+      "slot": 337,
+      "en": "(D-Did he figure it out?!)"
+    },
+    {
+      "id": "dummy1.125",
+      "speaker": 302,
+      "slot": 142,
+      "en": "......Get off me. You're heavy.",
+      "flat": 143
+    },
+    {
+      "id": "dummy1.126",
+      "speaker": 125,
+      "slot": 183,
+      "en": "Huh...?"
+    },
+    {
+      "id": "dummy1.127",
+      "speaker": 302,
+      "slot": 236,
+      "en": "Here. Your phone. Now get off me."
+    },
+    {
+      "id": "dummy1.128",
+      "speaker": 125,
+      "slot": 176,
+      "en": "O-Okay."
+    },
+    {
+      "id": "dummy1.129",
+      "speaker": 302,
+      "slot": 144,
+      "en": "......"
+    },
+    {
+      "id": "dummy1.130",
+      "speaker": 125,
+      "slot": 144,
+      "en": "......"
+    },
+    {
+      "id": "dummy1.131",
+      "speaker": 125,
+      "slot": 352,
+      "en": "(He didn't notice...? Should I be happy I have such a small chest?)",
+      "flat": 353
+    },
+    {
+      "id": "dummy1.132",
+      "speaker": 125,
+      "slot": 332,
+      "en": "(But then why did he react like that...?)"
+    },
+    {
+      "id": "dummy1.133",
+      "speaker": 283,
+      "slot": 178,
+      "en": "Mmm, too loud... Is that you making all that noise, big bro...?",
+      "display": 301,
+      "flat": 179
+    },
+    {
+      "id": "dummy1.134",
+      "speaker": 302,
+      "slot": 148,
+      "en": "...Yeah, sorry. It's nothing."
+    },
+    {
+      "id": "dummy1.135",
+      "speaker": 125,
+      "slot": 202,
+      "en": "S-Sorry we woke you up. Um, Konparu-kun, I'm sorry too...",
+      "flat": 203
+    },
+    {
+      "id": "dummy1.136",
+      "speaker": 302,
+      "slot": 147,
+      "en": "...Whatever."
+    },
+    {
+      "id": "dummy1.137",
+      "speaker": 125,
+      "slot": 307,
+      "en": "(...He won't look me in the eye.)"
+    },
+    {
+      "id": "dummy1.138",
+      "speaker": 283,
+      "slot": 244,
+      "en": "Mmm... Then I'm gonna go back to sleep...",
+      "display": 301
+    },
+    {
+      "id": "dummy1.139",
+      "speaker": 125,
+      "slot": 310,
+      "en": "(...This silence... Does that mean...)",
+      "flat": 311
+    },
+    {
+      "id": "dummy1.140",
+      "speaker": 302,
+      "slot": 160,
+      "en": "...I'm going out for a run."
+    },
+    {
+      "id": "dummy1.141",
+      "speaker": 125,
+      "slot": 165,
+      "en": "Oh, okay..."
+    },
+    {
+      "id": "dummy1.142",
+      "speaker": 125,
+      "slot": 161,
+      "en": "...He knows, doesn't he...?"
+    },
+    {
+      "id": "dummy1.143",
+      "speaker": 125,
+      "slot": 362,
+      "en": "(What am I doing...? I'm such an idiot...)",
+      "flat": 363
+    },
+    {
+      "id": "dummy1.144",
+      "speaker": 125,
+      "slot": 313,
+      "en": "(...My chest guard's so tight.)"
+    },
+    {
+      "id": "dummy1.145",
+      "speaker": 125,
+      "slot": 152,
+      "en": "...Ngh."
+    },
+    {
+      "id": "dummy1.146",
+      "speaker": 125,
+      "slot": 271,
+      "en": "I've never seen Konparu-kun look like that before..."
+    },
+    {
+      "id": "dummy1.147",
+      "speaker": null,
+      "slot": 296,
+      "en": "The ache in my chest was unbearable."
+    },
+    {
+      "id": "dummy1.148",
+      "speaker": null,
+      "slot": 286,
+      "en": "His expression had been so hard. Angry, almost contemptuous. He wouldn't even look at me.",
+      "flat": 287
+    },
+    {
+      "id": "dummy1.149",
+      "speaker": 125,
+      "slot": 248,
+      "en": "I'm such an idiot..."
+    },
+    {
+      "id": "dummy1.150",
+      "speaker": null,
+      "slot": 297,
+      "en": "I'd always thought Konparu-kun would hate me if he found out the truth. But it hurt so much more than I'd expected.",
+      "flat": 298
+    },
+    {
+      "id": "dummy1.151",
+      "speaker": null,
+      "slot": 282,
+      "en": "Even though it was all my fault."
+    },
+    {
+      "id": "dummy1.152",
+      "speaker": 125,
+      "slot": 361,
+      "en": "(What have I done...? Honestly...)"
+    },
+    {
+      "id": "dummy1.153",
+      "speaker": null,
+      "slot": 284,
+      "en": "No amount of wishing could turn back the clock. All I could do was feel sad.",
+      "flat": 285
+    }
+  ]
+}

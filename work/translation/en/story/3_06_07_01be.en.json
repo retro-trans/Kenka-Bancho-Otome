@@ -1,0 +1,91 @@
+{
+  "name": "3_06_07_01be.ks",
+  "offset": 8311,
+  "head": 139,
+  "size": 2469,
+  "count": 68,
+  "tag": "0x5c5cb5fb59388232",
+  "source_sha256": "b6f6d9f78edea57e9209858eb54257082fe4328e7513a3a1a72c78b0481ac39e",
+  "labels": {},
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": null,
+      "slot": 58,
+      "en": "In the end, I couldn't keep the first-years safe until the sports festival.",
+      "flat": 59
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": null,
+      "slot": 64,
+      "en": "The second-years were too strong for us. With too few first-years left to compete, the sports festival was canceled.",
+      "flat": 65
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": null,
+      "slot": 48,
+      "en": "Of course, I never got to fight Kira-senpai. My chance to take over Shishiku was gone.",
+      "flat": 49
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": null,
+      "slot": 47,
+      "en": "And I had to move out."
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 36,
+      "slot": 62,
+      "en": "(What am I supposed to do now...?)"
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": null,
+      "slot": 50,
+      "en": "If only I'd protected all the first-years, things would have turned out differently.",
+      "flat": 51
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": null,
+      "slot": 66,
+      "en": "I bitterly regretted not having the stamina to fight twenty-four hours a day without sleep or rest.",
+      "flat": 67
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 36,
+      "slot": 63,
+      "en": "(I guess it's got to be Brazil...)"
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": null,
+      "slot": 54,
+      "en": "Brazil, a martial arts powerhouse. Home to countless top fighting teams and the birthplace of many world-famous fighters.",
+      "flat": 55
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": null,
+      "slot": 52,
+      "en": "I had a feeling I'd find what I was missing there."
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": null,
+      "slot": 45,
+      "en": "And so I left Ayanari behind, stepping to the rhythm of capoeira, a blend of martial arts and music.",
+      "flat": 46
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": null,
+      "slot": 57,
+      "en": "The End"
+    }
+  ]
+}

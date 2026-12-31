@@ -1,0 +1,113 @@
+{
+  "name": "kai1_3_06_5houo_03.ks",
+  "offset": 26240,
+  "head": 225,
+  "size": 3786,
+  "count": 111,
+  "tag": "0x7e82bba36e3c69f",
+  "source_sha256": "7133632733bc41e1f044508716e41593423ba58660b94763b379d03d4befed43",
+  "labels": {
+    "109": "Houoh"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 64,
+      "slot": 96,
+      "en": "We don't look much alike, do we?"
+    },
+    {
+      "id": "start.002",
+      "speaker": 109,
+      "slot": 89,
+      "en": "Haha, guess not."
+    },
+    {
+      "id": "start.003",
+      "speaker": 109,
+      "slot": 92,
+      "en": "You've got a baby face. Bet people think you're younger than you are. With me, it's usually the other way around.",
+      "flat": 93
+    },
+    {
+      "id": "start.004",
+      "speaker": 64,
+      "slot": 87,
+      "en": "I see. Well, Big Bro, you do..."
+    },
+    {
+      "id": "select01.001",
+      "speaker": 64,
+      "slot": 99,
+      "en": "You really have a presence. You seem like a grown man. Is that what experience does for you?",
+      "flat": 100
+    },
+    {
+      "id": "dummy1.001",
+      "speaker": 109,
+      "slot": 90,
+      "en": "Haha, I'm nothing that special. But you've got the right idea.",
+      "flat": 91
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 109,
+      "slot": 97,
+      "en": "A man's worth comes from what's inside. Get that right and you'll carry yourself like it, too.",
+      "flat": 98
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 109,
+      "slot": 83,
+      "en": "That said, I'm still a rookie. I appreciate the compliment, but I've got a lot of work to do.",
+      "flat": 84
+    },
+    {
+      "id": "select02.001",
+      "speaker": 64,
+      "slot": 94,
+      "en": "You've got this quiet, rugged charm. You're so composed. I kind of look up to you.",
+      "flat": 95
+    },
+    {
+      "id": "select02.002",
+      "speaker": 109,
+      "slot": 81,
+      "en": "What?! A compliment from Hikaru? Am I... dreaming?",
+      "flat": 82
+    },
+    {
+      "id": "select02.003",
+      "speaker": 64,
+      "slot": 110,
+      "en": "(Huh?! Is it that much of a shock?!)"
+    },
+    {
+      "id": "select02.004",
+      "speaker": 109,
+      "slot": 78,
+      "en": "Well, maybe these looks of mine aren't so bad. Having you look up to me, Hikaru... What more could a big brother ask for?",
+      "flat": 79
+    },
+    {
+      "id": "select_end.001",
+      "speaker": 109,
+      "slot": 85,
+      "en": "Anyway, we've gone on and on about how different we look, but we're still brothers.",
+      "flat": 86
+    },
+    {
+      "id": "select_end.002",
+      "speaker": 109,
+      "slot": 80,
+      "en": "Don't you ever forget that."
+    },
+    {
+      "id": "select_end.003",
+      "speaker": 64,
+      "slot": 88,
+      "en": "I won't. Thank you, Big Bro."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "kai0_2_05_1toto_02.ks",
+  "offset": 67246,
+  "head": 686,
+  "size": 12578,
+  "count": 341,
+  "tag": "0x3e9ade3574333cf1",
+  "source_sha256": "06804fd3330a9bf173b7417b93624bddf22ca41e6a7cd67212b09ca4fa49b339",
+  "labels": {
+    "335": "Minowa"
+  },
+  "rows": [
+    {
+      "id": "repstart.001",
+      "speaker": 335,
+      "slot": 309,
+      "en": "Yaaawn... Hey, Hikaru, you getting sleepy, too?",
+      "flat": 310
+    },
+    {
+      "id": "repstart.002",
+      "speaker": 261,
+      "slot": 307,
+      "en": "That was a big yawn. I think it's just you, Totomaru.",
+      "flat": 308
+    },
+    {
+      "id": "repstart.003",
+      "speaker": 335,
+      "slot": 311,
+      "en": "Mmm, yeah? Then do something to keep me awake.",
+      "flat": 312
+    },
+    {
+      "id": "repstart.004",
+      "speaker": 261,
+      "slot": 305,
+      "en": "Huh?! How am I supposed to do that?! Um, let's see...",
+      "flat": 306
+    }
+  ]
+}

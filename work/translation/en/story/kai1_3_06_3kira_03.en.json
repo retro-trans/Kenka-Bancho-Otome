@@ -1,0 +1,123 @@
+{
+  "name": "kai1_3_06_3kira_03.ks",
+  "offset": 32898,
+  "head": 243,
+  "size": 3366,
+  "count": 120,
+  "tag": "0xd7b2406a4f859761",
+  "source_sha256": "314d10b83b000ed35282496e16ff13d15515b18dbf58ccf78347a1278fdeba4a",
+  "labels": {
+    "111": "Kira"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 72,
+      "slot": 99,
+      "en": "What kind of girls do you like, Kira-senpai?",
+      "flat": 100
+    },
+    {
+      "id": "start.002",
+      "speaker": 111,
+      "slot": 102,
+      "en": "What kind of girls...?"
+    },
+    {
+      "id": "start.003",
+      "speaker": 72,
+      "slot": 118,
+      "en": "(Oh no, was that a bad question? I was trying to distract him with something completely unrelated...)",
+      "flat": 119
+    },
+    {
+      "id": "start.004",
+      "speaker": 111,
+      "slot": 101,
+      "en": "That's so out of the blue I don't know what to make of it, but..."
+    },
+    {
+      "id": "start.005",
+      "speaker": 111,
+      "slot": 98,
+      "en": "I like a girl who's kind, even if she's a little awkward."
+    },
+    {
+      "id": "start.006",
+      "speaker": 72,
+      "slot": 95,
+      "en": "Huh?"
+    },
+    {
+      "id": "start.007",
+      "speaker": 72,
+      "slot": 116,
+      "en": "(Awkward? That's not a quality you'd usually think of...)",
+      "flat": 117
+    },
+    {
+      "id": "select01.001",
+      "speaker": 72,
+      "slot": 96,
+      "en": "I think I get that. I can kind of relate... I used to be shy, too.",
+      "flat": 97
+    },
+    {
+      "id": "dummy1.001",
+      "speaker": 111,
+      "slot": 91,
+      "en": "...I'm sure you were."
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 72,
+      "slot": 94,
+      "en": "Huh? What do you mean?"
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 111,
+      "slot": 87,
+      "en": "..."
+    },
+    {
+      "id": "select02.001",
+      "speaker": 72,
+      "slot": 105,
+      "en": "That's a surprising answer. I figured most guys would say they like cute girls or beautiful girls.",
+      "flat": 106
+    },
+    {
+      "id": "select02.002",
+      "speaker": 111,
+      "slot": 103,
+      "en": "Everyone has their own taste. I can't speak for other guys.",
+      "flat": 104
+    },
+    {
+      "id": "dummy2.001",
+      "speaker": 111,
+      "slot": 88,
+      "en": "...There's nothing else to discuss. Give up on the sports festival.",
+      "flat": 89
+    },
+    {
+      "id": "dummy2.002",
+      "speaker": 72,
+      "slot": 93,
+      "en": "Oh... I couldn't convince him after all."
+    },
+    {
+      "id": "mon7.001",
+      "speaker": 111,
+      "slot": 90,
+      "en": "...There's nothing else to discuss."
+    },
+    {
+      "id": "mon7.002",
+      "speaker": 72,
+      "slot": 92,
+      "en": "Oh..."
+    }
+  ]
+}

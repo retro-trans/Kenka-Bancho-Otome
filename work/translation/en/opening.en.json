@@ -1,0 +1,57 @@
+{
+  "source": "opening.mp4",
+  "fps": [
+    30000,
+    1001
+  ],
+  "notes": "Frame numbers are visual reference points for the moving name banners and central credits. Display the name above the actor. Keep the original theme audio and artwork.",
+  "credits": [
+    {
+      "frame": 300,
+      "character": "Totomaru Minowa",
+      "voice": "KENN"
+    },
+    {
+      "frame": 420,
+      "character": "Takayuki Konparu",
+      "voice": "Shota Aoi"
+    },
+    {
+      "frame": 540,
+      "character": "Rintaro Kira",
+      "voice": "Yoshimasa Hosoya"
+    },
+    {
+      "frame": 720,
+      "character": "Yuta Mirako",
+      "voice": "Tetsuya Kakihara"
+    },
+    {
+      "frame": 840,
+      "character": "Houoh Onigashima",
+      "voice": "Tomoaki Maeno"
+    },
+    {
+      "frame": 1740,
+      "character": "Hikaru Onigashima",
+      "voice": "Tsubasa Yonaga"
+    },
+    {
+      "frame": 1800,
+      "character": "Haruo Sakaguchi",
+      "voice": "Takashi Kondo"
+    }
+  ],
+  "theme": {
+    "frame": 1560,
+    "lines": [
+      "\"A Tribute to Those I Love\"",
+      "Totomaru Minowa (KENN) and Takayuki Konparu (Shota Aoi)",
+      "Lyrics and music by Chiyomaru Shikura"
+    ]
+  },
+  "logo": {
+    "frame": 2160,
+    "title": "Kenka Bancho Otome"
+  }
+}

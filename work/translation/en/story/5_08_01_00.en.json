@@ -1,0 +1,2136 @@
+{
+  "name": "5_08_01_00.ks",
+  "offset": 729546,
+  "head": 1708,
+  "size": 42338,
+  "count": 852,
+  "tag": "0xc1ef285770379e7d",
+  "source_sha256": "586d808ce1a7e23b1f683064c273c92d2f7c91ca4274652488709e2180461365",
+  "labels": {
+    "800": "Hikaru",
+    "773": "Sakaguchi",
+    "795": "Minowa",
+    "797": "Konparu",
+    "786": "Mirako",
+    "772": "Kira",
+    "769": "Everyone"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": null,
+      "slot": 792,
+      "en": "My whirlwind first term at Shishiku was over. Somehow, I'd made it to the top of both the first and second years.",
+      "flat": 793
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": null,
+      "slot": 764,
+      "en": "Now it was summer break, and I was spending my days taking it easy at home.",
+      "flat": 765
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 800,
+      "slot": 598,
+      "en": "Sigh..."
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 338,
+      "slot": 367,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 800,
+      "slot": 600,
+      "en": "Siiiiigh..."
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 338,
+      "slot": 367,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 338,
+      "slot": 414,
+      "en": "Um, Sakaguchi-san, doesn't Hikaru seem really down?",
+      "flat": 415
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 773,
+      "slot": 476,
+      "en": "You think so too, Young Miss? I can't for the life of me figure out why.",
+      "flat": 477
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 773,
+      "slot": 739,
+      "en": "Young Master. Was... breakfast not to your liking this morning?",
+      "flat": 740
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 800,
+      "slot": 367,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 773,
+      "slot": 576,
+      "en": "Well, what shall we do today? It's summer break. We could go to the beach...",
+      "flat": 577
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 800,
+      "slot": 367,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 773,
+      "slot": 393,
+      "en": "Oh, how about a cruise?"
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 800,
+      "slot": 367,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 773,
+      "slot": 500,
+      "en": "The mountains, then! A camping trip!"
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 800,
+      "slot": 367,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 773,
+      "slot": 473,
+      "en": "Young Miss... Wh-wh-what do I do...? He's ignoring me completely. The young master hates me...!!",
+      "flat": 474
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 338,
+      "slot": 547,
+      "en": "Of course he doesn't! P-probably...",
+      "flat": 548
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 800,
+      "slot": 568,
+      "en": "Could you two keep it down?"
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 338,
+      "slot": 559,
+      "en": "It's just that you seem so down, Hikaru. Did something happen?",
+      "flat": 560
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 800,
+      "slot": 748,
+      "en": "No. The problem is that NOTHING'S happening."
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 338,
+      "slot": 455,
+      "en": "Huh? Nothing?"
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 800,
+      "slot": 533,
+      "en": "Right! It's summer break! Where's the thrill of youth? The romance?! And here I am without a single thing to do!",
+      "flat": 534
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 338,
+      "slot": 578,
+      "en": "But Hikaru, didn't you just go see the fireworks with your friends from the girls' school?",
+      "flat": 579
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 800,
+      "slot": 745,
+      "en": "I did, but that's different! Sure, it was fun, but that's not what I mean at all!",
+      "flat": 746
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 800,
+      "slot": 667,
+      "en": "I want..."
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 338,
+      "slot": 456,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 800,
+      "slot": 367,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 338,
+      "slot": 814,
+      "en": "(What's wrong? He's staring right at me.)",
+      "flat": 815
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 338,
+      "slot": 849,
+      "en": "(Wait! Does Hikaru want to hang out with me?)",
+      "flat": 851
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 338,
+      "slot": 826,
+      "en": "(Wow, just like a real brother and sister. Does he really want to spend time with me?)",
+      "flat": 827
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 338,
+      "slot": 612,
+      "en": "Hikaru..."
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 800,
+      "slot": 668,
+      "en": "I want to get closer to Mirako-kun!"
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 338,
+      "slot": 535,
+      "en": "Him?!"
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 773,
+      "slot": 402,
+      "en": "Ah... Ever since that incident at the pool, the young master's been more smitten than ever.",
+      "flat": 403
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 773,
+      "slot": 610,
+      "en": "Gasp! Is that why you look so lovesick?! A-are you all right, Young Master?! He's a man, you know?!",
+      "flat": 611
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 800,
+      "slot": 599,
+      "en": "Sigh... I want to see Mirako-kun right now."
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 773,
+      "slot": 405,
+      "en": "Aaaaah... Young Masteeeer!!"
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 338,
+      "slot": 813,
+      "en": "(Wh-what am I supposed to do about this...?)"
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 800,
+      "slot": 587,
+      "en": "Anyway, I want to go to the vacation house with Mirako-kun. Set it up for me.",
+      "flat": 588
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 338,
+      "slot": 446,
+      "en": "What?! Me?"
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 800,
+      "slot": 704,
+      "en": "Of course. You're the top dog in the first and second years now, right? Make it an order from the top.",
+      "flat": 705
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 338,
+      "slot": 690,
+      "en": "An order? I can't do that!"
+    },
+    {
+      "id": "dummy1.044",
+      "speaker": 800,
+      "slot": 505,
+      "en": "Then invite him as a friend. Friends hang out over summer break all the time.",
+      "flat": 506
+    },
+    {
+      "id": "dummy1.045",
+      "speaker": 338,
+      "slot": 686,
+      "en": "As a friend?"
+    },
+    {
+      "id": "dummy1.046",
+      "speaker": 338,
+      "slot": 808,
+      "en": "(Come to think of it, we did talk about all getting together before break started.)",
+      "flat": 809
+    },
+    {
+      "id": "dummy1.047",
+      "speaker": 338,
+      "slot": 823,
+      "en": "(I'm a little nervous about having Hikaru there, too, but I'd love to hang out with everyone.)",
+      "flat": 824
+    },
+    {
+      "id": "dummy1.048",
+      "speaker": 338,
+      "slot": 653,
+      "en": "Okay. I'll ask the guys."
+    },
+    {
+      "id": "dummy1.049",
+      "speaker": 800,
+      "slot": 642,
+      "en": "Yay! All right, we're going to have the time of our lives at the vacation house!!",
+      "flat": 643
+    },
+    {
+      "id": "dummy1.050",
+      "speaker": 773,
+      "slot": 487,
+      "en": "Ghh... Time to steel myself! I'll put Mirako out of my mind for now and get everything ready for you both!",
+      "flat": 488
+    },
+    {
+      "id": "dummy1.051",
+      "speaker": 800,
+      "slot": 661,
+      "en": "YEAH!!"
+    },
+    {
+      "id": "dummy1.052",
+      "speaker": 773,
+      "slot": 435,
+      "en": "YEAHHHH!"
+    },
+    {
+      "id": "dummy1.053",
+      "speaker": 338,
+      "slot": 457,
+      "en": "Y-yeah...?"
+    },
+    {
+      "id": "dummy1.054",
+      "speaker": 795,
+      "slot": 444,
+      "en": "THE OCEAAAAN!!"
+    },
+    {
+      "id": "dummy1.055",
+      "speaker": 338,
+      "slot": 732,
+      "en": "THE OCEAN!!"
+    },
+    {
+      "id": "dummy1.056",
+      "speaker": 797,
+      "slot": 590,
+      "en": "Why are you shouting \"the ocean\" at the ocean?"
+    },
+    {
+      "id": "dummy1.057",
+      "speaker": 786,
+      "slot": 482,
+      "en": "Because they're kids."
+    },
+    {
+      "id": "dummy1.058",
+      "speaker": 772,
+      "slot": 614,
+      "en": "Even you, Hikaru?"
+    },
+    {
+      "id": "dummy1.059",
+      "speaker": 338,
+      "slot": 383,
+      "en": "Oh, sorry. It's my first time at the beach. I got a little carried away.",
+      "flat": 384
+    },
+    {
+      "id": "dummy1.060",
+      "speaker": 772,
+      "slot": 372,
+      "en": "...Your first time?"
+    },
+    {
+      "id": "dummy1.061",
+      "speaker": 338,
+      "slot": 605,
+      "en": "Yes, actually. I've always wanted to come.",
+      "flat": 606
+    },
+    {
+      "id": "dummy1.062",
+      "speaker": 772,
+      "slot": 367,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.063",
+      "speaker": 795,
+      "slot": 672,
+      "en": "Seriously, Hikaru...?"
+    },
+    {
+      "id": "dummy1.064",
+      "speaker": 786,
+      "slot": 526,
+      "en": "Oh, right, you said you didn't have any friends.",
+      "flat": 527
+    },
+    {
+      "id": "dummy1.065",
+      "speaker": 797,
+      "slot": 675,
+      "en": "Poor guy."
+    },
+    {
+      "id": "dummy1.066",
+      "speaker": 338,
+      "slot": 825,
+      "en": "(They're giving me those pitying looks again...)"
+    },
+    {
+      "id": "dummy1.067",
+      "speaker": 772,
+      "slot": 558,
+      "en": "But isn't your vacation house near here?"
+    },
+    {
+      "id": "dummy1.068",
+      "speaker": 338,
+      "slot": 380,
+      "en": "Oh, um, I usually went to one of our other vacation houses, so...",
+      "flat": 381
+    },
+    {
+      "id": "dummy1.069",
+      "speaker": 786,
+      "slot": 551,
+      "en": "You have that many? The Onigashimas sure are something.",
+      "flat": 552
+    },
+    {
+      "id": "dummy1.070",
+      "speaker": 786,
+      "slot": 524,
+      "en": "By the way, Hikaru, your sister's joining us later, right?",
+      "flat": 525
+    },
+    {
+      "id": "dummy1.071",
+      "speaker": 338,
+      "slot": 603,
+      "en": "Yes. She said she'd stop by the house first, then come to the beach.",
+      "flat": 604
+    },
+    {
+      "id": "dummy1.072",
+      "speaker": 772,
+      "slot": 376,
+      "en": "...The girl who came to school that day at the pool?"
+    },
+    {
+      "id": "dummy1.073",
+      "speaker": 338,
+      "slot": 391,
+      "en": "Oh, yes. My twin sister."
+    },
+    {
+      "id": "dummy1.074",
+      "speaker": 772,
+      "slot": 367,
+      "en": "..."
+    },
+    {
+      "id": "dummy2.001",
+      "speaker": 338,
+      "slot": 834,
+      "en": "(Is Kira-senpai still thinking about \"Hinako\"...?)",
+      "flat": 835
+    },
+    {
+      "id": "name01_01.001",
+      "speaker": 338,
+      "slot": 832,
+      "en": "(Is Kira-senpai still thinking about \"$myname2();\"...?)",
+      "flat": 833,
+      "flat_en": "(Is Kira-senpai still thinking about \"${myname2()}\"...?)"
+    },
+    {
+      "id": "name01_02.001",
+      "speaker": 795,
+      "slot": 512,
+      "en": "O-oh, right. She's coming..."
+    },
+    {
+      "id": "name01_02.002",
+      "speaker": 797,
+      "slot": 589,
+      "en": "What's wrong?"
+    },
+    {
+      "id": "name01_02.003",
+      "speaker": 786,
+      "slot": 593,
+      "en": "You're looking a little red. Was she your type, by any chance?",
+      "flat": 594
+    },
+    {
+      "id": "name01_02.004",
+      "speaker": 338,
+      "slot": 449,
+      "en": "What?!"
+    },
+    {
+      "id": "name01_02.005",
+      "speaker": 795,
+      "slot": 519,
+      "en": "Th-that's...!"
+    },
+    {
+      "id": "name01_02.006",
+      "speaker": 338,
+      "slot": 710,
+      "en": "Totomaru...?"
+    },
+    {
+      "id": "name01_02.007",
+      "speaker": 795,
+      "slot": 432,
+      "en": "I mean, I thought she was super cute, but I've barely even talked to her...",
+      "flat": 433
+    },
+    {
+      "id": "name01_02.008",
+      "speaker": 338,
+      "slot": 486,
+      "en": "C-cute?!"
+    },
+    {
+      "id": "name01_02.009",
+      "speaker": 797,
+      "slot": 591,
+      "en": "Why are YOU blushing?"
+    },
+    {
+      "id": "name01_02.010",
+      "speaker": 338,
+      "slot": 379,
+      "en": "Oh, no, um..."
+    },
+    {
+      "id": "name01_02.011",
+      "speaker": 800,
+      "slot": 619,
+      "en": "HI-KA-RUUU!!"
+    },
+    {
+      "id": "name01_02.012",
+      "speaker": 338,
+      "slot": 401,
+      "en": "Oh."
+    },
+    {
+      "id": "name01_02.013",
+      "speaker": 800,
+      "slot": 640,
+      "en": "Sorry to keep you all waiting!"
+    },
+    {
+      "id": "name01_02.014",
+      "speaker": 338,
+      "slot": 727,
+      "en": "A swimsuit?!"
+    },
+    {
+      "id": "name01_02.015",
+      "speaker": 795,
+      "slot": 758,
+      "en": "?!"
+    },
+    {
+      "id": "name01_02.016",
+      "speaker": 800,
+      "slot": 447,
+      "en": "Um, I'm Hikaru's twin sister. I stopped by your school once. Nice to meet you all!",
+      "flat": 448
+    },
+    {
+      "id": "name01_02.017",
+      "speaker": 338,
+      "slot": 803,
+      "en": "(His voice is higher than usual! It's because Mirako-senpai's here.)",
+      "flat": 804
+    },
+    {
+      "id": "name01_02.018",
+      "speaker": 772,
+      "slot": 377,
+      "en": "...What's your name?"
+    },
+    {
+      "id": "name01_02.019",
+      "speaker": 786,
+      "slot": 649,
+      "en": "Wow, Rintaro asking a girl her name? That's a first."
+    },
+    {
+      "id": "name01_02.020",
+      "speaker": 338,
+      "slot": 757,
+      "en": "!"
+    },
+    {
+      "id": "name01_02.021",
+      "speaker": 800,
+      "slot": 689,
+      "en": "My name? Um, it's Onigashima..."
+    },
+    {
+      "id": "name01_02.022",
+      "speaker": 773,
+      "slot": 566,
+      "en": "Hold it right there! Hey, kid, what do you want with the young miss's name?",
+      "flat": 567
+    },
+    {
+      "id": "name01_02.023",
+      "speaker": 772,
+      "slot": 747,
+      "en": "Who are you?"
+    },
+    {
+      "id": "name01_02.024",
+      "speaker": 338,
+      "slot": 382,
+      "en": "Oh, he's our caretaker..."
+    },
+    {
+      "id": "name01_02.025",
+      "speaker": 773,
+      "slot": 699,
+      "en": "Haruo Sakaguchi. Caretaker and underboss of the Onigashima Family, Fifth Shunju Clan, Fourth Ugami Association.",
+      "flat": 700
+    },
+    {
+      "id": "name01_02.026",
+      "speaker": 773,
+      "slot": 741,
+      "en": "I look after the young master and the young miss. Pleasure.",
+      "flat": 742
+    },
+    {
+      "id": "name01_02.027",
+      "speaker": 786,
+      "slot": 419,
+      "en": "Well, well. The real deal?"
+    },
+    {
+      "id": "name01_02.028",
+      "speaker": 797,
+      "slot": 735,
+      "en": "As intimidating as ever."
+    },
+    {
+      "id": "name01_02.029",
+      "speaker": 338,
+      "slot": 838,
+      "en": "(Sakaguchi-san's really laying it on thick...)"
+    },
+    {
+      "id": "name01_02.030",
+      "speaker": 773,
+      "slot": 659,
+      "en": "My job is to do everything in my power to ensure the young master and young miss can go about their lives in peace.",
+      "flat": 660
+    },
+    {
+      "id": "name01_02.031",
+      "speaker": 773,
+      "slot": 706,
+      "en": "That includes keeping pests away, of course."
+    },
+    {
+      "id": "name01_02.032",
+      "speaker": 772,
+      "slot": 709,
+      "en": "Pests?"
+    },
+    {
+      "id": "name01_02.033",
+      "speaker": 773,
+      "slot": 554,
+      "en": "So you punks don't get a name. You can call her Young Miss or Little Sister!",
+      "flat": 555
+    },
+    {
+      "id": "name01_02.034",
+      "speaker": 800,
+      "slot": 564,
+      "en": "Hey, Sakaguchi, who said you could decide that?! You're so annoying!!",
+      "flat": 565
+    },
+    {
+      "id": "name01_02.035",
+      "speaker": 773,
+      "slot": 478,
+      "en": "Young Miss! Please let me have my way just this once! It's bad enough that... that...",
+      "flat": 479
+    },
+    {
+      "id": "name01_02.036",
+      "speaker": 773,
+      "slot": 491,
+      "en": "That all these guys get to see you in a swimsuit like that! I cannot give another inch!!",
+      "flat": 492
+    },
+    {
+      "id": "name01_02.037",
+      "speaker": 338,
+      "slot": 493,
+      "en": "S-Sakaguchi-san..."
+    },
+    {
+      "id": "name01_02.038",
+      "speaker": 800,
+      "slot": 420,
+      "en": "Unbelievable! Who do you think you are, saying you can't give another inch?! You're just Sakaguchi!",
+      "flat": 421
+    },
+    {
+      "id": "name01_02.039",
+      "speaker": 800,
+      "slot": 673,
+      "en": "You're seriously gross! Can you please stop doing that?!",
+      "flat": 674
+    },
+    {
+      "id": "name01_02.040",
+      "speaker": 773,
+      "slot": 458,
+      "en": "Y-Young Miss..."
+    },
+    {
+      "id": "name01_02.041",
+      "speaker": 795,
+      "slot": 484,
+      "en": "S-such a cute girl, and such a filthy mouth..."
+    },
+    {
+      "id": "name01_02.042",
+      "speaker": 786,
+      "slot": 703,
+      "en": "Ouch, no mercy."
+    },
+    {
+      "id": "name01_02.043",
+      "speaker": 797,
+      "slot": 490,
+      "en": "This is why I can't stand girls."
+    },
+    {
+      "id": "name01_02.044",
+      "speaker": 772,
+      "slot": 374,
+      "en": "...I must have the wrong person. Their personalities are nothing alike."
+    },
+    {
+      "id": "name01_02.045",
+      "speaker": 338,
+      "slot": 520,
+      "en": "A-anyway, we came all this way to the beach. Let's go have some fun!",
+      "flat": 521
+    },
+    {
+      "id": "name01_02.046",
+      "speaker": 795,
+      "slot": 460,
+      "en": "Oh, right! We've gotta make some beach memories with you, Hikaru!",
+      "flat": 461
+    },
+    {
+      "id": "name01_02.047",
+      "speaker": 786,
+      "slot": 507,
+      "en": "Time to go change, then."
+    },
+    {
+      "id": "name01_02.048",
+      "speaker": 338,
+      "slot": 394,
+      "en": "Oh, I need to talk to my sister for a minute. You guys go ahead and get changed.",
+      "flat": 395
+    },
+    {
+      "id": "name01_02.049",
+      "speaker": 772,
+      "slot": 652,
+      "en": "All right."
+    },
+    {
+      "id": "name01_02.050",
+      "speaker": 338,
+      "slot": 373,
+      "en": "...I never thought you'd actually show up in a swimsuit."
+    },
+    {
+      "id": "name01_02.051",
+      "speaker": 800,
+      "slot": 595,
+      "en": "Why not? What's the point of coming all the way to the beach if you're not going to wear a swimsuit?",
+      "flat": 596
+    },
+    {
+      "id": "name01_02.052",
+      "speaker": 338,
+      "slot": 584,
+      "en": "But you can't go in the water, right? You can't take off that hoodie.",
+      "flat": 585
+    },
+    {
+      "id": "name01_02.053",
+      "speaker": 800,
+      "slot": 730,
+      "en": "I never go in the water. I just lie around on the beach and relax.",
+      "flat": 731
+    },
+    {
+      "id": "name01_02.054",
+      "speaker": 338,
+      "slot": 532,
+      "en": "Oh, really?"
+    },
+    {
+      "id": "name01_02.055",
+      "speaker": 773,
+      "slot": 743,
+      "en": "Young Master! Young Miss! I'll set up the beach umbrella and chairs right away!",
+      "flat": 744
+    },
+    {
+      "id": "name01_02.056",
+      "speaker": 338,
+      "slot": 839,
+      "en": "(Sakaguchi-san sure bounced back fast...)"
+    },
+    {
+      "id": "name01_02.057",
+      "speaker": 800,
+      "slot": 646,
+      "en": "Thanks! Oh, put Mirako-kun's beach chair next to mine!",
+      "flat": 647
+    },
+    {
+      "id": "name01_02.058",
+      "speaker": 773,
+      "slot": 369,
+      "en": "...G-ghhh!"
+    },
+    {
+      "id": "name01_02.059",
+      "speaker": 338,
+      "slot": 831,
+      "en": "(He's got the face of a demon!)"
+    },
+    {
+      "id": "name01_02.060",
+      "speaker": 338,
+      "slot": 847,
+      "en": "(I couldn't put on a swimsuit, so I changed into my tracksuit. It's so hot, though...)",
+      "flat": 848
+    },
+    {
+      "id": "name01_02.061",
+      "speaker": 795,
+      "slot": 467,
+      "en": "Hey, Hikaru! Come smash some watermelons with us over there! Wait, a tracksuit?!",
+      "flat": 468
+    },
+    {
+      "id": "name01_02.062",
+      "speaker": 338,
+      "slot": 396,
+      "en": "Oh, I've got sensitive skin. I turn bright red if I get too much sun.",
+      "flat": 397
+    },
+    {
+      "id": "name01_02.063",
+      "speaker": 795,
+      "slot": 671,
+      "en": "Seriously? You okay?"
+    },
+    {
+      "id": "name01_02.064",
+      "speaker": 338,
+      "slot": 440,
+      "en": "Yeah, I can still play with everyone in a tracksuit."
+    },
+    {
+      "id": "name01_02.065",
+      "speaker": 338,
+      "slot": 543,
+      "en": "Anyway, did you say something about smashing watermelons?"
+    },
+    {
+      "id": "name01_02.066",
+      "speaker": 795,
+      "slot": 389,
+      "en": "Oh, right! They're doing it over there now! Oh, um, Little Sister, wanna come along, too?",
+      "flat": 390
+    },
+    {
+      "id": "name01_02.067",
+      "speaker": 800,
+      "slot": 385,
+      "en": "Oh, I'm good. I'll watch from here. You guys go on ahead.",
+      "flat": 386
+    },
+    {
+      "id": "name01_02.068",
+      "speaker": 795,
+      "slot": 515,
+      "en": "O-oh, okay... Won't you get bored waiting here all by yourself? Wanna go for a swim?",
+      "flat": 516
+    },
+    {
+      "id": "name01_02.069",
+      "speaker": 800,
+      "slot": 682,
+      "en": "I'm not bored. And I don't swim.",
+      "flat": 683
+    },
+    {
+      "id": "name01_02.070",
+      "speaker": 795,
+      "slot": 517,
+      "en": "Oh, r-right..."
+    },
+    {
+      "id": "name01_02.071",
+      "speaker": 338,
+      "slot": 840,
+      "en": "(Totomaru's trying to be nice by inviting him, and Hikaru's being so cold. He could be a little nicer about it.)",
+      "flat": 841
+    },
+    {
+      "id": "name01_02.072",
+      "speaker": 338,
+      "slot": 846,
+      "en": "(He really does brush off everyone except Mirako-senpai.)"
+    },
+    {
+      "id": "name01_02.073",
+      "speaker": 338,
+      "slot": 711,
+      "en": "Totomaru, I want to try smashing watermelons. It sounds like so much fun!",
+      "flat": 712
+    },
+    {
+      "id": "name01_02.074",
+      "speaker": 795,
+      "slot": 613,
+      "en": "Hikaru..."
+    },
+    {
+      "id": "name01_02.075",
+      "speaker": 338,
+      "slot": 573,
+      "en": "Though I've never done it, so I don't know if I'll be any good.",
+      "flat": 574
+    },
+    {
+      "id": "name01_02.076",
+      "speaker": 795,
+      "slot": 695,
+      "en": "Don't worry! I'll talk you through it!",
+      "flat": 697
+    },
+    {
+      "id": "name01_02.077",
+      "speaker": 338,
+      "slot": 439,
+      "en": "Okay, thanks."
+    },
+    {
+      "id": "name01_02.078",
+      "speaker": 795,
+      "slot": 508,
+      "en": "Let's go!"
+    },
+    {
+      "id": "name01_02.079",
+      "speaker": 772,
+      "slot": 601,
+      "en": "Hah!!"
+    },
+    {
+      "id": "name01_02.080",
+      "speaker": 786,
+      "slot": 438,
+      "en": "Ooh, so close, Rintaro."
+    },
+    {
+      "id": "name01_02.081",
+      "speaker": 797,
+      "slot": 413,
+      "en": "Another ten centimeters to the right."
+    },
+    {
+      "id": "name01_02.082",
+      "speaker": 772,
+      "slot": 469,
+      "en": "You two gave me bad directions on purpose, didn't you?"
+    },
+    {
+      "id": "name01_02.083",
+      "speaker": 786,
+      "slot": 561,
+      "en": "Well, you were splitting them one after another like some master swordsman. We can't eat all those watermelons, Rintaro.",
+      "flat": 562
+    },
+    {
+      "id": "name01_02.084",
+      "speaker": 772,
+      "slot": 553,
+      "en": "Did I really split that many...?"
+    },
+    {
+      "id": "name01_02.085",
+      "speaker": 338,
+      "slot": 681,
+      "en": "How's it going, Senpai?"
+    },
+    {
+      "id": "name01_02.086",
+      "speaker": 772,
+      "slot": 677,
+      "en": "Taking a break."
+    },
+    {
+      "id": "name01_02.087",
+      "speaker": 338,
+      "slot": 436,
+      "en": "Wow, look at that edge. Can you really split a watermelon that cleanly?",
+      "flat": 437
+    },
+    {
+      "id": "name01_02.088",
+      "speaker": 786,
+      "slot": 717,
+      "en": "Normally it'd be all smashed up. Kinda weird how it looks like he used a kitchen knife, huh?",
+      "flat": 718
+    },
+    {
+      "id": "name01_02.089",
+      "speaker": 772,
+      "slot": 726,
+      "en": "Anyone can do it if they put their mind to it."
+    },
+    {
+      "id": "name01_02.090",
+      "speaker": 797,
+      "slot": 592,
+      "en": "I see."
+    },
+    {
+      "id": "name01_02.091",
+      "speaker": 338,
+      "slot": 810,
+      "en": "(Can they really...?)"
+    },
+    {
+      "id": "name01_02.092",
+      "speaker": 795,
+      "slot": 615,
+      "en": "Now that Hikaru's here, let's eat! Go on, Hikaru, take whichever piece you want.",
+      "flat": 616
+    },
+    {
+      "id": "name01_02.093",
+      "speaker": 338,
+      "slot": 392,
+      "en": "Oh, but some of these are a lot bigger than others."
+    },
+    {
+      "id": "name01_02.094",
+      "speaker": 786,
+      "slot": 496,
+      "en": "Then how about a little competition for the watermelon?"
+    },
+    {
+      "id": "name01_02.095",
+      "speaker": 338,
+      "slot": 685,
+      "en": "A competition?"
+    },
+    {
+      "id": "name01_02.096",
+      "speaker": 786,
+      "slot": 522,
+      "en": "Yep, beach volleyball. Two people rally back and forth. First to let the ball drop loses.",
+      "flat": 523
+    },
+    {
+      "id": "name01_02.097",
+      "speaker": 786,
+      "slot": 536,
+      "en": "And the higher you place, the bigger the piece you get. How's that sound?",
+      "flat": 537
+    },
+    {
+      "id": "name01_02.098",
+      "speaker": 772,
+      "slot": 628,
+      "en": "Hmm. A tournament, then."
+    },
+    {
+      "id": "name01_02.099",
+      "speaker": 338,
+      "slot": 752,
+      "en": "Sounds fun!"
+    },
+    {
+      "id": "name01_02.100",
+      "speaker": 786,
+      "slot": 502,
+      "en": "Okay, there are five of us, so one person gets a bye. Rock, paper, scissors to decide the matchups.",
+      "flat": 503
+    },
+    {
+      "id": "name01_02.101",
+      "speaker": 795,
+      "slot": 570,
+      "en": "All right!"
+    },
+    {
+      "id": "name01_02.102",
+      "speaker": 338,
+      "slot": 504,
+      "en": "Okay, let's do rock, paper, scissors!"
+    },
+    {
+      "id": "name01_02.103",
+      "speaker": 795,
+      "slot": 663,
+      "en": "Rock, paper, scissors, shoot!",
+      "display": 769
+    },
+    {
+      "id": "name01_02.104",
+      "speaker": 795,
+      "slot": 465,
+      "en": "ALL RIGHT! Here I come, Mirako!!",
+      "flat": 466
+    },
+    {
+      "id": "name01_02.105",
+      "speaker": 786,
+      "slot": 425,
+      "en": "Yeah, yeah. Spare me the battle cry and hit the ball already.",
+      "flat": 426
+    },
+    {
+      "id": "name01_02.106",
+      "speaker": 795,
+      "slot": 707,
+      "en": "Don't come crying to me later! Here goes! Totomaru SUPER SPIIIKE!!",
+      "flat": 708
+    },
+    {
+      "id": "name01_02.107",
+      "speaker": 786,
+      "slot": 719,
+      "en": "Who opens with a spike?!",
+      "flat": 720
+    },
+    {
+      "id": "name01_02.108",
+      "speaker": 795,
+      "slot": 430,
+      "en": "If I can hit it, it counts!"
+    },
+    {
+      "id": "name01_02.109",
+      "speaker": 786,
+      "slot": 569,
+      "en": "Oh, yeah?!"
+    },
+    {
+      "id": "name01_02.110",
+      "speaker": 338,
+      "slot": 842,
+      "en": "(Totomaru's a little sloppy, but look at those acrobatics...)",
+      "flat": 843
+    },
+    {
+      "id": "name01_02.111",
+      "speaker": 338,
+      "slot": 844,
+      "en": "(Mirako-senpai's got such a strong core. Maybe it's all that dancing he does as an idol?)",
+      "flat": 845
+    },
+    {
+      "id": "name01_02.112",
+      "speaker": 338,
+      "slot": 713,
+      "en": "Go, Totomaru! You too, Mirako-senpai!"
+    },
+    {
+      "id": "name01_02.113",
+      "speaker": 772,
+      "slot": 721,
+      "en": "Mirako's just toying with him."
+    },
+    {
+      "id": "name01_02.114",
+      "speaker": 338,
+      "slot": 714,
+      "en": "Totomaru's holding his own, too."
+    },
+    {
+      "id": "name01_02.115",
+      "speaker": 772,
+      "slot": 470,
+      "en": "Rooting for Totomaru?"
+    },
+    {
+      "id": "name01_02.116",
+      "speaker": 338,
+      "slot": 687,
+      "en": "Well, if you're backing Mirako-senpai, I thought I'd root for my fellow first-year.",
+      "flat": 688
+    },
+    {
+      "id": "name01_02.117",
+      "speaker": 772,
+      "slot": 529,
+      "en": "I see."
+    },
+    {
+      "id": "name01_02.118",
+      "speaker": 338,
+      "slot": 539,
+      "en": "Besides, you got the bye, Kira-senpai. It'll be more exciting if the rest are first-years.",
+      "flat": 540
+    },
+    {
+      "id": "name01_02.119",
+      "speaker": 772,
+      "slot": 471,
+      "en": "You lost to Konparu, right?"
+    },
+    {
+      "id": "name01_02.120",
+      "speaker": 338,
+      "slot": 609,
+      "en": "Yes. Konparu-kun was really good."
+    },
+    {
+      "id": "name01_02.121",
+      "speaker": 338,
+      "slot": 580,
+      "en": "I'm a little surprised you're so eager to compete, though.",
+      "flat": 581
+    },
+    {
+      "id": "name01_02.122",
+      "speaker": 338,
+      "slot": 761,
+      "en": "You kept turning me down when I challenged you for the top spot in the second year.",
+      "flat": 762
+    },
+    {
+      "id": "name01_02.123",
+      "speaker": 772,
+      "slot": 737,
+      "en": "That didn't interest me. I couldn't care less who's on top.",
+      "flat": 738
+    },
+    {
+      "id": "name01_02.124",
+      "speaker": 772,
+      "slot": 556,
+      "en": "But I don't mind a little competition among friends.",
+      "flat": 557
+    },
+    {
+      "id": "name01_02.125",
+      "speaker": 338,
+      "slot": 370,
+      "en": "...Yeah."
+    },
+    {
+      "id": "name01_02.126",
+      "speaker": 338,
+      "slot": 830,
+      "en": "(Among friends, huh...)"
+    },
+    {
+      "id": "name01_02.127",
+      "speaker": 338,
+      "slot": 836,
+      "en": "(It still feels strange hanging out with Kira-senpai and the others like this.)",
+      "flat": 837
+    },
+    {
+      "id": "name01_02.128",
+      "speaker": 338,
+      "slot": 811,
+      "en": "(But I'm having so much fun. It was Hikaru's idea, but I'm glad I invited everyone.)",
+      "flat": 812
+    },
+    {
+      "id": "name01_02.129",
+      "speaker": 786,
+      "slot": 427,
+      "en": "Oh, come on, wasn't that last one cheating?"
+    },
+    {
+      "id": "name01_02.130",
+      "speaker": 795,
+      "slot": 678,
+      "en": "What are you talking about? I kept it off the ground. Totally fair.",
+      "flat": 679
+    },
+    {
+      "id": "name01_02.131",
+      "speaker": 338,
+      "slot": 462,
+      "en": "Welcome back! Who won?"
+    },
+    {
+      "id": "name01_02.132",
+      "speaker": 797,
+      "slot": 669,
+      "en": "Totomaru took the ball to the face and won on sheer guts.",
+      "flat": 670
+    },
+    {
+      "id": "name01_02.133",
+      "speaker": 338,
+      "slot": 451,
+      "en": "What?! Are you okay, Totomaru?!"
+    },
+    {
+      "id": "name01_02.134",
+      "speaker": 795,
+      "slot": 680,
+      "en": "No sweat! I say face, but it was just my forehead."
+    },
+    {
+      "id": "name01_02.135",
+      "speaker": 786,
+      "slot": 655,
+      "en": "Now that's a stunt no idol could ever pull."
+    },
+    {
+      "id": "name01_02.136",
+      "speaker": 338,
+      "slot": 586,
+      "en": "So is it Kira-senpai against Totomaru next?"
+    },
+    {
+      "id": "name01_02.137",
+      "speaker": 772,
+      "slot": 530,
+      "en": "Yeah. I'm giving it everything I've got."
+    },
+    {
+      "id": "name01_02.138",
+      "speaker": 795,
+      "slot": 635,
+      "en": "Heh! No way I'm losing!"
+    },
+    {
+      "id": "name01_02.139",
+      "speaker": 786,
+      "slot": 620,
+      "en": "Whew, break time for me. Nice and cool next to you, Hikaru.",
+      "flat": 621
+    },
+    {
+      "id": "name01_02.140",
+      "speaker": 338,
+      "slot": 715,
+      "en": "We're in the shade, after all. Good game."
+    },
+    {
+      "id": "name01_02.141",
+      "speaker": 338,
+      "slot": 387,
+      "en": "Oh, right. I've got damp towels and water here. You've both been out in the sun for ages. Why don't you cool off a bit?",
+      "flat": 388
+    },
+    {
+      "id": "name01_02.142",
+      "speaker": 338,
+      "slot": 494,
+      "en": "Sakaguchi-san brought a cooler over a little while ago.",
+      "flat": 495
+    },
+    {
+      "id": "name01_02.143",
+      "speaker": 786,
+      "slot": 367,
+      "en": "..."
+    },
+    {
+      "id": "name01_02.144",
+      "speaker": 797,
+      "slot": 367,
+      "en": "..."
+    },
+    {
+      "id": "name01_02.145",
+      "speaker": 338,
+      "slot": 424,
+      "en": "Hm? What's wrong?"
+    },
+    {
+      "id": "name01_02.146",
+      "speaker": 797,
+      "slot": 434,
+      "en": "Nothing. That was thoughtful of you."
+    },
+    {
+      "id": "name01_02.147",
+      "speaker": 786,
+      "slot": 571,
+      "en": "More like, the way you look after people is just like a girl.",
+      "flat": 572
+    },
+    {
+      "id": "name01_02.148",
+      "speaker": 338,
+      "slot": 450,
+      "en": "What?!"
+    },
+    {
+      "id": "name01_02.149",
+      "speaker": 786,
+      "slot": 644,
+      "en": "Really, it's no wonder I mistook you for one.",
+      "flat": 645
+    },
+    {
+      "id": "name01_02.150",
+      "speaker": 338,
+      "slot": 549,
+      "en": "That's not true! Guys do this much, too!",
+      "flat": 550
+    },
+    {
+      "id": "name01_02.151",
+      "speaker": 786,
+      "slot": 629,
+      "en": "Oh, yeah? You were just like one of those girls who manage school sports teams. Bet you'd look good in that role.",
+      "flat": 630
+    },
+    {
+      "id": "name01_02.152",
+      "speaker": 338,
+      "slot": 513,
+      "en": "Y-you think so?! Well, my sister'd look even better. We've got the same face, after all.",
+      "flat": 514
+    },
+    {
+      "id": "name01_02.153",
+      "speaker": 797,
+      "slot": 736,
+      "en": "You really do look a lot alike."
+    },
+    {
+      "id": "name01_02.154",
+      "speaker": 338,
+      "slot": 416,
+      "en": "Ahaha, right? I was surprised at first, too...",
+      "flat": 417
+    },
+    {
+      "id": "name01_02.155",
+      "speaker": 797,
+      "slot": 456,
+      "en": "Huh?"
+    },
+    {
+      "id": "name01_02.156",
+      "speaker": 338,
+      "slot": 509,
+      "en": "I mean! My sister's my only sibling, so I was surprised when I found out twins were unusual!",
+      "flat": 510
+    },
+    {
+      "id": "name01_02.157",
+      "speaker": 786,
+      "slot": 582,
+      "en": "Hmm, but even though your sister's a girl, there's something about her that's a little off...",
+      "flat": 583
+    },
+    {
+      "id": "name01_02.158",
+      "speaker": 800,
+      "slot": 400,
+      "en": "Oh, Mirako-kun! Taking a break?"
+    },
+    {
+      "id": "name01_02.159",
+      "speaker": 786,
+      "slot": 698,
+      "en": "Hey, Little Sister."
+    },
+    {
+      "id": "name01_02.160",
+      "speaker": 800,
+      "slot": 664,
+      "en": "I brought some fruit that goes great with watermelon. Let's share!",
+      "flat": 665
+    },
+    {
+      "id": "name01_02.161",
+      "speaker": 786,
+      "slot": 633,
+      "en": "Oh, uh, thanks..."
+    },
+    {
+      "id": "name01_02.162",
+      "speaker": 800,
+      "slot": 624,
+      "en": "Hehe, no need to thank me! I just want to get closer to you, Mirako-kun!",
+      "flat": 625
+    },
+    {
+      "id": "name01_02.163",
+      "speaker": 338,
+      "slot": 821,
+      "en": "(Hikaru's really going for it... Um, I guess I should help for now.)",
+      "flat": 822
+    },
+    {
+      "id": "name01_02.164",
+      "speaker": 338,
+      "slot": 497,
+      "en": "I'll cut up the fruit, then."
+    },
+    {
+      "id": "name01_02.165",
+      "speaker": 338,
+      "slot": 723,
+      "en": "What would you like, Mirako-senpai?"
+    },
+    {
+      "id": "name01_02.166",
+      "speaker": 786,
+      "slot": 441,
+      "en": "Hmm, maybe a peach. Can you peel one, Hikaru?",
+      "flat": 442
+    },
+    {
+      "id": "name01_02.167",
+      "speaker": 338,
+      "slot": 518,
+      "en": "O-of course I can!"
+    },
+    {
+      "id": "name01_02.168",
+      "speaker": 786,
+      "slot": 631,
+      "en": "Pfft, what's with the pout? Even that face is ridiculously cute.",
+      "flat": 632
+    },
+    {
+      "id": "name01_02.169",
+      "speaker": 338,
+      "slot": 483,
+      "en": "C-cute...?!"
+    },
+    {
+      "id": "name01_02.170",
+      "speaker": 800,
+      "slot": 428,
+      "en": "Hey, Mirako-kun! You were talking to me! Quit spending all your time playing with Hikaru!",
+      "flat": 429
+    },
+    {
+      "id": "name01_02.171",
+      "speaker": 786,
+      "slot": 452,
+      "en": "Huh? Oh, sorry, sorry."
+    },
+    {
+      "id": "name01_02.172",
+      "speaker": 800,
+      "slot": 407,
+      "en": "I'll peel your peach! Make sure you watch me, okay, Mirako-kun? Give me that!",
+      "flat": 408
+    },
+    {
+      "id": "name01_02.173",
+      "speaker": 338,
+      "slot": 445,
+      "en": "Huh? Can you manage?"
+    },
+    {
+      "id": "name01_02.174",
+      "speaker": 800,
+      "slot": 694,
+      "en": "I'm fine! Mmmmm... There... we go...",
+      "flat": 696
+    },
+    {
+      "id": "name01_02.175",
+      "speaker": 338,
+      "slot": 648,
+      "en": "Whoa, d-don't force it!"
+    },
+    {
+      "id": "name01_02.176",
+      "speaker": 786,
+      "slot": 367,
+      "en": "..."
+    },
+    {
+      "id": "name01_02.177",
+      "speaker": 786,
+      "slot": 463,
+      "en": "That's weird... Why does Hikaru look cuter to me than his sister...?",
+      "flat": 464
+    },
+    {
+      "id": "name01_02.178",
+      "speaker": 786,
+      "slot": 658,
+      "en": "Am I... into guys, too?"
+    },
+    {
+      "id": "name01_02.179",
+      "speaker": 338,
+      "slot": 722,
+      "en": "Mirako-senpai, what's wrong?"
+    },
+    {
+      "id": "name01_02.180",
+      "speaker": 786,
+      "slot": 755,
+      "en": "Oh! Nothing. Well, no point worrying about it.",
+      "flat": 756
+    },
+    {
+      "id": "name01_02.181",
+      "speaker": 338,
+      "slot": 763,
+      "en": "Hm? Okay."
+    },
+    {
+      "id": "name01_02.182",
+      "speaker": 338,
+      "slot": 541,
+      "en": "Anyway, don't push yourself. I'll peel it!",
+      "flat": 542
+    },
+    {
+      "id": "name01_02.183",
+      "speaker": 800,
+      "slot": 636,
+      "en": "I'm fine! Leave me alone!"
+    },
+    {
+      "id": "name01_02.184",
+      "speaker": 338,
+      "slot": 575,
+      "en": "B-but you're making me so nervous I can't watch!"
+    },
+    {
+      "id": "name01_02.185",
+      "speaker": 797,
+      "slot": 623,
+      "en": "Heh. You're too nice for your own good."
+    },
+    {
+      "id": "name01_02.186",
+      "speaker": 338,
+      "slot": 454,
+      "en": "Huh? Am I?"
+    },
+    {
+      "id": "name01_02.187",
+      "speaker": 797,
+      "slot": 639,
+      "en": "Well, I suppose that's one of your good points."
+    },
+    {
+      "id": "name01_02.188",
+      "speaker": 795,
+      "slot": 656,
+      "en": "What're you guys having so much fun over here for?! We were out there fighting for our lives!",
+      "flat": 657
+    },
+    {
+      "id": "name01_02.189",
+      "speaker": 772,
+      "slot": 378,
+      "en": "...Water, please."
+    },
+    {
+      "id": "name01_02.190",
+      "speaker": 338,
+      "slot": 650,
+      "en": "Wow, you're both drenched in sweat! How'd the match go?",
+      "flat": 651
+    },
+    {
+      "id": "name01_02.191",
+      "speaker": 795,
+      "slot": 411,
+      "en": "I was THIS close, but I lost. Guy gets to the ball no matter where you hit it!",
+      "flat": 412
+    },
+    {
+      "id": "name01_02.192",
+      "speaker": 338,
+      "slot": 511,
+      "en": "That's amazing."
+    },
+    {
+      "id": "name01_02.193",
+      "speaker": 772,
+      "slot": 472,
+      "en": "You had some good moves yourself."
+    },
+    {
+      "id": "name01_02.194",
+      "speaker": 795,
+      "slot": 634,
+      "en": "Heh, I won't lose next time."
+    },
+    {
+      "id": "name01_02.195",
+      "speaker": 772,
+      "slot": 528,
+      "en": "Yeah? Let's play again, then."
+    },
+    {
+      "id": "name01_02.196",
+      "speaker": 338,
+      "slot": 850,
+      "en": "(Oh! So this is male bonding...!)"
+    },
+    {
+      "id": "name01_02.197",
+      "speaker": 338,
+      "slot": 398,
+      "en": "Oh, if Kira-senpai won, that means it's him against Konparu-kun in the finals.",
+      "flat": 399
+    },
+    {
+      "id": "name01_02.198",
+      "speaker": 797,
+      "slot": 404,
+      "en": "Right."
+    },
+    {
+      "id": "name01_02.199",
+      "speaker": 772,
+      "slot": 489,
+      "en": "I've come this far. I'm going for the win."
+    },
+    {
+      "id": "name01_02.200",
+      "speaker": 338,
+      "slot": 498,
+      "en": "I'll have the rest of the fruit cut up by the time you're done, then.",
+      "flat": 499
+    },
+    {
+      "id": "name01_02.201",
+      "speaker": 795,
+      "slot": 760,
+      "en": "Give it everything you've got, you two!"
+    },
+    {
+      "id": "name01_02.202",
+      "speaker": 338,
+      "slot": 368,
+      "en": "...I think I had too much fun. I'm beat..."
+    },
+    {
+      "id": "name01_02.203",
+      "speaker": 338,
+      "slot": 828,
+      "en": "(After beach volleyball we even had a beach flags tournament. My whole body aches...)",
+      "flat": 829
+    },
+    {
+      "id": "name01_02.204",
+      "speaker": 338,
+      "slot": 806,
+      "en": "(And the minute we got to the house, they went off exploring. Boys really do have a lot of stamina...)",
+      "flat": 807
+    },
+    {
+      "id": "name01_02.205",
+      "speaker": 773,
+      "slot": 475,
+      "en": "Long day, Young Miss?"
+    },
+    {
+      "id": "name01_02.206",
+      "speaker": 338,
+      "slot": 691,
+      "en": "Sakaguchi-san, is it time for dinner already? I'll help set the table.",
+      "flat": 692
+    },
+    {
+      "id": "name01_02.207",
+      "speaker": 773,
+      "slot": 545,
+      "en": "Oh, I couldn't possibly ask you to do that! Though it's not actually ready yet.",
+      "flat": 546
+    },
+    {
+      "id": "name01_02.208",
+      "speaker": 773,
+      "slot": 701,
+      "en": "The thing is, we're a little short on drinks. I'll go pick some up, so I'm afraid dinner will be a bit late. I'm sorry.",
+      "flat": 702
+    },
+    {
+      "id": "name01_02.209",
+      "speaker": 338,
+      "slot": 753,
+      "en": "Drinks? Oh, did we go through too many at lunch?",
+      "flat": 754
+    },
+    {
+      "id": "name01_02.210",
+      "speaker": 773,
+      "slot": 371,
+      "en": "...Yes. I underestimated high school boys a little."
+    },
+    {
+      "id": "name01_02.211",
+      "speaker": 338,
+      "slot": 538,
+      "en": "Then I'll go buy some."
+    },
+    {
+      "id": "name01_02.212",
+      "speaker": 773,
+      "slot": 431,
+      "en": "No, I couldn't..."
+    },
+    {
+      "id": "name01_02.213",
+      "speaker": 338,
+      "slot": 724,
+      "en": "Don't worry about it. You've got cooking to do, Sakaguchi-san.",
+      "flat": 725
+    },
+    {
+      "id": "name01_02.214",
+      "speaker": 773,
+      "slot": 422,
+      "en": "Thank you. I'll take you up on that, then. Go ahead and pick up any snacks you'd like while you're there.",
+      "flat": 423
+    },
+    {
+      "id": "name01_02.215",
+      "speaker": 773,
+      "slot": 409,
+      "en": "Also, take someone with you if possible. The store's only about fifteen minutes away, but those bags will be heavy.",
+      "flat": 410
+    },
+    {
+      "id": "name01_02.216",
+      "speaker": 338,
+      "slot": 602,
+      "en": "Okay, I will."
+    },
+    {
+      "id": "name01_02.217",
+      "speaker": 795,
+      "slot": 617,
+      "en": "Hikaru! Your family's vacation house is HUGE!",
+      "flat": 618
+    },
+    {
+      "id": "name01_02.218",
+      "speaker": 338,
+      "slot": 684,
+      "en": "Done exploring?"
+    },
+    {
+      "id": "name01_02.219",
+      "speaker": 797,
+      "slot": 418,
+      "en": "We've seen most of it."
+    },
+    {
+      "id": "name01_02.220",
+      "speaker": 772,
+      "slot": 750,
+      "en": "There seem to be plenty of rooms. Is there space for all of us to stay?",
+      "flat": 751
+    },
+    {
+      "id": "name01_02.221",
+      "speaker": 786,
+      "slot": 728,
+      "en": "Well, they invited us, didn't they? Though I doubt we'll each get our own room.",
+      "flat": 729
+    },
+    {
+      "id": "name01_02.222",
+      "speaker": 800,
+      "slot": 607,
+      "en": "That's exactly right, Mirako-kun! And now, it's time to announce the room assignments!",
+      "flat": 608
+    },
+    {
+      "id": "name01_02.223",
+      "speaker": 338,
+      "slot": 749,
+      "en": "Room assignments? That's sudden."
+    },
+    {
+      "id": "name01_02.224",
+      "speaker": 800,
+      "slot": 626,
+      "en": "Hehe, it takes forever if people start arguing about it, right? So I went ahead and decided them for you!",
+      "flat": 627
+    },
+    {
+      "id": "name01_02.225",
+      "speaker": 338,
+      "slot": 820,
+      "en": "(Hikaru decided?)"
+    },
+    {
+      "id": "name01_02.226",
+      "speaker": 773,
+      "slot": 654,
+      "en": "Hm? Room assignments...? Oh!"
+    },
+    {
+      "id": "name01_02.227",
+      "speaker": 773,
+      "slot": 459,
+      "en": "Y-Young Miss! Just a moment!"
+    },
+    {
+      "id": "name01_02.228",
+      "speaker": 338,
+      "slot": 693,
+      "en": "Sakaguchi-san?"
+    },
+    {
+      "id": "name01_02.229",
+      "speaker": 773,
+      "slot": 480,
+      "en": "Young Miss! I really think it would be better to decide the rooms with everyone...",
+      "flat": 481
+    },
+    {
+      "id": "name01_02.230",
+      "speaker": 338,
+      "slot": 453,
+      "en": "Huh? Oh! D-don't tell me..."
+    },
+    {
+      "id": "name01_02.231",
+      "speaker": 338,
+      "slot": 817,
+      "en": "(Is Hikaru trying to room with Mirako-senpai?!)",
+      "flat": 818
+    },
+    {
+      "id": "name01_02.232",
+      "speaker": 800,
+      "slot": 641,
+      "en": "I've already decided."
+    },
+    {
+      "id": "name01_02.233",
+      "speaker": 338,
+      "slot": 637,
+      "en": "W-wait! Let's decide together after all!",
+      "flat": 638
+    },
+    {
+      "id": "name01_02.234",
+      "speaker": 800,
+      "slot": 563,
+      "en": "Hey, why are you getting in on this, too--"
+    },
+    {
+      "id": "name01_02.235",
+      "speaker": 773,
+      "slot": 676,
+      "en": "Now's my chance!! Forgive me, Young Miss!!"
+    },
+    {
+      "id": "name01_02.236",
+      "speaker": 800,
+      "slot": 406,
+      "en": "Ah! My room chart!"
+    },
+    {
+      "id": "name01_02.237",
+      "speaker": 338,
+      "slot": 666,
+      "en": "Nice one, Sakaguchi-san!"
+    },
+    {
+      "id": "name01_02.238",
+      "speaker": 800,
+      "slot": 622,
+      "en": "Cut the crap, Sakaguchi! Give it back!!"
+    },
+    {
+      "id": "name01_02.239",
+      "speaker": 795,
+      "slot": 485,
+      "en": "Th-that cute girl just said \"cut the crap\"..."
+    },
+    {
+      "id": "name01_02.240",
+      "speaker": 786,
+      "slot": 443,
+      "en": "Hmm, Little Sister's got quite an attack stat."
+    },
+    {
+      "id": "name01_02.241",
+      "speaker": 797,
+      "slot": 490,
+      "en": "This is why I can't stand girls."
+    },
+    {
+      "id": "name01_02.242",
+      "speaker": 772,
+      "slot": 375,
+      "en": "...Her personality really is too different."
+    },
+    {
+      "id": "name01_02.243",
+      "speaker": 338,
+      "slot": 597,
+      "en": "Ah, haha..."
+    },
+    {
+      "id": "name01_02.244",
+      "speaker": 338,
+      "slot": 544,
+      "en": "Anyway, let's sort out the rooms!"
+    },
+    {
+      "id": "name01_02.245",
+      "speaker": 338,
+      "slot": 819,
+      "en": "(While Hikaru's gone!)"
+    },
+    {
+      "id": "name01_02.246",
+      "speaker": 786,
+      "slot": 733,
+      "en": "Why not play it safe and pair up by year? Rintaro and me. Hikaru's got his sister, so that leaves Totomaru and Konparu.",
+      "flat": 734
+    },
+    {
+      "id": "name01_02.247",
+      "speaker": 772,
+      "slot": 531,
+      "en": "Sounds good."
+    },
+    {
+      "id": "name01_02.248",
+      "speaker": 795,
+      "slot": 662,
+      "en": "Konparu, let's stay up and have some fun tonight!"
+    },
+    {
+      "id": "name01_02.249",
+      "speaker": 797,
+      "slot": 759,
+      "en": "I'm going to bed at ten."
+    },
+    {
+      "id": "name01_02.250",
+      "speaker": 795,
+      "slot": 716,
+      "en": "That early?!"
+    },
+    {
+      "id": "name01_02.251",
+      "speaker": 338,
+      "slot": 501,
+      "en": "Then it's settled."
+    },
+    {
+      "id": "name01_02.252",
+      "speaker": 338,
+      "slot": 816,
+      "en": "(I'll have to smooth things over with Hikaru later...)"
+    },
+    {
+      "id": "name01_02.253",
+      "speaker": 338,
+      "slot": 802,
+      "en": "(Oh, right. I need to go buy those drinks.)"
+    },
+    {
+      "id": "name01_02.254",
+      "speaker": 338,
+      "slot": 805,
+      "en": "(Hmm, someone to come with me... Who should I ask?)"
+    }
+  ]
+}

@@ -1,0 +1,374 @@
+{
+  "name": "kobe_4_07_4mira2.ks",
+  "offset": 86003,
+  "head": 469,
+  "size": 10484,
+  "count": 233,
+  "tag": "0x7705462842ede6a2",
+  "source_sha256": "4587a1463a45b5522ea3e3b7d3376f303d7272060f8dde0537a8f5d8dc3b4813",
+  "labels": {
+    "221": "Mirako"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 113,
+      "slot": 143,
+      "en": "Wow... It's packed... I guess that's normal on the weekend.",
+      "flat": 144
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 113,
+      "slot": 207,
+      "en": "Maybe I should've gone somewhere else. Or I could duck into a store and...",
+      "flat": 208
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 221,
+      "slot": 135,
+      "en": "Hey, small world. Out shopping, too?"
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 113,
+      "slot": 211,
+      "en": "Oh! H-hello..."
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 113,
+      "slot": 226,
+      "en": "(I can't believe I ran into him here! Ugh, this is awkward.)",
+      "flat": 227
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 221,
+      "slot": 174,
+      "en": "Don't tense up like that. Since we're both here, how about keeping me company for a bit?",
+      "flat": 175
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 113,
+      "slot": 154,
+      "en": "Huh? No, thank y--"
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 221,
+      "slot": 158,
+      "en": "Oh, no you don't. You're not getting away today."
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 221,
+      "slot": 176,
+      "en": "See, it just so happens to be my birthday."
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 113,
+      "slot": 153,
+      "en": "Huh? Really?"
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 221,
+      "slot": 145,
+      "en": "Yeah. So you could keep me company just for today, right?",
+      "flat": 146
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 221,
+      "slot": 172,
+      "en": "Or are you so coldhearted you won't celebrate someone's birthday if you only sort of know them?",
+      "flat": 173
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 113,
+      "slot": 142,
+      "en": "Ugh... W-well..."
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 221,
+      "slot": 198,
+      "en": "Don't worry. I'm not asking you to treat me or buy me a present.",
+      "flat": 199
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 113,
+      "slot": 152,
+      "en": "Huh? Then what...?"
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 221,
+      "slot": 170,
+      "en": "Well, how about giving me a little of your time instead? You can do that much, right?",
+      "flat": 171
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 113,
+      "slot": 231,
+      "en": "(His birthday, huh... How can I say no after all that?)",
+      "flat": 232
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 113,
+      "slot": 162,
+      "en": "O-okay, but just for a little while."
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 221,
+      "slot": 204,
+      "en": "Really? Then it's settled."
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 113,
+      "slot": 180,
+      "en": "But have you decided where we're going or what we're doing? I have no idea...",
+      "flat": 181
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 221,
+      "slot": 189,
+      "en": "Hehe, leave that to me. All you have to do is follow me.",
+      "flat": 190
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 221,
+      "slot": 160,
+      "en": "You know the place nearby with karaoke, bowling and all that under one roof? Ever been there?",
+      "flat": 161
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 113,
+      "slot": 131,
+      "en": "Oh... The one that's always on TV, right? I've heard of it, but I've never been.",
+      "flat": 132
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 221,
+      "slot": 163,
+      "en": "Then let's go there. Come on!",
+      "flat": 164
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 113,
+      "slot": 148,
+      "en": "Huh?! Wait... Please don't pull me!",
+      "flat": 149
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 221,
+      "slot": 140,
+      "en": "Ahhh, that was fun! It's been ages since I really let loose like that.",
+      "flat": 141
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 221,
+      "slot": 136,
+      "en": "You were pretty good at bowling and pool. Was it really your first time?",
+      "flat": 137
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 113,
+      "slot": 183,
+      "en": "Y-yes... I didn't get to go out with friends much.",
+      "flat": 184
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 221,
+      "slot": 193,
+      "en": "Hmm? Guess you're a natural, then. I like that.",
+      "flat": 194
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 113,
+      "slot": 178,
+      "en": "But you wiped the floor with me at darts. Even when I hit a good spot, I couldn't come close to your score...",
+      "flat": 179
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 221,
+      "slot": 205,
+      "en": "I'm pretty handy with a dart. Got a little competitive there.",
+      "flat": 206
+    },
+    {
+      "id": "select01.001",
+      "speaker": 113,
+      "slot": 209,
+      "en": "You were amazing. You're so good I'd love to get a lesson from you.",
+      "flat": 210
+    },
+    {
+      "id": "select01.002",
+      "speaker": 221,
+      "slot": 195,
+      "en": "Huh, so even you know how to flatter someone."
+    },
+    {
+      "id": "select01.003",
+      "speaker": 113,
+      "slot": 155,
+      "en": "What? No! I really meant it...",
+      "flat": 156
+    },
+    {
+      "id": "dummy2.001",
+      "speaker": 221,
+      "slot": 133,
+      "en": "Ahaha, I know. I was just teasing.",
+      "flat": 134
+    },
+    {
+      "id": "dummy2.002",
+      "speaker": 221,
+      "slot": 138,
+      "en": "Feels pretty good hearing that from someone as honest as you.",
+      "flat": 139
+    },
+    {
+      "id": "select02.001",
+      "speaker": 113,
+      "slot": 159,
+      "en": "You looked really cool. Like a pro."
+    },
+    {
+      "id": "select02.002",
+      "speaker": 221,
+      "slot": 191,
+      "en": "Hehe, right? When I show off on TV, it always gets a big reaction.",
+      "flat": 192
+    },
+    {
+      "id": "select02.003",
+      "speaker": 221,
+      "slot": 200,
+      "en": "An idol's gotta have a trick or two that'll impress the ladies.",
+      "flat": 201
+    },
+    {
+      "id": "select02.004",
+      "speaker": 113,
+      "slot": 230,
+      "en": "(Talk about ulterior motives...)"
+    },
+    {
+      "id": "select02.005",
+      "speaker": 113,
+      "slot": 228,
+      "en": "(But he really did look cool. His skill's impressive, whatever his reasons.)",
+      "flat": 229
+    },
+    {
+      "id": "select_end.001",
+      "speaker": 221,
+      "slot": 187,
+      "en": "Ahh, that took a load off my mind. Maybe I'll have you come with me again.",
+      "flat": 188
+    },
+    {
+      "id": "select_end.002",
+      "speaker": 113,
+      "slot": 150,
+      "en": "What?! But... I only came along today because it's your birthday.",
+      "flat": 151
+    },
+    {
+      "id": "select_end.003",
+      "speaker": 221,
+      "slot": 168,
+      "en": "Really? After all that fun you had, you're drawing the line there?",
+      "flat": 169
+    },
+    {
+      "id": "select_end.004",
+      "speaker": 221,
+      "slot": 182,
+      "en": "No problem, though. My birthday hasn't come yet."
+    },
+    {
+      "id": "select_end.005",
+      "speaker": 113,
+      "slot": 157,
+      "en": "Huh?"
+    },
+    {
+      "id": "select_end.006",
+      "speaker": 221,
+      "slot": 202,
+      "en": "My birthday's July 26th. So technically, today's just part of my birthday month.",
+      "flat": 203
+    },
+    {
+      "id": "select_end.007",
+      "speaker": 113,
+      "slot": 147,
+      "en": "Whaaaat?! N-no fair!"
+    },
+    {
+      "id": "select_end.008",
+      "speaker": 221,
+      "slot": 165,
+      "en": "It's perfectly fair. You're the one who decided it was today, right?",
+      "flat": 166
+    },
+    {
+      "id": "select_end.009",
+      "speaker": 113,
+      "slot": 167,
+      "en": "B-but..."
+    },
+    {
+      "id": "select_end.010",
+      "speaker": 221,
+      "slot": 196,
+      "en": "Well, I'd feel bad dragging you around any longer. I'll let you off here for today.",
+      "flat": 197
+    },
+    {
+      "id": "select_end.011",
+      "speaker": 221,
+      "slot": 177,
+      "en": "So, same again next time, okay?"
+    },
+    {
+      "id": "select_end.012",
+      "speaker": 113,
+      "slot": 129,
+      "en": "...There he goes. I feel exhausted all of a sudden...",
+      "flat": 130
+    },
+    {
+      "id": "select_end.013",
+      "speaker": 113,
+      "slot": 185,
+      "en": "Sigh... I'm going home, taking a bath and going straight to bed...",
+      "flat": 186
+    }
+  ]
+}

@@ -1,0 +1,1393 @@
+{
+  "name": "3_06_08_01.ks",
+  "offset": 384101,
+  "head": 1240,
+  "size": 27836,
+  "count": 618,
+  "tag": "0xf1ccf1a9638e4f34",
+  "source_sha256": "a2bbb391d4b331bbaf20a9ef15ced7383c3e7b16c92785f58cb9e30ca75f5ec5",
+  "labels": {
+    "579": "Minowa",
+    "583": "Konparu",
+    "604": "1st Year A",
+    "605": "1st Year B",
+    "603": "First-Years",
+    "572": "Kudo",
+    "573": "Kudo",
+    "564": "Maekawa",
+    "565": "Maekawa",
+    "581": "Kikukawa",
+    "582": "Kikukawa",
+    "611": "2nd Year A",
+    "612": "2nd Year B",
+    "610": "Second-Years",
+    "613": "2nd Year C",
+    "606": "1st Year C",
+    "578": "Principal",
+    "614": "2nd Year D",
+    "607": "1st Year D",
+    "567": "Kira",
+    "586": "Houoh",
+    "617": "???",
+    "608": "1st Year E",
+    "609": "1st Year F",
+    "615": "2nd Year E",
+    "616": "2nd Year F",
+    "558": "Everyone"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 268,
+      "slot": 593,
+      "en": "(Today's the day at last. The sports festival...)"
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 579,
+      "slot": 481,
+      "en": "Yo, Hikaru. You fired up?"
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 268,
+      "slot": 527,
+      "en": "Totomaru! Konparu-kun!"
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 583,
+      "slot": 501,
+      "en": "The other first-years look more than ready. You're our leader. Keep everyone together.",
+      "flat": 502
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 268,
+      "slot": 348,
+      "en": "Right. We managed to protect the first-years. Now we're going to win this and take the top spot!",
+      "flat": 349
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 268,
+      "slot": 425,
+      "en": "Though in the end, I couldn't get Kira-senpai to come...",
+      "flat": 426
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 579,
+      "slot": 444,
+      "en": "What's with the long face? The real battle starts now!",
+      "flat": 445
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 268,
+      "slot": 361,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 579,
+      "slot": 388,
+      "en": "All we've gotta do now is show Kira just how strong we are.",
+      "flat": 389
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 583,
+      "slot": 318,
+      "en": "Right. Let's make it clear he's in trouble if he stays on the sidelines.",
+      "flat": 319
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 268,
+      "slot": 292,
+      "en": "...Yeah. You're right!"
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 604,
+      "slot": 489,
+      "en": "We're all set! Let's get this show on the road!",
+      "flat": 490
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 605,
+      "slot": 497,
+      "en": "Fire it up, boys!"
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 604,
+      "slot": 340,
+      "en": "YEAHHHH!!",
+      "display": 603
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 268,
+      "slot": 601,
+      "en": "(Wow! Everyone's really come together! At this rate, I'm sure we can...)",
+      "flat": 602
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 572,
+      "slot": 486,
+      "en": "Wow, look at those first-years go.",
+      "display": 573
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 564,
+      "slot": 472,
+      "en": "Wouldn't be any fun otherwise.",
+      "display": 565
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 581,
+      "slot": 419,
+      "en": "Right. We finally get to go wild out in the open. You'd better show us a good time.",
+      "display": 582,
+      "flat": 420
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 579,
+      "slot": 545,
+      "en": "The second-years...!"
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 611,
+      "slot": 469,
+      "en": "Heh! Talk big while you still can!",
+      "flat": 470
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 612,
+      "slot": 409,
+      "en": "Yeah. Wouldn't want you getting comfortable just 'cause the Death Parade's over.",
+      "flat": 410
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 268,
+      "slot": 552,
+      "en": "Huh? What do you mean?"
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 583,
+      "slot": 462,
+      "en": "Hmph. They mean the festival events are anything goes. Including fists.",
+      "flat": 463
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 268,
+      "slot": 359,
+      "en": "What?!"
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 572,
+      "slot": 407,
+      "en": "You got it. Expect a straight right coming at you in the middle of a race. Just a friendly heads-up!",
+      "display": 573,
+      "flat": 408
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 564,
+      "slot": 309,
+      "en": "Oh, and don't let your guard down in baseball, either. We're always on the lookout for a good foul that'll put you down.",
+      "display": 565,
+      "flat": 310
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 579,
+      "slot": 399,
+      "en": "Why, thanks for the warning. Guess we'll just give as good as we get!",
+      "flat": 400
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 581,
+      "slot": 316,
+      "en": "Sure. Try to at least put up a fight, huh?",
+      "display": 582,
+      "flat": 317
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 572,
+      "slot": 335,
+      "en": "Let's go, boys!",
+      "display": 573
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 611,
+      "slot": 340,
+      "en": "YEAHHHH!!",
+      "display": 610
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 604,
+      "slot": 392,
+      "en": "We can't let 'em outdo us!"
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 604,
+      "slot": 340,
+      "en": "YEAHHHH!!",
+      "display": 603
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 268,
+      "slot": 595,
+      "en": "(The sports festival... Here we go!)"
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": null,
+      "slot": 553,
+      "en": "And so the Shishiku Sports Festival began."
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": null,
+      "slot": 574,
+      "en": "One unimaginable battle after another. Friends and foes alike went down, and everyone was covered in mud.",
+      "flat": 575
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": null,
+      "slot": 559,
+      "en": "A sports festival in name only, it was really a fistfight. The first-years and second-years clashed with everything they had...",
+      "flat": 560
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 604,
+      "slot": 379,
+      "en": "Raaagh! We're taking that pole down! This event's ours!!",
+      "flat": 380
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 611,
+      "slot": 346,
+      "en": "Shut up! Nobody beats us at pole toppling!",
+      "flat": 347
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 605,
+      "slot": 439,
+      "en": "Outta my way, asshole!"
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 612,
+      "slot": 413,
+      "en": "You get outta MY way!"
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 613,
+      "slot": 448,
+      "en": "Huh? We're taking the principal for the scavenger hunt. Move it.",
+      "flat": 449
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 606,
+      "slot": 487,
+      "en": "The hell you are! We're the ones borrowing the principal. You move.",
+      "flat": 488
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 578,
+      "slot": 303,
+      "en": "Um, boys... There shouldn't be two slips with the same item on them...",
+      "flat": 304
+    },
+    {
+      "id": "dummy1.044",
+      "speaker": 614,
+      "slot": 363,
+      "en": "Now hold on, Principal. You calling us liars?",
+      "flat": 364
+    },
+    {
+      "id": "dummy1.045",
+      "speaker": 607,
+      "slot": 401,
+      "en": "Don't screw with us!"
+    },
+    {
+      "id": "dummy1.046",
+      "speaker": 578,
+      "slot": 454,
+      "en": "Eek!"
+    },
+    {
+      "id": "dummy1.047",
+      "speaker": 613,
+      "slot": 432,
+      "en": "Whatever, I'm taking him!"
+    },
+    {
+      "id": "dummy1.048",
+      "speaker": 606,
+      "slot": 331,
+      "en": "Hey! No jumping the gun, bastard!"
+    },
+    {
+      "id": "dummy1.049",
+      "speaker": 578,
+      "slot": 351,
+      "en": "Wha-- Wait! Ow, ow, ow, ow! Stop pulling!! My hair's coming out! You're tearing my arm off!",
+      "flat": 352
+    },
+    {
+      "id": "dummy1.050",
+      "speaker": 614,
+      "slot": 496,
+      "en": "Tch! That's it, I'm taking out the first-years!"
+    },
+    {
+      "id": "dummy1.051",
+      "speaker": 607,
+      "slot": 500,
+      "en": "Bring it on! Come get some!"
+    },
+    {
+      "id": "dummy1.052",
+      "speaker": 583,
+      "slot": 457,
+      "en": "Hikaru. They called off the soccer game. Too many red cards. How's baseball going?",
+      "flat": 458
+    },
+    {
+      "id": "dummy1.053",
+      "speaker": 268,
+      "slot": 353,
+      "en": "Um... They kept hitting batters with the ball, and now it's an all-out brawl...",
+      "flat": 354
+    },
+    {
+      "id": "dummy1.054",
+      "speaker": 268,
+      "slot": 589,
+      "en": "(Oh no! Those metal bats are getting quite a workout... I'm so glad I didn't play!)",
+      "flat": 590
+    },
+    {
+      "id": "dummy1.055",
+      "speaker": 579,
+      "slot": 325,
+      "en": "Welp, baseball's getting called off, too. We scraped out a win in basketball. Over half the guys couldn't move by the end, though.",
+      "flat": 326
+    },
+    {
+      "id": "dummy1.056",
+      "speaker": 268,
+      "slot": 404,
+      "en": "Oh, r-really..."
+    },
+    {
+      "id": "dummy1.057",
+      "speaker": 268,
+      "slot": 598,
+      "en": "(Shishiku's sports festival is terrifying! It really is just a Fight Festival!)",
+      "flat": 599
+    },
+    {
+      "id": "dummy1.058",
+      "speaker": 583,
+      "slot": 321,
+      "en": "That leaves the cavalry battle and the footrace. You and Totomaru are in those, right?",
+      "flat": 322
+    },
+    {
+      "id": "dummy1.059",
+      "speaker": 579,
+      "slot": 367,
+      "en": "Yeah! You too, right, Konparu? Don't you go losing to those second-years!",
+      "flat": 368
+    },
+    {
+      "id": "dummy1.060",
+      "speaker": 583,
+      "slot": 519,
+      "en": "Of course not. Snake's on my team, helping carry me. He says they can send as many as they want.",
+      "flat": 520
+    },
+    {
+      "id": "dummy1.061",
+      "speaker": 579,
+      "slot": 450,
+      "en": "Haha! Bet he could take out five guys with one headbutt when he charges!",
+      "flat": 451
+    },
+    {
+      "id": "dummy1.062",
+      "speaker": 268,
+      "slot": 511,
+      "en": "I wonder if I'll be okay..."
+    },
+    {
+      "id": "dummy1.063",
+      "speaker": 579,
+      "slot": 505,
+      "en": "What are you talking about? I'm gonna be your trusty steed! You'll be fine!",
+      "flat": 506
+    },
+    {
+      "id": "dummy1.064",
+      "speaker": 268,
+      "slot": 293,
+      "en": "...Yeah. Let's all give it our best!"
+    },
+    {
+      "id": "dummy1.065",
+      "speaker": 583,
+      "slot": 320,
+      "en": "Right."
+    },
+    {
+      "id": "dummy1.066",
+      "speaker": 579,
+      "slot": 503,
+      "en": "Leave it to me!"
+    },
+    {
+      "id": "dummy1.067",
+      "speaker": 567,
+      "slot": 291,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.068",
+      "speaker": 586,
+      "slot": 436,
+      "en": "What's this? Top second-year sitting it out?",
+      "display": 617
+    },
+    {
+      "id": "dummy1.069",
+      "speaker": 567,
+      "slot": 540,
+      "en": "Houoh-san..."
+    },
+    {
+      "id": "dummy1.070",
+      "speaker": 586,
+      "slot": 538,
+      "en": "Taking it easy up here with a bird's-eye view, huh? How are we supposed to decide who's on top between the two years if you don't compete?",
+      "flat": 539
+    },
+    {
+      "id": "dummy1.071",
+      "speaker": 567,
+      "slot": 533,
+      "en": "Not interested. Besides, I never considered myself the top second-year.",
+      "flat": 534
+    },
+    {
+      "id": "dummy1.072",
+      "speaker": 586,
+      "slot": 403,
+      "en": "Then who's gonna lead your year?"
+    },
+    {
+      "id": "dummy1.073",
+      "speaker": 567,
+      "slot": 514,
+      "en": "Anyone. There's always Mirako."
+    },
+    {
+      "id": "dummy1.074",
+      "speaker": 586,
+      "slot": 529,
+      "en": "Mirako, huh? Sounds like he hasn't changed a bit."
+    },
+    {
+      "id": "dummy1.075",
+      "speaker": 586,
+      "slot": 415,
+      "en": "Neither have you. Cool as ice about everything.",
+      "flat": 416
+    },
+    {
+      "id": "dummy1.076",
+      "speaker": 586,
+      "slot": 428,
+      "en": "So what had a guy as cool as you watching so intently from up here?",
+      "flat": 429
+    },
+    {
+      "id": "dummy1.077",
+      "speaker": 567,
+      "slot": 546,
+      "en": "!"
+    },
+    {
+      "id": "dummy1.078",
+      "speaker": 567,
+      "slot": 291,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.079",
+      "speaker": 567,
+      "slot": 301,
+      "en": "...Houoh-san."
+    },
+    {
+      "id": "dummy1.080",
+      "speaker": 586,
+      "slot": 443,
+      "en": "Yeah?"
+    },
+    {
+      "id": "dummy1.081",
+      "speaker": 567,
+      "slot": 327,
+      "en": "Is that... really your little brother?"
+    },
+    {
+      "id": "dummy1.082",
+      "speaker": 586,
+      "slot": 435,
+      "en": "What do you mean...?"
+    },
+    {
+      "id": "dummy1.083",
+      "speaker": 608,
+      "slot": 373,
+      "en": "All right! We've got Hikaru-kun on our side! Guard those headbands with your lives!!",
+      "flat": 374
+    },
+    {
+      "id": "dummy1.084",
+      "speaker": 609,
+      "slot": 369,
+      "en": "Yeah! Let's punch out the second-years and grab all the headbands we want!",
+      "flat": 370
+    },
+    {
+      "id": "dummy1.085",
+      "speaker": 615,
+      "slot": 381,
+      "en": "Listen up, you bastards! We're after the top first-year, Hikaru Onigashima! Take him down and the rest'll lose the will to fight!",
+      "flat": 382
+    },
+    {
+      "id": "dummy1.086",
+      "speaker": 616,
+      "slot": 548,
+      "en": "Let's show 'em what a difference a year makes!",
+      "flat": 549
+    },
+    {
+      "id": "dummy1.087",
+      "speaker": 604,
+      "slot": 344,
+      "en": "CHAAARGE!",
+      "display": 603
+    },
+    {
+      "id": "dummy1.088",
+      "speaker": 611,
+      "slot": 378,
+      "en": "GET 'EM!",
+      "display": 610
+    },
+    {
+      "id": "dummy1.089",
+      "speaker": 268,
+      "slot": 525,
+      "en": "Totomaru! Let's get in there, too!"
+    },
+    {
+      "id": "dummy1.090",
+      "speaker": 579,
+      "slot": 375,
+      "en": "All right! You grab the headbands! I'll knock everyone outta your way!",
+      "flat": 376
+    },
+    {
+      "id": "dummy1.091",
+      "speaker": 268,
+      "slot": 350,
+      "en": "Right!"
+    },
+    {
+      "id": "dummy1.092",
+      "speaker": 268,
+      "slot": 591,
+      "en": "(Here goes nothing! I'm going to win this!)",
+      "flat": 592
+    },
+    {
+      "id": "dummy1.093",
+      "speaker": 268,
+      "slot": 478,
+      "en": "Hyaaaaah!"
+    },
+    {
+      "id": "dummy1.094",
+      "speaker": 583,
+      "slot": 447,
+      "en": "Hah... Hah..."
+    },
+    {
+      "id": "dummy1.095",
+      "speaker": 579,
+      "slot": 447,
+      "en": "Hah... Hah..."
+    },
+    {
+      "id": "dummy1.096",
+      "speaker": 268,
+      "slot": 447,
+      "en": "Hah... Hah..."
+    },
+    {
+      "id": "dummy1.097",
+      "speaker": 572,
+      "slot": 385,
+      "en": "D-damn... You guys are good...",
+      "display": 573
+    },
+    {
+      "id": "dummy1.098",
+      "speaker": 564,
+      "slot": 397,
+      "en": "Can't remember the last time I took a beating like that...",
+      "display": 565,
+      "flat": 398
+    },
+    {
+      "id": "dummy1.099",
+      "speaker": 581,
+      "slot": 402,
+      "en": "And to think... we lost to first-years...",
+      "display": 582
+    },
+    {
+      "id": "dummy1.100",
+      "speaker": 268,
+      "slot": 476,
+      "en": "D-did we do it...? Did we... win?",
+      "flat": 477
+    },
+    {
+      "id": "dummy1.101",
+      "speaker": 579,
+      "slot": 466,
+      "en": "Heh... We did it, Hikaru!"
+    },
+    {
+      "id": "dummy1.102",
+      "speaker": 604,
+      "slot": 343,
+      "en": "YEAH! We did it, guys!"
+    },
+    {
+      "id": "dummy1.103",
+      "speaker": 605,
+      "slot": 507,
+      "en": "We can do anything when we put our minds to it!"
+    },
+    {
+      "id": "dummy1.104",
+      "speaker": 583,
+      "slot": 393,
+      "en": "Now... we've beaten the second-years fair and square. All that's left is Kira-senpai...",
+      "flat": 394
+    },
+    {
+      "id": "dummy1.105",
+      "speaker": 572,
+      "slot": 337,
+      "en": "Nope! You can't claim victory yet!",
+      "display": 573
+    },
+    {
+      "id": "dummy1.106",
+      "speaker": 579,
+      "slot": 452,
+      "en": "Huh? Wh-what now...? You got some kind of complaint?",
+      "flat": 453
+    },
+    {
+      "id": "dummy1.107",
+      "speaker": 564,
+      "slot": 329,
+      "en": "Nah, nothing like that. The contest really isn't over yet.",
+      "display": 565,
+      "flat": 330
+    },
+    {
+      "id": "dummy1.108",
+      "speaker": 583,
+      "slot": 498,
+      "en": "What do you mean?"
+    },
+    {
+      "id": "dummy1.109",
+      "speaker": 611,
+      "slot": 467,
+      "en": "Heh heh heh... The real fun starts now.",
+      "flat": 468
+    },
+    {
+      "id": "dummy1.110",
+      "speaker": 612,
+      "slot": 314,
+      "en": "Yeah. Blow us away with this one and we'll give you our seal of approval.",
+      "flat": 315
+    },
+    {
+      "id": "dummy1.111",
+      "speaker": 268,
+      "slot": 475,
+      "en": "There's another event?"
+    },
+    {
+      "id": "dummy1.112",
+      "speaker": 581,
+      "slot": 515,
+      "en": "Well, it's more of a tradition to wrap up the sports festival. Impress us second-years and you're officially the sports festival champs.",
+      "display": 582,
+      "flat": 516
+    },
+    {
+      "id": "dummy1.113",
+      "speaker": 581,
+      "slot": 517,
+      "en": "Sometimes it's a total disaster, but... going by my personal tastes, I think you'd do pretty well.",
+      "display": 582,
+      "flat": 518
+    },
+    {
+      "id": "dummy1.114",
+      "speaker": 268,
+      "slot": 360,
+      "en": "Huh? Your tastes?"
+    },
+    {
+      "id": "dummy1.115",
+      "speaker": 604,
+      "slot": 441,
+      "en": "Wh-what the hell... I don't get it at all.",
+      "flat": 442
+    },
+    {
+      "id": "dummy1.116",
+      "speaker": 605,
+      "slot": 396,
+      "en": "What else do you want us to do?"
+    },
+    {
+      "id": "dummy1.117",
+      "speaker": 572,
+      "slot": 460,
+      "en": "Heh heh heh... Allow me to explain! All you need to do...",
+      "display": 573,
+      "flat": 461
+    },
+    {
+      "id": "dummy1.118",
+      "speaker": 572,
+      "slot": 492,
+      "en": "...is blow us away with THIS!",
+      "display": 573
+    },
+    {
+      "id": "dummy1.119",
+      "speaker": 579,
+      "slot": 547,
+      "en": "Wh-what the hell is THAT?!"
+    },
+    {
+      "id": "dummy1.120",
+      "speaker": 583,
+      "slot": 386,
+      "en": "Ghh..."
+    },
+    {
+      "id": "dummy1.121",
+      "speaker": 268,
+      "slot": 387,
+      "en": "K-Konparu-kun! Are you okay?"
+    },
+    {
+      "id": "dummy1.122",
+      "speaker": 268,
+      "slot": 600,
+      "en": "(Konparu-kun's on his knees with his head hanging.)"
+    },
+    {
+      "id": "dummy1.123",
+      "speaker": 583,
+      "slot": 300,
+      "en": "...How could I possibly be okay?"
+    },
+    {
+      "id": "dummy1.124",
+      "speaker": 268,
+      "slot": 421,
+      "en": "Right... There's no way your pride would let you do this.",
+      "flat": 422
+    },
+    {
+      "id": "dummy1.125",
+      "speaker": 583,
+      "slot": 294,
+      "en": "...Doesn't it bother you? Being humiliated like this?",
+      "flat": 295
+    },
+    {
+      "id": "dummy1.126",
+      "speaker": 268,
+      "slot": 512,
+      "en": "Of course it does! This is just plain wrong...",
+      "flat": 513
+    },
+    {
+      "id": "dummy1.127",
+      "speaker": 268,
+      "slot": 430,
+      "en": "But we have to grin and bear it! You know that, right, Konparu-kun?",
+      "flat": 431
+    },
+    {
+      "id": "dummy1.128",
+      "speaker": 583,
+      "slot": 417,
+      "en": "Well..."
+    },
+    {
+      "id": "dummy1.129",
+      "speaker": 268,
+      "slot": 390,
+      "en": "If we don't do this now, everything we've worked for will go to waste.",
+      "flat": 391
+    },
+    {
+      "id": "dummy1.130",
+      "speaker": 268,
+      "slot": 550,
+      "en": "We have to do it... for our friends who fell to the second-years' fists!",
+      "flat": 551
+    },
+    {
+      "id": "dummy1.131",
+      "speaker": 583,
+      "slot": 455,
+      "en": "Hikaru..."
+    },
+    {
+      "id": "dummy1.132",
+      "speaker": 268,
+      "slot": 535,
+      "en": "Konparu-kun. If you're with me, I can do this. Please, let's go out there together.",
+      "flat": 536
+    },
+    {
+      "id": "dummy1.133",
+      "speaker": 583,
+      "slot": 298,
+      "en": "...All right. You're a man I respect. If you're the one asking, I'll... do it.",
+      "flat": 299
+    },
+    {
+      "id": "dummy1.134",
+      "speaker": 268,
+      "slot": 541,
+      "en": "Thank you, Konparu-kun!"
+    },
+    {
+      "id": "dummy1.135",
+      "speaker": 268,
+      "slot": 414,
+      "en": "Okay, then... Here we go!"
+    },
+    {
+      "id": "dummy1.136",
+      "speaker": 579,
+      "slot": 427,
+      "en": "?!"
+    },
+    {
+      "id": "dummy1.137",
+      "speaker": 611,
+      "slot": 372,
+      "en": "Oh! Here they come!"
+    },
+    {
+      "id": "dummy1.138",
+      "speaker": 612,
+      "slot": 483,
+      "en": "All right! Give us a better look!"
+    },
+    {
+      "id": "dummy1.139",
+      "speaker": 613,
+      "slot": 371,
+      "en": "Whoa! Th-this is...!"
+    },
+    {
+      "id": "dummy1.140",
+      "speaker": 611,
+      "slot": 493,
+      "en": "HERE COME THE CHEERLEADERS!!",
+      "display": 610
+    },
+    {
+      "id": "dummy1.141",
+      "speaker": 614,
+      "slot": 365,
+      "en": "Holy crap! They really pulled out all the stops!",
+      "flat": 366
+    },
+    {
+      "id": "dummy1.142",
+      "speaker": 268,
+      "slot": 484,
+      "en": "Wha-- Wait! Please don't get so close!",
+      "flat": 485
+    },
+    {
+      "id": "dummy1.143",
+      "speaker": 583,
+      "slot": 384,
+      "en": "Ghh...!"
+    },
+    {
+      "id": "dummy1.144",
+      "speaker": 604,
+      "slot": 341,
+      "en": "Whoa! What the hell is that?! That's insane!",
+      "flat": 342
+    },
+    {
+      "id": "dummy1.145",
+      "speaker": 605,
+      "slot": 338,
+      "en": "N-no way... Hikaru-kun and Konparu-kun look just like girls! Right, Totomaru?!",
+      "flat": 339
+    },
+    {
+      "id": "dummy1.146",
+      "speaker": 579,
+      "slot": 302,
+      "en": "Uh..."
+    },
+    {
+      "id": "dummy1.147",
+      "speaker": 606,
+      "slot": 479,
+      "en": "Man... This Shishiku tradition's something else. And those two... They're seriously...",
+      "flat": 480
+    },
+    {
+      "id": "dummy1.148",
+      "speaker": 604,
+      "slot": 491,
+      "en": "SO DAMN CUTE!!",
+      "display": 558
+    },
+    {
+      "id": "dummy1.149",
+      "speaker": 268,
+      "slot": 459,
+      "en": "Eek!"
+    },
+    {
+      "id": "dummy1.150",
+      "speaker": 268,
+      "slot": 594,
+      "en": "(Those looks in everyone's eyes are terrifying!)"
+    },
+    {
+      "id": "dummy1.151",
+      "speaker": 572,
+      "slot": 395,
+      "en": "This... could be the best we've ever seen.",
+      "display": 573
+    },
+    {
+      "id": "dummy1.152",
+      "speaker": 572,
+      "slot": 531,
+      "en": "The one bright spot in our lives at an all-boys school... Ah, the refreshing sight of guys in dresses!",
+      "display": 573,
+      "flat": 532
+    },
+    {
+      "id": "dummy1.153",
+      "speaker": 564,
+      "slot": 530,
+      "en": "Are you really a guy?! Are you?!",
+      "display": 565
+    },
+    {
+      "id": "dummy1.154",
+      "speaker": 268,
+      "slot": 362,
+      "en": "I-I'm a guy!"
+    },
+    {
+      "id": "dummy1.155",
+      "speaker": 581,
+      "slot": 336,
+      "en": "No way, that's a girl! Look at her!",
+      "display": 582
+    },
+    {
+      "id": "dummy1.156",
+      "speaker": 564,
+      "slot": 437,
+      "en": "What do I do...? She's the cutest girl I've ever seen. Oh, crap... I'm starting to feel funny.",
+      "display": 565,
+      "flat": 438
+    },
+    {
+      "id": "dummy1.157",
+      "speaker": 572,
+      "slot": 305,
+      "en": "U-um... Can I touch you? Just a little?",
+      "display": 573,
+      "flat": 306
+    },
+    {
+      "id": "dummy1.158",
+      "speaker": 583,
+      "slot": 377,
+      "en": "HAAH!!"
+    },
+    {
+      "id": "dummy1.159",
+      "speaker": 572,
+      "slot": 383,
+      "en": "Aaaagh!!",
+      "display": 573
+    },
+    {
+      "id": "dummy1.160",
+      "speaker": 583,
+      "slot": 521,
+      "en": "Anyone who lays a hand on us gets put in a joint lock!",
+      "flat": 522
+    },
+    {
+      "id": "dummy1.161",
+      "speaker": 581,
+      "slot": 440,
+      "en": "Wh-what?!",
+      "display": 582
+    },
+    {
+      "id": "dummy1.162",
+      "speaker": 564,
+      "slot": 494,
+      "en": "A cheerleader putting me in a joint lock? What a treat! Yes, please!",
+      "display": 565,
+      "flat": 495
+    },
+    {
+      "id": "dummy1.163",
+      "speaker": 583,
+      "slot": 504,
+      "en": "What?!"
+    },
+    {
+      "id": "dummy1.164",
+      "speaker": 581,
+      "slot": 509,
+      "en": "Me too! Make mine a choke hold!",
+      "display": 582
+    },
+    {
+      "id": "dummy1.165",
+      "speaker": 611,
+      "slot": 510,
+      "en": "Choke me out, too!"
+    },
+    {
+      "id": "dummy1.166",
+      "speaker": 612,
+      "slot": 508,
+      "en": "I want a leg lock!"
+    },
+    {
+      "id": "dummy1.167",
+      "speaker": 613,
+      "slot": 499,
+      "en": "Pin me with a north-south hold!"
+    },
+    {
+      "id": "dummy1.168",
+      "speaker": 583,
+      "slot": 473,
+      "en": "W-wait! Stay back! Don't touch me! Aaaaaaaah!!",
+      "flat": 474
+    },
+    {
+      "id": "dummy1.169",
+      "speaker": 268,
+      "slot": 313,
+      "en": "Oh no, Konparu-kun!!"
+    },
+    {
+      "id": "dummy1.170",
+      "speaker": 268,
+      "slot": 596,
+      "en": "(It's a living hell...)"
+    },
+    {
+      "id": "dummy1.171",
+      "speaker": 579,
+      "slot": 290,
+      "en": "......"
+    },
+    {
+      "id": "dummy1.172",
+      "speaker": 268,
+      "slot": 332,
+      "en": "Oh! Totomaru, help! The upperclassmen have gone crazy!",
+      "flat": 333
+    },
+    {
+      "id": "dummy1.173",
+      "speaker": 579,
+      "slot": 290,
+      "en": "......"
+    },
+    {
+      "id": "dummy1.174",
+      "speaker": 268,
+      "slot": 528,
+      "en": "Totomaru?"
+    },
+    {
+      "id": "dummy1.175",
+      "speaker": 579,
+      "slot": 471,
+      "en": "Huh?! Wh-wh-wh-what?!"
+    },
+    {
+      "id": "dummy1.176",
+      "speaker": 268,
+      "slot": 356,
+      "en": "Um... Totomaru, are you in shock?",
+      "flat": 357
+    },
+    {
+      "id": "dummy1.177",
+      "speaker": 579,
+      "slot": 405,
+      "en": "O-of course I am! My buddies are dressed up like girls in ch-cheerleader outfits!",
+      "flat": 406
+    },
+    {
+      "id": "dummy1.178",
+      "speaker": 583,
+      "slot": 418,
+      "en": "One more word and I'll kill you..."
+    },
+    {
+      "id": "dummy1.179",
+      "speaker": 268,
+      "slot": 537,
+      "en": "Konparu-kun! You're okay!"
+    },
+    {
+      "id": "dummy1.180",
+      "speaker": 268,
+      "slot": 587,
+      "en": "(Oh, the upperclassmen are all piled up like corpses...)",
+      "flat": 588
+    },
+    {
+      "id": "dummy1.181",
+      "speaker": 583,
+      "slot": 423,
+      "en": "Damn it, I still can't accept this! Why should I have to dress like this just because I'm short?!",
+      "flat": 424
+    },
+    {
+      "id": "dummy1.182",
+      "speaker": 604,
+      "slot": 334,
+      "en": "Come on, what's the big deal? It looks good on you!"
+    },
+    {
+      "id": "dummy1.183",
+      "speaker": 605,
+      "slot": 412,
+      "en": "Yeah! You look great!"
+    },
+    {
+      "id": "dummy1.184",
+      "speaker": 583,
+      "slot": 345,
+      "en": "Shut up! Quit screwing around! That doesn't make me happy!"
+    },
+    {
+      "id": "dummy1.185",
+      "speaker": 572,
+      "slot": 464,
+      "en": "Pfft, hahahaha! Well, I can't say I don't know how you feel.",
+      "display": 573,
+      "flat": 465
+    },
+    {
+      "id": "dummy1.186",
+      "speaker": 268,
+      "slot": 597,
+      "en": "(He bounced back fast!)"
+    },
+    {
+      "id": "dummy1.187",
+      "speaker": 564,
+      "slot": 433,
+      "en": "Still, after a performance like that, we've gotta hand it to you.",
+      "display": 565,
+      "flat": 434
+    },
+    {
+      "id": "dummy1.188",
+      "speaker": 268,
+      "slot": 544,
+      "en": "Then...!"
+    },
+    {
+      "id": "dummy1.189",
+      "speaker": 581,
+      "slot": 311,
+      "en": "Yeah, we lost. We'll admit it. You guys beat the second-years at the sports festival. You win.",
+      "display": 582,
+      "flat": 312
+    },
+    {
+      "id": "dummy1.190",
+      "speaker": 268,
+      "slot": 307,
+      "en": "Th-thank you!"
+    },
+    {
+      "id": "dummy1.191",
+      "speaker": 583,
+      "slot": 482,
+      "en": "Good. I'm taking this off right now."
+    },
+    {
+      "id": "dummy1.192",
+      "speaker": 604,
+      "slot": 355,
+      "en": "What?! C'mon, leave it on a little longer!"
+    },
+    {
+      "id": "dummy1.193",
+      "speaker": 605,
+      "slot": 411,
+      "en": "Yeah, at least let us get a picture..."
+    },
+    {
+      "id": "dummy1.194",
+      "speaker": 583,
+      "slot": 523,
+      "en": "Take one... and you're dead."
+    },
+    {
+      "id": "dummy1.195",
+      "speaker": 605,
+      "slot": 358,
+      "en": "Whoa, hey! That's a pretty sick joke!"
+    },
+    {
+      "id": "dummy1.196",
+      "speaker": 268,
+      "slot": 524,
+      "en": "Totomaru! Isn't it great? The upperclassmen finally gave us their approval!",
+      "flat": 526
+    },
+    {
+      "id": "dummy1.197",
+      "speaker": 579,
+      "slot": 296,
+      "en": "...!"
+    },
+    {
+      "id": "dummy1.198",
+      "speaker": 268,
+      "slot": 446,
+      "en": "Right, Totomaru?"
+    },
+    {
+      "id": "dummy1.199",
+      "speaker": 579,
+      "slot": 542,
+      "en": "Huh?! N-never mind that. Hurry up and get changed, you too!",
+      "flat": 543
+    },
+    {
+      "id": "dummy1.200",
+      "speaker": 268,
+      "slot": 308,
+      "en": "Oh, right. I'll go change."
+    },
+    {
+      "id": "dummy1.201",
+      "speaker": 579,
+      "slot": 297,
+      "en": "...What the hell was that? Way too damn cute."
+    },
+    {
+      "id": "dummy1.202",
+      "speaker": 567,
+      "slot": 291,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.203",
+      "speaker": 567,
+      "slot": 323,
+      "en": "Seeing her like that... I knew it. That's not Hikaru Onigashima...",
+      "flat": 324
+    },
+    {
+      "id": "dummy1.204",
+      "speaker": 567,
+      "slot": 328,
+      "en": "That's the girl from Suzukaze..."
+    },
+    {
+      "id": "dummy1.205",
+      "speaker": 586,
+      "slot": 456,
+      "en": "Hikaru...?"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "name": "kai1_2_05_4mira_02.ks",
+  "offset": 26003,
+  "head": 219,
+  "size": 2699,
+  "count": 108,
+  "tag": "0xd8c4377425e0b5f6",
+  "source_sha256": "264d8929571f60eb9e9a211f7506dcb12f06ef37c267207a8b83dc552b8a1bd0",
+  "labels": {
+    "100": "Mirako",
+    "97": "Flirt"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 66,
+      "slot": 84,
+      "en": "Um... Who are you, anyway?",
+      "flat": 85
+    },
+    {
+      "id": "start.002",
+      "speaker": 100,
+      "slot": 86,
+      "en": "Huh? You don't know me?",
+      "display": 97
+    },
+    {
+      "id": "start.003",
+      "speaker": 66,
+      "slot": 95,
+      "en": "Um, no?"
+    },
+    {
+      "id": "start.004",
+      "speaker": 100,
+      "slot": 82,
+      "en": "Wow, seriously? I thought I was pretty well known with the younger crowd. That stings a little.",
+      "display": 97,
+      "flat": 83
+    },
+    {
+      "id": "start.005",
+      "speaker": 100,
+      "slot": 89,
+      "en": "Hey, you really don't recognize me?",
+      "display": 97
+    },
+    {
+      "id": "start.006",
+      "speaker": 66,
+      "slot": 107,
+      "en": "(Whoa! His face is way too close!)"
+    },
+    {
+      "id": "select01.001",
+      "speaker": 66,
+      "slot": 88,
+      "en": "N-no! I don't recognize you at all!"
+    },
+    {
+      "id": "select01.002",
+      "speaker": 100,
+      "slot": 92,
+      "en": "Hmm, really?",
+      "display": 97
+    },
+    {
+      "id": "select01.003",
+      "speaker": 100,
+      "slot": 93,
+      "en": "Guess I've got a long way to go. Better step up my game.",
+      "display": 97,
+      "flat": 94
+    },
+    {
+      "id": "select02.001",
+      "speaker": 66,
+      "slot": 81,
+      "en": "Um, you're too close! Please back up!"
+    },
+    {
+      "id": "dummy1.001",
+      "speaker": 100,
+      "slot": 91,
+      "en": "Hehe, I love how flustered you get.",
+      "display": 97
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 100,
+      "slot": 79,
+      "en": "...Wait, I shouldn't be enjoying this. If you don't know who I am, I've got a problem.",
+      "display": 97,
+      "flat": 80
+    },
+    {
+      "id": "select_end.001",
+      "speaker": 100,
+      "slot": 90,
+      "en": "Sigh... Guess I'll go home and rethink my plans for the future.",
+      "display": 97
+    },
+    {
+      "id": "select_end.002",
+      "speaker": 100,
+      "slot": 87,
+      "en": "Sorry, I'm heading home.",
+      "display": 97
+    },
+    {
+      "id": "select_end.003",
+      "speaker": 66,
+      "slot": 78,
+      "en": "...What was that all about?"
+    }
+  ]
+}

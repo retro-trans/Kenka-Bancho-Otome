@@ -1,0 +1,120 @@
+{
+  "name": "kai1_1_04_2konn_01.ks",
+  "offset": 27781,
+  "head": 237,
+  "size": 3529,
+  "count": 117,
+  "tag": "0xc9e461860ea1fea",
+  "source_sha256": "359ea10f077189e655e17ce3750687e8a2ea77ecbea60796a8cbade35197173b",
+  "labels": {
+    "112": "Konparu"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 68,
+      "slot": 101,
+      "en": "Konparu-kun, what do you think of me...?"
+    },
+    {
+      "id": "start.002",
+      "speaker": 112,
+      "slot": 104,
+      "en": "I think you're a pain."
+    },
+    {
+      "id": "start.003",
+      "speaker": 68,
+      "slot": 93,
+      "en": "Y-Yeah, I figured. But doesn't that make you want to beat me in a fight and get it over with?",
+      "flat": 94
+    },
+    {
+      "id": "start.004",
+      "speaker": 112,
+      "slot": 91,
+      "en": "I don't waste my time on nonsense. It's just...",
+      "flat": 92
+    },
+    {
+      "id": "start.005",
+      "speaker": 112,
+      "slot": 89,
+      "en": "You're small too. People are going to underestimate you. I imagine that'll make things tough for you at Shishiku.",
+      "flat": 90
+    },
+    {
+      "id": "start.006",
+      "speaker": 68,
+      "slot": 115,
+      "en": "(\"Small too\"... Has Konparu-kun been through the same thing?)",
+      "flat": 116
+    },
+    {
+      "id": "select01.001",
+      "speaker": 68,
+      "slot": 84,
+      "en": "Thanks for worrying about me."
+    },
+    {
+      "id": "select01.002",
+      "speaker": 112,
+      "slot": 99,
+      "en": "I'm not worried. I just said what was on my mind.",
+      "flat": 100
+    },
+    {
+      "id": "select01.003",
+      "speaker": 112,
+      "slot": 95,
+      "en": "Instead of standing around thanking me, why don't you give up already?",
+      "flat": 96
+    },
+    {
+      "id": "select02.001",
+      "speaker": 68,
+      "slot": 102,
+      "en": "You're really sweet, Konparu-kun. But I don't mind being small.",
+      "flat": 103
+    },
+    {
+      "id": "select02.002",
+      "speaker": 68,
+      "slot": 97,
+      "en": "If I ate as much as everyone else, I'd probably put on weight... Though I always have room for sweets.",
+      "flat": 98
+    },
+    {
+      "id": "dummy1.001",
+      "speaker": 112,
+      "slot": 88,
+      "en": "You sound like a girl."
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 68,
+      "slot": 86,
+      "en": "What?! D-Do I?! Oh, you know, people do tell me I've got a sweet tooth for a guy!",
+      "flat": 87
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 112,
+      "slot": 81,
+      "en": "...Hmph. Whatever. It's none of my business.",
+      "flat": 82
+    },
+    {
+      "id": "select_end.001",
+      "speaker": 112,
+      "slot": 83,
+      "en": "...We're done here."
+    },
+    {
+      "id": "select_end.002",
+      "speaker": 68,
+      "slot": 85,
+      "en": "Oh! ...He's gone."
+    }
+  ]
+}

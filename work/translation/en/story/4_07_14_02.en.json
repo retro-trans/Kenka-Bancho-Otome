@@ -1,0 +1,826 @@
+{
+  "name": "4_07_14_02.ks",
+  "offset": 222347,
+  "head": 828,
+  "size": 14519,
+  "count": 412,
+  "tag": "0xb246c11b56641fef",
+  "source_sha256": "bd7cfcfe4e7d2cefd0c75332b885ed110181c5e6f3eebf772425277b4358932e",
+  "labels": {
+    "407": "1st Year D",
+    "408": "1st Year E",
+    "394": "Minowa",
+    "396": "Konparu",
+    "383": "Kira",
+    "388": "Mirako",
+    "404": "1st Year A",
+    "405": "1st Year B",
+    "406": "1st Year C",
+    "411": "???",
+    "399": "Hikaru",
+    "403": "First-Years",
+    "409": "2nd Year A",
+    "410": "2nd Year B"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 407,
+      "slot": 268,
+      "en": "Hey, I hear Onigashima's finally getting in the pool today!",
+      "flat": 269
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 408,
+      "slot": 347,
+      "en": "Seriously?! I thought he was supposed to be a girl."
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 407,
+      "slot": 299,
+      "en": "That's why he's taking his clothes off. To prove he's a guy. This oughta be good.",
+      "flat": 300
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 394,
+      "slot": 254,
+      "en": "Whoa, what's with the crowd? Are all these guys really here to see Hikaru?",
+      "flat": 255
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 396,
+      "slot": 303,
+      "en": "Looks like it. Even the other years are here."
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 383,
+      "slot": 229,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 388,
+      "slot": 229,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 394,
+      "slot": 327,
+      "en": "Hikaru's gotta be nervous with an audience this big.",
+      "flat": 328
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 206,
+      "slot": 229,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 407,
+      "slot": 318,
+      "en": "What gives? He's still in his tracksuit."
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 408,
+      "slot": 273,
+      "en": "Guess it's more dramatic if he takes it off out here."
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 407,
+      "slot": 256,
+      "en": "Man, now I'M getting nervous!"
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 206,
+      "slot": 229,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 394,
+      "slot": 329,
+      "en": "Hikaru! Whip it off and show 'em you're a guy! Look, even Mirako's watching!",
+      "flat": 330
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 388,
+      "slot": 331,
+      "en": "Well, I'll be sure to get a good look."
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 206,
+      "slot": 374,
+      "en": "!!"
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 396,
+      "slot": 316,
+      "en": "What's wrong?"
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 206,
+      "slot": 229,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 388,
+      "slot": 377,
+      "en": "Hm? Why are you staring at me?"
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 206,
+      "slot": 375,
+      "en": "?!"
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 404,
+      "slot": 270,
+      "en": "Hey, what's that about?"
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 405,
+      "slot": 317,
+      "en": "He's getting all fidgety."
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 406,
+      "slot": 312,
+      "en": "And why's his face so red?"
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 388,
+      "slot": 304,
+      "en": "Hey. You're acting really weird. What's wrong?",
+      "flat": 305
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 207,
+      "slot": 246,
+      "en": "N-noooooo!"
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 388,
+      "slot": 375,
+      "en": "?!"
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 207,
+      "slot": 336,
+      "en": "I can't do it after all! Taking my clothes off in front of Mirako-kun is way too embarrassing!",
+      "flat": 337
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 394,
+      "slot": 320,
+      "en": "Huh?!"
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 396,
+      "slot": 321,
+      "en": "H-Hikaru?"
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 207,
+      "slot": 297,
+      "en": "I mean, sure, I've been keeping up with my skin care, but I'm not emotionally ready for this!",
+      "flat": 298
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 396,
+      "slot": 233,
+      "en": "...What is he talking about?"
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 207,
+      "slot": 244,
+      "en": "Ahhh, I really can't! No way!"
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 407,
+      "slot": 342,
+      "en": "Is that really Onigashima...?"
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 408,
+      "slot": 315,
+      "en": "What's going on...?"
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 407,
+      "slot": 366,
+      "en": "He's got a skin care routine...?"
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 408,
+      "slot": 309,
+      "en": "Wait, so he's not taking it off after all?!"
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 407,
+      "slot": 307,
+      "en": "Then that settles it. He's a girl, right?"
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 396,
+      "slot": 370,
+      "en": "Enough with the accusations!"
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 406,
+      "slot": 368,
+      "en": "What accusations?! We came all the way here 'cause he said he was gonna take it off!",
+      "flat": 369
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 407,
+      "slot": 364,
+      "en": "Who's being unreasonable here? If we're wrong, take it off right now!",
+      "flat": 365
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 408,
+      "slot": 294,
+      "en": "Yeah! That's right!"
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 394,
+      "slot": 271,
+      "en": "Damn it...! This is bad. We're gonna have a riot on our hands!",
+      "flat": 272
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 411,
+      "slot": 333,
+      "en": "Everyone, please calm down!"
+    },
+    {
+      "id": "dummy1.044",
+      "speaker": 396,
+      "slot": 371,
+      "en": "Who's there?!"
+    },
+    {
+      "id": "dummy1.045",
+      "speaker": 411,
+      "slot": 372,
+      "en": "Hikaru Onigashima's taking it off right now!!"
+    },
+    {
+      "id": "dummy1.046",
+      "speaker": 383,
+      "slot": 245,
+      "en": "Is that...?!"
+    },
+    {
+      "id": "dummy1.047",
+      "speaker": 388,
+      "slot": 354,
+      "en": "What?!"
+    },
+    {
+      "id": "dummy1.048",
+      "speaker": 207,
+      "slot": 264,
+      "en": "Huh? Oh, w-wait a minute...!"
+    },
+    {
+      "id": "dummy1.049",
+      "speaker": 411,
+      "slot": 334,
+      "en": "Hyaaaah!!"
+    },
+    {
+      "id": "dummy1.050",
+      "speaker": 207,
+      "slot": 248,
+      "en": "W-WAAAAAAH!!!!"
+    },
+    {
+      "id": "dummy1.051",
+      "speaker": 388,
+      "slot": 375,
+      "en": "?!"
+    },
+    {
+      "id": "dummy1.052",
+      "speaker": 404,
+      "slot": 367,
+      "en": "IT'S OFF!!"
+    },
+    {
+      "id": "dummy1.053",
+      "speaker": 405,
+      "slot": 267,
+      "en": "A-a guy?!"
+    },
+    {
+      "id": "dummy1.054",
+      "speaker": 406,
+      "slot": 338,
+      "en": "Onigashima really is a guy!"
+    },
+    {
+      "id": "dummy1.055",
+      "speaker": 207,
+      "slot": 283,
+      "en": "I-I can't believe you! Pulling my clothes off like that!!",
+      "flat": 284
+    },
+    {
+      "id": "dummy1.056",
+      "speaker": 206,
+      "slot": 322,
+      "en": "Because you wouldn't hurry up and do it yourself, Hikaru!"
+    },
+    {
+      "id": "dummy1.057",
+      "speaker": 399,
+      "slot": 301,
+      "en": "That was still mean! And right in front of Mirako-kun!",
+      "flat": 302
+    },
+    {
+      "id": "dummy1.058",
+      "speaker": 396,
+      "slot": 277,
+      "en": "Well, that clears up any doubt."
+    },
+    {
+      "id": "dummy1.059",
+      "speaker": 404,
+      "slot": 240,
+      "en": "Yeah... Can't argue with a chest like that. He's a guy all right.",
+      "flat": 241
+    },
+    {
+      "id": "dummy1.060",
+      "speaker": 405,
+      "slot": 345,
+      "en": "So he really was sick all those times he sat out swimming.",
+      "flat": 346
+    },
+    {
+      "id": "dummy1.061",
+      "speaker": 394,
+      "slot": 292,
+      "en": "Exactly! What the hell's wrong with you guys, doubting our leader like that?!",
+      "flat": 293
+    },
+    {
+      "id": "dummy1.062",
+      "speaker": 396,
+      "slot": 363,
+      "en": "You should be ashamed of yourselves."
+    },
+    {
+      "id": "dummy1.063",
+      "speaker": 404,
+      "slot": 339,
+      "en": "S-sorry, Hikaru-kun! Forgive us for doubting you!",
+      "flat": 340
+    },
+    {
+      "id": "dummy1.064",
+      "speaker": 405,
+      "slot": 276,
+      "en": "We'll always believe in you from now on!"
+    },
+    {
+      "id": "dummy1.065",
+      "speaker": 406,
+      "slot": 335,
+      "en": "Our leader really is a man's man!"
+    },
+    {
+      "id": "dummy1.066",
+      "speaker": 404,
+      "slot": 250,
+      "en": "YEAHHHH!",
+      "display": 403
+    },
+    {
+      "id": "dummy1.067",
+      "speaker": 206,
+      "slot": 401,
+      "en": "(Thank goodness... We pulled it off.)"
+    },
+    {
+      "id": "dummy1.068",
+      "speaker": 399,
+      "slot": 306,
+      "en": "Oh, for crying out loud! Enough already!"
+    },
+    {
+      "id": "dummy1.069",
+      "speaker": 206,
+      "slot": 279,
+      "en": "S-sorry, Hikaru. But at least that settles everything.",
+      "flat": 280
+    },
+    {
+      "id": "dummy1.070",
+      "speaker": 399,
+      "slot": 228,
+      "en": "...You sure about that?"
+    },
+    {
+      "id": "dummy1.071",
+      "speaker": 206,
+      "slot": 263,
+      "en": "Huh? ...Whoa!"
+    },
+    {
+      "id": "dummy1.072",
+      "speaker": 404,
+      "slot": 287,
+      "en": "Staaare..."
+    },
+    {
+      "id": "dummy1.073",
+      "speaker": 405,
+      "slot": 287,
+      "en": "Staaare..."
+    },
+    {
+      "id": "dummy1.074",
+      "speaker": 206,
+      "slot": 313,
+      "en": "Wh-what's the matter, everyone? You've all got this gleam in your eyes...",
+      "flat": 314
+    },
+    {
+      "id": "dummy1.075",
+      "speaker": 394,
+      "slot": 310,
+      "en": "W-wait, who are you? You look just like Hikaru...",
+      "flat": 311
+    },
+    {
+      "id": "dummy1.076",
+      "speaker": 206,
+      "slot": 239,
+      "en": "Oh."
+    },
+    {
+      "id": "dummy1.077",
+      "speaker": 206,
+      "slot": 275,
+      "en": "Ahem. I'm Hikaru Onigashima's twin sister. The younger twin."
+    },
+    {
+      "id": "dummy1.078",
+      "speaker": 394,
+      "slot": 259,
+      "en": "WHAAAAT?!"
+    },
+    {
+      "id": "dummy1.079",
+      "speaker": 396,
+      "slot": 356,
+      "en": "His twin..."
+    },
+    {
+      "id": "dummy1.080",
+      "speaker": 404,
+      "slot": 358,
+      "en": "SISTER?!"
+    },
+    {
+      "id": "dummy1.081",
+      "speaker": 383,
+      "slot": 308,
+      "en": "!"
+    },
+    {
+      "id": "dummy1.082",
+      "speaker": 405,
+      "slot": 319,
+      "en": "Man, that's so unfair! I'm jealous!"
+    },
+    {
+      "id": "dummy1.083",
+      "speaker": 206,
+      "slot": 295,
+      "en": "I'm actually the one Mirako-san met in town. My brother and I look alike, but we're two different people.",
+      "flat": 296
+    },
+    {
+      "id": "dummy1.084",
+      "speaker": 388,
+      "slot": 355,
+      "en": "Two different people...?"
+    },
+    {
+      "id": "dummy1.085",
+      "speaker": 394,
+      "slot": 325,
+      "en": "Hikaru's... twin sister? W-wait, isn't this...?",
+      "flat": 326
+    },
+    {
+      "id": "dummy1.086",
+      "speaker": 404,
+      "slot": 352,
+      "en": "Doesn't she look exactly like Hikaru-kun in that cheerleader outfit at the sports festival?",
+      "flat": 353
+    },
+    {
+      "id": "dummy1.087",
+      "speaker": 394,
+      "slot": 375,
+      "en": "?!"
+    },
+    {
+      "id": "dummy1.088",
+      "speaker": 405,
+      "slot": 237,
+      "en": "Hey, I was just thinking that! And this one's a real girl, right?",
+      "flat": 238
+    },
+    {
+      "id": "dummy1.089",
+      "speaker": 405,
+      "slot": 323,
+      "en": "Okay, so Hikaru-kun's a guy. Old news. Let's talk about his little sister standing right here.",
+      "flat": 324
+    },
+    {
+      "id": "dummy1.090",
+      "speaker": 206,
+      "slot": 265,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.091",
+      "speaker": 406,
+      "slot": 257,
+      "en": "Yeah, yeah! How often do we get a chance to get to know a cutie like her?!",
+      "flat": 258
+    },
+    {
+      "id": "dummy1.092",
+      "speaker": 206,
+      "slot": 261,
+      "en": "What?!"
+    },
+    {
+      "id": "dummy1.093",
+      "speaker": 404,
+      "slot": 235,
+      "en": "U-um! Would you like to start out as friends with us?!",
+      "flat": 236
+    },
+    {
+      "id": "dummy1.094",
+      "speaker": 405,
+      "slot": 289,
+      "en": "At least give us your number! I mean, could we have it, please?!"
+    },
+    {
+      "id": "dummy1.095",
+      "speaker": 206,
+      "slot": 278,
+      "en": "I-I'm sorry! I can't!"
+    },
+    {
+      "id": "dummy1.096",
+      "speaker": 406,
+      "slot": 350,
+      "en": "You can't just say no like that! Do you know how hard it is to meet girls at an all-boys school?!",
+      "flat": 351
+    },
+    {
+      "id": "dummy1.097",
+      "speaker": 206,
+      "slot": 260,
+      "en": "Whaaat?!"
+    },
+    {
+      "id": "dummy1.098",
+      "speaker": 399,
+      "slot": 251,
+      "en": "Whoa, what's wrong with these guys?"
+    },
+    {
+      "id": "dummy1.099",
+      "speaker": 404,
+      "slot": 359,
+      "en": "Gimme your phone number!!"
+    },
+    {
+      "id": "dummy1.100",
+      "speaker": 405,
+      "slot": 288,
+      "en": "At least your email!"
+    },
+    {
+      "id": "dummy1.101",
+      "speaker": 406,
+      "slot": 247,
+      "en": "No, let's trade numbers right now!"
+    },
+    {
+      "id": "dummy1.102",
+      "speaker": 206,
+      "slot": 249,
+      "en": "W-whoa!"
+    },
+    {
+      "id": "dummy1.103",
+      "speaker": 394,
+      "slot": 343,
+      "en": "What the hell are you guys doing?!"
+    },
+    {
+      "id": "dummy1.104",
+      "speaker": 396,
+      "slot": 274,
+      "en": "It's dangerous in this crowd. Get out of here, quick."
+    },
+    {
+      "id": "dummy1.105",
+      "speaker": 206,
+      "slot": 402,
+      "en": "(Totomaru! Konparu-kun!)"
+    },
+    {
+      "id": "dummy1.106",
+      "speaker": 206,
+      "slot": 376,
+      "en": "Thank you, both of you!"
+    },
+    {
+      "id": "dummy1.107",
+      "speaker": 394,
+      "slot": 373,
+      "en": "!"
+    },
+    {
+      "id": "dummy1.108",
+      "speaker": 396,
+      "slot": 373,
+      "en": "!"
+    },
+    {
+      "id": "dummy1.109",
+      "speaker": 394,
+      "slot": 266,
+      "en": "Y-yeah..."
+    },
+    {
+      "id": "dummy1.110",
+      "speaker": 396,
+      "slot": 234,
+      "en": "...?"
+    },
+    {
+      "id": "dummy1.111",
+      "speaker": 399,
+      "slot": 281,
+      "en": "Well, I think I'll slip away while I can, too... Oh.",
+      "flat": 282
+    },
+    {
+      "id": "dummy1.112",
+      "speaker": 388,
+      "slot": 229,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.113",
+      "speaker": 399,
+      "slot": 360,
+      "en": "Mirako-kun...! You look kind of scary, but even that looks good on you!",
+      "flat": 361
+    },
+    {
+      "id": "dummy1.114",
+      "speaker": 409,
+      "slot": 290,
+      "en": "S-still, who knew Onigashima had a little sister?",
+      "flat": 291
+    },
+    {
+      "id": "dummy1.115",
+      "speaker": 410,
+      "slot": 285,
+      "en": "And she's the spitting image of him and cute as hell! That's crazy!",
+      "flat": 286
+    },
+    {
+      "id": "dummy1.116",
+      "speaker": 388,
+      "slot": 230,
+      "en": "...won't."
+    },
+    {
+      "id": "dummy1.117",
+      "speaker": 409,
+      "slot": 341,
+      "en": "Hm? Mirako-kun, did you say some--"
+    },
+    {
+      "id": "dummy1.118",
+      "speaker": 388,
+      "slot": 344,
+      "en": "I won't accept it!"
+    },
+    {
+      "id": "dummy1.119",
+      "speaker": 410,
+      "slot": 262,
+      "en": "Huh?!"
+    },
+    {
+      "id": "dummy1.120",
+      "speaker": 409,
+      "slot": 332,
+      "en": "M-Mirako-kun...?"
+    },
+    {
+      "id": "dummy1.121",
+      "speaker": 388,
+      "slot": 348,
+      "en": "What a load of crap... I'll never accept those two...!",
+      "flat": 349
+    },
+    {
+      "id": "dummy1.122",
+      "speaker": 409,
+      "slot": 252,
+      "en": "Whoa... Never seen Mirako-kun that pissed before.",
+      "flat": 253
+    },
+    {
+      "id": "dummy1.123",
+      "speaker": 410,
+      "slot": 242,
+      "en": "Yeah. Scary as hell. If Mirako feels that strongly about it...",
+      "flat": 243
+    },
+    {
+      "id": "dummy1.124",
+      "speaker": 410,
+      "slot": 231,
+      "en": "...then I guess that first-year can't take over the second year after all.",
+      "flat": 232
+    },
+    {
+      "id": "dummy1.125",
+      "speaker": 409,
+      "slot": 362,
+      "en": "Not if Mirako-kun won't accept him."
+    },
+    {
+      "id": "dummy1.126",
+      "speaker": 399,
+      "slot": 229,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.127",
+      "speaker": 383,
+      "slot": 357,
+      "en": "A twin sister..."
+    }
+  ]
+}

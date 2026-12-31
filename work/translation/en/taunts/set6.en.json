@@ -1,0 +1,974 @@
+{
+  "set": 5,
+  "rows": [
+    {
+      "index": 0,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            50,
+            338,
+            412
+          ],
+          "parts": [
+            "Quit",
+            "acting",
+            "tough!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1419,
+            1390,
+            381
+          ],
+          "parts": [
+            "That high",
+            "won't",
+            "last."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            630,
+            1217,
+            636
+          ],
+          "parts": [
+            "I'm panicking",
+            "and can't",
+            "stop!"
+          ]
+        },
+        {
+          "score": 2,
+          "slots": [
+            44,
+            752,
+            1645
+          ],
+          "parts": [
+            "A fine land!",
+            "Kamakura,",
+            "1192!"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            299,
+            1323,
+            4
+          ],
+          "parts": [
+            "You wanna",
+            "get hurt",
+            "that bad?"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            371,
+            771,
+            12
+          ],
+          "parts": [
+            "How often",
+            "have we",
+            "met?"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            777,
+            661,
+            3
+          ],
+          "parts": [
+            "I'd rather",
+            "see your",
+            "mom."
+          ]
+        },
+        {
+          "score": 2,
+          "slots": [
+            79,
+            1237,
+            631
+          ],
+          "parts": [
+            "Your",
+            "mom's got",
+            "an outie!"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            214,
+            585,
+            328
+          ],
+          "parts": [
+            "I'll",
+            "end this",
+            "quick!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1376,
+            1587,
+            64
+          ],
+          "parts": [
+            "I'll kick",
+            "that",
+            "bamboo!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1303,
+            1165,
+            1429
+          ],
+          "parts": [
+            "Do monkeys",
+            "fall out",
+            "of trees?"
+          ]
+        },
+        {
+          "score": 2,
+          "slots": [
+            729,
+            1669,
+            695
+          ],
+          "parts": [
+            "Even Buddha",
+            "loses it",
+            "after three."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            715,
+            271,
+            1453
+          ],
+          "parts": [
+            "Never",
+            "show your face",
+            "here again!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            829,
+            627,
+            1452
+          ],
+          "parts": [
+            "First time",
+            "seeing your",
+            "wig."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1142,
+            335,
+            1456
+          ],
+          "parts": [
+            "I once",
+            "saw an",
+            "icicle."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1163,
+            1498,
+            1479
+          ],
+          "parts": [
+            "This morning",
+            "I'll watch",
+            "the corner."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            349,
+            101,
+            142
+          ],
+          "parts": [
+            "Hurry up",
+            "and come",
+            "at me!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1615,
+            494,
+            140
+          ],
+          "parts": [
+            "Make it quick",
+            "and get",
+            "soy flour."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            303,
+            321,
+            132
+          ],
+          "parts": [
+            "I tore",
+            "off too",
+            "much."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            215,
+            1204,
+            130
+          ],
+          "parts": [
+            "Had fun",
+            "already,",
+            "did you?"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            274,
+            1616,
+            1702
+          ],
+          "parts": [
+            "I'll shut",
+            "that mouth",
+            "in a flash!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            280,
+            1297,
+            311
+          ],
+          "parts": [
+            "That express",
+            "train is",
+            "the best."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            273,
+            1643,
+            912
+          ],
+          "parts": [
+            "Local trains",
+            "are a",
+            "pain!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            282,
+            419,
+            51
+          ],
+          "parts": [
+            "I'm taking",
+            "the slow",
+            "road!"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            981,
+            972,
+            1506
+          ],
+          "parts": [
+            "Save the",
+            "sleep talk",
+            "for bed!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            980,
+            973,
+            1252
+          ],
+          "parts": [
+            "I'll pick",
+            "my bedding",
+            "after a nap!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            638,
+            975,
+            660
+          ],
+          "parts": [
+            "That cat",
+            "looks hot",
+            "asleep."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            974,
+            1487,
+            640
+          ],
+          "parts": [
+            "I'm wired",
+            "day and",
+            "night!"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            244,
+            1032,
+            211
+          ],
+          "parts": [
+            "I'll make you",
+            "regret that",
+            "in a second."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            135,
+            474,
+            153
+          ],
+          "parts": [
+            "I'm sure",
+            "it'll come",
+            "back."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            473,
+            1664,
+            318
+          ],
+          "parts": [
+            "It's almost",
+            "about",
+            "time!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            505,
+            1421,
+            320
+          ],
+          "parts": [
+            "I'm finally",
+            "a ship's",
+            "navigator."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            1416,
+            126,
+            414
+          ],
+          "parts": [
+            "Don't you",
+            "get smart",
+            "with me!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1417,
+            1499,
+            129
+          ],
+          "parts": [
+            "That hand",
+            "you licked",
+            "is filthy!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            868,
+            325,
+            31
+          ],
+          "parts": [
+            "Grab a",
+            "fresh one",
+            "here!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1650,
+            431,
+            259
+          ],
+          "parts": [
+            "Your mouth",
+            "may close",
+            "after all!"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            432,
+            1343,
+            255
+          ],
+          "parts": [
+            "Quit",
+            "pulling that",
+            "crap."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1671,
+            1304,
+            496
+          ],
+          "parts": [
+            "A monkey",
+            "copied my",
+            "cooking."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            424,
+            1060,
+            249
+          ],
+          "parts": [
+            "You dress",
+            "like that,",
+            "right?"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            421,
+            619,
+            229
+          ],
+          "parts": [
+            "Wanna try",
+            "a wild",
+            "dance?"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            1229,
+            145,
+            499
+          ],
+          "parts": [
+            "Clench",
+            "your damn",
+            "teeth!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1230,
+            74,
+            515
+          ],
+          "parts": [
+            "Toothpaste",
+            "and a towel?",
+            "You got me!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            425,
+            1637,
+            131
+          ],
+          "parts": [
+            "Ha!",
+            "I can't",
+            "move!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1238,
+            1642,
+            578
+          ],
+          "parts": [
+            "Mom's",
+            "fishing pond,",
+            "here I come!"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            577,
+            1512,
+            415
+          ],
+          "parts": [
+            "Shut",
+            "your damn",
+            "trap!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            445,
+            1501,
+            315
+          ],
+          "parts": [
+            "Another",
+            "lame",
+            "excuse!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            310,
+            1349,
+            386
+          ],
+          "parts": [
+            "You wouldn't",
+            "happen to",
+            "know?"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            203,
+            940,
+            637
+          ],
+          "parts": [
+            "Once again,",
+            "no points",
+            "lost."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            628,
+            688,
+            1255
+          ],
+          "parts": [
+            "I'll flatten",
+            "you in",
+            "a heartbeat."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1493,
+            902,
+            1116
+          ],
+          "parts": [
+            "I'll pet",
+            "my folks",
+            "by surprise."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            785,
+            1348,
+            1394
+          ],
+          "parts": [
+            "I'll connect",
+            "the teacher",
+            "right away."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            615,
+            692,
+            1257
+          ],
+          "parts": [
+            "My buddy",
+            "can sleep",
+            "downstairs."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            606,
+            1473,
+            414
+          ],
+          "parts": [
+            "Quit",
+            "staring",
+            "at me!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            668,
+            1698,
+            378
+          ],
+          "parts": [
+            "Is that",
+            "a bird",
+            "singing?"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            604,
+            1310,
+            413
+          ],
+          "parts": [
+            "He lives",
+            "off rich",
+            "women."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            605,
+            755,
+            377
+          ],
+          "parts": [
+            "Maybe there's",
+            "no watering",
+            "can."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            560,
+            1536,
+            546
+          ],
+          "parts": [
+            "Do you know",
+            "who I",
+            "am?"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            85,
+            1538,
+            549
+          ],
+          "parts": [
+            "Milady",
+            "gets along",
+            "with anyone!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1425,
+            1535,
+            548
+          ],
+          "parts": [
+            "Young master",
+            "wants to",
+            "bond!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1424,
+            1537,
+            550
+          ],
+          "parts": [
+            "Everyone",
+            "knows",
+            "the elder!"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            322,
+            805,
+            416
+          ],
+          "parts": [
+            "Stop",
+            "messing",
+            "with me!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            323,
+            791,
+            617
+          ],
+          "parts": [
+            "Don't",
+            "put it in",
+            "just yet!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            349,
+            1561,
+            979
+          ],
+          "parts": [
+            "Run",
+            "and I'll",
+            "sleep!"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            429,
+            1584,
+            43
+          ],
+          "parts": [
+            "Try",
+            "a silly",
+            "dance!"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "options": [
+        {
+          "score": 1,
+          "slots": [
+            678,
+            733,
+            523
+          ],
+          "parts": [
+            "One punch",
+            "and you're",
+            "done."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            558,
+            735,
+            47
+          ],
+          "parts": [
+            "A bean bun",
+            "to hold it",
+            "in place?"
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            576,
+            985,
+            538
+          ],
+          "parts": [
+            "A curry bun",
+            "won her",
+            "heart."
+          ]
+        },
+        {
+          "score": 0,
+          "slots": [
+            1684,
+            1010,
+            464
+          ],
+          "parts": [
+            "Try bread",
+            "to make",
+            "him stay."
+          ]
+        }
+      ]
+    }
+  ]
+}

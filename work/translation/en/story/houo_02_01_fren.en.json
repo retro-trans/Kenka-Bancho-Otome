@@ -1,0 +1,92 @@
+{
+  "name": "houo_02_01_fren.ks",
+  "offset": 5736,
+  "head": 111,
+  "size": 2744,
+  "count": 54,
+  "tag": "0xc805568e6ddbf458",
+  "source_sha256": "b572f5f9e2777f86f2d317110df73df8c5e0122170569e2953cd9959dce94428",
+  "labels": {},
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": null,
+      "slot": 35,
+      "en": "The Uramijima Family kept up their relentless harassment."
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": null,
+      "slot": 48,
+      "en": "Back home, everyone still kept me at arm's length. No one worried about me. But I stood firm and never once complained.",
+      "flat": 49
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": null,
+      "slot": 44,
+      "en": "I'd conquered Shishiku and lived like a man. I could handle this, too. That belief got me through each day.",
+      "flat": 45
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": null,
+      "slot": 36,
+      "en": "A few months later, I took over the family as \"Hikaru Onigashima\" in place of my unwilling brother.",
+      "flat": 37
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": null,
+      "slot": 34,
+      "en": "And just as he'd said he would, Houoh-san left Ayanari."
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": null,
+      "slot": 38,
+      "en": "Even then, I never let anyone see me cry. I'd sworn to keep living the way I always had. To be strong, like a man.",
+      "flat": 39
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": null,
+      "slot": 52,
+      "en": "When Dad saw how hard I was trying to be a worthy successor, he smiled at me with such pride.",
+      "flat": 53
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": null,
+      "slot": 40,
+      "en": "My father had abandoned me. But as his strong son, I could live by his side.",
+      "flat": 41
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": null,
+      "slot": 32,
+      "en": "From now on, I'd be the one to make the Onigashima Family strong. For myself and for my family--",
+      "flat": 33
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": null,
+      "slot": 43,
+      "en": "Deep down, I'd wanted him to be part of that family, too."
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": null,
+      "slot": 46,
+      "en": "I press a hand to my aching heart and stay strong for one more day, believing it's what he wanted for me...",
+      "flat": 47
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": null,
+      "slot": 50,
+      "en": "The End"
+    }
+  ]
+}

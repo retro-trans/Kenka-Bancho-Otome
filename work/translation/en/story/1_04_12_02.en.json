@@ -1,0 +1,224 @@
+{
+  "name": "1_04_12_02.ks",
+  "offset": 46763,
+  "head": 331,
+  "size": 4353,
+  "count": 164,
+  "tag": "0x70bf3d9a57e57ebb",
+  "source_sha256": "9736d67c859f0fbafc276653951e94c440d08c14c4b1efb6671a72fce585555d",
+  "labels": {
+    "143": "Kira",
+    "163": "???",
+    "147": "Minowa"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 90,
+      "slot": 161,
+      "en": "(Another day gone, and I still couldn't get Konparu-kun to come out and fight...)",
+      "flat": 162
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 143,
+      "slot": 112,
+      "en": "...",
+      "display": 163
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 90,
+      "slot": 152,
+      "en": "(That guy standing over there... Isn't he the one who came to our classroom yesterday?)"
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 143,
+      "slot": 137,
+      "en": "!",
+      "display": 163
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 90,
+      "slot": 157,
+      "en": "(He's coming this way!)"
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 90,
+      "slot": 115,
+      "en": "Whoa!"
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 90,
+      "slot": 155,
+      "en": "(H-His hand's on my waist?! Why?!)",
+      "flat": 156
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 143,
+      "slot": 125,
+      "en": "You're as slim as I thought...",
+      "display": 163
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 90,
+      "slot": 120,
+      "en": "?!"
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 90,
+      "slot": 153,
+      "en": "(Wh-What's gotten into him?! He's way too close...!)",
+      "flat": 154
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 143,
+      "slot": 118,
+      "en": "Are you really... Hikaru Onigashima?",
+      "display": 163
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 90,
+      "slot": 117,
+      "en": "Huh...?"
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 90,
+      "slot": 158,
+      "en": "(Has he figured out I'm an impostor...?)"
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 147,
+      "slot": 127,
+      "en": "Hey, what the hell are you doing?!"
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 90,
+      "slot": 134,
+      "en": "Totomaru!"
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 143,
+      "slot": 112,
+      "en": "...",
+      "display": 163
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 90,
+      "slot": 151,
+      "en": "(Oh, he let go.)"
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 143,
+      "slot": 112,
+      "en": "...",
+      "display": 163
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 90,
+      "slot": 135,
+      "en": "He's gone... What was that all about?"
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 147,
+      "slot": 133,
+      "en": "Are you okay?!"
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 90,
+      "slot": 113,
+      "en": "Y-Yeah. That guy just came up and grabbed me...",
+      "flat": 114
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 147,
+      "slot": 136,
+      "en": "Wait! Th-That's Kira...!"
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 90,
+      "slot": 130,
+      "en": "Kira?"
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 147,
+      "slot": 110,
+      "en": "Rintaro Kira. Top dog among the second-years. What's he want with you...?",
+      "flat": 111
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 90,
+      "slot": 126,
+      "en": "I don't know..."
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 90,
+      "slot": 159,
+      "en": "(I still don't know why he came up to me, but I think this Kira guy suspects something.)",
+      "flat": 160
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 147,
+      "slot": 123,
+      "en": "Maybe he came to size you up because you're so close to taking the top spot among the first-years.",
+      "flat": 124
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 147,
+      "slot": 131,
+      "en": "We're at a critical point here. The last thing we need is second-years butting in.",
+      "flat": 132
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 90,
+      "slot": 119,
+      "en": "Yeah, you're right."
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 147,
+      "slot": 121,
+      "en": "We'd better find out what they're up to before they make a move...",
+      "flat": 122
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 147,
+      "slot": 128,
+      "en": "I'll ask around. If you get a chance, see if you can find out why Kira came up to you.",
+      "flat": 129
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 90,
+      "slot": 116,
+      "en": "Okay, I will."
+    }
+  ]
+}

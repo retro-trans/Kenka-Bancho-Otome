@@ -1,0 +1,775 @@
+{
+  "name": "3_06_11_01.ks",
+  "offset": 188868,
+  "head": 754,
+  "size": 17500,
+  "count": 375,
+  "tag": "0xf70b6dee3ade2e9a",
+  "source_sha256": "4384e1367bbbba92e58c91364edf6a21f3eb5ca61ef91e92feac9faa67a79c96",
+  "labels": {
+    "358": "Hikaru",
+    "344": "Sakaguchi",
+    "373": "Both",
+    "341": "Manager",
+    "374": "???",
+    "352": "Mirako",
+    "353": "Junichi Makita",
+    "342": "Staff A",
+    "343": "Staff B"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 358,
+      "slot": 338,
+      "en": "Congratulations on taking over the second year!"
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 344,
+      "slot": 233,
+      "en": "Congratulations, Young Miss! Look! I baked you a seven-tier cake to celebrate!",
+      "flat": 234
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 165,
+      "slot": 186,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 358,
+      "slot": 335,
+      "en": "Wow, absolutely no reaction. What's going on? You're so good at ignoring Sakaguchi you've practically got him in tears.",
+      "flat": 336
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 344,
+      "slot": 232,
+      "en": "Young Miss..."
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 165,
+      "slot": 204,
+      "en": "Oh, I'm sorry, Sakaguchi-san. The cake looks amazing!",
+      "flat": 205
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 358,
+      "slot": 281,
+      "en": "Sigh. You're terrible at covering things up. You finally took over the second year, right? Why the long face?",
+      "flat": 282
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 165,
+      "slot": 244,
+      "en": "Sorry..."
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 344,
+      "slot": 230,
+      "en": "Young Miss, if you're feeling low, have some cake. Sugar gives you energy!",
+      "flat": 231
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 358,
+      "slot": 245,
+      "en": "I'll have a slice, too. Sakaguchi, just cut me a piece. Oh, that strawberry on top is mine, obviously.",
+      "flat": 246
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 344,
+      "slot": 274,
+      "en": "But Young Master, I made this cake to celebrate the young miss's achievement.",
+      "flat": 275
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 358,
+      "slot": 265,
+      "en": "So? The head of the household gets the strawberry on top. That's the rule!",
+      "flat": 266
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 165,
+      "slot": 264,
+      "en": "I've never heard of that rule..."
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 358,
+      "slot": 215,
+      "en": "Oh, hush. I said I'm eating it and that's that!",
+      "flat": 216
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 165,
+      "slot": 186,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 358,
+      "slot": 189,
+      "en": "...Oh, all right. What's bothering you so much? Come on, tell me.",
+      "flat": 190
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 165,
+      "slot": 228,
+      "en": "Huh? You'll hear me out?"
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 358,
+      "slot": 260,
+      "en": "Is it that surprising? I'm hurt. Even I can lend an ear, you know.",
+      "flat": 261
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 165,
+      "slot": 288,
+      "en": "Hikaru-kun..."
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 165,
+      "slot": 359,
+      "en": "(I haven't been able to stop thinking about Kira-senpai since then.)",
+      "flat": 360
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 165,
+      "slot": 363,
+      "en": "(Big Brother... The boy who was always there to save me...)",
+      "flat": 364
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 344,
+      "slot": 337,
+      "en": "Young Master! Young Miss! Your cake!"
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 165,
+      "slot": 193,
+      "en": "Oh, thank you."
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 358,
+      "slot": 186,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 358,
+      "slot": 300,
+      "en": "Here."
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 165,
+      "slot": 339,
+      "en": "?"
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 358,
+      "slot": 310,
+      "en": "The strawberry. You can have it, just this once."
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 165,
+      "slot": 221,
+      "en": "Huh? Are you sure?"
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 358,
+      "slot": 321,
+      "en": "Eat it before I change my mind."
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 165,
+      "slot": 192,
+      "en": "Th-thanks."
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 358,
+      "slot": 298,
+      "en": "I-it's nothing. I just thought as a big brother, I could give my hardworking little sister a treat once in a while.",
+      "flat": 299
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 165,
+      "slot": 327,
+      "en": "As a big brother?"
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 358,
+      "slot": 267,
+      "en": "Once in a while."
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 165,
+      "slot": 370,
+      "en": "(Hikaru-kun...)"
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 165,
+      "slot": 361,
+      "en": "(I can't keep brooding over this forever...)",
+      "flat": 362
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 165,
+      "slot": 329,
+      "en": "Sorry I made you worry. I'm okay now.",
+      "flat": 330
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 358,
+      "slot": 296,
+      "en": "Hmm. All it takes is one strawberry to perk you up? Well, as long as you're feeling better.",
+      "flat": 297
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 165,
+      "slot": 219,
+      "en": "Yeah. I haven't even finished taking over the second year yet. I don't have time to mope.",
+      "flat": 220
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 358,
+      "slot": 227,
+      "en": "Huh? You haven't?!"
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 165,
+      "slot": 195,
+      "en": "Oh, apparently there are two guys at the top of the second year. So there's still one more.",
+      "flat": 196
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 358,
+      "slot": 271,
+      "en": "You could've told me that sooner! Awww, man! We went to all this trouble for nothing!",
+      "flat": 272
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 165,
+      "slot": 229,
+      "en": "Huh?"
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 358,
+      "slot": 247,
+      "en": "No cake for you until you do, then. Oh, give me back my strawberry.",
+      "flat": 248
+    },
+    {
+      "id": "dummy1.044",
+      "speaker": 165,
+      "slot": 203,
+      "en": "Hey! My strawberry!"
+    },
+    {
+      "id": "dummy1.045",
+      "speaker": 165,
+      "slot": 256,
+      "en": "You gave it to me, remember?! Give it back!",
+      "flat": 257
+    },
+    {
+      "id": "dummy1.046",
+      "speaker": 358,
+      "slot": 316,
+      "en": "No! If you haven't taken over the second year, that changes everything!",
+      "flat": 317
+    },
+    {
+      "id": "dummy1.047",
+      "speaker": 165,
+      "slot": 325,
+      "en": "What?! I thought you gave it to me to cheer me up!",
+      "flat": 326
+    },
+    {
+      "id": "dummy1.048",
+      "speaker": 344,
+      "slot": 270,
+      "en": "N-now, Young Master, Young Miss, please don't fight..."
+    },
+    {
+      "id": "dummy1.049",
+      "speaker": 165,
+      "slot": 291,
+      "en": "You're so mean!"
+    },
+    {
+      "id": "dummy1.050",
+      "speaker": 358,
+      "slot": 289,
+      "en": "Who's being mean here?! We only threw you a party because you said you'd taken over the second year!",
+      "flat": 290
+    },
+    {
+      "id": "dummy1.051",
+      "speaker": 165,
+      "slot": 255,
+      "en": "You're the one who jumped to conclusions!"
+    },
+    {
+      "id": "dummy2.001",
+      "speaker": 358,
+      "slot": 332,
+      "en": "You could've corrected me right away! But no, you just sat there in a daze. What an idiot! Stupid Hinako!",
+      "flat": 334
+    },
+    {
+      "id": "name01_01.001",
+      "speaker": 358,
+      "slot": 331,
+      "en": "You could've corrected me right away! But no, you just sat there in a daze. What an idiot! Stupid $myname2();!",
+      "flat": 333,
+      "flat_en": "You could've corrected me right away! But no, you just sat there in a daze. What an idiot! Stupid ${myname2()}!"
+    },
+    {
+      "id": "name01_02.001",
+      "speaker": 165,
+      "slot": 286,
+      "en": "Y-you called me stupid! Anyone who calls someone stupid is stupid! Stupid Hikaru!",
+      "flat": 287
+    },
+    {
+      "id": "name01_02.002",
+      "speaker": 358,
+      "slot": 278,
+      "en": "What?! How dare you call ME stupid! And did you just drop the \"-kun\"?!",
+      "flat": 279
+    },
+    {
+      "id": "name01_02.003",
+      "speaker": 165,
+      "slot": 305,
+      "en": "You never use an honorific for me!"
+    },
+    {
+      "id": "name01_02.004",
+      "speaker": 358,
+      "slot": 313,
+      "en": "You're my little sister! I don't need one for you! I'm your big brother!",
+      "flat": 314
+    },
+    {
+      "id": "name01_02.005",
+      "speaker": 165,
+      "slot": 262,
+      "en": "So what?! We're twins! For all we know, I could be your big sister!",
+      "flat": 263
+    },
+    {
+      "id": "name01_02.006",
+      "speaker": 358,
+      "slot": 258,
+      "en": "As if! Grrr! Now you've made me mad!",
+      "flat": 259
+    },
+    {
+      "id": "name01_02.007",
+      "speaker": 165,
+      "slot": 239,
+      "en": "Ow! That hurts! Hey, Hikaru! Quit scratching me with those nails!",
+      "flat": 240
+    },
+    {
+      "id": "name01_02.008",
+      "speaker": 358,
+      "slot": 217,
+      "en": "Shut up! I'm no match for you in brute strength. This just evens the odds!",
+      "flat": 218
+    },
+    {
+      "id": "name01_02.009",
+      "speaker": 165,
+      "slot": 303,
+      "en": "Oh, enough already!"
+    },
+    {
+      "id": "name01_02.010",
+      "speaker": 358,
+      "slot": 241,
+      "en": "Aaaah! Stop it!"
+    },
+    {
+      "id": "name01_02.011",
+      "speaker": 344,
+      "slot": 304,
+      "en": "Th-the young master and the young miss are wrestling...!"
+    },
+    {
+      "id": "name01_02.012",
+      "speaker": 344,
+      "slot": 311,
+      "en": "My two fickle little kittens are having a r-real live catfight!!",
+      "flat": 312
+    },
+    {
+      "id": "name01_02.013",
+      "speaker": 165,
+      "slot": 185,
+      "en": "......"
+    },
+    {
+      "id": "name01_02.014",
+      "speaker": 358,
+      "slot": 191,
+      "en": "...Sakaguchi."
+    },
+    {
+      "id": "name01_02.015",
+      "speaker": 358,
+      "slot": 315,
+      "en": "You're gross.",
+      "display": 373
+    },
+    {
+      "id": "name01_02.016",
+      "speaker": 344,
+      "slot": 318,
+      "en": "IN PERFECT HARMONY!!"
+    },
+    {
+      "id": "name01_02.017",
+      "speaker": 165,
+      "slot": 186,
+      "en": "..."
+    },
+    {
+      "id": "name01_02.018",
+      "speaker": 358,
+      "slot": 283,
+      "en": "Ugh. Sakaguchi's so gross I've lost the will to fight.",
+      "flat": 284
+    },
+    {
+      "id": "name01_02.019",
+      "speaker": 344,
+      "slot": 208,
+      "en": "Thank you very much!"
+    },
+    {
+      "id": "name01_02.020",
+      "speaker": 165,
+      "slot": 371,
+      "en": "(Why is he thanking us?)"
+    },
+    {
+      "id": "name01_02.021",
+      "speaker": 358,
+      "slot": 301,
+      "en": "I need cake to get through this. Sakaguchi, cut me another slice.",
+      "flat": 302
+    },
+    {
+      "id": "name01_02.022",
+      "speaker": 344,
+      "slot": 249,
+      "en": "Come to think of it, Young Master, didn't you say you'd started a diet recently?",
+      "flat": 250
+    },
+    {
+      "id": "name01_02.023",
+      "speaker": 358,
+      "slot": 285,
+      "en": "Gasp! That's right!!"
+    },
+    {
+      "id": "name01_02.024",
+      "speaker": 165,
+      "slot": 225,
+      "en": "Huh? A diet?"
+    },
+    {
+      "id": "name01_02.025",
+      "speaker": 358,
+      "slot": 187,
+      "en": "...Yeah. I've been snacking along with the girls at school, and it's starting to catch up with me.",
+      "flat": 188
+    },
+    {
+      "id": "name01_02.026",
+      "speaker": 358,
+      "slot": 237,
+      "en": "Overdoing it is bad for my skin, too. I've got to watch what I eat and drink.",
+      "flat": 238
+    },
+    {
+      "id": "name01_02.027",
+      "speaker": 165,
+      "slot": 194,
+      "en": "Oh, right..."
+    },
+    {
+      "id": "name01_02.028",
+      "speaker": 165,
+      "slot": 372,
+      "en": "(His Femininity score just keeps going up.)"
+    },
+    {
+      "id": "name01_02.029",
+      "speaker": 358,
+      "slot": 206,
+      "en": "Oh, and guess what! I'm going to a FroBlue concert soon! I have to look absolutely stunning for the big day!",
+      "flat": 207
+    },
+    {
+      "id": "name01_02.030",
+      "speaker": 165,
+      "slot": 319,
+      "en": "FroBlue? Is that the idol group you mentioned the other day?",
+      "flat": 320
+    },
+    {
+      "id": "name01_02.031",
+      "speaker": 358,
+      "slot": 251,
+      "en": "Yes, yes! From blue To green! They're absolutely huge right now!",
+      "flat": 252
+    },
+    {
+      "id": "name01_02.032",
+      "speaker": 358,
+      "slot": 199,
+      "en": "Oh, want to see a picture? They're so hot! Look, look!",
+      "flat": 200
+    },
+    {
+      "id": "name01_02.033",
+      "speaker": 165,
+      "slot": 368,
+      "en": "(He was furious a minute ago, and now he's all smiles.)",
+      "flat": 369
+    },
+    {
+      "id": "name01_02.034",
+      "speaker": 358,
+      "slot": 309,
+      "en": "Hm? What are you smiling about?"
+    },
+    {
+      "id": "name01_02.035",
+      "speaker": 165,
+      "slot": 212,
+      "en": "Oh, nothing."
+    },
+    {
+      "id": "name01_02.036",
+      "speaker": 358,
+      "slot": 294,
+      "en": "Hmm. Anyway, my favorite's the one in the center. He's an amazing dancer and singer, and...",
+      "flat": 295
+    },
+    {
+      "id": "name01_02.037",
+      "speaker": 165,
+      "slot": 211,
+      "en": "Huh?"
+    },
+    {
+      "id": "name01_02.038",
+      "speaker": 165,
+      "slot": 366,
+      "en": "(I've seen that face somewhere. Where was it? In a magazine? On TV?)",
+      "flat": 367
+    },
+    {
+      "id": "name01_02.039",
+      "speaker": 165,
+      "slot": 365,
+      "en": "(No, somewhere closer than that...)"
+    },
+    {
+      "id": "name01_02.040",
+      "speaker": 165,
+      "slot": 273,
+      "en": "Ah... AHHH!"
+    },
+    {
+      "id": "name01_02.041",
+      "speaker": 358,
+      "slot": 224,
+      "en": "Huh? Wh-what?!"
+    },
+    {
+      "id": "name01_02.042",
+      "speaker": 165,
+      "slot": 243,
+      "en": "That's the guy who hit on me in town!"
+    },
+    {
+      "id": "name01_02.043",
+      "speaker": 358,
+      "slot": 226,
+      "en": "What? Hit on you?"
+    },
+    {
+      "id": "name01_02.044",
+      "speaker": 165,
+      "slot": 253,
+      "en": "Yeah! He came up to me when I was out in town!",
+      "flat": 254
+    },
+    {
+      "id": "name01_02.045",
+      "speaker": 358,
+      "slot": 185,
+      "en": "......"
+    },
+    {
+      "id": "name01_02.046",
+      "speaker": 165,
+      "slot": 209,
+      "en": "Huh? Why'd you freeze u-- Whoa!",
+      "flat": 210
+    },
+    {
+      "id": "name01_02.047",
+      "speaker": 358,
+      "slot": 280,
+      "en": "What the heck?! I'm so jealous!"
+    },
+    {
+      "id": "name01_02.048",
+      "speaker": 165,
+      "slot": 268,
+      "en": "W-wait, Hika-ru! Stop shaking me!",
+      "flat": 269
+    },
+    {
+      "id": "name01_02.049",
+      "speaker": 358,
+      "slot": 276,
+      "en": "What happened?! Spill it! Spit it out!",
+      "flat": 277
+    },
+    {
+      "id": "name01_02.050",
+      "speaker": 165,
+      "slot": 242,
+      "en": "I-I can't breathe...!"
+    },
+    {
+      "id": "name01_02.051",
+      "speaker": 341,
+      "slot": 235,
+      "en": "Hey, good work today! I came to tell you it's official!",
+      "display": 374,
+      "flat": 236
+    },
+    {
+      "id": "name01_02.052",
+      "speaker": 352,
+      "slot": 197,
+      "en": "Oh, hey, Makita-san. You mean...?",
+      "display": 374,
+      "flat": 198
+    },
+    {
+      "id": "name01_02.053",
+      "speaker": 341,
+      "slot": 201,
+      "en": "Yep, your solo show! Bet you're fired up for your first solo concert.",
+      "display": 353,
+      "flat": 202
+    },
+    {
+      "id": "name01_02.054",
+      "speaker": 352,
+      "slot": 292,
+      "en": "Heh, you could say that. I'll just do what I always do, though.",
+      "display": 374,
+      "flat": 293
+    },
+    {
+      "id": "name01_02.055",
+      "speaker": 342,
+      "slot": 306,
+      "en": "Wow, someone's confident."
+    },
+    {
+      "id": "name01_02.056",
+      "speaker": 343,
+      "slot": 323,
+      "en": "You're on top of the world right now. I hear you don't even have time to go to school?",
+      "flat": 324
+    },
+    {
+      "id": "name01_02.057",
+      "speaker": 352,
+      "slot": 307,
+      "en": "Hm? Oh, come to think of it, I haven't been in... How long now? A few months?",
+      "display": 374,
+      "flat": 308
+    },
+    {
+      "id": "name01_02.058",
+      "speaker": 342,
+      "slot": 222,
+      "en": "What?! How have they not kicked you out?",
+      "flat": 223
+    },
+    {
+      "id": "name01_02.059",
+      "speaker": 352,
+      "slot": 213,
+      "en": "My school's a little unusual. But now that the solo show's coming up, I'm planning to drop by soon.",
+      "display": 374,
+      "flat": 214
+    },
+    {
+      "id": "name01_02.060",
+      "speaker": 352,
+      "slot": 328,
+      "en": "Man, it's been ages since I went to school.",
+      "display": 374
+    },
+    {
+      "id": "name01_02.061",
+      "speaker": 352,
+      "slot": 322,
+      "en": "Maybe it's time... to cut loose again.",
+      "display": 374
+    }
+  ]
+}

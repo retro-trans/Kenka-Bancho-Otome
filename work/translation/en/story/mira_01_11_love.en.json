@@ -1,0 +1,1300 @@
+{
+  "name": "mira_01_11_love.ks",
+  "offset": 247761,
+  "head": 1076,
+  "size": 35059,
+  "count": 536,
+  "tag": "0x4ed5dcb586ac39d4",
+  "source_sha256": "40ac0f9380ac617249a57cbddc8b71e639d2419a0761b1b7c0ec204d3ee4c26b",
+  "labels": {
+    "456": "Mirako",
+    "451": "Kira",
+    "443": "Producer",
+    "458": "Tatesato",
+    "459": "Tatesato"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 456,
+      "slot": 288,
+      "en": "Ngh... Just what I'd expect from you. That's one hell of a punch...",
+      "flat": 289
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 456,
+      "slot": 214,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 451,
+      "slot": 415,
+      "en": "Mirako, are you alone?"
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 456,
+      "slot": 437,
+      "en": "?! ...What are you doing outside the rehearsal studio? If security takes you for a stalker and hauls you off, you're on your own.",
+      "flat": 438
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 451,
+      "slot": 229,
+      "en": "...That would be a problem."
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 456,
+      "slot": 295,
+      "en": "Right. Uh... You know, I'm having a little trouble coming up with a response to that. Whatever...",
+      "flat": 296
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 456,
+      "slot": 304,
+      "en": "So where are the first-years and little sis? I thought you went home with them.",
+      "flat": 305
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 451,
+      "slot": 285,
+      "en": "I just wanted to see how you were doing. Things were awkward between you two after the fight.",
+      "flat": 286
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 456,
+      "slot": 247,
+      "en": "...I know it was all my fault. I'm going to apologize properly.",
+      "flat": 248
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 451,
+      "slot": 360,
+      "en": "You haven't apologized yet?"
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 456,
+      "slot": 271,
+      "en": "Urk... It's not that I don't want to. I couldn't find the right moment.",
+      "flat": 272
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 451,
+      "slot": 388,
+      "en": "Where's Hikaru now?"
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 456,
+      "slot": 363,
+      "en": "You've got one question after another, don't you? ...*sigh* He's cleaning up the studio.",
+      "flat": 364
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 451,
+      "slot": 219,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 456,
+      "slot": 426,
+      "en": "For the record, he insists on doing it all by himself. Every time.",
+      "flat": 427
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 451,
+      "slot": 297,
+      "en": "I see. That sounds like Hikaru."
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 456,
+      "slot": 214,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 451,
+      "slot": 359,
+      "en": "Jealous again?"
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 456,
+      "slot": 428,
+      "en": "No... So, Rintaro, did you come back just to stick your nose in my business?",
+      "flat": 429
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 451,
+      "slot": 249,
+      "en": "...I didn't mean to, but I suppose I did. I won't tell you to be honest about how you feel. Just don't let your carelessness hurt him.",
+      "flat": 250
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 456,
+      "slot": 215,
+      "en": "...I don't need you to tell me that. Anyway, I messed up a little today, that's all. You're blowing it way out of proportion.",
+      "flat": 216
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 451,
+      "slot": 349,
+      "en": "Heh. Well, if you say so. ...I'm heading home.",
+      "flat": 350
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 456,
+      "slot": 387,
+      "en": "Aren't you going to ask me to walk home with you?"
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 451,
+      "slot": 287,
+      "en": "You go back in there. See you."
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 456,
+      "slot": 432,
+      "en": "Rintaro, you really are a busybody... Well, now I have an excuse to go back to the studio, I guess. ...Thanks.",
+      "flat": 433
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 194,
+      "slot": 244,
+      "en": "...Okay! All clean!"
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 194,
+      "slot": 510,
+      "en": "(It's later than usual. I'd better hurry up and get changed so I can go home.)",
+      "flat": 511
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 194,
+      "slot": 467,
+      "en": "(...Whew, I really worked up a sweat again today. I'd better change my underwear, too...)",
+      "flat": 468
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 194,
+      "slot": 439,
+      "en": "?!"
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 194,
+      "slot": 316,
+      "en": "Wh-Who's there...? Wait a second!",
+      "flat": 317
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 194,
+      "slot": 518,
+      "en": "(I've got to get my shirt on...! They'll find out I'm a girl...)",
+      "flat": 519
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 456,
+      "slot": 347,
+      "en": "Hikaru...?"
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 194,
+      "slot": 439,
+      "en": "?!"
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 456,
+      "slot": 214,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 194,
+      "slot": 252,
+      "en": "Oh... Wh... Why...?"
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 194,
+      "slot": 494,
+      "en": "(Why? But I thought...!)"
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 456,
+      "slot": 232,
+      "en": "...!"
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 194,
+      "slot": 529,
+      "en": "(He looked away...)"
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 194,
+      "slot": 486,
+      "en": "(Of course he did... I know why...!)"
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 194,
+      "slot": 226,
+      "en": "...I'm so sorry!"
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 456,
+      "slot": 254,
+      "en": "Oh... Hey, where are you going dressed like that?!"
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 194,
+      "slot": 343,
+      "en": "Hah... Hah..."
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 194,
+      "slot": 509,
+      "en": "(Oh no...!)"
+    },
+    {
+      "id": "dummy1.044",
+      "speaker": 194,
+      "slot": 526,
+      "en": "(He knows. There's no way he didn't notice.)"
+    },
+    {
+      "id": "dummy1.045",
+      "speaker": 194,
+      "slot": 492,
+      "en": "(What do I do...? How am I going to tell him...?!)"
+    },
+    {
+      "id": "dummy1.046",
+      "speaker": 194,
+      "slot": 267,
+      "en": "Ow... I'm sorry! I was lost in thought and... Oh!",
+      "flat": 268
+    },
+    {
+      "id": "dummy1.047",
+      "speaker": 443,
+      "slot": 281,
+      "en": "Why, if it isn't Onigashima-kun! Well, good thing you didn't fall!",
+      "flat": 282
+    },
+    {
+      "id": "dummy1.048",
+      "speaker": 194,
+      "slot": 469,
+      "en": "(...Thank goodness I threw my jacket on. He almost found out I'm a girl, too.)",
+      "flat": 470
+    },
+    {
+      "id": "dummy1.049",
+      "speaker": 194,
+      "slot": 298,
+      "en": "Um... I'm really sorry."
+    },
+    {
+      "id": "dummy1.050",
+      "speaker": 443,
+      "slot": 269,
+      "en": "No, no, don't worry about it. Dance practice, right? Look at you, working hard this late at night!",
+      "flat": 270
+    },
+    {
+      "id": "dummy1.051",
+      "speaker": 194,
+      "slot": 341,
+      "en": "Y-Yes..."
+    },
+    {
+      "id": "dummy1.052",
+      "speaker": 443,
+      "slot": 275,
+      "en": "Good, good! Keep up that pace all the way to the finish line. Take care you don't get hurt!",
+      "flat": 276
+    },
+    {
+      "id": "dummy1.053",
+      "speaker": 194,
+      "slot": 344,
+      "en": "I will. Thank you."
+    },
+    {
+      "id": "dummy1.054",
+      "speaker": 194,
+      "slot": 528,
+      "en": "(There he goes...)"
+    },
+    {
+      "id": "dummy1.055",
+      "speaker": 194,
+      "slot": 471,
+      "en": "(...Maybe talking to the producer helped. I've calmed down a little.)",
+      "flat": 472
+    },
+    {
+      "id": "dummy1.056",
+      "speaker": 194,
+      "slot": 501,
+      "en": "(I just took off without thinking... I didn't want Senpai to blame me for lying to him. I didn't want him to reject me.)",
+      "flat": 502
+    },
+    {
+      "id": "dummy1.057",
+      "speaker": 194,
+      "slot": 527,
+      "en": "(How selfish can I be...?)"
+    },
+    {
+      "id": "dummy1.058",
+      "speaker": 194,
+      "slot": 512,
+      "en": "(He wanted to learn to trust his friends. I pretended to help him, and all the while I was trampling all over that wish...)",
+      "flat": 513
+    },
+    {
+      "id": "dummy1.059",
+      "speaker": 194,
+      "slot": 532,
+      "en": "(I have to apologize... We need to talk about what to do now, too...)",
+      "flat": 533
+    },
+    {
+      "id": "dummy1.060",
+      "speaker": 194,
+      "slot": 473,
+      "en": "(...I'm scared. He might never speak to me again.)",
+      "flat": 474
+    },
+    {
+      "id": "dummy1.061",
+      "speaker": 194,
+      "slot": 503,
+      "en": "(He might not even look at me... What if he turns away like he did just now...?)",
+      "flat": 504
+    },
+    {
+      "id": "dummy1.062",
+      "speaker": 194,
+      "slot": 294,
+      "en": "I'm so... scared..."
+    },
+    {
+      "id": "dummy1.063",
+      "speaker": 456,
+      "slot": 390,
+      "en": "I don't know what you're scared of, but why don't we go back to the studio for now?",
+      "flat": 391
+    },
+    {
+      "id": "dummy1.064",
+      "speaker": 194,
+      "slot": 277,
+      "en": "Huh? Oh... Senpai, how come you're...?"
+    },
+    {
+      "id": "dummy1.065",
+      "speaker": 456,
+      "slot": 336,
+      "en": "How come? I came after you."
+    },
+    {
+      "id": "dummy1.066",
+      "speaker": 194,
+      "slot": 534,
+      "en": "(He came after me...? That's right, I need to apologize...)",
+      "flat": 535
+    },
+    {
+      "id": "dummy1.067",
+      "speaker": 194,
+      "slot": 487,
+      "en": "(I'll tell him the truth. I'll apologize for lying to him.)",
+      "flat": 488
+    },
+    {
+      "id": "dummy1.068",
+      "speaker": 456,
+      "slot": 214,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.069",
+      "speaker": 194,
+      "slot": 479,
+      "en": "(Ugh... His eyes are boring right through me. I knew he'd be angry, but now that I'm facing him, I can't move...)",
+      "flat": 480
+    },
+    {
+      "id": "dummy1.070",
+      "speaker": 194,
+      "slot": 220,
+      "en": "...Um..."
+    },
+    {
+      "id": "dummy1.071",
+      "speaker": 194,
+      "slot": 373,
+      "en": "I'm so sorry. By lying to you, I've ruined your work and trampled on feelings that meant so much to you...",
+      "flat": 374
+    },
+    {
+      "id": "dummy1.072",
+      "speaker": 194,
+      "slot": 367,
+      "en": "I... I'm the guy who... who lied to you. But the others at Shishiku haven't...",
+      "flat": 368
+    },
+    {
+      "id": "dummy1.073",
+      "speaker": 194,
+      "slot": 499,
+      "en": "(Even now, I'm still trying to act like a guy... I just can't let go.)",
+      "flat": 500
+    },
+    {
+      "id": "dummy1.074",
+      "speaker": 194,
+      "slot": 318,
+      "en": "So I'm sure you can trust them, Mirako-senpai...",
+      "flat": 319
+    },
+    {
+      "id": "dummy1.075",
+      "speaker": 194,
+      "slot": 514,
+      "en": "(Even if I tell him I want him to trust his friends, it won't mean a thing... There's no way he'll ever believe me again...)",
+      "flat": 515
+    },
+    {
+      "id": "dummy1.076",
+      "speaker": 456,
+      "slot": 223,
+      "en": "...Why are you pretending to be a guy?",
+      "flat": 224
+    },
+    {
+      "id": "dummy1.077",
+      "speaker": 194,
+      "slot": 253,
+      "en": "Oh, that's... Um..."
+    },
+    {
+      "id": "dummy1.078",
+      "speaker": 456,
+      "slot": 265,
+      "en": "Hey... Take your time. Tell me when you've got your thoughts in order. I don't have any more work today.",
+      "flat": 266
+    },
+    {
+      "id": "dummy1.079",
+      "speaker": 194,
+      "slot": 489,
+      "en": "(How can he be so calm...?)"
+    },
+    {
+      "id": "dummy1.080",
+      "speaker": 194,
+      "slot": 392,
+      "en": "I'm standing in for my brother... Hikaru Onigashima.",
+      "flat": 393
+    },
+    {
+      "id": "dummy1.081",
+      "speaker": 456,
+      "slot": 243,
+      "en": "...What?"
+    },
+    {
+      "id": "dummy1.082",
+      "speaker": 194,
+      "slot": 430,
+      "en": "Apparently, there's a rule that sons of the Onigashima Family have to go to Shishiku and take over the school.",
+      "flat": 431
+    },
+    {
+      "id": "dummy1.083",
+      "speaker": 194,
+      "slot": 330,
+      "en": "But Hikaru hates fighting... I happened to be in training, so he set his sights on me, his twin, and asked me to switch places with him.",
+      "flat": 331
+    },
+    {
+      "id": "dummy1.084",
+      "speaker": 456,
+      "slot": 313,
+      "en": "How did your parents ever agree to that...? That's insane, even for a yakuza family.",
+      "flat": 314
+    },
+    {
+      "id": "dummy1.085",
+      "speaker": 456,
+      "slot": 301,
+      "en": "Besides, if you live under the same roof, why... You talk about them like they're strangers.",
+      "flat": 302
+    },
+    {
+      "id": "dummy1.086",
+      "speaker": 194,
+      "slot": 369,
+      "en": "I grew up in a children's home. I didn't even know I had a family.",
+      "flat": 370
+    },
+    {
+      "id": "dummy1.087",
+      "speaker": 456,
+      "slot": 214,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.088",
+      "speaker": 194,
+      "slot": 416,
+      "en": "It really was all a coincidence. If I hadn't been strong, I don't think my brother would've asked me to switch places with him...",
+      "flat": 417
+    },
+    {
+      "id": "dummy1.089",
+      "speaker": 456,
+      "slot": 310,
+      "en": "Even so... Who comes up with an idea like that? I'm hardly one to talk, but that's way out of line.",
+      "flat": 311
+    },
+    {
+      "id": "dummy1.090",
+      "speaker": 194,
+      "slot": 241,
+      "en": "...I know. I think so too, hearing myself say it. But... I was just so happy to have a family.",
+      "flat": 242
+    },
+    {
+      "id": "dummy1.091",
+      "speaker": 456,
+      "slot": 324,
+      "en": "Happy enough to do that?! To walk right into a den full of guys like that?",
+      "flat": 325
+    },
+    {
+      "id": "dummy1.092",
+      "speaker": 194,
+      "slot": 424,
+      "en": "I don't have anywhere else to go. I've got nowhere to go back to anymore, either...",
+      "flat": 425
+    },
+    {
+      "id": "dummy1.093",
+      "speaker": 456,
+      "slot": 236,
+      "en": "...I see. But you were already taking such a big risk. Why agree to what I asked? You could've just focused on taking over the school.",
+      "flat": 237
+    },
+    {
+      "id": "dummy1.094",
+      "speaker": 194,
+      "slot": 312,
+      "en": "Well... Um, it was for my own selfish reasons..."
+    },
+    {
+      "id": "dummy1.095",
+      "speaker": 456,
+      "slot": 377,
+      "en": "I'm the one asking. Go on, tell me. I don't think anything could surprise me at this point.",
+      "flat": 378
+    },
+    {
+      "id": "dummy1.096",
+      "speaker": 194,
+      "slot": 238,
+      "en": "...O-Okay."
+    },
+    {
+      "id": "dummy1.097",
+      "speaker": 194,
+      "slot": 245,
+      "en": "...I never had any friends. I was always on my own. It wasn't until I came to Shishiku that I made my first friends.",
+      "flat": 246
+    },
+    {
+      "id": "dummy1.098",
+      "speaker": 194,
+      "slot": 361,
+      "en": "Every day I spent with them was so much fun. That time got to be really special to me...",
+      "flat": 362
+    },
+    {
+      "id": "dummy1.099",
+      "speaker": 194,
+      "slot": 320,
+      "en": "So when you said you wanted to trust your friends, I felt like I understood a little...",
+      "flat": 321
+    },
+    {
+      "id": "dummy1.100",
+      "speaker": 194,
+      "slot": 505,
+      "en": "(I didn't want to lose his trust, either. That's why I ran away from him.)",
+      "flat": 506
+    },
+    {
+      "id": "dummy1.101",
+      "speaker": 456,
+      "slot": 326,
+      "en": "Is that why you tried to do the impossible for me?"
+    },
+    {
+      "id": "dummy1.102",
+      "speaker": 194,
+      "slot": 410,
+      "en": "I wouldn't give myself that much credit... I wanted to be one of your guy friends. Even though I could never be one...",
+      "flat": 411
+    },
+    {
+      "id": "dummy1.103",
+      "speaker": 194,
+      "slot": 495,
+      "en": "(I wanted to spend more and more time by his side. I loved seeing all the different expressions on his face...)",
+      "flat": 496
+    },
+    {
+      "id": "dummy1.104",
+      "speaker": 194,
+      "slot": 475,
+      "en": "(...I only met him because I became a boy. But if we'd never met, I wouldn't have hurt him...)",
+      "flat": 476
+    },
+    {
+      "id": "dummy1.105",
+      "speaker": 194,
+      "slot": 398,
+      "en": "I let my own selfish feelings lead me to betray you. And on top of that, I got in the way of the work you love. I'm so sorry.",
+      "flat": 399
+    },
+    {
+      "id": "dummy1.106",
+      "speaker": 456,
+      "slot": 260,
+      "en": "I get how you feel. Loud and clear. But it sounds like you're saying goodbye, and I don't like that.",
+      "flat": 261
+    },
+    {
+      "id": "dummy1.107",
+      "speaker": 194,
+      "slot": 280,
+      "en": "Huh...? But now that you know..."
+    },
+    {
+      "id": "dummy1.108",
+      "speaker": 456,
+      "slot": 357,
+      "en": "Well, I'd be lying if I said I wasn't surprised, but I really don't care whether you're a guy or a girl.",
+      "flat": 358
+    },
+    {
+      "id": "dummy1.109",
+      "speaker": 194,
+      "slot": 225,
+      "en": "...What?"
+    },
+    {
+      "id": "dummy1.110",
+      "speaker": 456,
+      "slot": 404,
+      "en": "You keep talking about friends, but I'd lost the ability to trust anybody.",
+      "flat": 405
+    },
+    {
+      "id": "dummy1.111",
+      "speaker": 194,
+      "slot": 309,
+      "en": "Then that's all the more reason--!"
+    },
+    {
+      "id": "dummy1.112",
+      "speaker": 456,
+      "slot": 375,
+      "en": "For me to hate you because you lied? I'm not that simple. I've heard your whole story and I'm not even annoyed...",
+      "flat": 376
+    },
+    {
+      "id": "dummy1.113",
+      "speaker": 456,
+      "slot": 381,
+      "en": "I liked you for who you were. That's why I wanted to trust you, why I begged you to do this... And now I do trust you.",
+      "flat": 382
+    },
+    {
+      "id": "dummy1.114",
+      "speaker": 194,
+      "slot": 436,
+      "en": "!!"
+    },
+    {
+      "id": "dummy1.115",
+      "speaker": 456,
+      "slot": 322,
+      "en": "So quit looking like it's the end of the world and stick with me. Let's keep our duo going.",
+      "flat": 323
+    },
+    {
+      "id": "dummy1.116",
+      "speaker": 456,
+      "slot": 396,
+      "en": "I won't twist your arm like I did last time. I want you to decide for yourself.",
+      "flat": 397
+    },
+    {
+      "id": "dummy1.117",
+      "speaker": 194,
+      "slot": 255,
+      "en": "Um... I was so sure... you'd hate me. I'm having trouble taking all this in...",
+      "flat": 256
+    },
+    {
+      "id": "dummy1.118",
+      "speaker": 456,
+      "slot": 259,
+      "en": "I don't hate you."
+    },
+    {
+      "id": "dummy1.119",
+      "speaker": 194,
+      "slot": 328,
+      "en": "But you looked away from me... I thought you were rejecting me because I was a girl...",
+      "flat": 329
+    },
+    {
+      "id": "dummy1.120",
+      "speaker": 456,
+      "slot": 408,
+      "en": "Of course I looked away. I'm a guy. I figured I had no business looking at you when you were dressed like that.",
+      "flat": 409
+    },
+    {
+      "id": "dummy1.121",
+      "speaker": 194,
+      "slot": 477,
+      "en": "(Oh... Wait... He did it for my sake...?)",
+      "flat": 478
+    },
+    {
+      "id": "dummy1.122",
+      "speaker": 194,
+      "slot": 221,
+      "en": "...Thank you... so much. I don't know what to... say...",
+      "flat": 222
+    },
+    {
+      "id": "dummy1.123",
+      "speaker": 456,
+      "slot": 345,
+      "en": "Haha, just think it over and decide if you want to keep performing with me.",
+      "flat": 346
+    },
+    {
+      "id": "dummy1.124",
+      "speaker": 194,
+      "slot": 483,
+      "en": "(I didn't know... he could smile like that...)"
+    },
+    {
+      "id": "dummy1.125",
+      "speaker": 194,
+      "slot": 497,
+      "en": "(Do I want to keep going...? I already know the answer.)",
+      "flat": 498
+    },
+    {
+      "id": "dummy1.126",
+      "speaker": 194,
+      "slot": 257,
+      "en": "Um, I want to keep our duo going...!"
+    },
+    {
+      "id": "dummy1.127",
+      "speaker": 456,
+      "slot": 371,
+      "en": "Good. I've got my heart set on seeing this through to the end. I'd be in trouble if you left.",
+      "flat": 372
+    },
+    {
+      "id": "dummy1.128",
+      "speaker": 194,
+      "slot": 520,
+      "en": "(I'm so happy... He's being so kind to me. Why is he so kind...?)",
+      "flat": 521
+    },
+    {
+      "id": "dummy1.129",
+      "speaker": 456,
+      "slot": 262,
+      "en": "You've had a rough time of it, too. More than I ever imagined."
+    },
+    {
+      "id": "dummy1.130",
+      "speaker": 194,
+      "slot": 315,
+      "en": "Oh, it hasn't been..."
+    },
+    {
+      "id": "dummy1.131",
+      "speaker": 194,
+      "slot": 484,
+      "en": "(Maybe it's because no one's ever said that to me before. I'm so happy I feel like there's a lump in my chest...)",
+      "flat": 485
+    },
+    {
+      "id": "dummy1.132",
+      "speaker": 456,
+      "slot": 420,
+      "en": "You can just nod and admit it, you know. You're a girl, after all.",
+      "flat": 421
+    },
+    {
+      "id": "dummy1.133",
+      "speaker": 194,
+      "slot": 394,
+      "en": "Senpai..."
+    },
+    {
+      "id": "dummy1.134",
+      "speaker": 456,
+      "slot": 303,
+      "en": "And one more thing... I'm sorry."
+    },
+    {
+      "id": "dummy1.135",
+      "speaker": 194,
+      "slot": 389,
+      "en": "What... for?"
+    },
+    {
+      "id": "dummy1.136",
+      "speaker": 456,
+      "slot": 406,
+      "en": "I know I didn't realize you were a girl, but I've been fighting you like any other guy. Even today... Man, how lame am I?",
+      "flat": 407
+    },
+    {
+      "id": "dummy1.137",
+      "speaker": 194,
+      "slot": 436,
+      "en": "!!"
+    },
+    {
+      "id": "dummy1.138",
+      "speaker": 456,
+      "slot": 233,
+      "en": "...Why are you blushing now?"
+    },
+    {
+      "id": "dummy1.139",
+      "speaker": 194,
+      "slot": 365,
+      "en": "I-I don't know... It's just that I'm happy you're treating me like a girl... How do I put it? Um...",
+      "flat": 366
+    },
+    {
+      "id": "dummy1.140",
+      "speaker": 456,
+      "slot": 355,
+      "en": "Well, it's a little embarrassing for me to start treating you like a girl out of the blue, too. But it's only natural... Let me spoil you from now on.",
+      "flat": 356
+    },
+    {
+      "id": "dummy1.141",
+      "speaker": 194,
+      "slot": 524,
+      "en": "(Let him spoil me...? What does that mean? I hear people say it all the time, but I don't get it.)",
+      "flat": 525
+    },
+    {
+      "id": "dummy1.142",
+      "speaker": 456,
+      "slot": 335,
+      "en": "Something wrong?"
+    },
+    {
+      "id": "dummy1.143",
+      "speaker": 194,
+      "slot": 299,
+      "en": "Um, I was wondering what you meant by letting you spoil me...",
+      "flat": 300
+    },
+    {
+      "id": "dummy1.144",
+      "speaker": 456,
+      "slot": 234,
+      "en": "...I see. That's okay. I'll teach you, little by little.",
+      "flat": 235
+    },
+    {
+      "id": "dummy1.145",
+      "speaker": 194,
+      "slot": 414,
+      "en": "If it's something you can teach me, please do!"
+    },
+    {
+      "id": "dummy1.146",
+      "speaker": 456,
+      "slot": 273,
+      "en": "Sure. You've got a lot to look forward to. This is getting fun. Oh, and tell me your real name.",
+      "flat": 274
+    },
+    {
+      "id": "dummy1.147",
+      "speaker": 194,
+      "slot": 493,
+      "en": "(Th-That's a wicked look he's got on his face...)"
+    },
+    {
+      "id": "dummy1.148",
+      "speaker": 456,
+      "slot": 263,
+      "en": "If I'm going to spoil you, calling you Hikaru kind of kills the mood.",
+      "flat": 264
+    },
+    {
+      "id": "dummy1.149",
+      "speaker": 194,
+      "slot": 332,
+      "en": "But what if somebody hears you...?"
+    },
+    {
+      "id": "dummy1.150",
+      "speaker": 456,
+      "slot": 402,
+      "en": "I'll be careful, I promise. So tell me. Oh, and no more guy talk. It's dull. When you're with me, let yourself be a girl.",
+      "flat": 403
+    },
+    {
+      "id": "dummy1.151",
+      "speaker": 194,
+      "slot": 490,
+      "en": "(How can he say things that embarrassing without missing a beat?!)",
+      "flat": 491
+    },
+    {
+      "id": "dummy1.152",
+      "speaker": 194,
+      "slot": 463,
+      "en": "(...But I do want Mirako-senpai to know my name.)",
+      "flat": 465
+    },
+    {
+      "id": "dummy1.153",
+      "speaker": 194,
+      "slot": 227,
+      "en": "...Okay, then... The name's... No, I mean... I'm...",
+      "flat": 228
+    },
+    {
+      "id": "dummy1.154",
+      "speaker": 194,
+      "slot": 522,
+      "en": "(It's so embarrassing to talk like a girl in front of him...)",
+      "flat": 523
+    },
+    {
+      "id": "dummy2.001",
+      "speaker": 194,
+      "slot": 348,
+      "en": "My name's Hinako."
+    },
+    {
+      "id": "name01_01.001",
+      "speaker": 194,
+      "slot": 212,
+      "en": "My name's $myname2();.",
+      "flat": 213,
+      "flat_en": "My name's ${myname2()}."
+    },
+    {
+      "id": "dummy3.001",
+      "speaker": 456,
+      "slot": 353,
+      "en": "Hmm, Hinako. Hinako... Now that's different.",
+      "flat": 354
+    },
+    {
+      "id": "name02_01.001",
+      "speaker": 456,
+      "slot": 351,
+      "en": "Hmm, $myname2();. $myname2();... Now that's different.",
+      "flat": 352,
+      "flat_en": "Hmm, ${myname2()}. ${myname2()}... Now that's different."
+    },
+    {
+      "id": "name02_02.001",
+      "speaker": 194,
+      "slot": 530,
+      "en": "(He's just trying my name out, but my heart's beating so fast.)",
+      "flat": 531
+    },
+    {
+      "id": "name02_02.002",
+      "speaker": 194,
+      "slot": 482,
+      "en": "(What is this feeling...?)"
+    },
+    {
+      "id": "dummy4.001",
+      "speaker": 456,
+      "slot": 339,
+      "en": "Hey, Hinako. From now on, I'm calling you by name when we're alone, so make sure you answer me.",
+      "flat": 340
+    },
+    {
+      "id": "name03_01.001",
+      "speaker": 456,
+      "slot": 337,
+      "en": "Hey, $myname2();. From now on, I'm calling you by name when we're alone, so make sure you answer me.",
+      "flat": 338,
+      "flat_en": "Hey, ${myname2()}. From now on, I'm calling you by name when we're alone, so make sure you answer me."
+    },
+    {
+      "id": "name03_02.001",
+      "speaker": 194,
+      "slot": 342,
+      "en": "Y-Yes...!"
+    },
+    {
+      "id": "name03_02.002",
+      "speaker": 194,
+      "slot": 516,
+      "en": "(It feels so strange. Hikaru's just about the only one who calls me that these days.)",
+      "flat": 517
+    },
+    {
+      "id": "name03_02.003",
+      "speaker": 194,
+      "slot": 481,
+      "en": "(It's almost like... it tickles.)"
+    },
+    {
+      "id": "name03_02.004",
+      "speaker": 456,
+      "slot": 290,
+      "en": "Well, it's late. I'll walk you home tonight.",
+      "flat": 291
+    },
+    {
+      "id": "name03_02.005",
+      "speaker": 194,
+      "slot": 278,
+      "en": "Oh, that's okay. I can get home on my own at this hour.",
+      "flat": 279
+    },
+    {
+      "id": "name03_02.006",
+      "speaker": 456,
+      "slot": 385,
+      "en": "No. You're a girl. I know the odds are slim, but what if you ran into trouble?",
+      "flat": 386
+    },
+    {
+      "id": "name03_02.007",
+      "speaker": 194,
+      "slot": 327,
+      "en": "But... that's never happened before."
+    },
+    {
+      "id": "name03_02.008",
+      "speaker": 456,
+      "slot": 306,
+      "en": "Even so. I'll wait in the hall while you change. Call me when you're done, okay?",
+      "flat": 307
+    },
+    {
+      "id": "name03_02.009",
+      "speaker": 194,
+      "slot": 251,
+      "en": "...There he goes."
+    },
+    {
+      "id": "name03_02.010",
+      "speaker": 194,
+      "slot": 464,
+      "en": "(...I'm so glad Mirako-senpai doesn't hate me.)",
+      "flat": 466
+    },
+    {
+      "id": "name03_02.011",
+      "speaker": 194,
+      "slot": 507,
+      "en": "(He trusts me. I want to live up to that trust...)",
+      "flat": 508
+    },
+    {
+      "id": "name03_02.012",
+      "speaker": 456,
+      "slot": 217,
+      "en": "...Haha, get a grip. Why am I giddy as a little kid?",
+      "flat": 218
+    },
+    {
+      "id": "name03_02.013",
+      "speaker": 456,
+      "slot": 434,
+      "en": "Whoa! That was close... I almost punched you on reflex.",
+      "flat": 435
+    },
+    {
+      "id": "name03_02.014",
+      "speaker": 458,
+      "slot": 214,
+      "en": "...",
+      "display": 459
+    },
+    {
+      "id": "name03_02.015",
+      "speaker": 456,
+      "slot": 418,
+      "en": "Tatesato?! ...You've got a lot of nerve showing your face after the dirty trick you pulled.",
+      "flat": 419
+    },
+    {
+      "id": "name03_02.016",
+      "speaker": 458,
+      "slot": 258,
+      "en": "I... I'm sorry about that.",
+      "display": 459
+    },
+    {
+      "id": "name03_02.017",
+      "speaker": 456,
+      "slot": 308,
+      "en": "And you think that makes it okay?"
+    },
+    {
+      "id": "name03_02.018",
+      "speaker": 458,
+      "slot": 412,
+      "en": "No! I don't, but I came to ask you something today. ...Please, come back and perform with us again!",
+      "display": 459,
+      "flat": 413
+    },
+    {
+      "id": "name03_02.019",
+      "speaker": 456,
+      "slot": 230,
+      "en": "...What? That's the dumbest thing I've ever heard. You want me back? You bunch of nobodies just want to ride my coattails again.",
+      "flat": 231
+    },
+    {
+      "id": "name03_02.020",
+      "speaker": 458,
+      "slot": 333,
+      "en": "N-No...! Well, okay... You're right. We took you for granted. And we really do... need you.",
+      "display": 459,
+      "flat": 334
+    },
+    {
+      "id": "name03_02.021",
+      "speaker": 456,
+      "slot": 214,
+      "en": "..."
+    },
+    {
+      "id": "name03_02.022",
+      "speaker": 458,
+      "slot": 283,
+      "en": "We've all been talking about how much we depended on you. We're going to work hard to take some of the weight off your shoulders.",
+      "display": 459,
+      "flat": 284
+    },
+    {
+      "id": "name03_02.023",
+      "speaker": 458,
+      "slot": 400,
+      "en": "I know it's selfish of me to ask. But we need you. ...Please.",
+      "display": 459,
+      "flat": 401
+    },
+    {
+      "id": "name03_02.024",
+      "speaker": 456,
+      "slot": 214,
+      "en": "..."
+    },
+    {
+      "id": "name03_02.025",
+      "speaker": 458,
+      "slot": 292,
+      "en": "You didn't say no right away. Does that mean there's a chance?!",
+      "display": 459,
+      "flat": 293
+    },
+    {
+      "id": "name03_02.026",
+      "speaker": 456,
+      "slot": 395,
+      "en": "Well... I wouldn't say that."
+    },
+    {
+      "id": "name03_02.027",
+      "speaker": 458,
+      "slot": 379,
+      "en": "We've changed, but so have you. You're not so prickly anymore. I think we could make it work with you the way you are now.",
+      "display": 459,
+      "flat": 380
+    },
+    {
+      "id": "name03_02.028",
+      "speaker": 458,
+      "slot": 422,
+      "en": "Will you think about it? That's all I came here to ask. And, uh... take care of yourself.",
+      "display": 459,
+      "flat": 423
+    },
+    {
+      "id": "name03_02.029",
+      "speaker": 456,
+      "slot": 239,
+      "en": "...*sigh* Who does he think he is, asking me that? And what's wrong with me? I should've turned him down on the spot...",
+      "flat": 240
+    },
+    {
+      "id": "name03_02.030",
+      "speaker": 456,
+      "slot": 383,
+      "en": "I'm not so prickly anymore, huh? That's her doing, isn't it...?",
+      "flat": 384
+    }
+  ]
+}

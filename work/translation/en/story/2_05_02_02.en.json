@@ -1,0 +1,645 @@
+{
+  "name": "2_05_02_02.ks",
+  "offset": 165745,
+  "head": 696,
+  "size": 16351,
+  "count": 346,
+  "tag": "0x2389ad9360f54004",
+  "source_sha256": "88382587048e03e81373927544b655b90296582a1929af2748cc2c012b0e4fde",
+  "labels": {
+    "312": "Teacher",
+    "343": "1st Year A",
+    "318": "Violet Punk",
+    "344": "1st Year B",
+    "345": "1st Year C",
+    "316": "Minowa",
+    "319": "Konparu"
+  },
+  "rows": [
+    {
+      "id": "dummy1.001",
+      "speaker": 312,
+      "slot": 291,
+      "en": "You're exemplary delinquents, every last one of you. Poor attendance, appalling conduct. Frankly, you're beyond saving.",
+      "flat": 292
+    },
+    {
+      "id": "dummy1.002",
+      "speaker": 312,
+      "slot": 214,
+      "en": "But we teachers shall never lose the compassion to extend a helping hand, even to you. Behold, your midterm exam!",
+      "flat": 215
+    },
+    {
+      "id": "dummy1.003",
+      "speaker": 312,
+      "slot": 254,
+      "en": "Now, as for what the exam will cover..."
+    },
+    {
+      "id": "dummy1.004",
+      "speaker": 156,
+      "slot": 341,
+      "en": "(So I haven't really taken the top spot. What am I going to do?)",
+      "flat": 342
+    },
+    {
+      "id": "dummy1.005",
+      "speaker": 156,
+      "slot": 337,
+      "en": "(Hikaru-kun said I had to take over all three years. This is bad. If I can't do it, he'll tell me I'm fired, or...)",
+      "flat": 338
+    },
+    {
+      "id": "dummy1.006",
+      "speaker": 156,
+      "slot": 301,
+      "en": "!!"
+    },
+    {
+      "id": "dummy1.007",
+      "speaker": 343,
+      "slot": 279,
+      "en": "Handout.",
+      "display": 318
+    },
+    {
+      "id": "dummy1.008",
+      "speaker": 156,
+      "slot": 204,
+      "en": "Huh? Oh, sorry..."
+    },
+    {
+      "id": "dummy1.009",
+      "speaker": 312,
+      "slot": 211,
+      "en": "This quiz contains some of the questions you'll see on the exam. A lifeline even an idiot can grasp!",
+      "flat": 212
+    },
+    {
+      "id": "dummy1.010",
+      "speaker": 312,
+      "slot": 227,
+      "en": "So please, I'm begging you! At least memorize the questions on this quiz!",
+      "flat": 228
+    },
+    {
+      "id": "dummy1.011",
+      "speaker": 343,
+      "slot": 297,
+      "en": "Get it together, Onigashima-san. You're the head of the whole first year, remember?",
+      "display": 318,
+      "flat": 298
+    },
+    {
+      "id": "dummy1.012",
+      "speaker": 156,
+      "slot": 194,
+      "en": "Y-Yeah..."
+    },
+    {
+      "id": "dummy1.013",
+      "speaker": 156,
+      "slot": 327,
+      "en": "(Hmm. This really is a problem... That guy in front of me clearly doesn't take me seriously at all.)",
+      "flat": 328
+    },
+    {
+      "id": "dummy1.014",
+      "speaker": 156,
+      "slot": 329,
+      "en": "(But I can't just sit around waiting for everyone to accept me...)",
+      "flat": 330
+    },
+    {
+      "id": "dummy1.015",
+      "speaker": 344,
+      "slot": 190,
+      "en": "Well, well, well. Onigashima-san?"
+    },
+    {
+      "id": "dummy1.016",
+      "speaker": 156,
+      "slot": 300,
+      "en": "!"
+    },
+    {
+      "id": "dummy1.017",
+      "speaker": 343,
+      "slot": 220,
+      "en": "That's the girls' bathroom. What's up?"
+    },
+    {
+      "id": "dummy1.018",
+      "speaker": 344,
+      "slot": 266,
+      "en": "Any special reason you came all the way out here?",
+      "flat": 267
+    },
+    {
+      "id": "dummy1.019",
+      "speaker": 156,
+      "slot": 339,
+      "en": "(Oh no! I wasn't paying attention... I've got to talk my way out of this!)",
+      "flat": 340
+    },
+    {
+      "id": "dummy1.020",
+      "speaker": 156,
+      "slot": 184,
+      "en": "Oh, wrong one! The boys' room's over there, right? Ahaha...",
+      "flat": 185
+    },
+    {
+      "id": "dummy1.021",
+      "speaker": 344,
+      "slot": 249,
+      "en": "Ohhh, you wanted the boys' room? Then why come all the way out here?",
+      "flat": 250
+    },
+    {
+      "id": "dummy1.022",
+      "speaker": 156,
+      "slot": 202,
+      "en": "Huh...?"
+    },
+    {
+      "id": "dummy1.023",
+      "speaker": 344,
+      "slot": 286,
+      "en": "What's wrong with the one right across from our classroom?",
+      "flat": 287
+    },
+    {
+      "id": "dummy1.024",
+      "speaker": 343,
+      "slot": 242,
+      "en": "Wait, Onigashima-san. Did you come here because you're scared someone's gonna jump you in the boys' room?",
+      "flat": 243
+    },
+    {
+      "id": "dummy1.025",
+      "speaker": 345,
+      "slot": 239,
+      "en": "No way. This is the great Onigashima-san. Nobody'd dare mess with him.",
+      "flat": 240
+    },
+    {
+      "id": "dummy1.026",
+      "speaker": 343,
+      "slot": 229,
+      "en": "So what's the big twist? Our top dog's actually a girl?",
+      "flat": 230
+    },
+    {
+      "id": "dummy1.027",
+      "speaker": 344,
+      "slot": 213,
+      "en": "Hmm, maybe we ought to check."
+    },
+    {
+      "id": "dummy1.028",
+      "speaker": 156,
+      "slot": 260,
+      "en": "S-Stop it...!"
+    },
+    {
+      "id": "dummy1.029",
+      "speaker": 343,
+      "slot": 208,
+      "en": "Oops! Hehehe. Did we make you mad?"
+    },
+    {
+      "id": "dummy1.030",
+      "speaker": 344,
+      "slot": 288,
+      "en": "Go easy on us. We're weaklings, remember?",
+      "flat": 289
+    },
+    {
+      "id": "dummy1.031",
+      "speaker": 345,
+      "slot": 231,
+      "en": "Besides, it'd be a pretty big deal if the boss laid a hand on his own guys.",
+      "flat": 232
+    },
+    {
+      "id": "dummy1.032",
+      "speaker": 343,
+      "slot": 216,
+      "en": "Word gets around, your reputation goes down the drain. So keep those hands to yourself.",
+      "flat": 217
+    },
+    {
+      "id": "dummy1.033",
+      "speaker": 343,
+      "slot": 193,
+      "en": "Ow! What the hell?!"
+    },
+    {
+      "id": "dummy1.034",
+      "speaker": 344,
+      "slot": 237,
+      "en": "T-Totomaru..."
+    },
+    {
+      "id": "dummy1.035",
+      "speaker": 316,
+      "slot": 274,
+      "en": "I'm nobody's boss. I don't give a shit what rumors get around. How about I go ahead and snap your arm?",
+      "flat": 275
+    },
+    {
+      "id": "dummy1.036",
+      "speaker": 343,
+      "slot": 295,
+      "en": "Ow, ow, ow, ow, ow...!"
+    },
+    {
+      "id": "dummy1.037",
+      "speaker": 316,
+      "slot": 276,
+      "en": "Quit whining like a bunch of little girls! Stop sniping at him! You got a problem, come at us fair and square!",
+      "flat": 277
+    },
+    {
+      "id": "dummy1.038",
+      "speaker": 343,
+      "slot": 253,
+      "en": "W-We don't have a problem..."
+    },
+    {
+      "id": "dummy1.039",
+      "speaker": 344,
+      "slot": 218,
+      "en": "R-Right! We were just talking. You're gonna hit guys who aren't even fighting back?!",
+      "flat": 219
+    },
+    {
+      "id": "dummy1.040",
+      "speaker": 316,
+      "slot": 238,
+      "en": "Wh-What?"
+    },
+    {
+      "id": "dummy1.041",
+      "speaker": 345,
+      "slot": 293,
+      "en": "No more violence! No more violence!"
+    },
+    {
+      "id": "dummy1.042",
+      "speaker": 344,
+      "slot": 281,
+      "en": "It's not like we're staging a revolt. You've got no right to rough us up.",
+      "flat": 282
+    },
+    {
+      "id": "dummy1.043",
+      "speaker": 343,
+      "slot": 233,
+      "en": "So don't get the wrong idea, got it?!"
+    },
+    {
+      "id": "dummy1.044",
+      "speaker": 316,
+      "slot": 209,
+      "en": "Ghh... What a pain in the ass...",
+      "flat": 210
+    },
+    {
+      "id": "dummy1.045",
+      "speaker": 319,
+      "slot": 256,
+      "en": "Couldn't agree more. I checked on my class. It's the same there.",
+      "flat": 257
+    },
+    {
+      "id": "dummy1.046",
+      "speaker": 156,
+      "slot": 296,
+      "en": "Konparu-kun."
+    },
+    {
+      "id": "dummy1.047",
+      "speaker": 319,
+      "slot": 186,
+      "en": "Snake hasn't made a move, but he's clearly up to something. We may need to settle this sooner rather than later.",
+      "flat": 187
+    },
+    {
+      "id": "dummy1.048",
+      "speaker": 156,
+      "slot": 235,
+      "en": "But how do I get everyone to accept me for real?",
+      "flat": 236
+    },
+    {
+      "id": "dummy1.049",
+      "speaker": 316,
+      "slot": 263,
+      "en": "Quickest way would be to show everybody just how strong you are, Hikaru.",
+      "flat": 264
+    },
+    {
+      "id": "dummy1.050",
+      "speaker": 316,
+      "slot": 191,
+      "en": "Oh! How about this? Hikaru beats Konparu till he cries, right in front of everybody!",
+      "flat": 192
+    },
+    {
+      "id": "dummy1.051",
+      "speaker": 319,
+      "slot": 290,
+      "en": "No."
+    },
+    {
+      "id": "dummy1.052",
+      "speaker": 316,
+      "slot": 244,
+      "en": "Huh? Then... Hikaru beats me AND Konparu till we cry?",
+      "flat": 245
+    },
+    {
+      "id": "dummy1.053",
+      "speaker": 319,
+      "slot": 280,
+      "en": "It's not a question of how many people!"
+    },
+    {
+      "id": "dummy1.054",
+      "speaker": 316,
+      "slot": 270,
+      "en": "What's your problem? I'm offering to get beaten to tears right along with you.",
+      "flat": 271
+    },
+    {
+      "id": "dummy1.055",
+      "speaker": 319,
+      "slot": 248,
+      "en": "Don't be ridiculous. Go get beaten to tears on your own."
+    },
+    {
+      "id": "dummy1.056",
+      "speaker": 156,
+      "slot": 333,
+      "en": "(Those two have gotten pretty close. Though Konparu-kun would probably deny it.)",
+      "flat": 334
+    },
+    {
+      "id": "dummy1.057",
+      "speaker": 319,
+      "slot": 255,
+      "en": "Honestly... This is why I can't stand idiots."
+    },
+    {
+      "id": "dummy1.058",
+      "speaker": 316,
+      "slot": 246,
+      "en": "That's cold. Let's hear your brilliant idea, then, Konparu.",
+      "flat": 247
+    },
+    {
+      "id": "dummy1.059",
+      "speaker": 319,
+      "slot": 278,
+      "en": "I'm not wasting my time arguing with an idiot."
+    },
+    {
+      "id": "dummy1.060",
+      "speaker": 316,
+      "slot": 207,
+      "en": "Hey, quit calling me an idiot!"
+    },
+    {
+      "id": "dummy1.061",
+      "speaker": 156,
+      "slot": 182,
+      "en": "Oh, Konparu-kun, just for the record, I think Totomaru's the smartest one here.",
+      "flat": 183
+    },
+    {
+      "id": "dummy1.062",
+      "speaker": 319,
+      "slot": 177,
+      "en": "...What?"
+    },
+    {
+      "id": "dummy1.063",
+      "speaker": 316,
+      "slot": 203,
+      "en": "Huh? N-No way! I'm not that smart!"
+    },
+    {
+      "id": "dummy1.064",
+      "speaker": 156,
+      "slot": 225,
+      "en": "Sure you are. You beat me on every quiz.",
+      "flat": 226
+    },
+    {
+      "id": "dummy1.065",
+      "speaker": 319,
+      "slot": 294,
+      "en": "Is that true?"
+    },
+    {
+      "id": "dummy1.066",
+      "speaker": 156,
+      "slot": 199,
+      "en": "Yeah. He did so well on the entrance exam that our teacher cried tears of joy while praising him.",
+      "flat": 200
+    },
+    {
+      "id": "dummy1.067",
+      "speaker": 316,
+      "slot": 181,
+      "en": "...I-It wasn't worth crying over..."
+    },
+    {
+      "id": "dummy1.068",
+      "speaker": 319,
+      "slot": 180,
+      "en": "..."
+    },
+    {
+      "id": "dummy1.069",
+      "speaker": 156,
+      "slot": 303,
+      "en": "Hm? Konparu-kun?"
+    },
+    {
+      "id": "dummy1.070",
+      "speaker": 319,
+      "slot": 234,
+      "en": "I was sure he was a little below average..."
+    },
+    {
+      "id": "dummy1.071",
+      "speaker": 156,
+      "slot": 323,
+      "en": "(Oh, I know that look. He thought Totomaru was at about the same level as him.)",
+      "flat": 324
+    },
+    {
+      "id": "dummy1.072",
+      "speaker": 156,
+      "slot": 331,
+      "en": "(I was a little surprised at first too, though.)",
+      "flat": 332
+    },
+    {
+      "id": "dummy1.073",
+      "speaker": 156,
+      "slot": 325,
+      "en": "(With his grades, he could've gone to a prep school. Did he really come to Shishiku just to fight?)",
+      "flat": 326
+    },
+    {
+      "id": "dummy1.074",
+      "speaker": 316,
+      "slot": 258,
+      "en": "C-Can we drop it already?! My buddies mean more to me than grades!",
+      "flat": 259
+    },
+    {
+      "id": "dummy1.075",
+      "speaker": 156,
+      "slot": 188,
+      "en": "Haha! That's so like you, Totomaru. Still, being good at school can only help.",
+      "flat": 189
+    },
+    {
+      "id": "dummy1.076",
+      "speaker": 316,
+      "slot": 221,
+      "en": "Well, yeah... Hold on, Konparu. You suck at school?",
+      "flat": 222
+    },
+    {
+      "id": "dummy1.077",
+      "speaker": 319,
+      "slot": 300,
+      "en": "!"
+    },
+    {
+      "id": "dummy1.078",
+      "speaker": 316,
+      "slot": 251,
+      "en": "Huh! Didn't see that coming. Is this what it feels like to be superior?",
+      "flat": 252
+    },
+    {
+      "id": "dummy1.079",
+      "speaker": 319,
+      "slot": 198,
+      "en": "Shut up. You're the bigger surprise here."
+    },
+    {
+      "id": "dummy1.080",
+      "speaker": 316,
+      "slot": 272,
+      "en": "No way! Hey, if there's a subject you're bad at, I can tutor you.",
+      "flat": 273
+    },
+    {
+      "id": "dummy1.081",
+      "speaker": 319,
+      "slot": 285,
+      "en": "I'm fine!"
+    },
+    {
+      "id": "dummy1.082",
+      "speaker": 156,
+      "slot": 283,
+      "en": "I might like a little help. Midterms are coming up soon, after all.",
+      "flat": 284
+    },
+    {
+      "id": "dummy1.083",
+      "speaker": 316,
+      "slot": 205,
+      "en": "Sure! Golden Week starts tomorrow. Wanna have a study session at somebody's place?",
+      "flat": 206
+    },
+    {
+      "id": "dummy1.084",
+      "speaker": 156,
+      "slot": 299,
+      "en": "A-A study session...!"
+    },
+    {
+      "id": "dummy1.085",
+      "speaker": 316,
+      "slot": 302,
+      "en": "Huh? You don't want to?"
+    },
+    {
+      "id": "dummy1.086",
+      "speaker": 156,
+      "slot": 195,
+      "en": "No, the opposite! I've never had a study session before. It sounds like fun!",
+      "flat": 196
+    },
+    {
+      "id": "dummy1.087",
+      "speaker": 316,
+      "slot": 261,
+      "en": "You've seriously never done that?! Now we've gotta do it! You're coming too, Konparu.",
+      "flat": 262
+    },
+    {
+      "id": "dummy1.088",
+      "speaker": 319,
+      "slot": 241,
+      "en": "What?!"
+    },
+    {
+      "id": "dummy1.089",
+      "speaker": 316,
+      "slot": 223,
+      "en": "Of course you are! Just the two of us for his first study session with friends? That'd be kinda lonely!",
+      "flat": 224
+    },
+    {
+      "id": "dummy1.090",
+      "speaker": 319,
+      "slot": 178,
+      "en": "...Even if we do this, my place is out. My brothers and sisters will be there.",
+      "flat": 179
+    },
+    {
+      "id": "dummy1.091",
+      "speaker": 316,
+      "slot": 268,
+      "en": "Then let's make a day of it and go to Hikaru's place.",
+      "flat": 269
+    },
+    {
+      "id": "dummy1.092",
+      "speaker": 156,
+      "slot": 197,
+      "en": "My place?"
+    },
+    {
+      "id": "dummy1.093",
+      "speaker": 156,
+      "slot": 335,
+      "en": "(Will it be okay if I ask Hikaru-kun and Sakaguchi-san first?)",
+      "flat": 336
+    },
+    {
+      "id": "dummy1.094",
+      "speaker": 156,
+      "slot": 201,
+      "en": "Okay, sure."
+    },
+    {
+      "id": "dummy1.095",
+      "speaker": 316,
+      "slot": 265,
+      "en": "All right! It's a plan!"
+    }
+  ]
+}

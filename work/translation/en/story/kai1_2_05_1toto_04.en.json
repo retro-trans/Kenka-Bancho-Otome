@@ -1,0 +1,66 @@
+{
+  "name": "kai1_2_05_1toto_04.ks",
+  "offset": 12450,
+  "head": 167,
+  "size": 2066,
+  "count": 82,
+  "tag": "0xcda704ca784748a3",
+  "source_sha256": "0200f878e0c07206155326cdb538c0a38e689a6782c4d3e5943deec6c0ee8ee0",
+  "labels": {
+    "78": "Minowa"
+  },
+  "rows": [
+    {
+      "id": "start.001",
+      "speaker": 49,
+      "slot": 74,
+      "en": "You're pretty smart, Totomaru. Do you study every day?"
+    },
+    {
+      "id": "start.002",
+      "speaker": 78,
+      "slot": 66,
+      "en": "Nah, too much trouble. Studying's surprisingly easy once you get the hang of it.",
+      "flat": 67
+    },
+    {
+      "id": "start.003",
+      "speaker": 78,
+      "slot": 68,
+      "en": "I admire guys who can just keep grinding away, but that's not me. I figure out what's likely to come up and focus on that.",
+      "flat": 69
+    },
+    {
+      "id": "start.004",
+      "speaker": 49,
+      "slot": 72,
+      "en": "Oh, so you're good at working smarter."
+    },
+    {
+      "id": "start.005",
+      "speaker": 78,
+      "slot": 73,
+      "en": "What, you surprised?"
+    },
+    {
+      "id": "start.006",
+      "speaker": 49,
+      "slot": 64,
+      "en": "Huh?! No! I was just thinking how impressive that is!",
+      "flat": 65
+    },
+    {
+      "id": "start.007",
+      "speaker": 78,
+      "slot": 70,
+      "en": "Pfft, relax. If you're stuck on anything, I can help you out anytime!",
+      "flat": 71
+    },
+    {
+      "id": "start.008",
+      "speaker": 49,
+      "slot": 63,
+      "en": "Okay. Thanks."
+    }
+  ]
+}

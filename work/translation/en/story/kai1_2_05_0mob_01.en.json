@@ -1,0 +1,87 @@
+{
+  "name": "kai1_2_05_0mob_01.ks",
+  "offset": 64393,
+  "head": 662,
+  "size": 12802,
+  "count": 329,
+  "tag": "0xd49f6185510766e1",
+  "source_sha256": "678963c8b1af8afc6b256d9db86094e2dcdc1f12e58152e49a8c345f5345d9d4",
+  "labels": {
+    "328": "1st Year E"
+  },
+  "rows": [
+    {
+      "id": "repstart.001",
+      "speaker": 244,
+      "slot": 325,
+      "en": "(How can I get the other first-years to accept me...?)",
+      "flat": 326
+    },
+    {
+      "id": "talk.001",
+      "speaker": 328,
+      "slot": 287,
+      "en": "Well, if it isn't the great Onigashima. What does a guy like you want with little old me?",
+      "flat": 288
+    },
+    {
+      "id": "talk.002",
+      "speaker": 244,
+      "slot": 301,
+      "en": "Oh, nothing in particular."
+    },
+    {
+      "id": "talk.003",
+      "speaker": 328,
+      "slot": 295,
+      "en": "Really? And here I thought you were gonna make me run errands for you.",
+      "flat": 296
+    },
+    {
+      "id": "talk.004",
+      "speaker": 244,
+      "slot": 293,
+      "en": "I wouldn't do that."
+    },
+    {
+      "id": "talk.005",
+      "speaker": 328,
+      "slot": 289,
+      "en": "Oh, yeah? Well, I guess you've got some pretty fine lackeys already.",
+      "flat": 290
+    },
+    {
+      "id": "talk.006",
+      "speaker": 244,
+      "slot": 291,
+      "en": "Do you mean Totomaru and Konparu-kun? They're my friends. They're not my lackeys.",
+      "flat": 292
+    },
+    {
+      "id": "talk.007",
+      "speaker": 328,
+      "slot": 297,
+      "en": "Pfft, hahaha! What's this, the power of friendship? Lame as hell!",
+      "flat": 298
+    },
+    {
+      "id": "talk.008",
+      "speaker": 244,
+      "slot": 294,
+      "en": "You don't have to put it like that..."
+    },
+    {
+      "id": "talk.009",
+      "speaker": 328,
+      "slot": 299,
+      "en": "Well, none of our business. Have fun playing best friends!",
+      "flat": 300
+    },
+    {
+      "id": "talk.010",
+      "speaker": 244,
+      "slot": 327,
+      "en": "(I've got to do something soon.)"
+    }
+  ]
+}
