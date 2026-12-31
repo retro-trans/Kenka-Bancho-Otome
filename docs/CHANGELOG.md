@@ -1,5 +1,13 @@
 ﻿# Changelog
 
+## 0.8.0 - 2026-12-31 • first public release
+
+- Packaged the 0.1.9 build for players as a Windows folder with the modified Vita3K, a setup script and a launcher. The translation and program files are identical to 0.1.9.
+- The package holds no game files, firmware, licences or saves. Settings use normal volume, and emulator updates are off because an update would remove the English.
+- Setup.cmd and the launcher turn DirectInput off. Without this the emulator window failed to open on the test PC.
+- Added `tools/package_release.py` and the texts in `docs/release`. The GPL source of the modified emulator ships beside the package.
+- Tested from a clean folder: firmware and font install, New Game, saving, restart and loading. The game itself was copied from an existing installation, so installing the PKG with this package is untested.
+
 ## 0.1.9 - 2026-12-31 • local name entry update
 
 - Replaced the Japanese name keyboard and its popup with a single Latin keyboard: capitals, lowercase, digits, period, exclamation mark, question mark, hyphen, apostrophe and space.

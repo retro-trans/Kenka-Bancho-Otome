@@ -1,0 +1,30 @@
+Source for KboEnglish.exe and KboText.dll, Kenka Bancho Otome English v@VERSION@
+
+License: GNU GPL, version 2 or later. See COPYING.txt.
+
+The emulator is Vita3K, from the headless fork at this exact commit:
+  https://github.com/headless-emu/vita3k
+  baf876a3ce3996eafa95e539369928e3dc0ca731
+
+Fetch it with its submodules and build it as its building.md describes
+(Visual Studio 2022, x64, Qt 6.11.2):
+  git clone https://github.com/headless-emu/vita3k
+  cd vita3k
+  git checkout baf876a3ce3996eafa95e539369928e3dc0ca731
+  git submodule update --init --recursive
+
+changed-units/  the Vita3K files we changed, complete, as they were compiled.
+                Each replaces the original object file at link time:
+                  credits.cpp, display.cpp      see build_english.py
+                  film_SceIofilemgr.cpp         SceIofilemgr.cpp
+                  film_SceVideodecUser.cpp      SceVideodecUser.cpp
+                  lettering.cpp                 renderer/src/texture/cache.cpp
+                  trophy_labels.cpp             np/src/trophy/context.cpp
+                  word_scene.cpp                renderer/src/vulkan/scene.cpp
+                  word_texture.cpp              renderer/src/vulkan/texture.cpp
+tools/          the source of KboText.dll (english_full.cpp, english_labels.cpp
+                and the files they include) and build_english.py, the script
+                that makes the changed units, compiles and links everything.
+
+KboText.dll is built with:
+  cl /utf-8 /EHsc /MD /O2 /std:c++20 /LD english_full.cpp english_labels.cpp /FeKboText.dll

@@ -16,18 +16,34 @@ The parts that most need a reader or a player are listed under [Status](#status)
 
 ## Play it
 
-**No patch has been released yet.** The current version, 0.1.9, is a local test build. It covers:
+The current version is on the [releases page](https://github.com/retro-trans/Kenka-Bancho-Otome/releases). It covers:
 
 - All 28,012 pages of dialogue and narration, and the choices.
 - Menus, settings, save screens, battle text, tutorials and trophies.
 - Text in pictures, and English captions for the credits in the opening and both ending movies.
 - A Latin keyboard on the name screen, with names of up to 12 characters.
-- Eleven pages of the manual.
 
-Voices stay in Japanese.
+Voices and the manual stay in Japanese.
 
-The translation runs as a module inside a modified copy of Vita3K. **It does not work on a real Vita**, and it does not change the game's own
-files. Download and install steps will be added here with the first release.
+The translation runs inside a modified copy of the Vita3K emulator for Windows. **It does not work on a real Vita**, and it does not change the
+game's own files.
+
+### Apply
+
+| Platform | Edition | You need | Download |
+| --- | --- | --- | --- |
+| Vita3K on Windows (64-bit) | PCSG00829, version 01.00 | the original Japanese PKG (1,601,685,536 bytes), its licence (`work.bin` or `.rif`), and the PS Vita firmware and font package | `Kenka-Bancho-Otome-English-v0.8.0-Vita3K-Windows.zip` |
+
+1. Unzip the download into a new folder.
+2. Double-click `Setup.cmd`. Install the firmware and the font package with **File > Install Firmware (.PUP)**
+   ([where to get them](https://vita3k.org/quickstart)), then the game with **File > Install Package (.pkg)**.
+3. Close the emulator, and always start the game with `Play-English.cmd`.
+
+[Getting work.bin](https://github.com/retro-trans/retro-trans-tools/blob/main/docs/VITA_WORK_BIN.md) explains how to export the licence from your
+own copy; use the folder `PCSG00829` where that page says `PCSG00264`. Retro Trans Automatic does not support this package yet.
+
+The SHA-256 of the PKG is `6dc26532058bd9e63e5b124641f5091e4f66bb43283d87f0595c1441a4086079`. Saves from the Japanese version have not been tested.
+Do not update the emulator, because an update removes the English.
 
 ## Translate it
 
@@ -50,6 +66,7 @@ fresh clone cannot build it yet. [docs/full_game.md](docs/full_game.md) describe
 | [docs/in_game.md](docs/in_game.md) | how the first in-game version was made |
 | [docs/debug_tools.md](docs/debug_tools.md) | the early inspection, manual and test tools |
 | [docs/CHANGELOG.md](docs/CHANGELOG.md) | every version and what changed |
+| [docs/release/](docs/release) | the texts and scripts that ship in the download |
 | [tools/](tools) | extraction, layout, build and playtest tools |
 | [work/translation/en/](work/translation/en) | the English translation |
 | [work/glossary/](work/glossary) | names and terms |
@@ -69,7 +86,7 @@ Building the module needs Windows, Visual Studio 2022 and the source tree of the
 python -B tools/build_english.py "<emulator tree>" --full --build
 ```
 
-This also needs the local reference data described above.
+This also needs the local reference data described above. `tools/package_release.py` then packs a tested build for release.
 
 ## Do not sell this
 

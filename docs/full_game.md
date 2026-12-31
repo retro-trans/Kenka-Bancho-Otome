@@ -32,4 +32,6 @@ The opt-in `--full` path in `tools/build_english.py` is separate from the 0.1.6 
 
 `tools/name_script.py` assembles new versions of ten player name functions and `tools/english_names.hpp` installs them in emulated memory. Either all ten match and are installed, or none are. Each needs the user's own loaded copy of the function. `work/source/loaded/name_functions.json` is the local reference and must not be committed.
 
+`tools/package_release.py --version 0.8.0 --build 0.1.9` previews the player package. It checks the program files against the manifest of the tested build and leaves out the game, firmware and saves. Add `--write` to save it under `work/output`.
+
 The new sources depend on the matching Vita3K fork and PCSG00829 01.00. They are not suitable for installation on a physical Vita. Addresses, frame timing, host UI fonts and texture callbacks are specific to this emulator. A lookup may be cached before a change, a descriptor may move or be reused during a frame, or existing save data may contain a Japanese line. The source tag and immediate second read reduce the risk of writing to an unrelated object. They do not lock the game thread. Any future check must use an isolated copy of the profile and saves. There are no changes to the installed game files, hardware executables or signed content.

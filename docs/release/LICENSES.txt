@@ -1,0 +1,19 @@
+What is in this package, and its licences
+
+KboEnglish.exe, KboText.dll   GNU GPL 2.0 or later (GPL-2.0.txt)
+  Vita3K, Copyright (C) Vita3K team. https://github.com/Vita3K/Vita3K
+  Headless fork: https://github.com/headless-emu/vita3k
+  Changes for this translation: Copyright 2026 pow
+Kbo*.dat, *.cmd, README.txt   CC BY-NC 4.0 (CC-BY-NC-4.0.txt)
+  Copyright 2026 pow, retro-trans
+data, icons, shaders-builtin, translations   part of Vita3K, GPL 2.0 or later
+
+Libraries, unchanged:
+Qt 6.11.2 (Qt6*.dll, plugins)   LGPL 3.0 (LGPL-3.0.txt, GPL-3.0.txt)
+  https://download.qt.io/archive/qt/6.11/6.11.2/
+FFmpeg (avcodec, avformat, avutil, swresample, swscale)   LGPL 2.1 or later (LGPL-2.1.txt)
+  https://ffmpeg.org/download.html and https://code.qt.io/cgit/qt/qtmultimedia.git
+OpenSSL 4.0.1 (libssl, libcrypto)   Apache 2.0 (Apache-2.0.txt)
+  https://github.com/openssl/openssl
+
+You may replace these DLLs with compatible versions of your own.
